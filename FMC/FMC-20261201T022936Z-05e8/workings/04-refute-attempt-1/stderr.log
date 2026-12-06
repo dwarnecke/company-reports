@@ -1,0 +1,10 @@
+2026-12-01T03:17:04.682501Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FMC\FMC-20261201T022936Z-05e8\workings\04-refute-audit.ps1:
+    $weightedNew += $probabilities[$id] * $results[$id].Corrected
+    $weightedR1 += $probabilities[$id] * $results[$id].AfterR1
+}
+[pscustomobject] @{
+    Rate = $rate; FinancingShare = $financingShare; ExcessAssets = $excessCash
+    AllClaimsD = $allClaims; ResidualAtEventD = $proceeds - $allClaims; RawPerShareD = $distressRaw
+    OriginalWeighted = $weightedOld; CorrectedWeighted = $weightedNew
+    WeightedAfterR1 = $weightedR1; R1Effect = $weightedR1 - $weightedOld; R2Effect = $weightedNew - $weightedR1; WeightedEffect = $weightedNew - $weightedOld
+} | Format-List | Out-String

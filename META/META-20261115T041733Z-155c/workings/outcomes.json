@@ -1,0 +1,7 @@
+[
+  {"name": "AI Platform", "probability": 0.18, "fair_value": 663.54},
+  {"name": "Ad Flywheel", "probability": 0.42, "fair_value": 434.18},
+  {"name": "Compute Treadmill", "probability": 0.27, "fair_value": 154.40},
+  {"name": "Platform Contraction", "probability": 0.11, "fair_value": 17.56},
+  {"name": "Funding Rupture", "probability": 0.02, "fair_value": 0.00}
+]

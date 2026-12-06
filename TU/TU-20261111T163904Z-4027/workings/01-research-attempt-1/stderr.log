@@ -1,0 +1,4 @@
+2026-11-11T16:39:05.193305Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-11-11T16:59:55.529606Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\TU\TU-20261111T163904Z-4027\workings\01-research-baseline.ps1:
+Assert-Near 'TTM owner cash flow' $ownerCashFlowTtm (D '1318.3')
+Write-Output "`nAll baseline cross-checks PASS."

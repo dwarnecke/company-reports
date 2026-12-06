@@ -1,0 +1,14 @@
+﻿KNOWN_TEST|2+3=5
+OUTCOME|O1|refute=145.01|base=143.76|rateCorrectionDelta=-1.25|rate8.5=160.24|rateDelta=16.48|g2.5eligible=1|g2.5=152.08|gDelta=8.32|enterprise9.25=118.15|enterprise8.5=137.47|enterprise8.5g2.5=150.30|financed=140.54|financedDelta=-3.21|P1Revenue=22,021.42|P1NI=3,192.22|P2Revenue=23,515.78|P2NI=4,041.10
+OUTCOME|O2|refute=99.95|base=99.04|rateCorrectionDelta=-0.90|rate8.5=109.71|rateDelta=10.67|g2.5eligible=1|g2.5=102.65|gDelta=3.61|enterprise9.25=73.81|enterprise8.5=87.45|enterprise8.5g2.5=93.52|financed=93.75|financedDelta=-5.30|P1Revenue=21,622.35|P1NI=2,936.26|P2Revenue=22,532.69|P2NI=3,456.73
+OUTCOME|O3|refute=65.23|base=64.74|rateCorrectionDelta=-0.49|rate8.5=70.52|rateDelta=5.78|g2.5eligible=1|g2.5=68.68|gDelta=3.94|enterprise9.25=38.68|enterprise8.5=47.17|enterprise8.5g2.5=54.72|financed=60.57|financedDelta=-4.17|P1Revenue=21,024.62|P1NI=2,564.62|P2Revenue=21,232.31|P2NI=2,671.80
+OUTCOME|O4|refute=20.31|base=20.25|rateCorrectionDelta=-0.06|rate8.5=20.94|rateDelta=0.69|g2.5eligible=0|g2.5=20.25|gDelta=0.00|enterprise9.25=0.00|enterprise8.5=0.00|enterprise8.5g2.5=0.00|financed=17.18|financedDelta=-3.07|P1Revenue=20,288.47|P1NI=1,937.44|P2Revenue=19,634.63|P2NI=1,585.70
+OUTCOME|O5|refute=0.00|base=0.00|rateCorrectionDelta=0.00|rate8.5=0.00|rateDelta=0.00|g2.5eligible=0|g2.5=0.00|gDelta=0.00|enterprise9.25=0.00|enterprise8.5=0.00|enterprise8.5g2.5=0.00|financed=0.00|financedDelta=0.00|P1Revenue=20,094.87|P1NI=1,744.10|P2Revenue=18,894.62|P2NI=870.06
+WEIGHTED|base=80.91|refute=81.59|rateCorrectionDelta=-0.69|rate8.5=89.21|rateDelta=8.30|g2.5partial=84.62|gDelta=3.71
+ENTERPRISE_BRIDGE|base=80.91|fcffDebt9.25=56.90|basisDelta=-24.01|fcffDebt8.5=67.43|rateStepDelta=10.53|fcffDebt8.5g2.5partial=73.77|growthStepDelta=6.34
+DAYS|P1FY26=64|P1FY27=301|P2FY27=64|P2FY28=302
+P1|modelRevenue=21,264.95|consRevenue=20,104.36|revenueDelta=1,160.58|revenueDeltaPct=0.058|modelNI=2,682.45|consNI=2,740.15|NIDelta=-57.70|modelEPS=5.03|consEPS=5.14
+P2|modelRevenue=21,762.37|consRevenue=20,775.37|revenueDelta=987.00|revenueDeltaPct=0.048|modelNI=2,960.51|consNI=3,043.49|NIDelta=-82.98|modelEPS=5.56|consEPS=5.71
+PROBABILITY|1
+REFUTE_LIMITATION|financed=76.71|financedDelta=-4.20|tax=79.44|taxDelta=-1.47|joint=75.24|jointDelta=-5.67|prefade=96.70|prefadeDelta=15.79
+OUTSIDE_DIAGNOSTICS|O1MoatRestore=4.65|weightedMoatRestore=0.65|JanaP3=10.20|JanaP4=9.34|O4SolventFloor=64.06|O4SolventDelta=43.81|O4DistressDelta=-20.25

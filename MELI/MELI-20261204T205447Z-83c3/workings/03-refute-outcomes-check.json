@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Ecosystem Compounds", "probability": 0.40, "fair_value": 2750.55},
+  {"name": "Primary Banking", "probability": 0.20, "fair_value": 3381.41},
+  {"name": "Rival Density", "probability": 0.20, "fair_value": 242.60},
+  {"name": "Credit Retrenchment", "probability": 0.15, "fair_value": 2227.51},
+  {"name": "Funding Failure", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+2026-11-15T07:45:52.803793Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:46:01.666556Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:48:02.099134Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:54:57.915915Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:55:03.919311Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:59:48.889096Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FIS\FIS-20261115T074401Z-ce29\workings\01-research-calculations.ps1:
+Write-Output ("  Remainder of 2026 {0:N0}; 2027 {1:N0}; 2028 {2:N0}; 2029 {3:N0}; 2030 {4:N0}; thereafter {5:N0}; total {6:N0}" -f $mat2026, $mat2027, $mat2028, $mat2029, $mat2030, $matAfter, $maturityTotal)

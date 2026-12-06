@@ -1,0 +1,4 @@
+2026-10-30T00:26:12.584346Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:26:25.077291Z ERROR codex_core::util: Custom tool call output is missing for call id: call_67a34aa3d9764b7b8e4f864107942946
+2026-10-30T00:26:36.222042Z ERROR codex_core::util: Custom tool call output is missing for call id: call_67a34aa3d9764b7b8e4f864107942946
+2026-10-30T00:26:37.668501Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))

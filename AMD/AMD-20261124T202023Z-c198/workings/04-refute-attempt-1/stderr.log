@@ -1,0 +1,1 @@
+2026-11-24T21:11:42.285341Z ERROR codex_core::tools::router: error=Fatal error: http 400 Bad Request: Some("{\n  \"error\": {\n    \"message\": \"Invalid 'commands.find': empty array. Expected an array with minimum length 1, but got an empty array instead.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": \"commands.find\",\n    \"code\": \"empty_array\"\n  }\n}")

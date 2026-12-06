@@ -1,0 +1,37 @@
+[
+  {
+    "id": "I",
+    "name": "Integrated recovery",
+    "description": "Commercial normalization passes, BDS escapes legacy fixed-price economics, and BGS remains strong.",
+    "probability": 0.3,
+    "fair_value": 114.99
+  },
+  {
+    "id": "C",
+    "name": "Commercial-led recovery",
+    "description": "Commercial production and inventory conversion recover while defense remains charge-prone and BGS cushions the drag.",
+    "probability": 0.39,
+    "fair_value": 76.11
+  },
+  {
+    "id": "D",
+    "name": "Defense-led survival",
+    "description": "Commercial recovery fails, but the newer defense portfolio and BGS cover the operating and financing burden without a reset.",
+    "probability": 0.09,
+    "fair_value": 49.11
+  },
+  {
+    "id": "R",
+    "name": "Industrial relapse",
+    "description": "Repeated commercial disruption and weak defense execution overwhelm services, but refinancing prevents a formal balance-sheet reset.",
+    "probability": 0.18,
+    "fair_value": 0.0
+  },
+  {
+    "id": "B",
+    "name": "Balance-sheet reset",
+    "description": "Default, bankruptcy, distressed exchange, or a coercive recapitalization materially impairs existing common equity.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  }
+]

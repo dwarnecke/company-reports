@@ -1,0 +1,4 @@
+2026-11-11T17:43:52.088725Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SARO\SARO-20261111T163904Z-23ab\workings\04-refute-recompute.ps1:
+$weighted = [decimal]0
+$probSum = [decimal]0
+foreach ($id in @('O1','O2','O3','O4')) {

@@ -1,0 +1,12 @@
+Completed and saved the full research-stage record as [research.md](C:/Users/Dylan/AppData/Local/Temp/claude/C--Users-Dylan-projects-agent-targets/88a136bc-2e9e-444b-bb74-7be4b69f0a1c/scratchpad/head/runs/HUM-20261029T231355Z-568e/research.md).
+
+Key findings as of October 29, 2026:
+
+- Security: Humana Inc. common stock, $0.16⅔ par value, traded on the NYSE under HUM.
+- TTM baseline through June 30, 2026: revenue $145.679 billion, attributable net income $1.279 billion, D&A $780 million, capex $590 million, and working-capital investment $226 million. These reconcile the [2025 10-K](https://www.sec.gov/Archives/edgar/data/49071/000004907126000009/hum-20251231.htm) with the [Q2 2026 10-Q](https://www.sec.gov/Archives/edgar/data/49071/000004907126000050/hum-20260630.htm).
+- Best-supported diluted share count: 121.149 million, derived from 120.080 million shares outstanding plus 1.069 million dilutive restricted shares.
+- Debt: $14.247 billion carrying value. Estimated excess liquid assets are only $40 million after removing payment-timing cash and retaining a judgmental $500 million parent operating balance; regulated-subsidiary cash and investments were not treated as freely distributable.
+- Common-equity hurdle: `4.98% Treasury yield + 4.20% implied ERP = 9.18%`, using the October 29 [Treasury par yield](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve) and October 2026 [Damodaran implied ERP](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm).
+- Humana does not presently demonstrate a broad structural moat. The clearest structural protection is narrow—certificates of need attached to certain CenterWell assets. Star ratings, government contracts, enrollment friction, scale economics, and the integrated-care ecosystem are time-boxed or outcome-dependent.
+- The 2027 Star-rating improvement supports 2028 reimbursement but is recalculated annually and therefore does not independently justify terminal excess returns. Humana’s [October 2026 filing](https://www.sec.gov/Archives/edgar/data/49071/000004907126000057/hum-20261009.htm) also cautions that some expected 2028 outperformance is nonrecurring.
+- Five-year history shows substantial margin compression: attributable net margin declined from 3.53% in 2021 to 0.92% in 2025. This is the central baseline constraint for the later outcome analysis.

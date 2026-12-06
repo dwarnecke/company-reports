@@ -1,0 +1,13 @@
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| F1 | Assumption | The cyclical drop was applied to industrial sales and undershot the consolidated historical calibration in Caterpillar's 2020 Form 10-K, Five-Year Financial Summary. | Confirmed | -$0.24 |
+| F2 | Calculation error | The liquidation schedule omitted $0.827 billion of Financial Products cash and counted a portion of separately valued liquid securities again in Other assets, per Caterpillar's Q3 2026 Form 10-Q, Financial Position and Liquidity. | Confirmed | $0.00 |
+| F3 | Calculation error | Freezing aggregate working capital in the original sensitivity left its reported components on their original paths, per the original model script's HoldPreFade block. | Confirmed | $0.00 |
+| F4 | Calculation error | Research copied inconsistent group cash amounts, versus the $7.102 billion industrial and $0.827 billion finance cash split in the Q3 2026 supplemental balance sheet that the going-concern model used. | Confirmed | $0.00 |
+| F5 | Assumption | The blanket exclusion of other income removed recurring operating license fees reported in the FY2025 Form 10-K and Q3 2026 Form 10-Q, Other income (expense). | Confirmed | +$2.85 |
+| F6 | Assumption | Separate probabilities for persistent onsite power, grid substitution, lost computing demand, dealer erosion and financing failure have distinct causal support in Atlas, ProPetro, GE Vernova and Cat Financial disclosures. | Rejected | $0.00 |
+| F7 | Assumption | Competitor entry weakens scarcity pricing, while existing dealer, parts and integration barriers still support the terminal return assumption in A, B, C and E, per Caterpillar, Komatsu and Damodaran's sector data. | Rejected | $0.00 |
+| F8 | Assumption | The Q4 operating plan and historical results allow the model's early growth and margins given pricing, commissioning and expected Q4 manufacturing and channel costs, per Caterpillar's Q3 Form 10-Q. | Rejected | $0.00 |
+| F9 | Outside discrepancy | James Sahota's transparent independent model values industrial enterprise cash and captive residual income at a different date, with different rates and a different explicit horizon. | Rejected | $0.00 |
+| F10 | Outside discrepancy | MarketScreener's analyst aggregator implies materially higher P1 and P2 income, with insufficient underlying cost and accounting detail to adopt the gap. | Rejected | $0.00 |
+| F11 | Outside discrepancy | BofA's sell-side 2024 primer used a forward earnings multiple and Stock Rover's automated report did not disclose enough DCF inputs to align its value with this run. | Rejected | $0.00 |

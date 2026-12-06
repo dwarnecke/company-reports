@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Contract Renewal", "probability": 0.45, "fair_value": 140.94},
+  {"name": "Spot Reversion", "probability": 0.30, "fair_value": 58.12},
+  {"name": "Flash Displacement", "probability": 0.15, "fair_value": 214.94},
+  {"name": "Venture Fracture", "probability": 0.09, "fair_value": 59.88},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

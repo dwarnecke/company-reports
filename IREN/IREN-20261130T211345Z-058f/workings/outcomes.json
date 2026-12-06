@@ -1,0 +1,7 @@
+[
+  {"name": "Power Advantage", "probability": 0.25, "fair_value": 31.06},
+  {"name": "Competitive Buildout", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Capital Retrenchment", "probability": 0.25, "fair_value": 0.00},
+  {"name": "Hosting Pivot", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.10, "fair_value": 0.00}
+]

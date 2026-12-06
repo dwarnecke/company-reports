@@ -1,0 +1,6 @@
+[
+  {"name":"Durable platform","probability":0.25,"fair_value":25.53},
+  {"name":"Competitive supplier","probability":0.35,"fair_value":6.00},
+  {"name":"Stalled niche","probability":0.25,"fair_value":0.00},
+  {"name":"Funding failure","probability":0.15,"fair_value":0.00}
+]

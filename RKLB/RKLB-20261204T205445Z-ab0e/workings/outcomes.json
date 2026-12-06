@@ -1,0 +1,9 @@
+[
+  {"name": "Integrated Expansion", "probability": 0.45, "fair_value": 4.43},
+  {"name": "Launch Led", "probability": 0.10, "fair_value": 3.33},
+  {"name": "Network Led", "probability": 0.25, "fair_value": 4.67},
+  {"name": "Systems Pivot", "probability": 0.07, "fair_value": 3.59},
+  {"name": "Independent Expansion", "probability": 0.07, "fair_value": 7.37},
+  {"name": "Independent Manufacturer", "probability": 0.05, "fair_value": 7.65},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

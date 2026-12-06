@@ -1,0 +1,9 @@
+[
+  {"name": "SpaceX Combination", "probability": 0.30, "fair_value": 42.09},
+  {"name": "Autonomy Network", "probability": 0.20, "fair_value": 46.08},
+  {"name": "Industrial Robotics", "probability": 0.08, "fair_value": 40.74},
+  {"name": "Integrated Storage", "probability": 0.15, "fair_value": 57.94},
+  {"name": "Scaled Manufacturer", "probability": 0.15, "fair_value": 42.69},
+  {"name": "Competitive Erosion", "probability": 0.10, "fair_value": 12.43},
+  {"name": "Financial Distress", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,10 @@
+2026-12-04T20:54:52.795861Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:04.056976Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:18.016584Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:33.175812Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:48.031418Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T20:59:27.851342Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:03:18.484674Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SFM\SFM-20261204T205446Z-0f2a\workings\01-research-financials.ps1:
+$periods = @('FY2025', 'FY2024', 'FY2023', 'YTD2026', 'YTD2025')
+2026-12-04T21:04:02.864557Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:37.889269Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

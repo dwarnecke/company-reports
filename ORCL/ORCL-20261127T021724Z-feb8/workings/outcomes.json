@@ -1,0 +1,7 @@
+[
+  {"name":"Scaled Platform","probability":0.40,"fair_value":291.04},
+  {"name":"Managed Harvest","probability":0.25,"fair_value":90.85},
+  {"name":"Contract Impairment","probability":0.25,"fair_value":13.66},
+  {"name":"Core Migration","probability":0.07,"fair_value":33.18},
+  {"name":"Financial Restructuring","probability":0.03,"fair_value":0.00}
+]

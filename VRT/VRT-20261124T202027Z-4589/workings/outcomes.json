@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated standard", "probability": 0.45, "fair_value": 215.08},
+  {"name": "Competitive diffusion", "probability": 0.30, "fair_value": 111.01},
+  {"name": "Order digestion", "probability": 0.15, "fair_value": 94.64},
+  {"name": "Execution breach", "probability": 0.09, "fair_value": 49.03},
+  {"name": "Financial distress", "probability": 0.01, "fair_value": 0.00}
+]

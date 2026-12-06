@@ -1,0 +1,7 @@
+[
+  {"name":"Quantum leadership","probability":0.20,"fair_value":12.82},
+  {"name":"Domestic infrastructure","probability":0.25,"fair_value":4.40},
+  {"name":"Security pivot","probability":0.10,"fair_value":7.59},
+  {"name":"Integration stall","probability":0.35,"fair_value":3.30},
+  {"name":"Capital restructuring","probability":0.10,"fair_value":0.61}
+]

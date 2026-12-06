@@ -1,0 +1,5 @@
+2026-12-04T22:06:37.237231Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-04T22:06:37.456127Z ERROR codex_skills_extension::loader::host: failed to scan skill path file:///C:/Users/Dylan/.codex/skills/.system/skill-installer/assets: The system cannot find the path specified. (os error 3)
+2026-12-04T22:06:45.781035Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-04T22:09:39.094071Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:39.884764Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown

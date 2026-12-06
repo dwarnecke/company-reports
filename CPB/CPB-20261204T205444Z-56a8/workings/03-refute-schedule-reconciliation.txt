@@ -1,0 +1,9 @@
+﻿
+
+DisplayedCellsChecked   : 570
+LargestRoundingResidual : 0.049784342046708607742320150
+OverTolerance           : 0
+
+
+
+

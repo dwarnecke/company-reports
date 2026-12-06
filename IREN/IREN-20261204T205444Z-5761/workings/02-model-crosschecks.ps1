@@ -1,0 +1,41 @@
+﻿# Inputs in USD billions except where noted. 25% standardized cash tax for historic operating comparison.
+$fy24IC = [decimal]'1.097471' - [decimal]'.404601'
+$fy25IC = [decimal]'1.817488' + [decimal]'.962765' - [decimal]'.564526'
+$fy26IC = [decimal]'4.185613' + [decimal]'7.5926' + [decimal]'.243' - [decimal]'5.896'
+$historicTax = [decimal]'.25'
+$fy25EBIT = [decimal]'.017327'
+$fy26EBIT = [decimal]'-1.046714'
+$fy26Disposal = [decimal]'.024908'
+$fy26Impairment = [decimal]'.638805'
+$debt = [decimal]'11.640'
+$freeCash = [decimal]'3.685'
+$trapped = [decimal]'1.731'
+$plant = [decimal]'7.200'
+$equipment = [decimal]'7.914'
+$plantRecovery = [decimal]'.62'
+$gpuRecovery = [decimal]'.40'
+$otherRecovery = [decimal]'.630'
+$customerClaims = [decimal]'3.344'
+$capitalPayable = [decimal]'2.493'
+$tradeTaxAndOther = [decimal]'.210'
+$admin = [decimal]'.450'
+$priceHigh = [decimal]'13000000' / (96 * 3 * 8760)
+$priceLow = [decimal]'1400000000' / (16000 * 5 * 8760)
+$serverCostPerGPU = [decimal]565000 / 8
+$hostingPolaris = [decimal]11000 / (400*15)
+$hostingDelta = [decimal]5200 / (210*15)
+$cash = $freeCash + $trapped + $plant * $plantRecovery + $equipment * $gpuRecovery + $otherRecovery
+$claims = $debt + $customerClaims + $capitalPayable + $tradeTaxAndOther + $admin
+[pscustomobject]@{
+    FY25ROIC = $fy25EBIT*(1-$historicTax)/(($fy24IC+$fy25IC)/2)
+    FY26ROIC = $fy26EBIT*(1-$historicTax)/(($fy25IC+$fy26IC)/2)
+    FY26ROICExImpairmentAndDisposal = ($fy26EBIT+$fy26Disposal+$fy26Impairment)*(1-$historicTax)/(($fy25IC+$fy26IC)/2)
+    DefaultGrossRealizations = $cash
+    DefaultDebtPlusOtherClaims = $claims
+    DefaultShortfall = $cash-$claims
+    ExascaleRevenuePerGPUHour = $priceHigh
+    VerticalDataRevenuePerGPUHour = $priceLow
+    ExascaleServerCostPerGPU = $serverCostPerGPU
+    AppliedDigitalPolarisRentPerITMWMillions = $hostingPolaris
+    AppliedDigitalDeltaRentPerITMWMillions = $hostingDelta
+}

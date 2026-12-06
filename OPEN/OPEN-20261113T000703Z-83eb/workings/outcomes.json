@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated platform", "probability": 0.15, "fair_value": 0.48},
+  {"name": "Profitable market-maker", "probability": 0.20, "fair_value": 0.28},
+  {"name": "Orderly pivot", "probability": 0.22, "fair_value": 0.00},
+  {"name": "Inventory treadmill", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Restructured runoff", "probability": 0.08, "fair_value": 0.02}
+]

@@ -1,0 +1,31 @@
+﻿Period-1 component build (USDm)
+ID | Remainder Q4 2026 | Q1-Q3 2027 | First 46 days Q4 2027 | Period 1 total | Implied FY2027
+O1 | 2,080.178 | 12,481.458 | 2,426.950 | 16,988.587 | 17,335.358
+O2 | 2,080.178 | 11,730.077 | 2,280.848 | 16,091.104 | 16,291.774
+O3 | 2,080.178 | 11,691.082 | 2,273.266 | 16,044.527 | 16,237.614
+O4 | 2,080.178 | 10,045.224 | 1,953.238 | 14,078.640 | 13,951.700
+O5 | N/Mâ€”restructuring mechanism | N/M | N/M | N/M | N/M
+
+Period-1 comparison
+ID | Line | Outcome | Guidance / derived proxy | Q3 annualized ex one-offs | Management target or signed contract
+O1 | Revenue | 16,988.587 | 16,641.428 Q4 annualized total proxy | 15,895.384 | 3%-5% Q4 community-count growth; no signed revenue contract
+O1 | Home-sale gross margin | 25.80% | 24.25% Q4 midpoint | 25.47% | 60% dirt-sale/build-to-order mix by end-2027
+O1 | Capex | 132.511 | none | 91.696 | none
+O1 | D&A | 118.920 | none | 106.764 | none
+O1 | Tax rate | 24.50% | 24.50% | 24.50% | no separate target
+O2 | Revenue | 16,091.104 | 16,641.428 Q4 annualized total proxy | 15,895.384 | 3%-5% Q4 community-count growth; no signed revenue contract
+O2 | Home-sale gross margin | 24.50% | 24.25% Q4 midpoint | 25.47% | 60% dirt-sale/build-to-order mix by end-2027
+O2 | Capex | 112.638 | none | 91.696 | none
+O2 | D&A | 107.810 | none | 106.764 | none
+O2 | Tax rate | 24.50% | 24.50% | 24.50% | no separate target
+O3 | Revenue | 16,044.527 | 16,641.428 Q4 annualized total proxy | 15,895.384 | 3%-5% Q4 community-count growth; no signed revenue contract
+O3 | Home-sale gross margin | 22.00% | 24.25% Q4 midpoint | 25.47% | 60% dirt-sale/build-to-order mix by end-2027
+O3 | Capex | 96.267 | none | 91.696 | none
+O3 | D&A | 104.289 | none | 106.764 | none
+O3 | Tax rate | 24.50% | 24.50% | 24.50% | no separate target
+O4 | Revenue | 14,078.640 | 16,641.428 Q4 annualized total proxy | 15,895.384 | 3%-5% Q4 community-count growth; no signed revenue contract
+O4 | Home-sale gross margin | 18.00% | 24.25% Q4 midpoint | 25.47% | 60% dirt-sale/build-to-order mix by end-2027
+O4 | Capex | 63.354 | none | 91.696 | none
+O4 | D&A | 105.590 | none | 106.764 | none
+O4 | Tax rate | 24.50% | 24.50% | 24.50% | no separate target
+O5 | Revenue/margin/capex/D&A/tax | N/Mâ€”restructuring mechanism | company guidance remains the counterfactual | company run rate remains the counterfactual | no signed contract

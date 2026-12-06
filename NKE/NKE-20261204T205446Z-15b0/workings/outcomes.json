@@ -1,0 +1,7 @@
+[
+  {"name": "Broad Renewal", "probability": 0.35, "fair_value": 46.91},
+  {"name": "Western Repair", "probability": 0.45, "fair_value": 31.45},
+  {"name": "Shelf Displacement", "probability": 0.15, "fair_value": 5.95},
+  {"name": "China Exclusion", "probability": 0.04, "fair_value": 26.64},
+  {"name": "Debt Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

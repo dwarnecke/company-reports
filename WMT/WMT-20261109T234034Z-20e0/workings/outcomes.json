@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform compounding",
+    "description": "Advertising, marketplace, fulfillment, data and membership scale with delivery density until fully loaded digital transactions are at least as profitable as store shopping.",
+    "probability": 0.35,
+    "fair_value": 46.84
+  },
+  {
+    "id": "O2",
+    "name": "Automation payoff",
+    "description": "Platform economics do not pass O1, but automation savings in freight, inventory placement and fulfillment exceed depreciation, maintenance and implementation costs.",
+    "probability": 0.24,
+    "fair_value": 38.54
+  },
+  {
+    "id": "O3",
+    "name": "Retail resilience",
+    "description": "Neither transformation earns a decisive return, but procurement and distribution advantages preserve a large, low-margin omnichannel retailer.",
+    "probability": 0.31,
+    "fair_value": 29.88
+  },
+  {
+    "id": "O4",
+    "name": "Price-cost squeeze",
+    "description": "Low-price traffic persists while fulfillment, labor, claims, depreciation, regulation and competition prevent adequate returns on elevated reinvestment.",
+    "probability": 0.095,
+    "fair_value": 10.35
+  },
+  {
+    "id": "O5",
+    "name": "Funding failure",
+    "description": "A compound operational, legal, regulatory, cyber or financing shock causes default, coercive exchange, restructuring or liquidation.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

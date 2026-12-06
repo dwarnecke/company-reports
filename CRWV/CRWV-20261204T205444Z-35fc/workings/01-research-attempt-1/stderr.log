@@ -1,0 +1,13 @@
+2026-12-04T20:54:49.783180Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:54:49.798643Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:05.054511Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:19.856225Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:47.474829Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T20:55:49.869673Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:56:49.249739Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:56:54.397823Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:58:03.085950Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:59:24.809694Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:03:59.828298Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:34.856655Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:13:06.300643Z ERROR codex_models_manager::manager: failed to renew cache TTL: EOF while parsing a value at line 1 column 0

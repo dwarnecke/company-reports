@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform scale",
+    "description": "CoreWeave delivers contracted capacity, diversifies customers and reaches sustained positive owner cash flow at scale.",
+    "probability": 0.3,
+    "fair_value": 73.49
+  },
+  {
+    "id": "O2",
+    "name": "Contract runoff",
+    "description": "Existing contracts convert, but weaker renewals and pricing lead to gradual revenue and capacity runoff.",
+    "probability": 0.27,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O3",
+    "name": "Capital treadmill",
+    "description": "Capacity and revenue expand, but continued capital intensity and external funding prevent durable positive owner cash flow.",
+    "probability": 0.24,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Delivery reset",
+    "description": "Material contract removals or power-delivery misses force a prolonged operating reset without a creditor-control event.",
+    "probability": 0.12,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Restructuring",
+    "description": "A default, restructuring, liquidation or equivalent creditor-control event leaves current common equity with no recovery.",
+    "probability": 0.07,
+    "fair_value": 0.0
+  }
+]

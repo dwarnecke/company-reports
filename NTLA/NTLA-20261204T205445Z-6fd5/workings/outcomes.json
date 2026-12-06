@@ -1,0 +1,11 @@
+[
+  {"name": "Dual Franchise", "probability": 0.35, "fair_value": 42.20},
+  {"name": "HAE and Neuropathy", "probability": 0.15, "fair_value": 12.41},
+  {"name": "HAE Franchise", "probability": 0.25, "fair_value": 11.65},
+  {"name": "Cardiac Rescue", "probability": 0.10, "fair_value": 14.80},
+  {"name": "Neuropathy Rescue", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Restricted HAE", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Partner Pivot", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Capital Failure", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Patent Interruption", "probability": 0.03, "fair_value": 5.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Brand platform", "probability": 0.12, "fair_value": 64.75},
+  {"name": "White-space compounding", "probability": 0.38, "fair_value": 54.28},
+  {"name": "Value-volume balance", "probability": 0.28, "fair_value": 44.23},
+  {"name": "Network saturation", "probability": 0.17, "fair_value": 28.71},
+  {"name": "Brand displacement", "probability": 0.05, "fair_value": 14.24}
+]

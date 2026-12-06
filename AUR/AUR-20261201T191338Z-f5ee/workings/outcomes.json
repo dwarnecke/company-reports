@@ -1,0 +1,6 @@
+[
+  {"name": "Scaled Platform", "probability": 0.20, "fair_value": 2.91},
+  {"name": "Competitive Supplier", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Corridor Operator", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Distressed Exit", "probability": 0.25, "fair_value": 0.00}
+]

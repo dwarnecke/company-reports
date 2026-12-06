@@ -1,0 +1,6 @@
+[
+  {"name": "Disciplined Expansion", "probability": 0.70, "fair_value": 355.91},
+  {"name": "Overseas Replication", "probability": 0.20, "fair_value": 455.48},
+  {"name": "Advantage Erosion", "probability": 0.09, "fair_value": 179.97},
+  {"name": "Liquidity Failure", "probability": 0.01, "fair_value": 0.00}
+]

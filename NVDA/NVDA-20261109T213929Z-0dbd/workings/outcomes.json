@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform compounds",
+    "description": "NVIDIA remains broadly deployed and expands from accelerators into CPUs, networking, systems, software and usage-linked revenue while sustaining high owner-cash margins.",
+    "probability": 0.32,
+    "fair_value": 483.84
+  },
+  {
+    "id": "O2",
+    "name": "Contested standard",
+    "description": "NVIDIA remains the leading merchant platform and CUDA persists while large customers increasingly multi-source custom, TPU, Trainium and AMD capacity.",
+    "probability": 0.41,
+    "fair_value": 205.4
+  },
+  {
+    "id": "O3",
+    "name": "Open-stack displacement",
+    "description": "Alternative stacks take sustained majority deployment share at several major customers, weakening CUDA lock-in and compressing Compute and Networking revenue and margins.",
+    "probability": 0.16,
+    "fair_value": 50.18
+  },
+  {
+    "id": "O4",
+    "name": "Financed overbuild",
+    "description": "Weak customer monetization and financing leave excess capacity underused, crystallize NVIDIA ecosystem losses and cause a material Data Center contraction before partial recovery.",
+    "probability": 0.105,
+    "fair_value": 31.29
+  },
+  {
+    "id": "O5",
+    "name": "Solvency break",
+    "description": "A payment default, compelled restructuring, bankruptcy or liquidation eliminates the going-concern terminal value and leaves common shareholders with zero recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

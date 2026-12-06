@@ -1,0 +1,2 @@
+2026-11-30T22:15:04.229461Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BABA\BABA-20261130T211029Z-2749\workings\04-refute-dcf.ps1:
+$awsSegmentAssets = @(155.953d, 252.588d)

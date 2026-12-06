@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform compounding",
+    "description": "Digital density, advertising, marketplace, membership and automation reinforce the store network and lift margins while Walmart retains customer identity and transaction economics.",
+    "probability": 0.28,
+    "fair_value": 44.34
+  },
+  {
+    "id": "O2",
+    "name": "Retail flywheel",
+    "description": "Purchasing scale and local fulfillment sustain share as digital mix gains are largely reinvested in price, service and the network.",
+    "probability": 0.5,
+    "fair_value": 26.88
+  },
+  {
+    "id": "O3",
+    "name": "Reinvestment squeeze",
+    "description": "Customers remain and the network operates, but persistent price, input, labor, regulatory and capital-spending pressure consumes digital profit.",
+    "probability": 0.16,
+    "fair_value": 10.58
+  },
+  {
+    "id": "O4",
+    "name": "Channel erosion",
+    "description": "Agents or rival grocery and fulfillment channels capture discovery, data and demand, weakening traffic, engagement and network utilization.",
+    "probability": 0.055,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Capital failure",
+    "description": "An extreme operating, legal, cyber or funding shock causes default, restructuring or liquidation with zero recovery to common equity.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

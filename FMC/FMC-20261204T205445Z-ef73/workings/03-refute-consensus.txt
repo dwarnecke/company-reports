@@ -1,0 +1,36 @@
+﻿Forecast quarter sum 187.00; annual 103.80; difference 83.20
+Forecast Q4 2028 residual revenue 1,041.70 and imputed net income 55.20
+Check A|P1->10 incremental EBIT margin 32.01%|P7->10 9.68%|Implied FY27 EBITDA 606.40
+Check B|P1->10 incremental EBIT margin 23.86%|P7->10 5.55%|Implied FY27 EBITDA 548.69
+Check C|P1->10 incremental EBIT margin 24.76%|P7->10 -7.10%|Implied FY27 EBITDA 618.20
+Check D|P1->10 incremental EBIT margin -13.35%|P7->10 -16.82%|Implied FY27 EBITDA 577.23
+Period|Series|Sales|NetIncome|RunEPS
+1|Consensus|3,422.4457|95.3830|0.61317
+1|A|3,326.6831|40.7042|0.26166
+1|B|3,233.6591|-9.9522|-0.06398
+1|C|3,295.6949|51.5373|0.33130
+1|D|3,202.6710|16.4504|0.10575
+1|WeightedContribution|2,779.6281|26.1777|0.16828
+1|WeightedConditional|3,270.1508|30.7973|0.19798
+2|Consensus|3,612.0554|187.7022|1.20663
+2|A|3,534.3989|194.4747|1.25017
+2|B|3,341.6936|112.5676|0.72364
+2|C|3,333.3520|138.2707|0.88887
+2|D|3,140.6468|55.3078|0.35554
+2|WeightedContribution|2,836.2688|108.2701|0.69601
+2|WeightedConditional|3,336.7868|127.3766|0.81883
+Period|Outcome|StreetLessModel|Scale|CombinedUnexplained
+1|A|54.6789|1.1717|53.5072
+1|C|43.8458|1.9821|41.8637
+1|D|78.9326|1.1289|77.8038
+2|A|-6.7725|4.2729|-11.0455
+2|C|49.4314|11.5609|37.8706
+2|D|132.3943|8.3017|124.0927
+Validated JSON and printed outcome weighting 12.9275 -> 12.93
+[
+  {"name": "Portfolio Renewal", "probability": 0.25, "fair_value": 33.34},
+  {"name": "Launch Replacement", "probability": 0.10, "fair_value": 14.80},
+  {"name": "Formulation Defense", "probability": 0.25, "fair_value": 12.45},
+  {"name": "Off Patent", "probability": 0.25, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.15, "fair_value": 0.00}
+]

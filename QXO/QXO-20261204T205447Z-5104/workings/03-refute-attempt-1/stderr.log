@@ -1,0 +1,6 @@
+2026-12-04T22:09:39.362763Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:40.504683Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:41.860734Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:46.580786Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:50.715350Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:23:48.476052Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 37241

@@ -1,0 +1,7 @@
+[
+  {"name": "Workflow Adoption", "probability": 0.10, "fair_value": 202.22},
+  {"name": "Scarce Capacity", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Competitive Compute", "probability": 0.25, "fair_value": 0.00},
+  {"name": "Delivery Retrenchment", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.15, "fair_value": 0.00}
+]

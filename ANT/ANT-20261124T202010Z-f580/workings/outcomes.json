@@ -1,0 +1,8 @@
+[
+  {"name":"Frontier compounding","probability":0.30,"fair_value":97.58},
+  {"name":"Enterprise control","probability":0.25,"fair_value":52.30},
+  {"name":"Commodity supplier","probability":0.20,"fair_value":19.52},
+  {"name":"Safety brake","probability":0.10,"fair_value":11.49},
+  {"name":"Capacity retrenchment","probability":0.10,"fair_value":5.73},
+  {"name":"Insolvent restructuring","probability":0.05,"fair_value":0.00}
+]

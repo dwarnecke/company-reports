@@ -1,0 +1,7 @@
+[
+  {"name": "Platform franchise", "probability": 0.20, "fair_value": 76.83},
+  {"name": "CASGEVY harvest", "probability": 0.30, "fair_value": 9.10},
+  {"name": "Single-asset renewal", "probability": 0.20, "fair_value": 13.60},
+  {"name": "Managed retrenchment", "probability": 0.25, "fair_value": 5.78},
+  {"name": "Terminal failure", "probability": 0.05, "fair_value": 0.00}
+]

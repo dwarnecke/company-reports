@@ -1,0 +1,8 @@
+[
+  {"name": "Qualified Flow", "probability": 0.55, "fair_value": 182.63},
+  {"name": "Paid System Platform", "probability": 0.20, "fair_value": 193.60},
+  {"name": "Portable Toolchain", "probability": 0.10, "fair_value": 76.07},
+  {"name": "China Separation", "probability": 0.09, "fair_value": 118.75},
+  {"name": "Rival Standard", "probability": 0.05, "fair_value": 97.70},
+  {"name": "Balance Sheet Failure", "probability": 0.01, "fair_value": 0.00}
+]

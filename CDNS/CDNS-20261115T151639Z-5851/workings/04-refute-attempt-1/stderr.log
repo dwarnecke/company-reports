@@ -1,0 +1,3 @@
+2026-11-15T16:08:46.488515Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CDNS\CDNS-20261115T151639Z-5851\workings\04-refute-recompute.ps1:
+$comparisonRows = foreach($o in $Outcomes){
+    $old=$Original|Where-Object ID -eq $o.ID; $new=$Corrected|Where-Object ID -eq $o.ID; $held=$Held|Where-Object ID -eq $o.ID

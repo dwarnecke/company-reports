@@ -1,0 +1,8 @@
+[
+  {"name": "Qualified Platform", "probability": 0.25, "fair_value": 854.63},
+  {"name": "Merchant Supplier", "probability": 0.35, "fair_value": 382.07},
+  {"name": "Financing Bottleneck", "probability": 0.15, "fair_value": 175.37},
+  {"name": "Accelerator Displacement", "probability": 0.15, "fair_value": 198.45},
+  {"name": "Host Migration", "probability": 0.08, "fair_value": 226.58},
+  {"name": "Credit Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

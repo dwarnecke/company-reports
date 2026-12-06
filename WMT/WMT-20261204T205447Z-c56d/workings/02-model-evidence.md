@@ -1,0 +1,11 @@
+﻿| ID | Assumption and outcomes | Figure and range | Final weighted value at each end | What would raise or lower it | Evidence | Figure after |
+|---|---|---|---|---|---|---|
+| N1 | Incremental delivery burden, A–D | 4.60%, 2.50–6.90% of qualifying baskets | 47.28 / 39.84 | Longer routes, paid wait time and smaller baskets raise burden. Batching, dense routes and embedded picker labor lower incremental cost. | Walmart+ free delivery terms, FTC Spark complaint paragraphs 79–85, NYC grocery pay notice, Albertsons FY25 Form 10-K gross margin discussion; McKinsey original $100 basket analysis. | 4.90%. For C apply up to 12% incremental route productivity penalty. |
+| N2 | Platform growth overlay, A–D | 0 pp, −3.00 to +4.50 pp | 41.17 / 46.99 | Independent recurring seller and media demand raises it; multihoming, promotion and flat take rate lower it. | Walmart posted marketplace and fulfillment rates, eBay FY25 Form 10-K key operating metrics, Maplebear FY25 10-K revenue/GTV. | Kept zero. Explicit fee and volume separately modeled. |
+| N3 | Retained core gross spread, A–D | +35 bp, −10 to +80 bp | 41.10 / 46.55 | Inventory/shrink gains raise it, price investment, wage and category mix lower it. | Kroger FY25 10-K pp. 33–34, Albertsons FY25 10-K gross margin section and Walmart holiday basket 2026. | +25 bp. |
+| N4 | Cash capex loading, A–D | 0 bp, −50 to +60 bp in Walmart U.S. | 45.69 / 41.31 | Credible committed systems raise transitional capital; proof replacement/installation cost falls lowers it. | Symbotic FY26 10-K Walmart MAA and Note 4, 2026 October agreement exhibit Article VII, Costco FY26 10-K capital requirements. | +12 bp U.S., smaller linked changes elsewhere, fades toward sustainable reinvestment. |
+| N5 | Nominal perpetual growth, A–D | 3.50%, 2.60–4.10% | 40.99 / 45.09 | Higher long-run prices and real goods volume support a rise; displacement by services and smaller household growth support a fall. | Fed September SEP table 1, Philadelphia Fed Q4 SPF inflation, BEA October goods vs services. | 3.50% kept, mature retail below broad economy. |
+
+The endpoints are rerun individually against the final all-else-equal model. The original untouched screen is preserved in 02-model-screen-initial.csv.
+
+

@@ -1,0 +1,9 @@
+[
+  {"name": "Telecom Refocus", "probability": 0.35, "fair_value": 8.29},
+  {"name": "Bundle Erosion", "probability": 0.20, "fair_value": 2.82},
+  {"name": "Contracted Compute", "probability": 0.10, "fair_value": 7.82},
+  {"name": "Divestitures Stall", "probability": 0.15, "fair_value": 7.86},
+  {"name": "Québecor Combination", "probability": 0.08, "fair_value": 9.19},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Digital Runoff", "probability": 0.10, "fair_value": 7.50}
+]

@@ -1,0 +1,25 @@
+﻿CONSENSUS INPUTS AND REBASING (USD billions)
+FY26 revenue=52.234 earnings=10.133; filed 9M revenue=35.166 NI=6.108; implied Q4 revenue=17.068 NI=4.025
+FY27 revenue=95.88 earnings=25.648; FY28 revenue=135.119 earnings=39.545
+P1 fractions Q4FY26=41/91 FY27=324/364; revenue=93.03371429 NI=24.64300000 EPS=14.79982505
+P2 fractions FY27=40/364 FY28=326/371; revenue=129.26616670 NI=37.56689820 EPS=22.56151933
+
+MODEL COMPARATORS (USD billions except EPS)
+P1 weighted revenue=85.67560440 NI=16.35521462 EPS=9.82243700; O2 revenue=85.98901099 NI=16.92427400 EPS=10.16419649
+P2 weighted revenue=102.97305637 NI=21.71566681 EPS=13.04175910; O2 revenue=100.55038462 NI=21.28514170 EPS=12.78319901
+
+GAP DECOMPOSITION
+P1 consensus-minus-O2 NI gap=7.71872600; scale=1.38653169; basis-plus-margin remainder=6.33219431
+P2 consensus-minus-O2 NI gap=16.28175650; scale=6.07873846; basis-plus-margin remainder=10.20301803
+
+DISCREPANCY AND BRIDGE EFFECTS (per share)
+C1 O2 two-period consensus revenue only effect=2.80522877; weighted=1.20624837; P3 restored=0.00000000
+Rate 9.50% effect weighted=1.66141065 result=187.34513365
+Rate 9.00% effect weighted=16.69494331 result=202.37866632
+Rate 10.00% effect weighted=-11.37364593 result=174.31007707
+Rate 18.30% effect weighted=-107.11259662 result=78.57112638
+Shares 1.630bn effect: O1=7.08510034 O2=3.56135988 O3=1.72020042 O4=0.57401387 O5=0.08715471 weighted=3.99701313 result=189.68073613
+Shares 1.740bn effect: O1=-14.17068199 O2=-7.12296169 O3=-3.44051769 O4=-1.14806673 O5=-0.17431533 weighted=-7.99429778 result=177.68942523
+Terminal g 3.00% effect weighted=8.46435495 result=194.14807796
+Terminal g 2.50% all outcomes effect weighted=0.71728079 result=186.40100379
+15% safety haircut effect weighted=-27.85255845 result=157.83116455

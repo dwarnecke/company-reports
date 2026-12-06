@@ -1,0 +1,9 @@
+[
+  {"name": "Franchise Compounds", "probability": 0.55, "fair_value": 351.85},
+  {"name": "Settlement Network", "probability": 0.09, "fair_value": 363.37},
+  {"name": "Deposit Disintermediation", "probability": 0.15, "fair_value": 324.73},
+  {"name": "Wholesale Retrenchment", "probability": 0.10, "fair_value": 312.81},
+  {"name": "Wealth Unbundling", "probability": 0.05, "fair_value": 335.52},
+  {"name": "Parent Resolution", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Wholesale Payments Migration", "probability": 0.05, "fair_value": 330.36}
+]

@@ -1,0 +1,7 @@
+# Discount rate and opening capital
+
+Valuation date December 4, 2026 (PowerShell). NYSE NIC common, 21.397385 million diluted share proxy. USD millions and USD per share. The discount rate is 0.0970 = 0.0508, U.S. Treasury Daily Par Yield Curve Rates, December 3, 2026, 10-year column, plus 0.0462, Damodaran, December 1, 2026, U.S. implied ERP using trailing 12-month adjusted payout. December 3 was the latest official Treasury observation found. Excess assets $0. L = 92.750 / (2,234.240 + 92.750) = 0.0398583577926849707132389911 in decimal arithmetic. Growth 0.03. Constant share count.
+
+Sources retrieved December 4, 2026. [U.S. Treasury daily table](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve) [Damodaran monthly ERP](https://pages.stern.nyu.edu/adamodar/New_Home_Page/home.htm) [Nicolet Q3 2026 Form 10-Q cover and September balances](https://www.sec.gov/Archives/edgar/data/1174850/000117485026000176/nic-20260930.htm)
+
+The September 30-to-December 4 modeled elapsed quarter is 65/92. The first forecast cash flow includes 27/92 of Q4 2026 and 338/365 of FY2027. The model runs ten years to December 4, 2036. The December 15 dividend declared to December 1 holders is deducted in the valuation-date bridge. Calendar Q4 2026 actual financials and intervening AOCI changes were unavailable. Starting cash, assets, deposits, loans and equity are estimates printed in the script.

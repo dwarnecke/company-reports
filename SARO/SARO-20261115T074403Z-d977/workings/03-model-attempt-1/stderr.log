@@ -1,0 +1,2 @@
+2026-11-15T08:27:05.885333Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SARO\SARO-20261115T074403Z-d977\workings\03-model-dcf.ps1:
+            Revenue=$revenue; EngineMargin=$Scenario.EngineMargin[$ratioIndex]; CRSMargin=$Scenario.CRSMargin[$ratioIndex]

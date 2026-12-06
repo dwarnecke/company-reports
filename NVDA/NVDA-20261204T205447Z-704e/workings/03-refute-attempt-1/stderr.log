@@ -1,0 +1,14 @@
+2026-12-04T22:09:30.305106Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:16:41.203313Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NVDA\NVDA-20261204T205447Z-704e\workings\03-refute-recompute.ps1:
+    $json=$out | ConvertTo-Json -Depth 3
+    $readBack=ConvertFrom-Json -InputObject $json
+    if($readBack.Count -ne $out.Count) { throw 'JSON row count.' }
+    [decimal]$checkWeighted=0; [decimal]$checkP=0
+    for($row=0; $row -lt $out.Count; $row++){
+        $v=$readBack[$row]
+        if((@($v.PSObject.Properties.Name) -join ',') -ne 'name,probability,fair_value') { throw 'JSON keys.' }
+        if($v.name -ne $out[$row].name -or [decimal]$v.probability -ne $out[$row].probability -or [decimal]$v.fair_value -ne $out[$row].fair_value) { throw 'JSON mismatch.' }
+        $checkP+=[decimal]$v.probability; $checkWeighted+=[decimal]$v.probability*[decimal]$v.fair_value
+    }
+    if ([math]::Abs([decimal]($checkP-1)) -gt [decimal]0.000000001 -or (Cent $checkWeighted) -ne (Cent $tableAfter)) { throw 'JSON weighted check.' }
+    $lines=@('[')

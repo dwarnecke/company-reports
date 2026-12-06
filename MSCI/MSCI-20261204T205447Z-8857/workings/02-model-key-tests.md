@@ -1,0 +1,11 @@
+﻿# Five prespecified assumption tests
+
+These tests were written after running the original DCF one assumption at a time and before the key-assumption source search.
+
+| Rank | Assumption | Starting range | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|---|---|
+| N1 | All segments' net recurring subscription growth | Starting path less 2.8 pp to plus 2.2 pp in the first years, fading | Sustained realized and organic recurring expansion from comparable mature platforms, distinct evidence of cross-selling paid across the MSCI customer base | Slowing normalized bookings and renewal trends at comparable scale, customer migration and weak paid conversions with growth mostly from price or acquisitions |
+| N2 | MSCI-linked net ETF organic flows | Starting path less 3.0 pp to plus 2.3 pp, fading | Sponsor and global fund data showing subsequent sustained equity index creations in the relevant product universe relative to existing AUM | Active/fixed-income flows dominating new flows or MSCI benchmark exposure falling even where market-wide flows persist |
+| N3 | Stable nominal growth | 2.5% to 4.0% vs starting 3.5% | Independent long-run forecasts with broadly sustainable real growth and nominal inflation nearer the higher end plus resilient demand for data | Independent long-run growth nearer 2.5–3% or structural loss in nominal economics affecting all paths |
+| N4 | End-period ETF license yield | Path-specific fee less 0.32 to plus 0.35 bp, fading in | Actual license terms with volume floors or category-specific persistently higher fee yield from new products | Signed rates, comparable migration and public evidence of sponsor discounting that must reach index suppliers rather than just lowering issuer margins |
+| N5 | Incremental terminal capital return with a durable moat | A 12.5% to 21.5%, B 14.5% to 23.5%, D 11.5% to 20.5%, C fixed at r | A peer at scale still earns high NOPAT on incremental operating capital after properly charging data, internal development and acquisition costs | Incremental returns on public peers' data and workflow investments trail adjusted asset-light accounting returns, or MSCI's growth would require expensive purchases |

@@ -1,0 +1,7 @@
+[
+  {"name": "Protected Platform", "probability": 0.15, "fair_value": 10.88},
+  {"name": "Competitive Compute", "probability": 0.25, "fair_value": 0.10},
+  {"name": "Research Franchise", "probability": 0.40, "fair_value": 3.16},
+  {"name": "Software Pivot", "probability": 0.10, "fair_value": 4.70},
+  {"name": "Capital Failure", "probability": 0.10, "fair_value": 0.02}
+]

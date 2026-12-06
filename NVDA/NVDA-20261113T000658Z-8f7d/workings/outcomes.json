@@ -1,0 +1,7 @@
+[
+  {"name": "Platform Expansion", "probability": 0.28, "fair_value": 351.92},
+  {"name": "Merchant Leadership", "probability": 0.35, "fair_value": 155.04},
+  {"name": "Custom Migration", "probability": 0.22, "fair_value": 55.82},
+  {"name": "Capital Unwind", "probability": 0.1, "fair_value": 10.58},
+  {"name": "Succession Breakdown", "probability": 0.05, "fair_value": 37.54}
+]

@@ -1,0 +1,7 @@
+[
+  {"name":"Tuck-in compounder","probability":0.15,"fair_value":17.56},
+  {"name":"Deleveraging integrator","probability":0.42,"fair_value":12.77},
+  {"name":"Standalone portfolio","probability":0.28,"fair_value":9.16},
+  {"name":"Integration erosion","probability":0.12,"fair_value":5.44},
+  {"name":"Leveraged recap","probability":0.03,"fair_value":0.00}
+]

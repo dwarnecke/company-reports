@@ -1,0 +1,2 @@
+2026-12-04T21:54:26.665558Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\INTC\INTC-20261204T205446Z-9b01\workings\02-model-inputs.ps1:
+$ThresholdUnused = 0

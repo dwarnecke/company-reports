@@ -1,0 +1,6 @@
+2026-12-04T22:00:45.936282Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\GIL\GIL-20261204T205444Z-5b18\workings\03-refute-rebuild.ps1:
+    $raw = ($sale - $claims) / ((1d + $rate) * (1d + $rate) * $shareCount)
+    [pscustomobject]@{ ID='E'; Name='Distressed Restructuring'; Probability=.05d; Raw=$raw; Value=[decimal]::Max(0d,$raw) }
+2026-12-04T22:09:02.672032Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T22:09:30.302227Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:13:37.698625Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

@@ -1,0 +1,2 @@
+2026-11-15T08:54:23.676000Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\TSLA\TSLA-20261115T074405Z-fde3\workings\04-refute-recompute.ps1:
+    Treasury=$treasury;ERP=$erp;r=$r;Debt=$financingDebt;IC=$openingIC;L=$L;Shares=$shares;ExcessAssets=$excessAssets;ProbabilityTotal=$probTotal} | Format-List

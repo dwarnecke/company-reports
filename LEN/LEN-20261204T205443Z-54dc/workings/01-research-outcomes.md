@@ -1,0 +1,48 @@
+# Outcomes
+
+Probabilities are research judgments as of December 4, 2026 and add to 1.00. Every going-concern path assumes another multi-quarter housing downturn inside the explicit forecast, at P5 for sizing, with a broad recovery by P10. No later stock-price or company consensus facts enter these estimates.
+
+| ID | Name | Operating path | Probability | Rationale | Resolved by |
+|---|---|---|---:|---|---|
+| A | Lot Access Holds | Contractual lot economics support organic community growth, less aggressive incentives after the cycle, and greater cash generation per lot | 0.55 | Actual lot availability, option protections and reduced build time support the mechanism; declining margin, deposits and capital-allocation pressure limit returns | FY29–31 filings show renewal or replacement of comparable lots on favorable all-in terms, viable absorption and no acquisition-led step change |
+| B | Lot Advantage Erodes | Commercially useful priority capacity or economics fail; Lennar shrinks marginal communities and relies more on conventional lot sourcing | 0.30 | Third-party competition for capital, option carry, rising deposits and thin post-incentive economics support erosion; enforceable priority, lender access and substitutes mitigate | FY29–31 filings show persistent cost convergence or loss of lot replenishment, deposit attrition or reduced starts/community count |
+| C | Acquisition Led Expansion | Lennar buys a durable footprint in additional markets using separately financed land and reproduces local density there | 0.10 | CalAtlantic and Rausch establish executable playbook; peer transactions show opportunities but competition, deal pricing and integration reduce probability | Closed deals add an enduring material footprint, with acquired delivery and conversion evidence through FY34–36 |
+| D | Liquidity Driven Restructuring | Joint impairment and funding disruption force coercive recapitalization, default or Chapter 11 | 0.05 | Fixed funding and deposits can interact with land price losses, as with WCI; October financing, asset choices and August covenant headroom are strong offsets | Payment default, creditor-led exchange or filing, or survival through December 2036 |
+
+| ID | Driver | Assumption | Evidence and comparables |
+|---|---|---|---|
+| A | Revenue | Primarily organic community density and normalized absorption; net pricing improves after trough; services follow home closings | LEN Q3 10-Q, NVR FY25 10-K, DHI FY26 10-K |
+| A | Costs | Lot cost plus fees remain material, construction density lowers unit cost; incentive/overhead compression returns in trough | LEN Q3 10-Q, Millrose Q3 Form 10-Q |
+| A | Reinvestment | Preserve rolling option deposits and WIP, reduced basis versus owned land; require cash conversion after build/deposit cycle | LEN FY25 and Q3 FY26 cash flow, Millrose FY25 agreements |
+| A | Financing | Corporate obligations roll and warehouse funding replenishes; internal cash helps sustain operations; buybacks discretionary | LEN October 8-Ks and Q3 10-Q |
+| A | Moat | M1 remains local past P10. M2 remains economically useful through P10; project options roll off | Millrose FY25 agreements and Q3 comparator economics |
+| B | Revenue | Less new community supply and slower refresh in pressured submarkets; closing/mortgage volume smaller | LEN Q3 10-Q, NVR FY25 10-K, DHI FY26 10-K |
+| B | Costs | Land fee/competition absorbs construction benefits, some regional SG&A deleverage, more exits | LEN Q3 10-Q and NVR FY25 contract deposit losses |
+| B | Reinvestment | Forfeitures and replacement deposits, some direct land or JV commitments; fewer new communities open until visibility improves | LEN risk factors, historical FY22 option exits |
+| B | Financing | October facilities and selective consolidation/dividend/buyback flexibility preserve ordinary equity; coupons and facility terms less favorable on rollover | LEN October 8-Ks, WCI FY13 10-K as failure threshold contrast |
+| B | Moat | M2 ceases to save material money or protect access by P5; M1 survives in remaining dense communities, with reduced reach | Millrose FY25 10-K and Q3 filings; LEN three-bank concentration and comparable NVR playbook |
+| C | Revenue | Repeated acquisitions add mid-sized regional lots/communities plus organic growth; affordable geography moderates ASP, FS follows closings | LEN CalAtlantic and Rausch releases, DHI 2015–26 comparison |
+| C | Costs | Acquired local crews and added throughput earn cost advantages after integration; option spreads, concessions and merger costs remain real | LEN Q3 10-Q, Rausch transaction, Millrose Dream Finders financing |
+| C | Reinvestment | Acquisition outlays and integration plus land-bank deposits and WIP; goodwill is not a replacement for cash spent | LEN FY25 cash flow, Rausch and CalAtlantic disclosures |
+| C | Financing | Operating cash and revolving/term/deal debt or equity finance only transactions that preserve access; capex and purchase price charged in cash flows | LEN October 8-Ks, Millrose October transaction |
+| C | Moat | M1 extends through local acquired trade density beyond P10; M2 still usable through P10, without assuming peers lack land bank credit | LEN Q3 10-Q; Millrose FY25 10-K and Q3 FY26 |
+| D | Revenue/cost/reinvestment/financing/moat | Close and liquidate WIP where economic; deposits, land and goodwill suffer realization losses; a funding or covenant cliff forces legal/creditor remedy. Estimate old equity after claims and costs in modeling | LEN Q3 balance sheet and October covenants; WCI FY13 10-K restructuring history |
+
+| ID | P5 revenue | P10 revenue | P10 market | P10 share | Inputs |
+|---|---:|---:|---|---:|---|
+| A | $31.1bn | $50.8bn | 5.10m U.S. purchases, 0.78m new single-family plus 4.32m existing homes | 1.96%; 12.82% of new | Peak 90k x $455k; P5 72k x $410k + $1.60bn other; P10 100k x $485k + $2.30bn other |
+| B | $24.1bn | $36.6bn | 5.10m U.S. purchases, same independent denominator | 1.49%; 9.74% of new | Peak 74k x $430k; P5 59k x $387k + $1.25bn other; P10 76k x $460k + $1.60bn other |
+| C | $35.1bn | $62.2bn | 5.10m U.S. purchases, same independent denominator | 2.45%; 16.03% of new | Peak 104k x $445k; P5 83k x $400k + $1.90bn other; P10 125k x $475k + $2.80bn other |
+| D | n/a | n/a | n/a | n/a | Original equity claims in restructuring |
+
+| Possibility | Evidence | Result |
+|---|---|---|
+| Regional homebuilder acquisition chain | CalAtlantic combined pre-deal 44k closings; Lennar FY19 51.5k; Rausch expected 5k standalone; Millrose funded Dream Finders/Beazer | Drives C; isolated small transactions fit A or B |
+| Ordinary recession, rapid mortgage recovery or multi-year sales delay | Census cycles; Freddie Dec rate; Fannie/NAHB forecasts | Conditions A/B/C and may trigger D with funding failure |
+| Capital access/friction goes from pricing issue to default | WCI Chapter 11; LEN October facilities and covenants; material option exposure | Drives D when creditors displace current capital structure |
+| Faster construction cost reductions or rival incentive increases | LEN Q3 10-Q cost and cycle days, DHI and NVR filings | Conditions A/B/C, preserved cost edge is local |
+| Mortgage capture, rental pilot, or technology expansion | LEN Q3 mortgage data, Millrose Q3 rental pilot, LEN FY25 tech gains | Conditions distribution and ancillary cash flow; no evidence for independently dominant path |
+| Structural affordable supply shortage as guaranteed growth | Freddie gap, Harvard demographic projections, Fannie forecast, October sales | Reject guarantee; latent demand and renter substitution condition all |
+| Millrose equity stake restores value | LEN FY25 exchange Note 2 | Rejected; FY25 exchanged retained stake |
+
+Primary references retrieved December 4, 2026. [Lennar FY25 10-K](https://www.sec.gov/Archives/edgar/data/920760/000162828026003870/len-20251130.htm), [Lennar Q3 FY26 10-Q](https://www.sec.gov/Archives/edgar/data/920760/000162828026064557/len-20260831.htm), [Millrose FY25 10-K, Operating Agreements](https://www.sec.gov/Archives/edgar/data/2017206/000201720626000002/ck0002017206-20251231.htm), [Millrose Q3 FY26 10-Q](https://www.sec.gov/Archives/edgar/data/2017206/000119312526447297/ck0002017206-20260930.htm), [Millrose Q3 report including transactions](https://www.sec.gov/Archives/edgar/data/2017206/000119312526432747/ck0002017206-ex99_1.htm), [Lennar CalAtlantic closing announcement](https://investors.lennar.com/press-releases/2018/02-12-2018-203614378), [Lennar FY19 10-K, Item 1](https://www.sec.gov/Archives/edgar/data/920760/000162828020000559/len-20191130x10k.htm), [Lennar Rausch announcement](https://investors.lennar.com/press-releases/2024/11-19-2024-133149049), [NVR FY25 10-K, MD&A](https://www.sec.gov/Archives/edgar/data/906163/000090616326000018/nvr-20251231.htm), [DHI FY26 10-K, MD&A](https://www.sec.gov/Archives/edgar/data/882184/000088218426000157/dhi-20260930.htm), [WCI FY13 10-K, Chapter 11](https://www.sec.gov/Archives/edgar/data/1574532/000104746914001494/a2218205z10-k.htm), [Lennar October credit facilities](https://www.sec.gov/Archives/edgar/data/920760/000119312526437818/d123936d8k.htm), [Fannie Mae November forecast](https://www.fanniemae.com/media/58571/display), [Harvard JCHS household projections](https://www.jchs.harvard.edu/blog/new-projections-anticipate-slowdown-household-growth-and-housing-demand), [Freddie Mac supply gap](https://www.freddiemac.com/research/insight/housing-supply-still-undersupplied), [Census October 2026 sales](https://www.census.gov/construction/nrs/pdf/newressales_202610.pdf), [NAR October 2026 existing sales](https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report).

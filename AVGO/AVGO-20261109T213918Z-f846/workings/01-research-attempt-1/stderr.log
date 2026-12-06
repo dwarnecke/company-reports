@@ -1,0 +1,2 @@
+2026-11-09T21:50:50.956280Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AVGO\AVGO-20261109T213918Z-f846\workings\01-research-baseline.ps1:
+$ownerCashFlow = $netIncomeCommon + $da - $capex - $wcInvestment - $otherReinvestment + $netBorrowing

@@ -1,0 +1,7 @@
+[
+  {"name": "Platform standard", "probability": 0.25, "fair_value": 442.08},
+  {"name": "Merchant challenger", "probability": 0.50, "fair_value": 217.75},
+  {"name": "Capacity overreach", "probability": 0.15, "fair_value": 68.19},
+  {"name": "Architecture erosion", "probability": 0.08, "fair_value": 35.85},
+  {"name": "Financial restructuring", "probability": 0.02, "fair_value": 0.00}
+]

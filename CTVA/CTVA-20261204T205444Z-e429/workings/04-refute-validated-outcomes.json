@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Portfolio Renewal", "probability": 0.45, "fair_value": 13.45},
+  {"name": "Platform Breakthrough", "probability": 0.20, "fair_value": 17.79},
+  {"name": "Generic Substitution", "probability": 0.15, "fair_value": 6.47},
+  {"name": "Legacy Encumbrance", "probability": 0.10, "fair_value": 9.99},
+  {"name": "Court-Ordered Recombination", "probability": 0.04, "fair_value": 19.95},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Registration Loss", "probability": 0.05, "fair_value": 11.67}
+]

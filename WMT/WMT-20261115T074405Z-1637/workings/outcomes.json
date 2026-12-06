@@ -1,0 +1,6 @@
+[
+  {"name": "Platform Flywheel", "probability": 0.30, "fair_value": 44.24},
+  {"name": "Store-Led Compounder", "probability": 0.45, "fair_value": 32.43},
+  {"name": "Price Defense", "probability": 0.20, "fair_value": 24.26},
+  {"name": "Omnichannel Retrenchment", "probability": 0.05, "fair_value": 3.84}
+]

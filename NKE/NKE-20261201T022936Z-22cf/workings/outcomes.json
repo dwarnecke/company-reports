@@ -1,0 +1,6 @@
+[
+  {"name": "Broad Brand Recovery", "probability": 0.35, "fair_value": 38.24},
+  {"name": "Performance-Led Portfolio", "probability": 0.45, "fair_value": 22.15},
+  {"name": "Shelf Space Erosion", "probability": 0.15, "fair_value": 10.09},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Compounding",
+    "description": "AI demand compounds across training, inference, enterprise, sovereign and physical AI while CUDA switching costs and its complement network remain the general platform.",
+    "probability": 0.35,
+    "fair_value": 278.44
+  },
+  {
+    "id": "O2",
+    "name": "Workload Bifurcation",
+    "description": "AI demand remains strong, but captive and specialized processors take routine workloads while NVIDIA retains frontier, flexible, networking and external-platform demand.",
+    "probability": 0.33,
+    "fair_value": 150.05
+  },
+  {
+    "id": "O3",
+    "name": "Open Compute",
+    "description": "Hardware-neutral frameworks and rival ecosystems make production migration routine, causing broad NVIDIA share and pricing loss despite durable aggregate AI demand.",
+    "probability": 0.16,
+    "fair_value": 49.2
+  },
+  {
+    "id": "O4",
+    "name": "Demand Retrenchment",
+    "description": "AI-service economics and financing fail, triggering cancellations, credit and commitment losses before a smaller installed market stabilizes.",
+    "probability": 0.15,
+    "fair_value": 22.91
+  },
+  {
+    "id": "O5",
+    "name": "Corporate Restructuring",
+    "description": "Demand, guarantee, commitment or other shocks exhaust liquidity and cause restructuring or liquidation, leaving common equity with zero recovery on the representative path.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

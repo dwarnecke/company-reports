@@ -1,0 +1,6 @@
+[
+  {"name": "Gradual Recovery", "probability": 0.60, "fair_value": 165.15},
+  {"name": "Fleet Upgrade Adoption", "probability": 0.20, "fair_value": 193.87},
+  {"name": "Aftermarket Access Widens", "probability": 0.15, "fair_value": 95.18},
+  {"name": "Forced Recapitalization", "probability": 0.05, "fair_value": 0.00}
+]

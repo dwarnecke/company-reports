@@ -1,0 +1,5 @@
+2026-10-29T23:59:17.547178Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:03:52.579954Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:08:27.593746Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:13:02.620020Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:17:37.635496Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

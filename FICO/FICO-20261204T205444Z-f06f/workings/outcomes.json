@@ -1,0 +1,7 @@
+[
+  {"name": "Premium Persists", "probability": 0.30, "fair_value": 877.15},
+  {"name": "Price Convergence", "probability": 0.40, "fair_value": 554.38},
+  {"name": "Rival Standard", "probability": 0.20, "fair_value": 199.60},
+  {"name": "Platform Breakout", "probability": 0.08, "fair_value": 770.85},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

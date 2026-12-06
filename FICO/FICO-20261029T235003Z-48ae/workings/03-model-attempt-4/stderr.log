@@ -1,0 +1,1 @@
+2026-10-30T01:34:38.995742Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\FICO-20261029T235003Z-48ae\model.md: The system cannot find the file specified. (os error 2)

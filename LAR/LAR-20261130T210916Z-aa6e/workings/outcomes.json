@@ -1,0 +1,8 @@
+[
+  {"name": "Stage One", "probability": 0.35, "fair_value": 1.21},
+  {"name": "Jujuy Buildout", "probability": 0.35, "fair_value": 5.28},
+  {"name": "Salta Development", "probability": 0.15, "fair_value": 7.13},
+  {"name": "Salar Impairment", "probability": 0.05, "fair_value": 0.44},
+  {"name": "Partner Reset", "probability": 0.05, "fair_value": 0.52},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

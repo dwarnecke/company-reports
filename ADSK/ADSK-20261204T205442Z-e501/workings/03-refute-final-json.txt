@@ -1,0 +1,6 @@
+﻿[
+  {"name": "Core Renewal", "probability": 0.59, "fair_value": 179.18},
+  {"name": "Lifecycle Adoption", "probability": 0.25, "fair_value": 263.76},
+  {"name": "Workflow Displacement", "probability": 0.15, "fair_value": 84.11},
+  {"name": "Credit Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

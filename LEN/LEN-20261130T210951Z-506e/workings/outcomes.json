@@ -1,0 +1,6 @@
+[
+  {"name": "Land Advantage", "probability": 0.30, "fair_value": 162.28},
+  {"name": "Competitive Continuity", "probability": 0.55, "fair_value": 92.88},
+  {"name": "Land Network Reset", "probability": 0.10, "fair_value": 52.11},
+  {"name": "Credit Failure", "probability": 0.05, "fair_value": 0.32}
+]

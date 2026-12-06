@@ -1,0 +1,10 @@
+# Evidence to seek before searching
+
+| Candidate | Evidence that would raise the input | Evidence that would lower the input |
+|---|---|---|
+| DaaS deployment | Factory releases with dedicated capacity, binding fleet commitments, repeat deliveries or a comparable paid fleet that scaled from pilot to substantial volumes | OEM line cancellations, limited confirmed slots, termination or no minimum orders, slower measured vehicle activations |
+| DaaS paid utilization | Billed miles per active truck for representative commercial cohorts, repeat long routes with paired loads, or contracts with billed-mile floors | Low vehicle-year utilization, unpaid empty miles, meaningful weather and maintenance limits, lane handoffs, or insurance limits |
+| DaaS price | Binding driver-only per-mile terms above the reference, documented liability or service bundles that justify a premium, or carrier savings leaving ample room to pay | Binding lower-price bids of comparable scope, rebates/minimum commitments lowering realized rates, or independently measured carrier total costs showing less room for the fee |
+| DaaS hardware cost | Binding per-mile supplier minimums, upfront capital reimbursement or independent bill of materials and service life that require a higher fee | A binding lower supplier fee or actual production volumes, warranty experience, and component costs supporting a lower replacement charge |
+| DaaS support cost | Quantified remote staffing and intervention load, insurance claims borne by the software supplier, contractual minimum support staffing or roadside requirements | Disclosed operator-to-truck ratios and claim experience at mature scale, carrier-paid liability and field labor, or contract terms transferring ongoing costs to another party |
+| Mature cash R&D | Recurring development staffing, qualified variants and requirements that keep several expensive validation programs active | Deployment evidence showing validation and data work reused at scale, supported reductions in ongoing development staffing, or contracts shifting material engineering to partners |

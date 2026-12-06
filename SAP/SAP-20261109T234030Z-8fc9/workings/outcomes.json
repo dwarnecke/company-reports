@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "AI Data Flywheel",
+    "description": "Paid AI agents and Business Data Cloud become independent purchase drivers while retention and internal efficiencies support strong owner-cash conversion.",
+    "probability": 0.24,
+    "fair_value": 201.47
+  },
+  {
+    "id": "O2",
+    "name": "Suite Migration Harvest",
+    "description": "Switching costs and maintenance deadlines drive cloud migration while AI remains mainly bundled and cloud subscriptions replace declining support.",
+    "probability": 0.47,
+    "fair_value": 150.13
+  },
+  {
+    "id": "O3",
+    "name": "Costly Cloud Conversion",
+    "description": "Cloud demand persists, but infrastructure, AI compute, incentives, adoption support and acquisitions keep normalized owner-cash conversion structurally weak.",
+    "probability": 0.17,
+    "fair_value": 92.76
+  },
+  {
+    "id": "O4",
+    "name": "Agent Interface Erosion",
+    "description": "External agents and specialist applications control material workflows, causing renewal and module losses while SAP retains only part of its record-system economics.",
+    "probability": 0.11,
+    "fair_value": 53.8
+  },
+  {
+    "id": "O5",
+    "name": "Terminal Distress",
+    "description": "A catastrophic operating, cyber, legal or governance failure causes default, court-led restructuring or liquidation with no common recovery.",
+    "probability": 0.01,
+    "fair_value": 1.32
+  }
+]

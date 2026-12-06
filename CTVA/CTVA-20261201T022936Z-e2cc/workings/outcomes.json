@@ -1,0 +1,6 @@
+[
+  {"name": "Portfolio Renewal", "probability": 0.50, "fair_value": 12.09},
+  {"name": "Generic Erosion", "probability": 0.30, "fair_value": 7.12},
+  {"name": "Claims Constrain Capital", "probability": 0.15, "fair_value": 9.35},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

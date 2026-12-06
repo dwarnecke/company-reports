@@ -1,0 +1,13 @@
+# Cycles
+
+The material recurring exposure is advertising pricing and commercial intent. Public cloud is in a structural shift with equipment-capacity risk. Its AI product set lacks two comparable completed downcycles. No credible series establishes Google’s capacity use or ad inventory unit levels through the ad downturns.
+
+| Downturn | Industry revenue, peak to trough | Prices and volumes | Capacity use, inventories and capex | Company operating margin peak and trough, and average | Years to recover |
+|---|---|---|---|---|---|
+| Post-pandemic ad slowdown, 2021 to late 2022 | U.S. internet advertising continued growing in calendar-year dollars, but quarterly growth slowed sharply. Google Search fell from $43.301bn to $42.604bn on the fourth-quarter comparison | Alphabet FY2022 Search paid clicks +10%, CPC −1%. Meta FY2022 impressions +18%, average ad price −16% | Digital auctions clear immediately. Alphabet cash capex rose from $24.6bn in 2021 to $31.5bn in 2022 and $32.3bn in 2023 | 30.6% to 26.5% on FY basis. 29.2% weighted average 2021–24 | Search recovered by Q4 2023 and annual company margin by 2024 |
+| Pandemic, 2019 comparison peak to Q2 2020 | U.S. internet ads Q2 −5.2% YoY. Alphabet Search Q2 −$2.323bn or roughly −10% YoY | Paid clicks +8%, CPC −15% on Google’s then broader owned-property definition. Fewer commercial queries and weaker bidding dominated | Capacity utilization unavailable. Full-year Alphabet cash capex about $23.5bn to $22.3bn | 23.6% Q2 2019 to 16.7% Q2 2020. 20.3% revenue-weighted Q4 2019–Q3 2020 | One quarter from low, with Q3 industry growth +11.7% YoY |
+| Financial crisis, 2008–09 | U.S. internet ads $23.4bn to $22.7bn, −3.4%. Google ads still grew from $21.1bn to $22.9bn | Google CPC about −7%, clicks increased | Google cash capex about $2.4bn to $0.8bn. No comparable utilization data | 30.4% to 35.1% in industry trough year. 33.9% revenue-weighted 2008–10 | Industry regained prior full-year level by 2010 |
+
+Search’s trough is supported by return of advertiser auctions and commercial volume, while the next AI capacity cycle depends on utilization, realized prices and counterparties. Include one material ad demand drawdown about the 2020 trough depth in every going concern, with the trough in the middle of the first five periods and recovery by period 5.
+
+Sources retrieved December 4, 2026. Alphabet 2022 Form 10-K Item 7, 2022 and 2023 Q4 earnings releases and FY2020 Form 10-K quarterly results and cash flow, SEC. Google 2009 and 2010 Forms 10-K Items 7–8, SEC. IAB/PwC Internet Advertising Revenue Reports 2009, 2020 and 2022. Meta FY2022 10-K Item 7.

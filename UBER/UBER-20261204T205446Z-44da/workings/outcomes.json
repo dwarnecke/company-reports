@@ -1,0 +1,11 @@
+[
+  {"name": "Hybrid Close", "probability": 0.40, "fair_value": 104.63},
+  {"name": "Hybrid Blocked", "probability": 0.07, "fair_value": 105.18},
+  {"name": "Aggregator Close", "probability": 0.25, "fair_value": 118.69},
+  {"name": "Aggregator Blocked", "probability": 0.04, "fair_value": 119.24},
+  {"name": "Fleet Bypass", "probability": 0.15, "fair_value": 62.15},
+  {"name": "Bypass Blocked", "probability": 0.03, "fair_value": 62.74},
+  {"name": "Labor Reset Close", "probability": 0.04, "fair_value": 48.59},
+  {"name": "Labor Reset Blocked", "probability": 0.01, "fair_value": 49.26},
+  {"name": "Forced Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "PF",
+    "name": "Platform Flywheel",
+    "description": "QuickBooks and consumer platforms both compound as Big Bets, AI distribution and Credit Karma Tax deepen adoption and customer acquisition.",
+    "probability": 0.25,
+    "fair_value": 503.46
+  },
+  {
+    "id": "CC",
+    "name": "Core Carries",
+    "description": "QuickBooks workflow and accountant lock-in carry the company while consumer synergies and Mailchimp remain weak.",
+    "probability": 0.49,
+    "fair_value": 389.79
+  },
+  {
+    "id": "CO",
+    "name": "Consumer Offset",
+    "description": "Consumer tax and financial-services rebundling succeeds while AI-native competition weakens QuickBooks acquisition and pricing.",
+    "probability": 0.08,
+    "fair_value": 289.98
+  },
+  {
+    "id": "CE",
+    "name": "Core Erosion",
+    "description": "QuickBooks retention and consumer monetization both erode under AI, rival, pricing and execution pressure while Intuit remains solvent.",
+    "probability": 0.17,
+    "fair_value": 139.08
+  },
+  {
+    "id": "FD",
+    "name": "Franchise Distress",
+    "description": "A severe trust, cyber, regulatory, credit or acquisition failure causes default or restructuring and leaves common equity with no recovery.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

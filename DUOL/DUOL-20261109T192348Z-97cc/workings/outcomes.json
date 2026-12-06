@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Learning platform",
+    "description": "Non-language subjects or credentials become material while rapid revenue growth and wider owner-cash margins turn Duolingo into a broader learning platform.",
+    "probability": 0.23,
+    "fair_value": 168.29
+  },
+  {
+    "id": "O2",
+    "name": "Language compounder",
+    "description": "Core language subscriptions remain the economic engine, with sustained bookings and paid-subscriber compounding and expanding owner-cash margins.",
+    "probability": 0.39,
+    "fair_value": 136.76
+  },
+  {
+    "id": "O3",
+    "name": "Mature utility",
+    "description": "Duolingo remains useful and profitable but matures into slower growth without material platform expansion or sustained impairment.",
+    "probability": 0.25,
+    "fair_value": 85.64
+  },
+  {
+    "id": "O4",
+    "name": "AI substitution",
+    "description": "General AI tutoring and translation substitute for specialized language learning, causing a multi-year contraction before partial stabilization.",
+    "probability": 0.075,
+    "fair_value": 34.84
+  },
+  {
+    "id": "O5",
+    "name": "Trust fracture",
+    "description": "A company-specific product, monetization, privacy, security, content-quality, or distribution failure damages trust, causing engagement and subscription declines before partial recovery.",
+    "probability": 0.05,
+    "fair_value": 39.88
+  },
+  {
+    "id": "O6",
+    "name": "Solvency loss",
+    "description": "Bankruptcy, liquidation, coercive restructuring, a going-concern warning, or financing-driven permanent cessation leaves common equity with zero recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

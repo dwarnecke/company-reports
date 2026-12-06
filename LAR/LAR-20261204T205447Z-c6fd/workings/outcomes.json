@@ -1,0 +1,9 @@
+[
+  {"name": "Jujuy Expansion", "probability": 0.45, "fair_value": 3.88},
+  {"name": "Two Basin Build", "probability": 0.20, "fair_value": 5.76},
+  {"name": "Modular Ceiling", "probability": 0.15, "fair_value": 2.30},
+  {"name": "Impaired Brine", "probability": 0.07, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Salta-Led Build", "probability": 0.05, "fair_value": 4.18},
+  {"name": "Stage One Only", "probability": 0.05, "fair_value": 1.62}
+]

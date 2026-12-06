@@ -1,0 +1,5 @@
+# Baseline
+
+- Honeywell Aerospace Inc., a Delaware corporation. Value its $0.01 par value common stock on The Nasdaq Stock Market LLC under HONA, CUSIP 43849R105. Regular-way trading began June 29, 2026 after Honeywell International distributed 316,939,750 shares at one HONA common share for two parent shares. No ADR or share conversion applies. [Honeywell Aerospace, completion Form 8-K, Item 2.01 and cover](https://www.sec.gov/Archives/edgar/data/2089271/000162828026045874/hona-20260625.htm)
+- Valuation date December 4, 2026, read from PowerShell at 14:57:09 CST. Periods 5 and 10 end December 4, 2031 and 2036. U.S. GAAP statements in U.S. dollars. No FX conversion applies to the statements. [Honeywell Aerospace, Form 10-Q for September 26, 2026, cover, pp. 4–7 and Note 1](https://www.sec.gov/Archives/edgar/data/2089271/000208927126000032/hona-20260926.htm)
+- Sources retrieved December 4, 2026. Dollar figures in USD. Sourced figures are stated by the publisher, derived figures are calculated, and future outcomes are judgments.

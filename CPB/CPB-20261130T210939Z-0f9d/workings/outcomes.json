@@ -1,0 +1,8 @@
+[
+  {"name": "Shelf Recovery", "probability": 0.25, "fair_value": 34.91},
+  {"name": "Cooking Resilience", "probability": 0.45, "fair_value": 24.34},
+  {"name": "Retailer Substitution", "probability": 0.20, "fair_value": 11.34},
+  {"name": "Snacks Pivot", "probability": 0.05, "fair_value": 21.30},
+  {"name": "Financial Restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Sauce Supply Break", "probability": 0.02, "fair_value": 14.70}
+]

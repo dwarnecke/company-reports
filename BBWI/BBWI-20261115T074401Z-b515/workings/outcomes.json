@@ -1,0 +1,7 @@
+[
+  {"name": "Marketplace Renewal", "probability": 0.25, "fair_value": 53.01},
+  {"name": "Cost-Led Plateau", "probability": 0.44, "fair_value": 32.82},
+  {"name": "Channel Dilution", "probability": 0.21, "fair_value": 19.52},
+  {"name": "Brand Rejection", "probability": 0.08, "fair_value": 4.63},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

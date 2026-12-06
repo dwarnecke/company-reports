@@ -1,0 +1,7 @@
+[
+  {"name": "Workflow Retention", "probability": 0.55, "fair_value": 385.02},
+  {"name": "Paid AI Platform", "probability": 0.20, "fair_value": 547.57},
+  {"name": "Workflow Displacement", "probability": 0.20, "fair_value": 205.64},
+  {"name": "Supplier Squeeze", "probability": 0.04, "fair_value": 298.39},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

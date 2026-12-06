@@ -1,0 +1,111 @@
+# 04 Refute — CoreWeave, Inc. (Nasdaq: CRWV)
+
+**Corrected probability-weighted value: $20.22 per share**, down from **$26.54**. The largest correction is the financing accretion on customer advances that Model omitted while using reported-basis revenue and deferred-revenue balances. I also removed W1’s terminal return premium, excluded nondepreciable assets from opening D&A, corrected the terminal formula in the pre-fade sensitivities, and corrected the classification of $100 million of W5 claims. The five outcomes and their probabilities stand.
+
+The [independent PowerShell rebuild](C:/Users/Dylan/projects/company-reports/CRWV/CRWV-20261201T022936Z-d1a2/workings/04-refute-dcf.ps1) reads the prior model’s driver inputs as data and calculates the schedules independently. It reproduces all five original unfloored values and all 16 going-concern sensitivities to the cent. It also checks the opening bridge, every annual operating balance sheet, and the corrected terminal investment formulas using decimal arithmetic. `-Detail` prints the corrected annual schedules. Sources were retrieved November 30, 2026, local time.
+
+## Findings and evidence
+
+**Reported baseline, timing and discounting.** I rebuilt each historical flow from the annual filing and the two nine-month columns, using FY2025 plus nine months of 2026 less nine months of 2025 for the trailing period. The trailing result was **$9.886 billion revenue, −$76 million EBIT, −$2.527 billion net income, $5.250 billion D&A, $27.618 billion cash capex, −$2.846 billion working-capital investment, $635 million SBC and $52 million net cash acquisitions**. I independently derived **$47.522 billion** carrying financing debt including finance leases, **$48.605 billion** invested capital, **97.771834%** as the displayed debt share, and **613.125724 million** diluted equivalents using Model’s gross-award convention. The October–November cash bridge produces **$2.613213 billion** of excess assets after the operating reserve and investment haircut. That bridge remains an estimate based on reported September balances and expected activity. The cash, customer receipts and draws in those two months were unverified. [CoreWeave FY2025 Form 10-K, pp. 84–89](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm), [CoreWeave September 2026 Form 10-Q, cover, pp. 6–7 and 12, Notes 3 and 8–13](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
+
+The Treasury’s November 30 **10 Yr** entry is **4.93%**. Damodaran’s newest posting available at retrieval is labeled **December 1** and gives **4.62%** for the trailing-12-month adjusted-payout series. Under the instruction to use the newest posting, the sum is **0.0955**. The November observation is separately identifiable as **4.41%**. I kept the rate convention Model disclosed. The outcome weights sum to **1.00**. Period 1 ends November 30, 2027 and blends **$1.708 billion** of December 2026 sales, from exit ARR guidance, with eleven months of FY2027. The implied **$4.836 billion** Q4 sales midpoint exceeds the latest reported quarter’s **$3.661 billion** and matches the implied guidance range. The resulting period-1 revenue is **$25.468 billion W1, $24.588 billion W2, $23.532 billion W3 and $19.664 billion W4**. Those are scheduled ramps and delays, with the September run rate serving as a cross-check. [Treasury, November 2026 Daily Treasury Par Yield Curve Rates, November 30 row](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve), [Damodaran, Equity Risk Premiums, current and prior monthly observations](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm), [CoreWeave Q3 outlook, p. 3](https://investors.coreweave.com/files/content_files/CoreWeave-4Q-and-FY2026-Outlook-Presentation-_1_.pdf#page=3), [CoreWeave September 2026 Form 10-Q, p. 7](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
+
+**Outcome boundaries and probability.** W1’s software commercialization changes what customers buy and who funds the infrastructure. W2 and W3 differ on whether energized capacity and installed GPUs retain their scarcity advantage through renewals. W4 requires material company-specific delivery failures and a lasting loss of orders, while W5 requires a distressed change in financial claims. CoreWeave’s previous customer-approved rescheduling supports treating routine delays within the continuing cases. Filed cancellability and tranche-based financing support keeping W4 separate for a lasting loss of awards. In W3 and W4, the independent forecasts reach positive terminal owner cash flow, but the present value of the interim capital calls makes common equity uneconomic. The difference between operating survival under the owner-funding convention and creditor distress is real. It does not establish a different probability for either outcome. [CoreWeave Q3 2025 call, CEO remarks on customer rescheduling, p. 4](https://s205.q4cdn.com/133937190/files/doc_events/2025/Nov/10/CORRECTED-TRANSCRIPT-CoreWeave-Inc-CRWV-US-Q3-2025-Earnings-Call-10-November-2025-5-00-PM-ET.pdf#page=4), [CoreWeave September 2026 Form 10-Q, Notes 2 and 10](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm), [IREN Microsoft agreement Form 8-K, Item 1.01, staged delivery and remedies](https://www.sec.gov/Archives/edgar/data/1878848/000114036125040072/ef20058139_8k.htm)
+
+**Backlog, margins and funding.** Interpolating the model through September 2028 gives **$62.00/$60.77/$53.68/$40.14 billion** of total sales across W1–W4, against **$47.628 billion** of September RPO assigned to that window. W1–W3 therefore rely on further sales. W4 gives up part of the contracted schedule. Company-reported new short-duration pricing and Nebius’s stronger pricing and prepayments make the upside mechanism credible. They cannot establish the timing or returns on CoreWeave’s later awards. The corrected increase in EBIT per added dollar of sales from period 5 to 10 is **54¢/19¢/96¢/$1.09** across W1–W4. The strong W3–W4 increments largely come from the depreciation of the existing build running off and site overhead normalizing. Their period-10 margins remain about **6.62%**. Those historical-to-late-period increments are unsuitable as perpetual margins. The annual capex, D&A and working-capital schedules were reproduced, including near-matching period-10 and period-11 capex ratios. [CoreWeave September 2026 Form 10-Q, Note 2, RPO, and Note 5](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm), [CoreWeave September 17 pricing release, first two paragraphs](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx), [Nebius Q3 2026 shareholder letter, Customers and Financial Update](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm)
+
+W2 still requires owner cash through period 9, even though mature cohorts can earn healthy project contribution. Model’s lower cash availability reflects planned capex, customer advances that eventually run down, and project cash sweeps. Management expects contracted receipts to cover current and related new debt. That claim depends on closed facilities, timely draws and eligible assets, and it does not supply a parent cash waterfall that disproves the forecast. The latest financing reports reviewed describe marketing or syndication of the additional Meta-linked loan. I found no subsequent filing or issuer release establishing a closing, unrestricted proceeds or a change in recourse terms. The December 1 UBS session was announced and had yet to occur at retrieval. Anthropic’s announced training pause establishes timing risk, with no verified change in its payments to CoreWeave. These uncertainties remain in the operating paths and W5. [CoreWeave Q3 2026 call, pp. 5–6, funding and cash flow](https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf#page=5), [CoreWeave SEC filing record](https://www.sec.gov/edgar/browse/?CIK=1769628&owner=exclu), [Aju Press, December 1 Seoul-dated syndication report](https://www.ajupress.com/view/20261201075900691), [CoreWeave UBS conference announcement](https://investors.coreweave.com/news/news-details/2026/CoreWeave-to-Participate-in-the-2026-UBS-Global-Technology-and-AI-Conference/default.aspx), [Dario Amodei, *We Must Pace the Frontier, Part 2*, §5](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+
+**Moats.** Current reserved commitments protect eligible contract-period revenue. NVIDIA’s residual purchase obligation expires **April 13, 2032** and depends on delivery, service availability and termination terms. Energized sites and compatible older GPUs can earn a premium while alternatives are scarce. CBRE’s **1.4%** primary-market vacancy supports current scarcity, while its **7.48 GW** under construction and Nebius’s competing deployments support a fade. Workflow evidence is narrower. Perplexity already uses CoreWeave tools but expressly operates across clouds. Weave can export production traces through its SDK, API and UI. The September filing says Weights & Biases results since acquisition are immaterial to the consolidated company and warns that customers can face low switching costs at contract expiry. I reproduced Adobe’s **35.23%** benchmark using after-tax EBIT and average book debt plus equity. The arithmetic holds. Adobe’s mature software return and a forecast **22.7%** W1 workflow revenue share do not establish a present barrier at CoreWeave that protects returns beyond period 10. Actual workflow integration still supports W1 as an upside possibility. [CoreWeave NVIDIA Form 8-K, Item 1.01](https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm), [CBRE H1 2026 Data Center Trends, Executive Summary](https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026), [CoreWeave Perplexity announcement, deployment and multi-cloud strategy](https://wf.coreweave.com/news/coreweave-announces-agreement-to-power-perplexitys-ai-inference-workloads), [CoreWeave Weave documentation, Query and export Calls](https://docs.coreweave.com/products/wandb/weave/guides/tracking/querying-calls), [CoreWeave September 2026 Form 10-Q, Note 4 and Item 1A, committed-contract risk](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm), [Adobe FY2025 Form 10-K, consolidated balance sheets and income statements](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm)
+
+## Corrections applied
+
+**R1 — Gate W1’s new-capital return at `r`.** I changed W1’s `R` from **13.00% to 9.55%**, lifting terminal reinvestment to **31.41% of NOPAT**, from **23.08%**. W1 keeps its workflow volumes, pricing and operating-cost assumptions. Its operating path still turns on repeat paid software deployments and renewals across customers’ hardware choices. The change removes the capital return premium for durability that the present evidence cannot establish. [CoreWeave September 2026 Form 10-Q, Note 4 and Item 1A](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm), [CoreWeave Weave documentation, trace export](https://docs.coreweave.com/products/wandb/weave/guides/tracking/querying-calls)
+
+**R2 — Remove $163 million of nondepreciable assets from the opening D&A pool.** Model applied the depreciation runoff to consolidated net PPE plus acquired intangibles, including **$133 million of land** and **$30 million of indefinite-lived intangibles**. The assets remain on the operating balance sheet. Only the depreciable pool changes. I reran the opening cohort, the tax effects and the period-10 reinvestment calculation. [CoreWeave September 2026 Form 10-Q, Notes 5 and 6, PPE and intangible asset breakdowns](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
+
+**R3 — Recognize the financing accretion on operating customer advances.** The company records financing-adjusted contract consideration and disclosed **$204 million** of noncash interest on significant financing components in nine months of 2026, up from **$19 million** a year earlier. Model uses revenue and deferred-revenue balances comparable to the filed figures while charging interest only on debt. Applying the debt rate alone misses the accrual that increases deferred revenue without new customer cash. I charge annual accretion of **2.991%** of average deferred revenue, derived from `0.204 ÷ [0.75 × (8.185 + 10.002) ÷ 2]`. It reduces owner cash through net income while leaving EBIT, book working capital and debt intact. I leave modeled cash taxes on their previous basis because the filings do not establish the tax benefit or timing of this adjustment. The October–November bridge already uses aggregate Q4 interest guidance, so I left it intact. In W2 period 1 the correction recognizes **$0.390 billion** of accretion, and corrected owner cash is **−$17.138 billion**. This treatment preserves customer funding in working capital and avoids treating imputed interest as a cash receipt. It is calibrated to the disclosed aggregate because contract-level accretion schedules are unavailable. [CoreWeave FY2025 Form 10-K, Note 1, Revenue Recognition](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm), [CoreWeave September 2026 Form 10-Q, p. 12, Note 2 and MD&A, Interest Expense](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
+
+**R4 — Restore the net-investment formula in the period-5-ratios stress.** Model reproduced the period-5 operating ratios through period 10, then also carried their capex ratio into the perpetuity. That override could release capital indefinitely despite positive growth and NOPAT. After R1–R3, the override would have given W2 **−$5.653 billion** of period-11 net investment. I retained the operating stress through period 10 and use `(g/R) × NOPAT` for period 11, giving W2 **+$2.376 billion**. W3 and W4 still have negative NOPAT in this stress, so the prescribed expression still gives negative investments. Both values remain below the equity floor. The base valuations already used the formula. [Model script, terminal branch for held ratios](C:/Users/Dylan/projects/company-reports/CRWV/CRWV-20261201T022936Z-d1a2/workings/03-model-dcf.ps1:348)
+
+**R5 — Relabel $100 million within W5 current claims.** Note 7 shows **$1.915 billion** of customer liabilities within **$2.015 billion** of other current liabilities. Model assigned the full amount to customer claims. The corrected workout shows **$4.866 billion** of modeled customer and cure claims and **$0.100 billion** separately as other current claims. Both remain ahead of common. Total claims are **$69.540 billion** against **$47.063 billion** of recoverable assets, with an unfloored **−$36.66 per share** residual. [CoreWeave September 2026 Form 10-Q, Note 7, Other Current Liabilities](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
+
+**Terminal stock-flow check.** The specified `L × net investment` terminal draws and the actual exit debt cannot both grow at `g` from period 11 while maintaining a constant debt-to-sales ratio. I confirmed the divergence and retained the prescribed valuation convention. After the corrections, W1’s terminal draws imply **$198.35 billion** more debt at a constant growth ratio than its actual exit balance, and W2’s imply **$56.41 billion** more. Those are financing assumptions with no evidence of committed lending at that scale. The independent recurrence confirms that subsequent interest would rise faster than the Gordon shortcut initially captures. This exposure belongs to W1 and W2 and is visible in the no-new-borrowing test. Replacing the terminal formula or the prescribed `L` would change Model’s policy. [CoreWeave September 2026 Form 10-Q, Note 10, eligible draws and cash sweeps](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
+
+| ID | Corrected P11 NOPAT | `(g/R) × NOPAT` | P11 owner cash | PV of periods 1–10 | PV of terminal |
+|---|---:|---:|---:|---:|---:|
+| W1 | 25.9567 | 8.1539 | 21.6198 | −11.2093 | 132.5825 |
+| W2 | 9.4740 | 2.4801 | 6.6012 | −40.2214 | 37.6107 |
+| W3 | 2.6601 | 0.5571 | 0.9495 | −79.0013 | 5.0517 |
+| W4 | 1.9650 | 0.4115 | 0.8824 | −83.6351 | 4.6947 |
+
+## Findings
+
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| R1 | Assumption | W1’s workflow evidence supports a commercialization upside but does not establish a segment-wide barrier that earns a terminal premium. [CoreWeave 10-Q, Note 4 and Item 1A](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) | Partly confirmed, applied | −$0.3166 |
+| R2 | Calculation error | The D&A pool depreciated $133 million of land and $30 million of indefinite-lived intangibles. [CoreWeave 10-Q, Notes 5–6](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) | Confirmed, applied | −$0.0017 |
+| R3 | Assumption | Zero customer-advance accretion conflicts with the filed financing adjustment and materially overstates owner cash on a reported-balance basis. [CoreWeave 10-Q, p. 12 and MD&A, Interest Expense](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) | Confirmed, applied | −$5.9969 |
+| R4 | Calculation error | The held-ratios stress overrode the required period-11 net-investment calculation. [Model terminal branch](C:/Users/Dylan/projects/company-reports/CRWV/CRWV-20261201T022936Z-d1a2/workings/03-model-dcf.ps1:348) | Confirmed, applied | $0.0000 |
+| R5 | Calculation error | W5 labeled the full other-current-liability line as customer liabilities, overstating that category by $100 million. [CoreWeave 10-Q, Note 7](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm) | Confirmed, applied | $0.0000 |
+| R6 | Assumption | The latest syndication reporting and buyer timing developments do not establish a funding or contract event that changes the five outcome weights. [CoreWeave filing record](https://www.sec.gov/edgar/browse/?CIK=1769628&owner=exclu) | Rejected | — |
+| R7 | Assumption | The terminal debt-stock objection is real economically, but changing the base to an alternative debt path would replace the prescribed borrowing and terminal convention. [Model terminal diagnostics](C:/Users/Dylan/projects/company-reports/CRWV/CRWV-20261201T022936Z-d1a2/workings/03-model-dcf.ps1:444) | Rejected as a base correction | — |
+| R8 | Assumption | The objection that Model used the wrong Treasury maturity or premium series fails the source check under the newest-posting instruction. [Treasury November par curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve), [Damodaran ERP series](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm) | Rejected | — |
+
+## Workings
+
+Parentheses show unfloored per-share values when the floor binds. The initial recomputation uses the original assumptions, before the corrections.
+
+| Outcome | Modeled value | Your recomputed value |
+|---|---:|---:|
+| W1 Workflow Adoption | $218.74 | $218.74 |
+| W2 Scarce Capacity | $11.66 | $11.66 |
+| W3 Competitive Compute | $0.00 (−$111.28) | $0.00 (−$111.28) |
+| W4 Delivery Retrenchment | $0.00 (−$120.67) | $0.00 (−$120.67) |
+| W5 Financial Restructuring | $0.00 (−$36.66) | $0.00 (−$36.66) |
+| **Probability-weighted** | **$26.54** | **$26.54** |
+
+## Sensitivities
+
+Corrected values. Negative unfloored values are in parentheses. W5 recovery is immediate and unchanged by these operating and discount-rate stresses.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| W1 | $265.74 | $156.61 | $108.69 | $80.60 |
+| W2 | $14.64 | $0.00 (−$10.24) | $0.00 (−$36.49) | $23.94 |
+| W3 | $0.00 (−$118.66) | $0.00 (−$113.74) | $0.00 (−$124.60) | $0.00 (−$169.60) |
+| W4 | $0.00 (−$126.81) | $0.00 (−$121.89) | $0.00 (−$128.84) | $0.00 (−$211.25) |
+| W5 | $0.00 (−$36.66) | $0.00 (−$36.66) | $0.00 (−$36.66) | $0.00 (−$36.66) |
+
+## Outcome table
+
+W2’s corrected unfloored value is positive at **$0.0042**, which rounds to zero cents. The weighted total uses unrounded values.
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| W1 | Workflow Adoption | 0.10 | $202.22 |
+| W2 | Scarce Capacity | 0.40 | $0.00 |
+| W3 | Competitive Compute | 0.25 | $0.00 |
+| W4 | Delivery Retrenchment | 0.10 | $0.00 |
+| W5 | Financial Restructuring | 0.15 | $0.00 |
+| **Total** | **Probability-weighted value** | **1.00** | **$20.22** |
+
+## Change log
+
+Effects are sequential. Base values are floored, with material unfloored differences shown in parentheses. R4 changes only the held-ratios sensitivity. R5 changes claim classification with no change in value.
+
+| Finding | ID | Probability before → after | Value before → after |
+|---|---|---|---|
+| R1 | W1 | 0.10 → 0.10 | $218.74 → $215.57 |
+| R2 | W1 | 0.10 → 0.10 | $215.57 → $215.57, sub-cent change |
+| R2 | W2 | 0.40 → 0.40 | $11.66 → $11.66, sub-cent change |
+| R2 | W3 | 0.25 → 0.25 | $0.00 → $0.00 (−$111.28 → −$111.26) |
+| R2 | W4 | 0.10 → 0.10 | $0.00 → $0.00 (−$120.67 → −$120.65) |
+| R3 | W1 | 0.10 → 0.10 | $215.57 → $202.22 |
+| R3 | W2 | 0.40 → 0.40 | $11.66 → $0.00 |
+| R3 | W3 | 0.25 → 0.25 | $0.00 → $0.00 (−$111.26 → −$116.35) |
+| R3 | W4 | 0.10 → 0.10 | $0.00 → $0.00 (−$120.65 → −$124.49) |
+| R4 | W1 | 0.10 → 0.10 | Held ratios $81.80 → $80.60 |
+| R4 | W2 | 0.40 → 0.40 | Held ratios $25.61 → $23.94 |
+| R4 | W3 | 0.25 → 0.25 | Held ratios $0.00 → $0.00 (−$168.39 → −$169.60) |
+| R4 | W4 | 0.10 → 0.10 | Held ratios $0.00 → $0.00 (−$210.22 → −$211.25) |

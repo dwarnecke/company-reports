@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform compounding",
+    "description": "Managed inference, Forge, storage, networking and orchestration become a material platform, customer concentration falls, and P8-P10 owner-cash margins remain above the platform-path threshold with net repayment.",
+    "probability": 0.14,
+    "fair_value": 185.58
+  },
+  {
+    "id": "O2",
+    "name": "Contracted utility",
+    "description": "Take-or-pay contracts, prepayments, scarce powered sites, asset-level financing and fleet recontracting let infrastructure cohorts amortize and generate modest self-funded owner cash while software remains ancillary.",
+    "probability": 0.28,
+    "fair_value": 29.94
+  },
+  {
+    "id": "O3",
+    "name": "Capital treadmill",
+    "description": "Backlog converts and revenue can remain strong, but capex, refresh, leases, interest and deployment costs continue to require debt or equity and common value remains below zero before the floor.",
+    "probability": 0.34,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Recontracting squeeze",
+    "description": "Customer insourcing, custom silicon, nonrenewals or pricing normalization impair fleet economics, forcing contraction without a qualifying formal restructuring and leaving common value below zero before the floor.",
+    "probability": 0.13,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Balance-sheet break",
+    "description": "A delivery, customer, funding, covenant or refinancing failure causes a qualifying acceleration, distressed exchange, foreclosure, restructuring or liquidation that leaves no recovery for current common equity.",
+    "probability": 0.11,
+    "fair_value": 0.0
+  }
+]

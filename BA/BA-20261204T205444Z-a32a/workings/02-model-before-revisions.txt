@@ -1,0 +1,13 @@
+﻿RISK FREE=5.08% ERP=4.62% R=9.70% SHARES=0.829349940 EXCESS=16.15475 BOOK L=124.89121% CAP=36.76800 CORE=36.24100
+A P=0.50 RAW=94.854 BASE=94.854 -100=111.428 +100=82.673 NoBorrow=91.187 Freeze=104.054
+PV Years=17.026 PV terminal=45.486 terminal EBIT=14.221 taxNOPAT=10.808 term NI=9.305 reinvest=2.286 borrowing=0.960 owner=7.979 R=13.00% reinvest share=21.15% effective L=42.00% P10 growth=4.47% P10 EBIT margin=8.89%
+PV finite tax carryover after P10=0.000; terminal interest=1.947; terminal revenue=159.884
+B P=0.30 RAW=28.441 BASE=28.441 -100=33.291 +100=24.983 NoBorrow=24.255 Freeze=33.439
+PV Years=-8.145 PV terminal=14.627 terminal EBIT=7.646 taxNOPAT=5.811 term NI=3.536 reinvest=1.427 borrowing=0.457 owner=2.566 R=11.20% reinvest share=24.55% effective L=32.00% P10 growth=4.56% P10 EBIT margin=5.96%
+PV finite tax carryover after P10=0.950; terminal interest=2.968; terminal revenue=128.272
+C P=0.15 RAW=19.774 BASE=19.774 -100=22.313 +100=17.968 NoBorrow=17.582 Freeze=23.719
+PV Years=-8.272 PV terminal=7.517 terminal EBIT=5.826 taxNOPAT=4.428 term NI=2.172 reinvest=1.138 borrowing=0.285 owner=1.318 R=10.70% reinvest share=25.70% effective L=25.00% P10 growth=2.75% P10 EBIT margin=5.42%
+PV finite tax carryover after P10=1.001; terminal interest=2.947; terminal revenue=107.423
+D P=0.05 RAW=-9.618 BASE=0.000 -100=0.000 +100=0.000 NoBorrow=0.000 Freeze=0.000
+Estate residual: -8.750
+WEIGHTED=58.925535

@@ -1,0 +1,7 @@
+﻿A: P5 revenue 13.35 USD bn, P10 revenue 14.70 USD bn, P10 phone share 26.9%, P10 internet share 18.5%
+B: P5 revenue 12.16 USD bn, P10 revenue 11.48 USD bn, P10 phone share 22.2%, P10 internet share 14.6%
+C: P5 revenue 13.90 USD bn, P10 revenue 16.60 USD bn, P10 phone share 26.9%, P10 internet share 18.5%
+D: P5 revenue 14.77 USD bn, P10 revenue 16.30 USD bn, P10 phone share 26.4%, P10 internet share 17.8%
+E: P5 revenue 16.93 USD bn, P10 revenue 19.19 USD bn, P10 phone share 37.8%, P10 internet share 28.3%
+G: P5 revenue 12.50 USD bn, P10 revenue 13.60 USD bn, P10 phone share 26.9%, P10 internet share 18.5%
+Probability total: 1.00

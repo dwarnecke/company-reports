@@ -1,0 +1,6 @@
+[
+  {"name": "Differentiated Autonomy", "probability": 0.25, "fair_value": 0.82},
+  {"name": "Competitive Autonomy", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Regional Freight", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Distressed Exit", "probability": 0.20, "fair_value": 0.03}
+]

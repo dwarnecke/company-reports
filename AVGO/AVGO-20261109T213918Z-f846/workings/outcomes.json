@@ -1,0 +1,72 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated Platform",
+    "description": "AI passes the early and durable tests while VMware software retention passes, producing repeated multi-generation wins and a retained real software revenue base.",
+    "probability": 0.3,
+    "fair_value": 421.97
+  },
+  {
+    "id": "O2",
+    "name": "Silicon Platform",
+    "description": "AI passes the early and durable tests, but VMware software fails the retention test through migration, regulation, sale, or erosion.",
+    "probability": 0.16,
+    "fair_value": 295.26
+  },
+  {
+    "id": "O3",
+    "name": "Delayed Integration",
+    "description": "AI misses the P2 test because deployment is delayed but passes the P10 durability test, while software retention passes.",
+    "probability": 0.04,
+    "fair_value": 367.49
+  },
+  {
+    "id": "O4",
+    "name": "Delayed Silicon",
+    "description": "AI misses the P2 test because deployment is delayed but passes the P10 durability test, while software retention fails.",
+    "probability": 0.02,
+    "fair_value": 248.31
+  },
+  {
+    "id": "O5",
+    "name": "Transient Platform",
+    "description": "AI passes P2 but loses later generations and fails P10 durability, while software retention passes.",
+    "probability": 0.09,
+    "fair_value": 224.62
+  },
+  {
+    "id": "O6",
+    "name": "Concentration Fade",
+    "description": "AI passes P2 but loses later generations and fails P10 durability, while software retention also fails.",
+    "probability": 0.05,
+    "fair_value": 119.86
+  },
+  {
+    "id": "O7",
+    "name": "Software Ballast",
+    "description": "AI fails both the P2 and P10 tests, but retained VMware software cash flows keep Broadcom solvent without a qualifying customer default.",
+    "probability": 0.15,
+    "fair_value": 127.64
+  },
+  {
+    "id": "O8",
+    "name": "Dual Erosion",
+    "description": "AI and software both fail their tests, but Broadcom absorbs the operating erosion without a qualifying customer default or corporate restructuring.",
+    "probability": 0.11,
+    "fair_value": 61.66
+  },
+  {
+    "id": "O9",
+    "name": "Financing Loss",
+    "description": "A material AI customer or SPV defaults and triggers a Broadcom backstop, asset repurchase, or related loss while Broadcom remains solvent.",
+    "probability": 0.07,
+    "fair_value": 138.71
+  },
+  {
+    "id": "O10",
+    "name": "Corporate Restructuring",
+    "description": "Broadcom cannot meet or refinance obligations and enters bankruptcy, liquidation, receivership, or a coercive debt restructuring.",
+    "probability": 0.01,
+    "fair_value": 6.17
+  }
+]

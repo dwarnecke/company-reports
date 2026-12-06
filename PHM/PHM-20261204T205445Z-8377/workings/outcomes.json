@@ -1,0 +1,6 @@
+[
+  {"name": "Local Franchise", "probability": 0.65, "fair_value": 108.40},
+  {"name": "Community Replication", "probability": 0.15, "fair_value": 149.56},
+  {"name": "Land Advantage Erodes", "probability": 0.15, "fair_value": 59.63},
+  {"name": "Liquidity Break", "probability": 0.05, "fair_value": 0.00}
+]

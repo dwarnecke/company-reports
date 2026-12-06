@@ -1,0 +1,6 @@
+[
+  {"name": "Product renewal", "probability": 0.30, "fair_value": 149.24},
+  {"name": "Regional franchise", "probability": 0.40, "fair_value": 108.54},
+  {"name": "Brand commoditization", "probability": 0.25, "fair_value": 48.40},
+  {"name": "Formal retrenchment", "probability": 0.05, "fair_value": 0.00}
+]

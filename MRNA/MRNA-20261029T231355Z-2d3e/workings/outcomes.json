@@ -1,0 +1,44 @@
+[
+  {
+    "id": null,
+    "name": "Dual platform",
+    "description": "No restructuring occurs; intismeran launches in at least two primary tumor types and at least two post-date outside-intismeran products launch, including one beyond the existing respiratory franchise.",
+    "probability": 0.24,
+    "fair_value": 76.32
+  },
+  {
+    "id": null,
+    "name": "Oncology franchise",
+    "description": "No restructuring occurs; intismeran becomes a multi-tumor oncology franchise while the outside-intismeran portfolio fails repeat renewal.",
+    "probability": 0.3,
+    "fair_value": 46.18
+  },
+  {
+    "id": null,
+    "name": "Portfolio renewal",
+    "description": "No restructuring occurs; at least two post-date outside-intismeran products launch, including one beyond the existing respiratory franchise, while multi-tumor intismeran fails.",
+    "probability": 0.12,
+    "fair_value": 27.41
+  },
+  {
+    "id": null,
+    "name": "Intismeran bridge",
+    "description": "No restructuring occurs; intismeran launches in one tumor but neither a second tumor nor repeat outside-intismeran portfolio renewal occurs.",
+    "probability": 0.25,
+    "fair_value": 14.86
+  },
+  {
+    "id": null,
+    "name": "Solvent retrenchment",
+    "description": "No restructuring occurs; all product gates fail and Moderna survives by retrenching around existing products, readiness revenue, licensing and a smaller cost base.",
+    "probability": 0.05,
+    "fair_value": 2.66
+  },
+  {
+    "id": null,
+    "name": "Capital restructuring",
+    "description": "Default, bankruptcy, liquidation or a coercive recapitalization occurs and old common equity receives the modeled residual recovery.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  }
+]

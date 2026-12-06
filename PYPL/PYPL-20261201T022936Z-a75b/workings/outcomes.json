@@ -1,0 +1,8 @@
+[
+  {"name": "Checkout Holds", "probability": 0.30, "fair_value": 115.87},
+  {"name": "Merchant Services", "probability": 0.35, "fair_value": 79.49},
+  {"name": "Venmo Finance", "probability": 0.10, "fair_value": 73.20},
+  {"name": "Commodity Processing", "probability": 0.20, "fair_value": 37.26},
+  {"name": "Strategic Sale", "probability": 0.04, "fair_value": 78.50},
+  {"name": "Financial Distress", "probability": 0.01, "fair_value": 0.00}
+]

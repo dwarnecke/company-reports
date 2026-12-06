@@ -1,0 +1,6 @@
+[
+  {"name": "Authorized Incumbent", "probability": 0.55, "fair_value": 25.84},
+  {"name": "Repair Integration", "probability": 0.15, "fair_value": 34.12},
+  {"name": "Bargaining Power Erodes", "probability": 0.25, "fair_value": 12.17},
+  {"name": "Credit Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

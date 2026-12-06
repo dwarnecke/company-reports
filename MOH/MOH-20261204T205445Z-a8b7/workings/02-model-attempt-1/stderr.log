@@ -1,0 +1,10 @@
+2026-12-04T21:34:43.758109Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:45.425426Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:38:58.583025Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MOH\MOH-20261204T205445Z-a8b7\workings\02-model-schedule-tables.ps1:
+    '| P10 growth | P5 gap | P10 gap | Terminal rev. | EBIT | NOPAT | Interest | NI | Net inv. | Net debt | Owner CF | Explicit PV | Terminal PV | Raw/share |'
+    '|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|'
+    '| {0}% | {1}% | {2}% | {3} | {4} | {5} | {6} | {7} | {8} | {9} | {10} | {11} | {12} | {13:0.00} |' -f (
+2026-12-04T21:41:31.129730Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MOH\MOH-20261204T205445Z-a8b7\workings\02-model-schedule-tables.ps1:
+    '| P10 growth | P5 gap | P10 gap | Terminal rev. | EBIT | NOPAT | Interest | NI | Net inv. | Net debt | Owner CF | Explicit PV | Terminal PV | Raw/share |'
+    '|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|'
+    '| {0}% | {1}% | {2}% | {3} | {4} | {5} | {6} | {7} | {8} | {9} | {10} | {11} | {12} | {13:0.00} |' -f (

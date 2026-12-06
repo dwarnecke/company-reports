@@ -1,0 +1,6 @@
+[
+  {"name": "Global Scale", "probability": 0.65, "fair_value": 66.53},
+  {"name": "Partner Distribution", "probability": 0.08, "fair_value": 70.10},
+  {"name": "Content Fragmentation", "probability": 0.25, "fair_value": 30.04},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

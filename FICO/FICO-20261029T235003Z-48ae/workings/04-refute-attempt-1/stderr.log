@@ -1,0 +1,7 @@
+2026-10-30T01:39:08.324297Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\FICO-20261029T235003Z-48ae\refute_calc.ps1:
+# O5: generated cash retained inside a company that then restructures is not a pre-event common receipt.
+$o5Old=([decimal]2362.129*[decimal].02/([decimal]1+$r))
+$o5PerShare=$o5PV/$shares
+$o5Old=([decimal]2362.129*[decimal].02/([decimal]1+$r))
+$o5Old=([decimal]2362.129*[decimal].02/([decimal]1+$r))
+"WEIGHTED|{0:F2}" -f $weighted

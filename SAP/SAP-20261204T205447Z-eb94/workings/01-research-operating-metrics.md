@@ -1,0 +1,52 @@
+﻿Q3 2026 current cloud backlog: USD 26,077.93m [EUR 24,144m]
+Q3 2025 current cloud backlog: USD 20,348.00m [EUR 18,839m]
+FY25 current cloud backlog: USD 22,738.27m [EUR 21,052m]
+9M26 cloud ERP Suite revenue: USD 17,996.63m [EUR 16,662m]
+FY25 capitalized contract costs: USD 5,502.03m [EUR 5,094m]
+FY24 capitalized contract costs: USD 5,230.92m [EUR 4,843m]
+FY25 amortization of contract costs: USD 1,748.68m [EUR 1,619m]
+FY24 amortization of contract costs: USD 1,647.15m [EUR 1,525m]
+FY25 Teradata accrual: USD 418.00m [EUR 387m]
+9M26 additional Teradata expense: USD 31.32m [EUR 29m]
+Teradata settlement recorded EUR amount: USD 440.68m [EUR 408m]
+FY25 restructuring cash outflow: USD 864.08m [EUR 800m]
+FY24 restructuring cash outflow: USD 2,700.25m [EUR 2,500m]
+FY23 Qualtrics after-tax discontinued earnings: USD 2,552.28m [EUR 2,363m]
+FY23 Qualtrics pretax sale gain: USD 3,847.32m [EUR 3,562m]
+FY23 Qualtrics cash leaving SAP Group at disposal: USD 770.11m [EUR 713m]
+FY23 Qualtrics gross disposal inflow: USD 7,634.15m [EUR 7,068m]
+FY25 purchase obligations: USD 9,336.38m [EUR 8,644m]
+FY25 FY27-30 purchase obligations: USD 6,402.83m [EUR 5,928m]
+Reltio consideration: USD 1,162.19m [EUR 1,076m]
+Reltio disclosed identifiable intangible assets: USD 488.21m [EUR 452m]
+Dremio preliminary consideration: USD 556.25m [EUR 515m]
+Prior Labs preliminary consideration: USD 559.49m [EUR 518m]
+SAP France sovereign investment announcement cap: USD 324.03m [EUR 300m]
+FY20 group revenue: USD 29,527.77m [EUR 27,338m]
+FY21 group revenue: USD 30,072.14m [EUR 27,842m]
+FY20 licenses: USD 3,933.72m [EUR 3,642m]
+FY21 licenses: USD 3,508.16m [EUR 3,248m]
+FY08 group revenue: USD 12,502.16m [EUR 11,575m]
+FY09 group revenue: USD 11,526.83m [EUR 10,672m]
+Original FY25 cloud ambition floor: USD 23,762.20m [EUR 22,000m]
+Revised FY25 cloud ambition floor: USD 23,222.15m [EUR 21,500m]
+FY25 cloud result reported: USD 22,706.94m [EUR 21,023m]
+FY25 cloud result SAP constant-currency measure: USD 23,396.05m [EUR 21,661m]
+Original FY25 group revenue ambition floor: USD 38,883.60m [EUR 36,000m]
+Original FY25 non-IFRS EBIT ambition floor: USD 12,421.15m [EUR 11,500m]
+Revised FY25 non-IFRS EBIT ambition: USD 10,801.00m [EUR 10,000m]
+FY25 non-IFRS EBIT reported: USD 11,253.56m [EUR 10,419m]
+FY25 non-IFRS EBIT SAP constant-currency measure: USD 11,514.95m [EUR 10,661m]
+Q3-cloud FY26 management range low: USD 27,866.58m [EUR 25,800m]
+Q3-cloud FY26 management range high: USD 28,298.62m [EUR 26,200m]
+Q3 FY26 IFRS financial liabilities: USD 11,436.10m [EUR 10,588m]
+2026â€“27 buyback authorization: USD 10,801.00m [EUR 10,000m]
+Cloud gross margin FY25: 73.9%
+Software and support gross margin FY25: 88.6%
+Services gross margin FY25: 25.1%
+IFRS EBIT margin FY25: 26.1%
+IFRS EBIT margin TTM: 27.0%
+Cloud plus support share FY25: 85.7%
+Cloud plus support share TTM: 87.4%
+Q3 current cloud backlog reported growth: 28.2%
+EU organizations with 10 or more staff proxy, millions: 1.97

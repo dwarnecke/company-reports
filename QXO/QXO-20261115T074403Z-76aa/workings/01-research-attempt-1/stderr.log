@@ -1,0 +1,3 @@
+2026-11-15T07:45:39.466097Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:46:01.312125Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:55:03.564073Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")

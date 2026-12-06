@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Orbital platform",
+    "description": "Full-stack reuse and paid orbital compute create an integrated orbital, connectivity, and terrestrial platform with positive capital cash by P10.",
+    "probability": 0.18,
+    "fair_value": 168.44
+  },
+  {
+    "id": "O2",
+    "name": "Terrestrial platform",
+    "description": "Orbital compute remains immaterial while diversified terrestrial compute and Connectivity mature into positive owner cash.",
+    "probability": 0.37,
+    "fair_value": 87.86
+  },
+  {
+    "id": "O3",
+    "name": "Connectivity core",
+    "description": "SI is curtailed or funded internally, leaving Connectivity and Space to generate the company's positive capital cash.",
+    "probability": 0.26,
+    "fair_value": 39.62
+  },
+  {
+    "id": "O4",
+    "name": "Capital trap",
+    "description": "Continued heavy investment fails to earn durable returns, but asset monetization and financing keep the company solvent through P10.",
+    "probability": 0.15,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Restructuring",
+    "description": "Investment and commitments exhaust funding, causing a qualifying restructuring with no modeled recovery for current common equity.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  }
+]

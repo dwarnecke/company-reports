@@ -1,0 +1,6 @@
+[
+  {"name":"Performance renewal","probability":0.40,"fair_value":52.23},
+  {"name":"Managed maturity","probability":0.35,"fair_value":30.83},
+  {"name":"Brand erosion","probability":0.20,"fair_value":14.38},
+  {"name":"Forced reset","probability":0.05,"fair_value":0.00}
+]

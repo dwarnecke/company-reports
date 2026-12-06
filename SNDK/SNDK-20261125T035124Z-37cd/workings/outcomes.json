@@ -1,0 +1,8 @@
+[
+  {"name":"Contracted Durability","probability":0.15,"fair_value":315.17},
+  {"name":"Market Durability","probability":0.15,"fair_value":293.98},
+  {"name":"Managed Reversion","probability":0.45,"fair_value":72.22},
+  {"name":"Contract Fracture","probability":0.15,"fair_value":24.61},
+  {"name":"Technology Displacement","probability":0.08,"fair_value":26.93},
+  {"name":"Supply Restructuring","probability":0.02,"fair_value":0.00}
+]

@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated compounding", "probability": 0.17, "fair_value": 482.74},
+  {"name": "Selective normalization", "probability": 0.44, "fair_value": 344.04},
+  {"name": "Public-program squeeze", "probability": 0.22, "fair_value": 155.81},
+  {"name": "Forced separation", "probability": 0.10, "fair_value": 175.70},
+  {"name": "Trust-led erosion", "probability": 0.065, "fair_value": 15.56},
+  {"name": "Parent restructuring", "probability": 0.005, "fair_value": 0.00}
+]

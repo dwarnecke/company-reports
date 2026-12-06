@@ -1,0 +1,398 @@
+﻿
+
+Period                    : LTM
+Revenue                   : 45891
+GrossProfit               : 19766
+GrossMarginPct            : 43.07
+SellingAndAdmin           : 16008
+OperatingIncome           : 3758
+OperatingMarginPct        : 8.19
+NikeReportedEBIT          : 3853
+NetIncome                 : 3093
+DA                        : 750
+HistoricalDepreciation    : 
+HistoricalAmortImpOther   : 
+SBC                       : 688
+ReceivablesCF             : -297
+InventoryCF               : 267
+OtherAssetsCF             : 674
+LiabilitiesCF             : -2271
+WorkingCapitalInvestment  : 1627
+CFO                       : 2781
+CashCapex                 : 676
+CFOLessCapex              : 2105
+CFOLessCapexAndSBC        : 1417
+OtherInvestingCF          : -65
+CashBuybacks              : 20
+CashDividends             : 2426
+CashInterest              : 
+NetInterestExpense        : -46
+InvestmentInterestIncome  : 266
+InterestExpenseProxy      : 220
+OperatingInterestCoverage : 17.08
+
+Period                    : FY2026
+Revenue                   : 46398
+GrossProfit               : 19911
+GrossMarginPct            : 42.91
+SellingAndAdmin           : 16114
+OperatingIncome           : 3797
+OperatingMarginPct        : 8.18
+NikeReportedEBIT          : 3850
+NetIncome                 : 3108
+DA                        : 747
+HistoricalDepreciation    : 
+HistoricalAmortImpOther   : 
+SBC                       : 715
+ReceivablesCF             : -1207
+InventoryCF               : -31
+OtherAssetsCF             : 519
+LiabilitiesCF             : -959
+WorkingCapitalInvestment  : 1678
+CFO                       : 2868
+CashCapex                 : 684
+CFOLessCapex              : 2184
+CFOLessCapexAndSBC        : 1469
+OtherInvestingCF          : -65
+CashBuybacks              : 146
+CashDividends             : 2407
+CashInterest              : 323
+NetInterestExpense        : -50
+InvestmentInterestIncome  : 278
+InterestExpenseProxy      : 228
+OperatingInterestCoverage : 16.65
+
+Period                    : FY2025
+Revenue                   : 46309
+GrossProfit               : 19790
+GrossMarginPct            : 42.73
+SellingAndAdmin           : 16088
+OperatingIncome           : 3702
+OperatingMarginPct        : 7.99
+NikeReportedEBIT          : 3778
+NetIncome                 : 3219
+DA                        : 775
+HistoricalDepreciation    : 
+HistoricalAmortImpOther   : 
+SBC                       : 709
+ReceivablesCF             : -257
+InventoryCF               : 120
+OtherAssetsCF             : -224
+LiabilitiesCF             : -426
+WorkingCapitalInvestment  : 787
+CFO                       : 3698
+CashCapex                 : 430
+CFOLessCapex              : 3268
+CFOLessCapexAndSBC        : 2559
+OtherInvestingCF          : 8
+CashBuybacks              : 2985
+CashDividends             : 2300
+CashInterest              : 389
+NetInterestExpense        : -107
+InvestmentInterestIncome  : 404
+InterestExpenseProxy      : 297
+OperatingInterestCoverage : 12.46
+
+Period                    : FY2024
+Revenue                   : 51362
+GrossProfit               : 22887
+GrossMarginPct            : 44.56
+SellingAndAdmin           : 16576
+OperatingIncome           : 6311
+OperatingMarginPct        : 12.29
+NikeReportedEBIT          : 6539
+NetIncome                 : 5700
+DA                        : 796
+HistoricalDepreciation    : 
+HistoricalAmortImpOther   : 
+SBC                       : 804
+ReceivablesCF             : -329
+InventoryCF               : 908
+OtherAssetsCF             : -260
+LiabilitiesCF             : 397
+WorkingCapitalInvestment  : -716
+CFO                       : 7429
+CashCapex                 : 812
+CFOLessCapex              : 6617
+CFOLessCapexAndSBC        : 5813
+OtherInvestingCF          : -15
+CashBuybacks              : 4250
+CashDividends             : 2169
+CashInterest              : 381
+NetInterestExpense        : -161
+InvestmentInterestIncome  : 430
+InterestExpenseProxy      : 269
+OperatingInterestCoverage : 23.46
+
+Period                    : Q1FY2027
+Revenue                   : 11213
+GrossProfit               : 4798
+GrossMarginPct            : 42.79
+SellingAndAdmin           : 3910
+OperatingIncome           : 888
+OperatingMarginPct        : 7.92
+NikeReportedEBIT          : 907
+NetIncome                 : 712
+DA                        : 193
+HistoricalDepreciation    : 
+HistoricalAmortImpOther   : 
+SBC                       : 158
+ReceivablesCF             : 695
+InventoryCF               : -312
+OtherAssetsCF             : -10
+LiabilitiesCF             : -1219
+WorkingCapitalInvestment  : 846
+CFO                       : 135
+CashCapex                 : 199
+CFOLessCapex              : -64
+CFOLessCapexAndSBC        : -222
+OtherInvestingCF          : 0
+CashBuybacks              : 0
+CashDividends             : 610
+CashInterest              : 
+NetInterestExpense        : -14
+InvestmentInterestIncome  : 71
+InterestExpenseProxy      : 57
+OperatingInterestCoverage : 15.58
+
+Period                    : Q1FY2026
+Revenue                   : 11720
+GrossProfit               : 4943
+GrossMarginPct            : 42.18
+SellingAndAdmin           : 4016
+OperatingIncome           : 927
+OperatingMarginPct        : 7.91
+NikeReportedEBIT          : 904
+NetIncome                 : 727
+DA                        : 190
+HistoricalDepreciation    : 
+HistoricalAmortImpOther   : 
+SBC                       : 185
+ReceivablesCF             : -215
+InventoryCF               : -610
+OtherAssetsCF             : -165
+LiabilitiesCF             : 93
+WorkingCapitalInvestment  : 897
+CFO                       : 222
+CashCapex                 : 207
+CFOLessCapex              : 15
+CFOLessCapexAndSBC        : -170
+OtherInvestingCF          : 0
+CashBuybacks              : 126
+CashDividends             : 591
+CashInterest              : 
+NetInterestExpense        : -18
+InvestmentInterestIncome  : 83
+InterestExpenseProxy      : 65
+OperatingInterestCoverage : 14.26
+
+Period                    : FY2023
+Revenue                   : 51217
+GrossProfit               : 22292
+GrossMarginPct            : 43.52
+SellingAndAdmin           : 16377
+OperatingIncome           : 5915
+OperatingMarginPct        : 11.55
+NikeReportedEBIT          : 6195
+NetIncome                 : 5070
+DA                        : 
+HistoricalDepreciation    : 703
+HistoricalAmortImpOther   : 156
+SBC                       : 755
+ReceivablesCF             : 489
+InventoryCF               : -133
+OtherAssetsCF             : -644
+LiabilitiesCF             : -225
+WorkingCapitalInvestment  : 513
+CFO                       : 5841
+CashCapex                 : 969
+CFOLessCapex              : 4872
+CFOLessCapexAndSBC        : 4117
+OtherInvestingCF          : 52
+CashBuybacks              : 5480
+CashDividends             : 2012
+CashInterest              : 
+NetInterestExpense        : -6
+InvestmentInterestIncome  : 
+InterestExpenseProxy      : 
+OperatingInterestCoverage : 
+
+Period                    : FY2022
+Revenue                   : 46710
+GrossProfit               : 21479
+GrossMarginPct            : 45.98
+SellingAndAdmin           : 14804
+OperatingIncome           : 6675
+OperatingMarginPct        : 14.29
+NikeReportedEBIT          : 6856
+NetIncome                 : 6046
+DA                        : 
+HistoricalDepreciation    : 717
+HistoricalAmortImpOther   : 123
+SBC                       : 638
+ReceivablesCF             : -504
+InventoryCF               : -1676
+OtherAssetsCF             : -845
+LiabilitiesCF             : 1365
+WorkingCapitalInvestment  : 1660
+CFO                       : 5188
+CashCapex                 : 758
+CFOLessCapex              : 4430
+CFOLessCapexAndSBC        : 3792
+OtherInvestingCF          : -19
+CashBuybacks              : 4014
+CashDividends             : 1837
+CashInterest              : 
+NetInterestExpense        : 205
+InvestmentInterestIncome  : 
+InterestExpenseProxy      : 
+OperatingInterestCoverage : 
+
+Period                    : FY2021
+Revenue                   : 44538
+GrossProfit               : 19962
+GrossMarginPct            : 44.82
+SellingAndAdmin           : 13025
+OperatingIncome           : 6937
+OperatingMarginPct        : 15.58
+NikeReportedEBIT          : 6923
+NetIncome                 : 5727
+DA                        : 
+HistoricalDepreciation    : 744
+HistoricalAmortImpOther   : 53
+SBC                       : 611
+ReceivablesCF             : -1606
+InventoryCF               : 507
+OtherAssetsCF             : -182
+LiabilitiesCF             : 1326
+WorkingCapitalInvestment  : -45
+CFO                       : 6657
+CashCapex                 : 695
+CFOLessCapex              : 5962
+CFOLessCapexAndSBC        : 5351
+OtherInvestingCF          : 171
+CashBuybacks              : 608
+CashDividends             : 1638
+CashInterest              : 
+NetInterestExpense        : 262
+InvestmentInterestIncome  : 
+InterestExpenseProxy      : 
+OperatingInterestCoverage : 
+
+Period                    : FY2020
+Revenue                   : 37403
+GrossProfit               : 16241
+GrossMarginPct            : 43.42
+SellingAndAdmin           : 13126
+OperatingIncome           : 3115
+OperatingMarginPct        : 8.33
+NikeReportedEBIT          : 2976
+NetIncome                 : 2539
+DA                        : 
+HistoricalDepreciation    : 721
+HistoricalAmortImpOther   : 398
+SBC                       : 429
+ReceivablesCF             : 1239
+InventoryCF               : -1854
+OtherAssetsCF             : -654
+LiabilitiesCF             : 24
+WorkingCapitalInvestment  : 1245
+CFO                       : 2485
+CashCapex                 : 1086
+CFOLessCapex              : 1399
+CFOLessCapexAndSBC        : 970
+OtherInvestingCF          : 31
+CashBuybacks              : 3067
+CashDividends             : 1452
+CashInterest              : 
+NetInterestExpense        : 89
+InvestmentInterestIncome  : 
+InterestExpenseProxy      : 
+OperatingInterestCoverage : 
+
+Period                    : FY2019
+Revenue                   : 39117
+GrossProfit               : 17474
+GrossMarginPct            : 44.67
+SellingAndAdmin           : 12702
+OperatingIncome           : 4772
+OperatingMarginPct        : 12.20
+NikeReportedEBIT          : 4850
+NetIncome                 : 4029
+DA                        : 
+HistoricalDepreciation    : 705
+HistoricalAmortImpOther   : 15
+SBC                       : 325
+ReceivablesCF             : -270
+InventoryCF               : -490
+OtherAssetsCF             : -203
+LiabilitiesCF             : 1525
+WorkingCapitalInvestment  : -562
+CFO                       : 5903
+CashCapex                 : 1119
+CFOLessCapex              : 4784
+CFOLessCapexAndSBC        : 4459
+OtherInvestingCF          : 5
+CashBuybacks              : 4286
+CashDividends             : 1332
+CashInterest              : 
+NetInterestExpense        : 49
+InvestmentInterestIncome  : 
+InterestExpenseProxy      : 
+OperatingInterestCoverage : 
+
+
+
+
+Segment                RevenueFY26 RevenueFY25 OperatingIncomeFY26 FiledEBITFY26
+-------                ----------- ----------- ------------------- -------------
+North America                20511       19572                5362          5376
+EMEA                         12572       12257                2418          2417
+Greater China                 5847        6586                1222          1278
+APLA                          6243        6251                1380          1387
+Global Brand Divisions          49          48               -4607         -4603
+Converse                      1174        1692                  17            18
+Corporate                        2         -97               -1995         -2023
+
+
+
+
+SegmentOperatingIncomeSum                        : 3797
+NorthAmericaEBITLessTariffRecovery               : 4411
+ConverseEBITLessTariffRecovery                   : -3
+FY26OperatingIncomePlusSeverance                 : 4182
+FY26OperatingIncomePlusSeveranceLessRecovery     : 3196
+LTMOperatingIncomePlusSeverance                  : 4143
+LTMOperatingIncomePlusSeveranceLessRecovery      : 3157
+FY24OperatingIncomePlusRestructuring             : 6754
+FY25NetIncomeLessOneTimeTaxBenefit               : 3086
+FY25EffectiveTaxRateExcludingOneTimeBenefit      : 20.57
+CashPlusShortTermInvestments                     : 8368
+DebtCarryingValue                                : 7893
+NetCashExcludingLeaseLiabilities                 : 475
+OperatingLeaseLiabilities                        : 3179
+CashInvestmentsAndUndrawnCommittedCredit         : 11368
+BasicSharesInClassBEquivalents                   : 1485308829
+DilutedShareProxyInClassBEquivalents             : 1485908829.0
+FY24ToFY26DilutedWeightedAverageSharesDeclinePct : 3.18
+LTMCFOLessCapexAfterCashDividends                : -321
+
+
+
+
+Name   Value 
+----   ----- 
+FY2026 1481  
+FY2025 1487.6
+FY2024 1529.7
+
+
+
+Name   Value 
+----   ----- 
+FY2026 67.63 
+FY2025 78.5  
+FY2024 102.72
+
+
+

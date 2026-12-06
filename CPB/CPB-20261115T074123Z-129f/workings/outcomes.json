@@ -1,0 +1,6 @@
+[
+  {"name": "Brand Renewal", "probability": 0.28, "fair_value": 32.41},
+  {"name": "Portfolio Reset", "probability": 0.46, "fair_value": 20.28},
+  {"name": "Elasticity Trap", "probability": 0.23, "fair_value": 8.95},
+  {"name": "Funding Break", "probability": 0.03, "fair_value": 0.00}
+]

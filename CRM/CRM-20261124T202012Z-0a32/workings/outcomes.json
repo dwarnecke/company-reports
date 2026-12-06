@@ -1,0 +1,7 @@
+[
+  {"name": "Agentic control plane", "probability": 0.25, "fair_value": 355.88},
+  {"name": "Durable incumbent", "probability": 0.40, "fair_value": 211.93},
+  {"name": "Interface erosion", "probability": 0.25, "fair_value": 88.80},
+  {"name": "Acquisition drag", "probability": 0.08, "fair_value": 177.89},
+  {"name": "Severe impairment", "probability": 0.02, "fair_value": 0.00}
+]

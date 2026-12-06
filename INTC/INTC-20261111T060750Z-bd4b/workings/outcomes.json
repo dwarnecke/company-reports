@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Foundry platform",
+    "description": "Intel retains control while external designs on Intel 18A-P and Intel 14A reach volume, absorb fabrication costs, and make Foundry profitable.",
+    "probability": 0.32,
+    "fair_value": 27.37
+  },
+  {
+    "id": "O2",
+    "name": "Product-led IDM",
+    "description": "Intel keeps manufacturing mainly for its own products, limits unsupported nodes, and restores owner cash through product profit and lower capital intensity.",
+    "probability": 0.34,
+    "fair_value": 21.39
+  },
+  {
+    "id": "O3",
+    "name": "Strategic separation",
+    "description": "Intel deconsolidates manufacturing assets or transfers their capital risk to a joint venture, leaving the retained products business fab-light after transition.",
+    "probability": 0.15,
+    "fair_value": 25.82
+  },
+  {
+    "id": "O4",
+    "name": "Integrated erosion",
+    "description": "Intel retains Foundry but fails to achieve external scale while product volume and margin erode, with asset sales and capital raising avoiding formal restructuring.",
+    "probability": 0.16,
+    "fair_value": 4.9
+  },
+  {
+    "id": "O5",
+    "name": "Financial restructuring",
+    "description": "Operating losses and capital needs exhaust ordinary funding and trigger restructuring, liquidation, or another qualifying common-equity recovery process.",
+    "probability": 0.03,
+    "fair_value": 5.02
+  }
+]

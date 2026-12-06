@@ -1,0 +1,7 @@
+[
+  {"name":"Platform flywheel","probability":0.25,"fair_value":604.07},
+  {"name":"Business-led growth","probability":0.30,"fair_value":463.43},
+  {"name":"Consumer-led recovery","probability":0.12,"fair_value":389.75},
+  {"name":"Installed-base harvest","probability":0.25,"fair_value":353.32},
+  {"name":"Workflow displacement","probability":0.08,"fair_value":123.90}
+]

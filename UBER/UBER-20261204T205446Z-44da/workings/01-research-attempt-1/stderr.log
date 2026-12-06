@@ -1,0 +1,13 @@
+2026-12-04T20:54:52.220505Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:02.513833Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:17.334617Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:32.512827Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:47.349620Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:56:46.306068Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:56:52.895869Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:59:27.239931Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:59:35.932236Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T21:04:02.269531Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:37.295573Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:17:44.404222Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:22:19.420129Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

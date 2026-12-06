@@ -1,0 +1,200 @@
+**Constants |** `r = 0.0934 = 0.0493 + 0.0441` exactly. U.S. Treasury nominal 10-year par yield **4.93% on November 30, 2026**. Damodaran implied U.S. ERP **4.41% on November 1, 2026**, trailing 12 months with adjusted payout. Valuation date **November 30, 2026**. **1,149.609469 million diluted ADR equivalents**, one per ordinary share. **$15.833834 billion excess assets**. **L = 26.382848%**, calculated without rounding in the model. Schedules are in **USD billions**, except percentages and USD per ADR. EUR inputs use the research-stage **$1.0894 per €1**. All sources were retrieved November 30, 2026. [U.S. Treasury, November 2026 Daily Treasury Par Yield Curve Rates, November 30 row and 10 Yr column](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve) · [Aswath Damodaran, NYU Stern, Equity Risk Premiums, November 1 update](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm) · [ECB, November 30 euro reference rates, USD row](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.it.html) · [SAP, ADR ratio](https://www.sap.com/investors/en/resources/faq.html)
+
+## Outcome schedules
+
+### Common opening bridge
+
+**The probability-weighted value is $187.34 per ADR.** All five outcomes and their weights carry forward from Weigh. The PowerShell model in `workings/03-model-dcf.ps1` reads `workings/03-model-inputs.ps1`, prints full schedules in USD millions, and checks the balance sheet in every forecast and sensitivity period. The known calculation checks reproduced $100 from $121 discounted twice at 10% and $108.94 from €100 at the study rate. Discount factors use repeated decimal multiplication.
+
+**Period 1 covers December 2026 through November 2027.** The common Q4 2026 estimate is **$11.64 billion revenue and $3.27 billion normalized EBIT**. Its revenue comprises **$7.54 billion cloud, $2.59 billion support, $0.39 billion licenses, $0.07 billion ATS services and $1.05 billion Core Services**. The estimated FY2026 totals are **$44.00 billion revenue and $12.38 billion normalized EBIT**. The cloud bridge starts with €26.150 billion at constant currency and applies management’s negative 1.5-point full-year currency effect to FY2025 cloud revenue of €21.023 billion. The resulting Q4 cloud estimate is €6.924 billion versus Q3’s €6.668 billion. Estimated constant-currency cloud and software revenue is **$39.91 billion** (€36.637 billion), within SAP’s €36.3–36.8 billion range. [SAP, Q3 2026 Quarterly Statement, pp. 2–4, 8–9 and 17–18](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf)
+
+The Q4 judgment assumes support, licenses and services decline **7%, 20% and 4%** year on year. Support lies between the Q3 and nine-month decline rates. License sales fall more slowly than year to date because the year-end contracting quarter still carries a larger license mix. Services track the latest quarter. Core Services takes **94%** of Q4 service revenue, close to the nine-month segment mix. Q4 cloud, legacy and services gross margins are **74.5%, 89.5% and 25.0%**. Q4 R&D, selling and G&A including other operating costs are **$2.08 billion, $2.71 billion and $0.50 billion** (€1.910 billion, €2.490 billion and €0.463 billion). The FY2026 normalized EBIT estimate is **$0.47 billion** below the actual-currency equivalent of the midpoint of SAP’s non-IFRS guidance. The difference includes retained acquisition-related costs. SAP estimated €340–420 million of those charges for FY2026, equivalent to $370–458 million. The observed nine-month EBIT was adjusted for the €29 million Teradata charge and €16 million restructuring charge. [SAP, Q3 2026 Quarterly Statement, pp. 4, 8–9 and 16](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf)
+
+December 2026 is **$3.946 billion** in each going concern. It is one-third of Q4 for all lines except licenses, where half of Q4 is assigned to December. January–November 2027 is eleven-twelfths of FY2027 except licenses, where December takes one-quarter of the fiscal year. The license allocation reflects year-end seasonality. The Q4 cash bridge assigns half of SAP’s implied Q4 free cash flow to October–November, a judgment given the timing of year-end collections. [SAP, FY2025 Form 20-F, Item 4, seasonality and Note A.1, billing terms](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf) · [SAP, Q3 2026 Quarterly Statement, pp. 3–4](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf)
+
+| ID | FY2027 revenue | FY2027 revenue growth | FY2027 modeled expense growth | January–November 2027 revenue | Period-1 revenue |
+|---|---:|---:|---:|---:|---:|
+| A | 49.019 | 11.41% | 9.67% | 44.825 | 48.771 |
+| B | 49.504 | 12.51% | 12.03% | 45.269 | 49.215 |
+| C | 46.426 | 5.52% | 6.33% | 42.454 | 46.400 |
+| D | 45.634 | 3.71% | 6.75% | 41.728 | 45.674 |
+
+A’s modeled expense growth is about **85%** of sales growth, close to management’s **80–90%** non-IFRS relationship. B exceeds it because product and hosting costs arrive ahead of paid adoption. C and D fall short of management’s expectation for faster 2027 sales growth because they assume earlier support diversion or competitive losses while commitments and labor costs adjust more slowly. These are conditional differences from management’s outlook. [SAP, Q3 2026 Quarterly Statement, p. 4 and pp. 21–22](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf)
+
+**Opening cash and capital.** September group liquidity of **$11.725 billion** (€10.763 billion, derived from net liquidity plus face debt) receives **$1.107 billion** of estimated October–November SAP-defined FCF. The bridge deducts **$0.037 billion** estimated net cash interest, **$0.569 billion** of disclosed buyback trades, a **$0.272 billion** reserve for unreported outflows including TechWolf, **$1.320 billion** minimum operating cash, **$0.545 billion** reserved for potentially unavailable cash and **$0.109 billion** of estimated matched customer funds. This leaves **$9.981 billion excess cash**. FY2025 equity investments of €6.716 billion at carrying value, reduced by a **20%** realization and tax haircut, add **$5.853 billion**. The exact quarter-to-date cash flows, trapped balances, customer-funding liability, investment portfolio and TechWolf price are unavailable. The reserves are judgments, and October–November noncash operating balances are carried forward from September. [SAP, Q3 presentation, p. 26](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-presentation.pdf#page=26) · [SAP, 2026 share buybacks, tranche two transaction table](https://www.sap.com/investors/en/stock/share-buy-back/2026.html) · [SAP, FY2025 Form 20-F, Notes D.6 and E.3](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf) · [SAP, TechWolf completion announcement](https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/)
+
+Opening operating capital is **$42.469 billion**. It comprises **$42.008 billion** fixed operating assets including goodwill, **−$2.074 billion** net working capital before minimum cash and taxes, **$1.320 billion** minimum cash, **$1.194 billion** net operating tax assets and **$0.021 billion** pension assets. Opening financing debt is **$11.204 billion**, including €8.550 billion face debt and the €1.735 billion June lease liability used as the September proxy. Operating common capital opens at **$30.705 billion** and non-controlling interests at **$0.559 billion**. [SAP, Q3 2026 Quarterly Statement, p. 10](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf#page=10) · [SAP, Half-Year Report 2026, Note E.2, p. 39](https://www.sap.com/docs/download/investors/2026/sap-2026-half-year-report.pdf#page=39) · [SAP, Fixed Income, September debt schedule](https://www.sap.com/investors/en/stock/fixed-income.html) · [SAP, FY2025 Form 20-F, Note B.4](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf)
+
+**Reading the schedules.** Periods 1–10 end November 30 of 2027–2036. ATS is Applications, Technology & Support. “Cloud / extra” gives underlying cloud sales and separately modeled cross-platform sales. ATS service revenue is the remainder of ATS after cloud, extra, support and licenses. “Earnings” shows EBIT, financing interest, book tax, minority profit and net income to common. “Investment” shows capex including right-of-use additions, D&A, working-capital investment, other reinvestment and net borrowing. A negative working-capital figure releases cash. “Operating balance” shows gross operating assets, operating liabilities and invested capital. “Funding” shows debt and common operating capital. Add the constant **$0.559 billion** of minority capital to reconcile funding to invested capital. Displayed balances can differ by rounding.
+
+### A | Core Cloud Migration
+
+**$192.49 per ADR, both unfloored and floored.** Contracted cloud growth and installed-base conversion support the early years. Group growth slows as the larger legacy cohorts migrate. Hosting utilization improves while renewal and distribution costs grow more slowly than cloud sales. Competition limits the legacy price margin and the contribution of adjacent products. [SAP, Q3 2026 Quarterly Statement, pp. 2–5](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf) · [SAP, Swarovski migration and existing-process preservation](https://news.sap.com/2026/07/swarovski-redefining-excellence-sap-cloud-erp/) · [DSAG, 2026 Investment Report, ERP investment and ECC plans](https://impulsant.dsag.de/formate/pressemeldung/dsag-investment-report-2026-companies-are-investing-more-selectively-ai-is-becoming-established-cloud-computing-is-being-put-to-the-test/)
+
+| P | ATS / Core | Cloud / extra / support / licenses | Growth / EBIT % | Gross profit / R&D / selling / G&A | Earnings | Investment | Owner cash | Operating balance | Funding |
+|---|---|---|---|---|---|---|---:|---|---|
+| 1 | 44.66 / 4.11 | 34.12 / 0 / 9.60 / 0.69 | 10.84 / 29.11 | 35.70 / 8.74 / 10.81 / 1.96 | 14.20 / 0.45 / 3.99 / 0.15 / 9.61 | 1.46 / 1.56 / −0.02 / 1.41 / 0.34 | 8.66 | 64.05 / 20.28 / 43.77 | 11.55 / 31.66 |
+| 2 | 49.68 / 4.07 | 40.43 / 0 / 8.45 / 0.55 | 10.21 / 30.22 | 39.41 / 9.43 / 11.65 / 2.09 | 16.24 / 0.46 / 4.50 / 0.17 / 11.11 | 1.64 / 1.69 / −0.24 / 1.59 / 0.34 | 10.16 | 67.54 / 22.48 / 45.07 | 11.89 / 32.62 |
+| 3 | 54.46 / 4.07 | 46.49 / 0 / 7.26 / 0.45 | 8.90 / 31.36 | 43.00 / 10.04 / 12.40 / 2.20 | 18.36 / 0.48 / 5.01 / 0.19 / 12.68 | 1.81 / 1.81 / −0.25 / 1.76 / 0.40 | 11.57 | 71.20 / 24.63 / 46.58 | 12.29 / 33.73 |
+| 4 | 59.19 / 4.11 | 52.31 / 0 / 6.25 / 0.39 | 8.15 / 32.57 | 46.63 / 10.62 / 13.10 / 2.30 | 20.62 / 0.49 / 5.53 / 0.22 / 14.37 | 1.99 / 1.93 / −0.25 / 1.93 / 0.46 | 13.09 | 75.11 / 26.79 / 48.32 | 12.75 / 35.01 |
+| 5 | 63.56 / 4.17 | 57.54 / 0 / 5.43 / 0.34 | 7.01 / 33.82 | 50.07 / 11.11 / 13.68 / 2.37 | 22.91 / 0.51 / 6.16 / 0.24 / 16.00 | 2.17 / 2.03 / −0.27 / 2.10 / 0.52 | 14.55 | 79.12 / 28.84 / 50.28 | 13.27 / 36.46 |
+| 6 | 67.88 / 4.26 | 62.43 / 0 / 4.89 / 0.30 | 6.49 / 34.18 | 53.43 / 11.79 / 14.47 / 2.51 | 24.66 / 0.53 / 6.51 / 0.26 / 17.35 | 2.32 / 2.15 / −0.25 / 2.33 / 0.59 | 15.69 | 83.39 / 30.85 / 52.53 | 13.86 / 38.11 |
+| 7 | 72.15 / 4.34 | 67.11 / 0 / 4.50 / 0.27 | 6.04 / 34.57 | 56.78 / 12.45 / 15.24 / 2.65 | 26.45 / 0.55 / 6.99 / 0.28 / 18.62 | 2.48 / 2.26 / −0.27 / 2.57 / 0.66 | 16.76 | 87.92 / 32.87 / 55.05 | 14.52 / 39.97 |
+| 8 | 76.22 / 4.43 | 71.47 / 0 / 4.23 / 0.25 | 5.45 / 34.98 | 60.02 / 13.08 / 15.95 / 2.77 | 28.21 / 0.58 / 7.46 / 0.30 / 19.87 | 2.63 / 2.37 / −0.28 / 2.82 / 0.74 | 17.81 | 92.67 / 34.82 / 57.85 | 15.26 / 42.03 |
+| 9 | 79.62 / 4.52 | 75.04 / 0 / 4.06 / 0.24 | 4.32 / 35.38 | 62.77 / 13.60 / 16.53 / 2.88 | 29.77 / 0.61 / 7.87 / 0.32 / 20.97 | 2.76 / 2.46 / −0.28 / 3.06 / 0.81 | 18.70 | 97.43 / 36.49 / 60.93 | 16.08 / 44.30 |
+| 10 | 82.50 / 4.61 | 78.05 / 0 / 3.94 / 0.23 | 3.53 / 35.77 | 65.13 / 14.02 / 16.99 / 2.96 | 31.16 / 0.64 / 8.24 / 0.33 / 21.94 | 2.87 / 2.53 / −0.27 / 3.28 / 0.89 | 19.47 | 102.24 / 37.96 / 64.29 | 16.96 / 46.77 |
+
+### B | Suite Standardization
+
+**$237.09 per ADR, both unfloored and floored.** Near-term owner cash is below A because data integration, R&D, acquisition integration and capacity are paid for earlier. Additional paid platform workloads and renewals then lift revenue beyond what ERP migration alone would produce. Later margin gains require reuse of the common platform and paid usage that covers inference costs. Workday’s paid AI contracts support the purchasing mechanism. ServiceNow’s offerings and SAP’s own account of customer choice limit the price and volume assumptions. [SAP, Business AI Commercial Model, premium usage provisions](https://d.dam.sap.com/x/bpKWpah/SAP_Business_AI_Commercial_Model_Whitepaper_102726.pdf) · [Workday, FY2027 Q3, AI customer and contract highlights](https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results/default.aspx) · [ServiceNow, Q3 2026, AI and workflow highlights](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx)
+
+| P | ATS / Core | Cloud / extra / support / licenses | Growth / EBIT % | Gross profit / R&D / selling / G&A | Earnings | Investment | Owner cash | Operating balance | Funding |
+|---|---|---|---|---|---|---|---:|---|---|
+| 1 | 45.10 / 4.11 | 34.25 / 0.41 / 9.50 / 0.69 | 11.85 / 28.35 | 35.90 / 8.96 / 11.01 / 1.97 | 13.95 / 0.46 / 3.91 / 0.14 / 9.44 | 1.72 / 1.57 / −0.27 / 2.21 / 0.55 | 7.90 | 65.27 / 20.71 / 44.56 | 11.76 / 32.25 |
+| 2 | 50.95 / 4.07 | 40.75 / 1.22 / 8.17 / 0.55 | 11.80 / 29.43 | 40.18 / 9.94 / 11.94 / 2.11 | 16.19 / 0.48 / 4.48 / 0.17 / 11.06 | 1.97 / 1.79 / −0.42 / 2.42 / 0.58 | 9.46 | 70.17 / 23.42 / 46.74 | 12.33 / 33.85 |
+| 3 | 57.13 / 4.07 | 47.27 / 2.36 / 6.78 / 0.45 | 11.22 / 30.60 | 44.79 / 10.96 / 12.87 / 2.24 | 18.73 / 0.51 / 5.10 / 0.20 / 12.92 | 2.23 / 2.02 / −0.48 / 2.63 / 0.63 | 11.18 | 75.47 / 26.36 / 49.11 | 12.96 / 35.60 |
+| 4 | 63.94 / 4.11 | 53.89 / 3.77 / 5.63 / 0.39 | 11.20 / 31.88 | 50.01 / 12.08 / 13.86 / 2.37 | 21.70 / 0.53 / 5.82 / 0.23 / 15.12 | 2.53 / 2.28 / −0.55 / 2.86 / 0.68 | 13.23 | 81.33 / 29.65 / 51.68 | 13.63 / 37.49 |
+| 5 | 70.93 / 4.19 | 60.36 / 5.13 / 4.84 / 0.34 | 10.40 / 33.25 | 55.48 / 13.22 / 14.80 / 2.48 | 24.98 / 0.56 / 6.72 / 0.27 / 17.44 | 2.85 / 2.55 / −0.62 / 3.08 / 0.73 | 15.41 | 87.55 / 33.11 / 54.44 | 14.36 / 39.52 |
+| 6 | 77.92 / 4.30 | 66.40 / 6.64 / 4.31 / 0.30 | 9.44 / 34.20 | 61.06 / 14.32 / 15.92 / 2.70 | 28.12 / 0.59 / 7.43 / 0.30 / 19.80 | 3.11 / 2.73 / −0.53 / 3.37 / 0.85 | 17.43 | 94.14 / 36.48 / 57.65 | 15.21 / 41.88 |
+| 7 | 84.48 / 4.41 | 72.04 / 7.92 / 3.96 / 0.27 | 8.12 / 35.17 | 66.39 / 15.32 / 16.91 / 2.90 | 31.26 / 0.62 / 8.27 / 0.34 / 22.03 | 3.34 / 2.88 / −0.55 / 3.64 / 0.94 | 19.42 | 100.91 / 39.71 / 61.20 | 16.15 / 44.50 |
+| 8 | 90.60 / 4.52 | 77.08 / 9.25 / 3.73 / 0.25 | 7.01 / 36.13 | 71.45 / 16.23 / 17.77 / 3.08 | 34.37 / 0.66 / 9.10 / 0.37 / 24.24 | 3.56 / 3.01 / −0.57 / 3.89 / 1.02 | 21.39 | 107.85 / 42.78 / 65.07 | 17.17 / 47.35 |
+| 9 | 95.60 / 4.63 | 81.32 / 10.17 / 3.58 / 0.24 | 5.38 / 37.08 | 75.70 / 16.92 / 18.38 / 3.23 | 37.17 / 0.70 / 9.85 / 0.40 / 26.22 | 3.73 / 3.09 / −0.55 / 4.10 / 1.10 | 23.14 | 114.64 / 45.38 / 69.26 | 18.27 / 50.43 |
+| 10 | 99.62 / 4.75 | 84.98 / 10.62 / 3.47 / 0.23 | 4.12 / 38.01 | 79.22 / 17.43 / 18.79 / 3.34 | 39.67 / 0.75 / 10.51 / 0.43 / 27.98 | 3.86 / 3.13 / −0.53 / 4.26 / 1.18 | 24.70 | 121.29 / 47.56 / 73.73 | 19.45 / 53.72 |
+
+### C | Independent Maintenance
+
+**$120.13 per ADR, both unfloored and floored.** Losses of high-margin maintenance and renewal advances limit near-term profit and cash. Cloud adoption continues in the unaffected cohorts. Margin improves later as SAP adjusts operating costs to the smaller opportunity and the mix settles. The maintained ERP workflows protect revenue in paying cohorts even as the support aftermarket captures more value elsewhere. [European Commission, AT.40823, binding maintenance commitments](https://competition-policy.ec.europa.eu/about/news/commission-accepts-binding-commitments-sap-address-competition-concerns-about-services-its-popular-2026-07-09_en) · [Rimini Street, Idemitsu retained ECC and selected independent support](https://www.riministreet.com/clients/idemitsu/)
+
+| P | ATS / Core | Cloud / extra / support / licenses | Growth / EBIT % | Gross profit / R&D / selling / G&A | Earnings | Investment | Owner cash | Operating balance | Funding |
+|---|---|---|---|---|---|---|---:|---|---|
+| 1 | 42.36 / 4.04 | 32.05 / 0 / 9.40 / 0.66 | 5.46 / 27.57 | 33.40 / 8.35 / 10.37 / 1.88 | 12.79 / 0.53 / 3.56 / 0.13 / 8.58 | 1.35 / 1.44 / 0.48 / 1.02 / 0.37 | 7.54 | 62.71 / 18.83 / 43.88 | 11.58 / 31.75 |
+| 2 | 44.38 / 3.92 | 35.74 / 0 / 7.90 / 0.50 | 4.08 / 27.44 | 34.48 / 8.60 / 10.66 / 1.96 | 13.25 / 0.54 / 3.62 / 0.14 / 8.95 | 1.39 / 1.49 / −0.06 / 1.10 / 0.25 | 8.26 | 64.44 / 19.62 / 44.82 | 11.83 / 32.44 |
+| 3 | 45.99 / 3.84 | 38.96 / 0 / 6.40 / 0.40 | 3.17 / 27.45 | 35.35 / 8.79 / 10.85 / 2.03 | 13.68 / 0.56 / 3.67 / 0.14 / 9.31 | 1.42 / 1.52 / −0.05 / 1.17 / 0.27 | 8.55 | 66.11 / 20.27 / 45.84 | 12.09 / 33.19 |
+| 4 | 47.55 / 3.80 | 41.88 / 0 / 5.12 / 0.32 | 3.05 / 27.55 | 36.25 / 8.97 / 11.03 / 2.10 | 14.15 / 0.57 / 3.73 / 0.15 / 9.70 | 1.45 / 1.55 / −0.03 / 1.25 / 0.29 | 8.88 | 67.86 / 20.91 / 46.95 | 12.39 / 34.01 |
+| 5 | 49.24 / 3.80 | 44.60 / 0 / 4.15 / 0.27 | 3.30 / 27.74 | 37.31 / 9.18 / 11.25 / 2.17 | 14.71 / 0.58 / 3.89 / 0.15 / 10.09 | 1.49 / 1.59 / −0.04 / 1.33 / 0.31 | 9.22 | 69.76 / 21.63 / 48.13 | 12.70 / 34.88 |
+| 6 | 51.04 / 3.84 | 47.05 / 0 / 3.52 / 0.23 | 3.45 / 28.16 | 38.70 / 9.45 / 11.58 / 2.22 | 15.45 / 0.60 / 4.01 / 0.16 / 10.68 | 1.55 / 1.61 / −0.05 / 1.48 / 0.36 | 9.67 | 71.91 / 22.41 / 49.50 | 13.06 / 35.88 |
+| 7 | 52.98 / 3.89 | 49.41 / 0 / 3.14 / 0.20 | 3.64 / 28.62 | 40.23 / 9.75 / 11.94 / 2.26 | 16.28 / 0.61 / 4.23 / 0.17 / 11.26 | 1.62 / 1.64 / −0.05 / 1.64 / 0.41 | 10.10 | 74.33 / 23.26 / 51.07 | 13.47 / 37.04 |
+| 8 | 54.79 / 3.95 | 51.48 / 0 / 2.89 / 0.18 | 3.28 / 29.10 | 41.69 / 10.02 / 12.28 / 2.30 | 17.09 / 0.63 / 4.44 / 0.18 / 11.84 | 1.68 / 1.66 / −0.05 / 1.81 / 0.47 | 10.52 | 76.92 / 24.06 / 52.86 | 13.95 / 38.36 |
+| 9 | 56.40 / 4.01 | 53.28 / 0 / 2.71 / 0.17 | 2.86 / 29.59 | 43.04 / 10.26 / 12.57 / 2.33 | 17.88 / 0.66 / 4.65 / 0.19 / 12.38 | 1.74 / 1.67 / −0.05 / 1.98 / 0.53 | 10.91 | 79.65 / 24.78 / 54.87 | 14.48 / 39.83 |
+| 10 | 58.02 / 4.07 | 55.04 / 0 / 2.58 / 0.16 | 2.78 / 30.09 | 44.39 / 10.49 / 12.85 / 2.36 | 18.68 / 0.68 / 4.86 / 0.20 / 12.94 | 1.80 / 1.68 / −0.05 / 2.16 / 0.59 | 11.30 | 82.60 / 25.50 / 57.10 | 15.06 / 41.48 |
+
+### D | ERP Displacement
+
+**$69.84 per ADR, both unfloored and floored.** Existing orders cushion early revenue. Competitive replacements then reduce core cloud and legacy revenue simultaneously. Unused capacity, overlapping costs and concessions drive the margin low in period 5. The remaining franchise becomes cash-generative at a smaller scale as costs are reset. Period-10 revenue stays below the FY2026 bridge. SAP receives no terminal return premium on new capital. [Microsoft, CWS customer case, Dynamics replacement and remaining SAP supply workloads](https://www.microsoft.com/en/customers/story/1571206624834574418-cws-professional-services-dynamics-365-finance) · [Oracle, October 26 Fusion implementation platform announcement](https://www.oracle.com/europe/news/announcement/ai-world-oracle-unveils-agentic-ai-platform-to-accelerate-implementation-of-oracle-fusion-cloud-applications-2026-10-26/) · [SAP, FY2025 Form 20-F, Item 3.D, competition and cloud risks](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf)
+
+| P | ATS / Core | Cloud / extra / support / licenses | Growth / EBIT % | Gross profit / R&D / selling / G&A | Earnings | Investment | Owner cash | Operating balance | Funding |
+|---|---|---|---|---|---|---|---:|---|---|
+| 1 | 41.71 / 3.96 | 31.41 / 0 / 9.40 / 0.66 | 3.81 / 26.16 | 32.66 / 8.43 / 10.40 / 1.88 | 11.95 / 0.65 / 3.28 / 0.12 / 7.90 | 1.42 / 1.46 / 0.72 / 0.91 / 0.42 | 6.73 | 62.36 / 18.30 / 44.05 | 11.62 / 31.87 |
+| 2 | 42.24 / 3.72 | 33.61 / 0 / 7.90 / 0.50 | 0.62 / 24.14 | 32.22 / 8.64 / 10.52 / 1.96 | 11.09 / 0.67 / 2.97 / 0.11 / 7.34 | 1.41 / 1.46 / 0.20 / 0.86 / 0.27 | 6.59 | 63.26 / 18.19 / 45.07 | 11.89 / 32.62 |
+| 3 | 41.89 / 3.54 | 34.95 / 0 / 6.32 / 0.40 | −1.16 / 22.23 | 31.25 / 8.71 / 10.44 / 2.00 | 10.10 / 0.69 / 2.63 / 0.10 / 6.67 | 1.39 / 1.43 / 0.21 / 0.79 / 0.25 | 5.97 | 63.78 / 17.75 / 46.03 | 12.14 / 33.33 |
+| 4 | 40.63 / 3.39 | 35.30 / 0 / 4.80 / 0.32 | −3.08 / 20.28 | 29.70 / 8.60 / 10.17 / 2.01 | 8.93 / 0.70 / 2.26 / 0.09 / 5.87 | 1.33 / 1.38 / 0.21 / 0.72 / 0.23 | 5.23 | 63.89 / 16.98 / 46.91 | 12.38 / 33.97 |
+| 5 | 38.71 / 3.29 | 34.60 / 0 / 3.65 / 0.26 | −4.60 / 18.35 | 27.78 / 8.36 / 9.74 / 1.97 | 7.71 / 0.72 / 1.92 / 0.08 / 4.99 | 1.26 / 1.30 / 0.18 / 0.63 / 0.20 | 4.43 | 63.66 / 15.99 / 47.67 | 12.58 / 34.54 |
+| 6 | 36.82 / 3.23 | 33.56 / 0 / 2.85 / 0.22 | −4.64 / 19.37 | 26.52 / 7.84 / 9.08 / 1.83 | 7.76 / 0.73 / 1.90 / 0.08 / 5.05 | 1.18 / 1.19 / −0.16 / 0.69 / 0.14 | 4.67 | 63.56 / 15.37 / 48.19 | 12.71 / 34.92 |
+| 7 | 35.61 / 3.19 | 32.89 / 0 / 2.33 / 0.20 | −3.11 / 20.48 | 25.75 / 7.47 / 8.60 / 1.73 | 7.95 / 0.74 / 1.95 / 0.08 / 5.18 | 1.12 / 1.11 / −0.14 / 0.76 / 0.17 | 4.72 | 63.83 / 15.01 / 48.82 | 12.88 / 35.38 |
+| 8 | 35.27 / 3.19 | 32.89 / 0 / 2.01 / 0.18 | −0.89 / 21.68 | 25.61 / 7.28 / 8.32 / 1.67 | 8.34 / 0.75 / 2.05 / 0.08 / 5.46 | 1.08 / 1.05 / −0.12 / 0.84 / 0.20 | 4.91 | 64.56 / 14.99 / 49.57 | 13.08 / 35.93 |
+| 9 | 35.73 / 3.23 | 33.54 / 0 / 1.83 / 0.16 | 1.30 / 22.96 | 26.07 / 7.25 / 8.23 / 1.64 | 8.95 / 0.76 / 2.21 / 0.09 / 5.89 | 1.08 / 1.02 / −0.11 / 0.94 / 0.23 | 5.24 | 65.75 / 15.30 / 50.45 | 13.31 / 36.58 |
+| 10 | 36.47 / 3.27 | 34.38 / 0 / 1.74 / 0.16 | 2.03 / 24.28 | 26.74 / 7.27 / 8.19 / 1.63 | 9.65 / 0.77 / 2.40 / 0.10 / 6.39 | 1.07 / 0.99 / −0.11 / 1.05 / 0.27 | 5.64 | 67.20 / 15.73 / 51.47 | 13.58 / 37.33 |
+
+### E | Financial Restructuring
+
+**$0.00 per ADR floored, −$7.28 unfloored.** The middle recovery case assumes creditor control at the end of period 4. The waterfall uses stressed proceeds against surviving claims. Ordinary shareholders receive a distribution only from a surplus after creditor claims. The assumed haircuts are judgments applied to reported asset categories. A funded buyer for the operating franchise, deconsolidation of subsidiaries, or materially different claims could change the creditor recovery. [SAP, Q3 2026 Quarterly Statement, p. 10](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf#page=10) · [SAP, FY2025 Form 20-F, Note D.6](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf) · [German Insolvency Code, §199, surplus resulting from final distribution](https://www.gesetze-im-internet.de/englisch_inso/englisch_inso.html)
+
+| Recovery at resolution | USD bn | Assumption |
+|---|---:|---|
+| Cash remaining | 0.98 | €900 million after funding stress |
+| Equity portfolio | 3.29 | 45% of FY2025 carrying value |
+| Trade and other receivables | 4.28 | 55% recovery |
+| Other operating assets | 0.85 | 10% recovery |
+| PP&E | 1.49 | 30% recovery |
+| Goodwill and intangibles | 3.71 | 10% combined IP and franchise recovery proxy |
+| **Proceeds** | **14.60** | |
+| Financing debt and lease claims | 11.20 | Opening principal proxy |
+| Other claims | 14.80 | Trade, nonfinancial and current tax liabilities, provisions, and 35% of contract liabilities |
+| Administration and wind-down | 0.54 | €500 million judgment |
+| **Total claims** | **26.55** | |
+| **Unfloored residual at resolution** | **−11.96** | Discounted four years at 9.34% before expressing the shortfall per diluted ADR |
+
+### Terminal and present-value schedules
+
+The model applies the period-10 operating margin and capex, D&A and working-capital ratios to year 11. Other reinvestment is the residual needed to meet `net investment = g / R × NOPAT`. Its period-10 ratio is aligned to that steady-state requirement. Period-11 net income charges interest on opening debt. Period-11 borrowing is `L × net investment` and owner cash is net income less the remaining investment. Terminal cash is capitalized at `r − g`, then discounted ten periods at `r`.
+
+| ID | P10 growth | `g` | `r` | `R` | NOPAT reinvested | P11 revenue | P11 NOPAT | P11 common income | P11 net investment | P11 borrowing | P11 owner cash |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 3.53% | 2.50% | 9.34% | 16.00% | 15.625% | 89.29 | 23.31 | 22.48 | 3.64 | 0.96 | 19.80 |
+| B | 4.12% | 3.00% | 9.34% | 18.00% | 16.67% | 107.49 | 29.83 | 28.81 | 4.97 | 1.31 | 25.15 |
+| C | 2.78% | 2.00% | 9.34% | 12.00% | 16.67% | 63.33 | 13.91 | 13.19 | 2.32 | 0.61 | 11.49 |
+| D | 2.03% | 1.50% | 9.34% | 9.34% | 16.06% | 40.35 | 7.15 | 6.48 | 1.15 | 0.30 | 5.63 |
+
+| ID | PV of owner cash P1–10 | Terminal value at P10 | PV of terminal | Excess assets | Unfloored equity |
+|---|---:|---:|---:|---:|---:|
+| A | 86.95 | 289.41 | 118.50 | 15.83 | 221.28 |
+| B | 94.33 | 396.62 | 162.40 | 15.83 | 272.57 |
+| C | 58.19 | 156.49 | 64.08 | 15.83 | 138.10 |
+| D | 35.04 | 71.85 | 29.42 | 15.83 | 80.29 |
+
+## Material assumptions and evidence
+
+**Revenue drivers.** Rates below are model judgments. The first entry is growth for FY2027 over the FY2026 bridge. Subsequent entries apply to periods 2–10. Current cloud backlog, the still-large legacy base and staged migration explain the initial growth in A and B. The end of extended maintenance and customer alternatives explain the stronger support runoff in C and D. A and B converge toward renewal-led growth as conversion cohorts mature. C retains ordinary cloud wins outside the diverted cohort. D’s initial contracted revenue gives way to losses, then the smaller footprint stabilizes. For B, additional platform revenue is **1.3%, 3%, 5%, 7%, 8.5%, 10%, 11%, 12%, 12.5%, 12.5%** of underlying cloud revenue. This is incremental to conversion, with volume capped as a share once production adoption matures. Independent AI revenue, cohort renewal pricing and margin remain undisclosed. [SAP, Q3 2026 Quarterly Statement, pp. 2–5](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf) · [SAP, October 13 update to legacy transition option](https://news.sap.com/2025/08/rise-with-sap-journey-sap-erp-private-edition-transition-option-updates/) · [SAP Business Data Cloud, cross-platform integration](https://news.sap.com/2026/05/sap-bdc-accelerate-autonomous-enterprise/) · [Workday FY2027 Q3, AI contracting evidence](https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Fiscal-2027-Third-Quarter-Financial-Results/default.aspx)
+
+| ID | Underlying cloud growth, % | Support growth, % | License growth, % | ATS services / Core Services growth |
+|---|---|---|---|---|
+| A | 22.5, 18.5, 15, 12.5, 10, 8.5, 7.5, 6.5, 5, 4 | −10, −12, −14, −14, −13, −10, −8, −6, −4, −3 | −20, −20, −18, −15, −13, −11, −9, −7, −5, −3 | Both −2, −1, 0, 1, then 2 through P10. Core is 1.5 in P5. |
+| B | 23, 19, 16, 14, 12, 10, 8.5, 7, 5.5, 4.5 | −11, −14, −17, −17, −14, −11, −8, −6, −4, −3 | Same as A | ATS −2, 0, 1, 2.5, then 3. Core −2, −1, 0, 1, 2, then 2.5. |
+| C | 14.5, 11.5, 9, 7.5, 6.5, 5.5, 5, 4.2, 3.5, 3.3 | −12, −16, −19, −20, −19, −15, −11, −8, −6, −5 | −25, −24, −20, −20, −17, −15, −12, −10, −8, −6 | Both −4, −3, −2, −1, 0, 1, then 1.5. |
+| D | 12, 7, 4, 1, −2, −3, −2, 0, 2, 2.5 | −12, −16, −20, −24, −24, −22, −18, −14, −9, −5 | −25, −24, −20, −20, −18, −15, −12, −10, −7, −5 | Both −6, −6, −5, −4, −3, −2, −1, 0, 1, 1.5. |
+
+**Margin drivers.** FY2025 IFRS gross margins were about **73.9% cloud, 88.6% licenses and support, and 25.1% services**. Cloud’s nine-month 2026 margin was 74.3%. FY2025 R&D, selling and G&A were about **18.0%, 24.1% and 4.4%** of revenue. Actual IFRS EBIT margin was about 26%. The model earns higher margins in A and B through lower sales expense per renewal, common engineering and operating leverage. It keeps substantial R&D and limits gross-margin improvement while hosting and premium features remain competitive. C’s contractual concessions and D’s underused capacity cut gross margins relative to A. D retains defensive R&D and recovers only part of its earlier margin. FY2027 R&D, selling and G&A growth use the case multipliers below times revenue growth. For periods 2–10, the cost ratios interpolate linearly from period 1 to 5 and then to 10. SBC stays in these expenses. The model’s SBC memorandum assumption is **3.9% of sales**, near research’s TTM expense ratio, with **zero addback**. [SAP, FY2025 consolidated income statements](https://www.sap.com/integrated-reports/2025/en/datahub/financial-data.html) · [SAP, Q3 2026 Quarterly Statement, pp. 2–4, 9 and 21](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf)
+
+| ID | Cloud / legacy / services gross margin, FY27 → P5 → P10, % | FY27 R&D / selling / G&A growth multipliers | R&D / selling / G&A share, P5 → P10, % |
+|---|---|---|---|
+| A | 74.7 / 88.6 / 25.1 → 76.2 / 88.0 / 26.0 → 77.1 / 88.0 / 26.3 | 0.88 / 0.66 / 0.65 | 16.4 / 20.2 / 3.5 → 16.1 / 19.5 / 3.4 |
+| B | 74.4 / 88.5 / 24.7 → 76.1 / 87.5 / 25.0 → 78.1 / 87.5 / 26.0 | 1.05 / 0.77 / 0.68 | 17.6 / 19.7 / 3.3 → 16.7 / 18.0 / 3.2 |
+| C | 73.5 / 87.1 / 23.7 → 73.3 / 84.0 / 22.6 → 74.6 / 84.5 / 23.6 | 0.85 / 0.50 / 0.55 | 17.3 / 21.2 / 4.1 → 16.9 / 20.7 / 3.8 |
+| D | 72.8 / 86.9 / 23.1 → 69.2 / 81.0 / 19.3 → 71.1 / 82.0 / 21.5 | 1.55 / 0.83 / 0.85 | 19.9 / 23.2 / 4.7 → 18.3 / 20.6 / 4.1 |
+
+**Reinvestment and operating balances.** FY2025 cash capex was €739 million and its separately disclosed right-of-use additions were €421 million, together **$1.264 billion** or about **3.15% of sales**. D&A was €1.311 billion (**$1.428 billion**). The FY2025 acquisition cash was €702 million (**$0.765 billion**) versus TTM €1.831 billion (**$1.995 billion**). Current capitalized commissions and advance billing support negative operating working capital, while capacity commitments and prepayments absorb cash. The modeled ratios interpolate between the displayed anchors. Fixed assets rise by capex plus other reinvestment less D&A. The cash minimum scales at **3% of revenue**. The working-capital schedule reprices net operating working capital with sales, holds gross working assets at the opening ratio, and determines corresponding liabilities. Only modeled tax-credit use reduces opening net tax assets. Other reinvestment includes sustaining acquisitions and purchased operating assets outside gross capex. Its P10 ratio reaches the amount needed to sustain the terminal return and growth. B’s terminal requirement is near the high end of observed acquisition spending intensity and is an assumption about recurring platform investment. [SAP, FY2025 Consolidated Statements of Cash Flows](https://www.sap.com/integrated-reports/2025/en/datahub/financial-data/cash-flows.html) · [SAP, Half-Year Report 2026, Note D.3, p. 37, right-of-use additions](https://www.sap.com/docs/download/investors/2026/sap-2026-half-year-report.pdf#page=37) · [SAP, FY2025 Form 20-F, Notes A.3, D.8 and G.1](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf)
+
+| ID | Capex / D&A / net working capital / other reinvestment, P1, % of sales | P5, % of sales | P10, % of sales |
+|---|---|---|---|
+| A | 3.0 / 3.2 / −4.5 / 2.9 | 3.2 / 3.0 / −5.5 / 3.1 | 3.3 / 2.9 / −6.5 / 3.77 |
+| B | 3.5 / 3.2 / −5.0 / 4.5 | 3.8 / 3.4 / −7.0 / 4.1 | 3.7 / 3.0 / −8.5 / 4.08 |
+| C | 2.9 / 3.1 / −3.5 / 2.2 | 2.8 / 3.0 / −3.7 / 2.5 | 2.9 / 2.7 / −4.0 / 3.48 |
+| D | 3.1 / 3.2 / −3.0 / 2.0 | 3.0 / 3.1 / −1.0 / 1.5 | 2.7 / 2.5 / −2.5 / 2.64 |
+
+**Financing, classification and owner cash.** Bonds, commercial paper and leases are financing. Opening debt is charged **4.0% in A, 4.1% in B, 4.7% in C and 5.8% in D**, reflecting refinanced borrowing and lease costs, with higher spreads for weaker paths. SAP issued four Eurobond tranches totaling **$3.81 billion** (€3.5 billion) in 2026 and reported investment-grade ratings and staggered maturities. Even D retains positive EBIT and owner cash throughout the schedule, supporting the common marginal funding share in that going concern. Each case borrows `L × (capex − D&A + working-capital investment + other reinvestment)`. Gross refinancing of old principal has no separate net cash effect. Loans or customer funds matched to an asset are operating and netted against that asset. Trade and contract liabilities, tax balances, operating provisions, employee obligations and net pensions remain operating. Interest-rate hedging is reflected in the effective debt cost judgment. Other financial balances and derivatives lack a complete September reconciliation and are excluded from the excess-asset addition and operating income. No benefit is taken from income on the excluded cash or equity portfolio. Minority profit is **1.5% of group net profit**, treated as distributed, keeping minority book capital constant. Owners receive positive owner cash or cover a negative amount at `r` with the same ADR count. [SAP, May 28 Eurobond issue announcement](https://news.sap.com/2026/05/sap-successfully-places-e3-5-billion-eurobond/) · [SAP Fixed Income, ratings and maturities](https://www.sap.com/investors/en/stock/fixed-income.html) · [SAP, FY2025 Form 20-F, Notes B.4, E.3 and F.1](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf) · [SAP, Q3 2026 Quarterly Statement, pp. 9–10](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-statement.pdf)
+
+**Tax.** For A–D the recurring book tax rate is **29.0%, 28.5%, 28.0%, 27.5%, 27.5%, then 27.0%** in P6–P10 and the terminal year. FY2025 reported effective tax was **28.7%**, FY2024 **33.9%** and FY2023 **32.6%**. Cash tax divided by reported continuing pretax income was **21.4%, 47.8% and 40.5%**, respectively. Collection and settlement timing make those cash ratios volatile. Management’s 2026 non-IFRS guide was about **29%** and the German combined FY2025 statutory rate was **26.8%**. The enacted German corporate tax reduction phases in from 2028 through 2032, while foreign and withholding taxes limit the group benefit. The model uses **€35 million, €25 million and €15 million** of recognized deferred tax benefits in the first three periods, or **$38.13 million, $27.24 million and $16.34 million** of cash tax relief. The FY2025 note identifies €85 million of recognized R&D and foreign tax credit assets. Disclosed unrecognized losses of €921 million and unrecognized credits of €35 million receive zero incremental value given jurisdiction and recoverability uncertainty. Cash tax relief flows through the reduction in net tax assets and is counted once in owner cash. [SAP, FY2025 Form 20-F, Note C.5, tax reconciliation and deferred tax tables](https://www.sap.com/docs/download/investors/2025/sap-2025-annual-report-form-20f.pdf) · [SAP, consolidated cash flows, income taxes paid](https://www.sap.com/integrated-reports/2025/en/datahub/financial-data/cash-flows.html) · [German Federal Ministry of Finance, Growth Booster, corporate income tax reduction](https://www.bundesfinanzministerium.de/Web/EN/Issues/Taxation/Growth-booster/growth-booster.html)
+
+**Long-run capital returns.** Historical SAP ROIC was **7.73% in FY2024 on closing invested capital** during the restructuring charge and **17.78% in FY2025 on average FY2024–FY2025 capital**. These use reported operating profit after the reported effective rate, with goodwill and leases in operating capital and a 3% cash minimum. The FY2024 closing-capital proxy uses no FY2023 opening balance. Damodaran’s U.S. system and application software benchmark reports **22.95% normalized ROIC over ten years**. The returns on new capital in A–C are below that benchmark, with C lower because economic ownership of maintenance weakens. B’s higher return requires that customers embed SAP-controlled processes in paid production workflows. The model puts each long-run nominal growth judgment at or below 3% and below the Federal Reserve’s real-growth and inflation projections taken together. The 1.5% in D reflects a mature, competitively impaired franchise. [SAP, audited 2025 and 2024 financial position](https://www.sap.com/integrated-reports/2025/en/datahub/financial-data/financial-position.html) · [SAP, audited income statements](https://www.sap.com/integrated-reports/2025/en/datahub/financial-data.html) · [Aswath Damodaran, Return on Capital by Sector, January 2026, Software System & Application row](https://pages.stern.nyu.edu/adamodar/New_Home_Page/datafile/roc.html) · [Federal Reserve, September 2026 Summary of Economic Projections, Table 1, longer-run medians](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm)
+
+## Persistence
+
+| ID | Period-10 operating margin | What the margin rests on | Moat beyond period 10 | Return on new capital `R` | Benchmark or peer for `R` |
+|---|---:|---|---|---:|---|
+| A | 35.77% | Cloud gross margin reaches 77.1%. Renewals and common engineering reduce sales and R&D intensity while SAP still funds hosting, maintenance and acquisitions. | Embedded ERP workflows in ATS | 16.00% | SAP FY2025 ROIC 17.78% and Damodaran normalized sector ROIC 22.95%. Discount reflects weaker margin on cloud than on legacy support and adjacent-product competition. |
+| B | 38.01% | Cloud gross margin reaches 78.1%. Paid usage covers inference, and reusable workflows reduce selling and delivery cost per dollar. | ERP captivity extends into embedded data governance and application workflows inside ATS | 18.00% | Damodaran normalized sector ROIC 22.95%, discounted for supplier inference costs and competing platforms. |
+| C | 30.09% | Cost resets and continuing cloud growth recover margin after high-margin support leaks. Legacy gross margin settles below A and hosted scale is smaller. | Embedded workflows in the retained paying ATS base. Independent suppliers capture part of the economics. | 12.00% | SAP FY2025 ROIC 17.78% and Damodaran sector 22.95%, with a larger discount for loss of aftermarket economics. |
+| D | 24.28% | A narrower franchise can resize operating costs. Defensive R&D and 71.1% cloud gross margin constrain the recovery. | None sufficient to protect group returns on new capital | 9.34% | None. `R = r`. |
+
+## Sensitivities
+
+USD per ADR after the equity floor. Each column changes one assumption. The rate columns use **8.34%** and **10.34%** for every cash flow, with D’s `R` following `r`. The no-new-borrowing case refinances opening debt at maturity and sets incremental borrowing to zero. The last column holds period-5 EBIT margin, capex, D&A and working-capital ratios from P6 forward, including in the terminal calculation.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| A | 225.693 | 167.848 | 185.695 | 185.218 |
+| B | 284.207 | 203.035 | 227.259 | 214.699 |
+| C | 137.584 | 106.886 | 116.016 | 114.578 |
+| D | 77.122 | 64.065 | 67.782 | 60.937 |
+| E | 0.000 | 0.000 | 0.000 | 0.000 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Core Cloud Migration | 0.65 | $192.49 |
+| B | Suite Standardization | 0.20 | $237.09 |
+| C | Independent Maintenance | 0.10 | $120.13 |
+| D | ERP Displacement | 0.04 | $69.84 |
+| E | Financial Restructuring | 0.01 | $0.00 |
+| **Total** | **Probability-weighted value** | **1.00** | **$187.34** |

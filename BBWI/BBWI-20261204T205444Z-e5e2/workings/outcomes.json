@@ -1,0 +1,6 @@
+[
+  {"name": "Core Recovery", "probability": 0.50, "fair_value": 48.33},
+  {"name": "Distribution Expansion", "probability": 0.20, "fair_value": 50.97},
+  {"name": "Brand Erosion", "probability": 0.25, "fair_value": 5.23},
+  {"name": "Credit Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

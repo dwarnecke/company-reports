@@ -1,0 +1,7 @@
+[
+  {"name": "Multi-Tumor Oncology", "probability": 0.25, "fair_value": 22.76},
+  {"name": "Melanoma Franchise", "probability": 0.45, "fair_value": 13.54},
+  {"name": "Contracted Vaccines", "probability": 0.20, "fair_value": 14.41},
+  {"name": "Vaccine Retrenchment", "probability": 0.07, "fair_value": 3.23},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

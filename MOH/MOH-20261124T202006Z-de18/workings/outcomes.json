@@ -1,0 +1,8 @@
+[
+  {"name": "Rate Reset", "probability": 0.40, "fair_value": 263.73},
+  {"name": "Dual Flywheel", "probability": 0.15, "fair_value": 352.77},
+  {"name": "Policy Retreat", "probability": 0.15, "fair_value": 88.70},
+  {"name": "Contract Erosion", "probability": 0.10, "fair_value": 160.46},
+  {"name": "Cost Trap", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Capital Break", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,3 @@
+2026-10-30T00:28:11.952876Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:28:20.996398Z ERROR codex_core::util: Custom tool call output is missing for call id: call_d498497758484acda1630a2bde5c0def
+2026-10-30T00:28:31.721283Z ERROR codex_core::util: Custom tool call output is missing for call id: call_d498497758484acda1630a2bde5c0def

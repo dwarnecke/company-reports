@@ -1,0 +1,55 @@
+SELF TEST: (100+50-25)/5=25 [PASS]
+RATE CHECK: 5.150000%+4.410000%=9.560000%; L=17.26065228%; probability target=1
+
+TTM RECOMPUTATION
+Line | FY2025 | 9M2026 | 9M2025 | TTM
+Revenue | 34,186.934 | 22,605.467 | 24,819.325 | 31,973.076
+NetIncome | 2,078.179 | 818.031 | 1,587.942 | 1,308.268
+DandA | 134.310 | 104.610 | 99.326 | 139.594
+Capex | 188.629 | 40.829 | 103.424 | 126.034
+Reported operating WC investment=1,148.711; warehouse funding change=-279.398; land-bank funding change=-323.223; policy WC investment=1,751.332
+Policy financial net borrowing=776.946; other reinvestment=-90.001; corrected owner cash=437.443; prior owner cash=760.666; correction=-323.223
+Period | Policy WC | Financial net borrowing | Corrected owner cash
+FY2025 | 3,091.613 | 1,852.140 | 812.210
+9M2026 | 2,727.152 | 216.147 | -1,534.432
+9M2025 | 4,067.433 | 1,291.341 | -1,159.665
+
+CORRECTED WORKING-CAPITAL HISTORY
+FY | Raw WC | Warehouse change | Land-bank change | Policy WC | Policy WC/revenue
+2021 | 1,650.902 | 262.107 | 343.602 | 1,045.193 | 3.8524%
+2022 | 2,321.356 | 409.067 | 484.842 | 1,427.447 | 4.2394%
+2023 | -571.536 | 28.712 | -381.469 | -218.779 | -0.6391%
+2024 | 1,997.379 | -232.848 | -13.809 | 2,244.036 | 6.3317%
+2025 | 2,386.910 | -140.648 | -564.055 | 3,091.613 | 9.0433%
+TTM policy WC/revenue=5.4775%
+
+INDEPENDENT DCF RECOMPUTATION
+Outcome | Modeled value | Recomputed value | Unfloored equity | RONIC | Max BS residual
+O1 | 178.74 | 178.74041958 | 42,522.388538 | 18.975000% | 0.000000000000
+O2 | 59.18 | 59.17918434 | 14,078.742099 | 6.589286% | 0.000000000000
+O3 | 0.00 | 0.00000000 | -9,984.574455 | 1.714286% | 0.000000000000
+O4 | 0.00 | 0.00000000 | -2,425.071362 | n/a | n/a
+Probability sum=1.000000000000; recomputed weighted value=77.84950546
+
+PRE-FADE HOLD CHECK
+O1: 191.19101738/share
+O2: 60.02893872/share
+O3: 0.00000000/share
+
+O1 TERMINAL RETURN TEST
+Required terminal net investment for RONIC=r: 1,569.485; implied WC ratio=2.677249%
+Modeled=178.74041958; terminal-only cap=162.17170009; effect=-16.56871949; ten-period WC fade=161.71203403; effect=-17.02838555
+Weighted effects: terminal-only=-4.47355426; full fade=-4.59766410
+
+UNRESOLVED BOUNDS
+Exclude all Lennar Other carrying value: O1/O2 effect=-2.24267534; weighted effect=-1.72686001
+One full year after-tax interest on October debt, no offsetting use: O1/O2 effect=-0.10689889; weighted effect=-0.08231214
+O4 break-even event-date common recovery=2,910.909; 20% of current book equity recovery gives O4=4.90572274/share and weighted effect=0.09811445
+
+PERIOD-1 TEST
+O1: revenue=32,628.500, vs Q3 annualized=32,184.476 (1.3796%); home revenue=31,374.000; future Q4 guided component=1,390.797; remaining 351-day deliveries=79,291.209
+O2: revenue=30,800.000, vs Q3 annualized=32,184.476 (-4.3017%); home revenue=29,600.000; future Q4 guided component=1,390.797; remaining 351-day deliveries=76,291.209
+O3: revenue=24,744.000, vs Q3 annualized=32,184.476 (-23.1182%); home revenue=23,800.000; future Q4 guided component=1,390.797; remaining 351-day deliveries=64,291.209
+O1: EBIT margin=8.0000% vs adjusted Q3=5.7018%; capex=163.143 vs Q3 annualized=-32.076; D&A=130.514 vs Q3 annualized=143.608; tax assumption=25.00% vs Q3 26.40%
+O2: EBIT margin=6.0000% vs adjusted Q3=5.7018%; capex=154.000 vs Q3 annualized=-32.076; D&A=123.200 vs Q3 annualized=143.608; tax assumption=25.00% vs Q3 26.40%
+O3: EBIT margin=2.5000% vs adjusted Q3=5.7018%; capex=98.976 vs Q3 annualized=-32.076; D&A=98.976 vs Q3 annualized=143.608; tax assumption=25.00% vs Q3 26.40%

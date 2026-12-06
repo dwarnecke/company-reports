@@ -1,0 +1,6 @@
+[
+  {"name": "Agent Standard", "probability": 0.30, "fair_value": 90.67},
+  {"name": "Multi-Model Utility", "probability": 0.45, "fair_value": 27.68},
+  {"name": "Capacity Overhang", "probability": 0.20, "fair_value": 3.08},
+  {"name": "Funding Restructuring", "probability": 0.05, "fair_value": 1.98}
+]

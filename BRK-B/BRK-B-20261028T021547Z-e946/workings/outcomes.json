@@ -1,0 +1,51 @@
+[
+  {
+    "id": "O1",
+    "name": "Capital fracture",
+    "description": "Berkshire or a core subsidiary enters default, seizure, liquidation or court restructuring, impairing common-owner receipts.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O2",
+    "name": "Insurance erosion",
+    "description": "Absent O1, persistent underwriting losses and float or capital impairment erode insurance economics while the other businesses continue.",
+    "probability": 0.09,
+    "fair_value": 306.5
+  },
+  {
+    "id": "O3",
+    "name": "Utility compact break",
+    "description": "Absent earlier triggers, unrecovered wildfire losses or regulatory disallowances break BHE's compact and suppress owner cash.",
+    "probability": 0.07,
+    "fair_value": 354.53
+  },
+  {
+    "id": "O4",
+    "name": "Rail displacement",
+    "description": "Absent earlier triggers, structural rail displacement keeps BNSF margins and real owner cash below the partition thresholds.",
+    "probability": 0.05,
+    "fair_value": 352.64
+  },
+  {
+    "id": "O5",
+    "name": "Deployment drag",
+    "description": "Absent O1 through O4, material operating deployment earns below 9.19% and is confirmed by impairments, disposals or stagnant per-share owner cash.",
+    "probability": 0.13,
+    "fair_value": 317.41
+  },
+  {
+    "id": "O6",
+    "name": "Productive renewal",
+    "description": "Absent O1 through O5, material operating deployment earns above 9.19% while owner cash grows and at least two operating validations hold.",
+    "probability": 0.24,
+    "fair_value": 421.62
+  },
+  {
+    "id": "O7",
+    "name": "Disciplined continuity",
+    "description": "Every remaining future follows disciplined underwriting and selective deployment without firing any O1 through O6 test.",
+    "probability": 0.41,
+    "fair_value": 382.9
+  }
+]

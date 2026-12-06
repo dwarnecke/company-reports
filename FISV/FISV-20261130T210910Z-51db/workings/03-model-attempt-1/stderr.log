@@ -1,0 +1,2 @@
+2026-11-30T21:56:13.201145Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FISV\FISV-20261130T210910Z-51db\workings\03-model-dcf.ps1:
+            WC = $wc; Advances = $adv; ProductiveAssets = $coreAsset; LegacyIntangibles = $acquired

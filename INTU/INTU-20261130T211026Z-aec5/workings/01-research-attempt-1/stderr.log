@@ -1,0 +1,2 @@
+2026-11-30T21:24:28.645140Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:24:29.037195Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown

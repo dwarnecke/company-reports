@@ -1,0 +1,226 @@
+**Constants** | Valuation date **November 30, 2026** | **r = 0.0493 + 0.0441 = 0.0934** exactly | Treasury nominal 10-year par yield **4.93%**, November 30, 2026 | Damodaran implied U.S. trailing-12-month adjusted-payout premium **4.41%**, November 1, 2026 | **2.053858070 billion** diluted common shares | **$11.925370 billion** excess assets | **L = 15.864 / 29.111 = 54.49486448%** | USD billions and billions of shares, except per-share amounts and percentages. [U.S. Treasury, November 2026 Daily Treasury Par Yield Curve Rates, November 30 row, 10 Yr column](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611) · [Aswath Damodaran, Equity Risk Premiums, previous-month adjusted-payout estimate](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm) · [Uber, Q3 2026 Form 10-Q, cover, balance sheet and Notes 2–9](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm)
+
+## Outcome schedules and values
+
+The **probability-weighted value is $97.29 per share**. The four going concerns span **$43.12–$126.86**, and common equity recovers zero in the creditor restructuring. A and B retain marketplace economics. C loses the most profitable Mobility demand to direct fleets, while D retains more trips but spends more to retain users and suppliers. The five probabilities are carried over from Weigh.
+
+Periods 1–10 end November 30, 2027–2036. The tables round to two decimals. The model uses unrounded decimals, period-end cash flows and discount factors built by repeated multiplication. The operating balance sheet and change in invested capital reconcile in every year. [03-model-dcf.ps1](/C:/Users/Dylan/projects/company-reports/UBER/UBER-20261201T022936Z-118b/workings/03-model-dcf.ps1) · [03-model-results.json](/C:/Users/Dylan/projects/company-reports/UBER/UBER-20261201T022936Z-118b/workings/03-model-results.json)
+
+**Reading the schedules.** Bookings are Mobility / legacy Delivery / retained Delivery Hero / ezCater / Freight. Segment revenue is Mobility / consolidated Delivery / Freight. Gross profit precedes D&A. Operating expenses are operations and support / sales and marketing / R&D / G&A, with SBC expensed throughout. Interest expense, operating collateral income, normalized tax expense and earnings attributable to minorities bridge EBIT to net income to common. Other reinvestment includes acquisitions, strategic investment, tax-attribute utilization and discrete cash events. Net invested capital is operating cash plus core working capital plus insurance collateral less insurance reserves plus productive and other net operating assets. The funding columns show closing debt / minority capital / common operating equity. Negative borrowing is debt repayment.
+
+### A — Local Networks Hold
+
+**$118.35 per share**, both unfloored and floored. Explicit cash flows contribute **$97.87 billion** in present value and the terminal contributes **$133.27 billion**. Acquisitions drive the period-2 step-up. Local utilization and Delivery advertising support margin expansion through period 6. Growth and margins then settle as the markets mature and rivals compete for orders and drivers.
+
+| P | Bookings | Segment revenue | Total revenue | Gross profit | Operating expenses | D&A | EBIT / margin | Interest / collateral income / tax / minority earnings | Net income to common |
+|---:|---|---|---:|---:|---|---:|---|---|---:|
+| 1 | 133.87/132.88/12.25/2.42/7.22 | 34.40/29.98/7.22 | 71.60 | 33.50 | 4.14/7.32/5.27/4.42 | 1.03 | 11.31/15.80% | 0.63/0.40/2.55/0.17 | 8.36 |
+| 2 | 152.27/153.90/52.91/3.31/7.84 | 39.21/46.32/7.84 | 93.37 | 42.59 | 5.16/9.37/6.50/5.35 | 1.35 | 14.87/15.92% | 1.03/0.50/3.30/0.25 | 10.79 |
+| 3 | 169.01/173.29/56.88/3.69/8.36 | 43.60/52.09/8.36 | 104.05 | 48.50 | 5.64/10.50/7.14/5.70 | 1.56 | 17.96/17.26% | 1.09/0.58/4.01/0.29 | 13.15 |
+| 4 | 185.32/191.65/60.46/4.03/8.79 | 48.06/57.61/8.79 | 114.46 | 54.20 | 6.12/11.37/7.70/6.13 | 1.68 | 21.20/18.53% | 1.08/0.65/4.78/0.32 | 15.68 |
+| 5 | 200.56/208.88/63.78/4.33/9.17 | 52.28/62.96/9.17 | 124.41 | 59.77 | 6.55/12.15/8.19/6.51 | 1.78 | 24.58/19.76% | 1.05/0.71/5.58/0.34 | 18.32 |
+| 6 | 215.41/225.18/66.78/4.60/9.52 | 56.44/68.12/9.52 | 134.08 | 65.31 | 6.94/12.88/8.63/6.86 | 1.88 | 28.12/20.97% | 1.05/0.75/6.40/0.37 | 21.05 |
+| 7 | 229.42/240.39/69.52/4.83/9.86 | 59.94/72.09/9.86 | 141.89 | 68.98 | 7.38/13.74/9.23/7.37 | 1.92 | 29.34/20.68% | 1.06/0.79/6.69/0.38 | 22.00 |
+| 8 | 242.07/254.36/71.95/5.02/10.18 | 63.06/75.68/10.18 | 148.92 | 72.21 | 7.77/14.54/9.79/7.85 | 1.94 | 30.32/20.36% | 1.09/0.84/6.92/0.39 | 22.76 |
+| 9 | 253.25/266.75/74.11/5.18/10.46 | 65.78/78.84/10.46 | 155.09 | 74.97 | 8.12/15.26/10.30/8.28 | 1.94 | 31.07/20.03% | 1.15/0.88/7.08/0.41 | 23.31 |
+| 10 | 262.69/276.97/75.97/5.32/10.73 | 68.04/81.44/10.73 | 160.20 | 77.17 | 8.42/15.88/10.74/8.66 | 1.92 | 31.54/19.69% | 1.23/0.91/7.18/0.42 | 23.62 |
+
+| P | Capex / WC investment / other / borrowing | Owner cash flow / PV | Operating cash / core WC | Collateral / reserves | Productive / other net assets | Invested capital | Debt / minorities / common |
+|---:|---|---|---|---|---|---:|---|
+| 1 | 0.71/0.44/13.77/7.95 | 2.42/2.21 | 3.17/−2.79 | 14.37/16.95 | 32.59/14.34 | 44.74 | 23.82/3.13/17.79 |
+| 2 | 1.07/0.48/−0.98/−0.42 | 11.14/9.32 | 4.13/−2.82 | 16.56/19.57 | 32.91/12.77 | 43.97 | 23.40/3.13/17.44 |
+| 3 | 1.35/−0.02/0.01/−0.12 | 13.25/10.13 | 4.60/−2.87 | 18.68/22.14 | 33.25/12.23 | 43.75 | 23.28/3.13/17.34 |
+| 4 | 1.49/0.18/−1.44/−0.79 | 16.34/11.43 | 5.06/−2.92 | 20.19/23.88 | 33.58/10.27 | 42.30 | 22.49/3.13/16.68 |
+| 5 | 1.62/0.20/0.22/0.14 | 18.21/11.65 | 5.50/−2.99 | 21.52/25.38 | 33.89/10.01 | 42.56 | 22.63/3.13/16.80 |
+| 6 | 1.74/0.21/0.19/0.15 | 20.93/12.25 | 5.93/−3.06 | 22.70/26.71 | 34.21/9.75 | 42.83 | 22.78/3.13/16.92 |
+| 7 | 1.88/0.14/0.95/0.57 | 21.53/11.52 | 6.28/−3.12 | 23.97/28.12 | 35.38/9.49 | 43.88 | 23.35/3.13/17.40 |
+| 8 | 2.01/0.14/2.00/1.21 | 21.75/10.65 | 6.59/−3.17 | 25.07/29.33 | 37.45/9.49 | 46.09 | 24.56/3.13/18.41 |
+| 9 | 2.13/0.15/2.80/1.71 | 21.88/9.79 | 6.86/−3.23 | 26.00/30.33 | 40.45/9.49 | 49.23 | 26.27/3.13/19.84 |
+| 10 | 2.24/0.15/3.58/2.21 | 21.78/8.92 | 7.09/−3.28 | 26.70/31.06 | 44.34/9.49 | 53.28 | 28.47/3.13/21.68 |
+
+### B — Uber Aggregates Autonomy
+
+**$126.86 per share**, both unfloored and floored. Explicit present value is **$94.83 billion** and terminal present value is **$153.79 billion**. Integration and fleet spending depress early cash flows. From period 4, more completed trips and a higher retained contribution after fleet payments outweigh lower fares and fee rates. The capital requirement stays higher than in A.
+
+| P | Bookings | Segment revenue | Total revenue | Gross profit | Operating expenses | D&A | EBIT / margin | Interest / collateral income / tax / minority earnings | Net income to common |
+|---:|---|---|---:|---:|---|---:|---|---|---:|
+| 1 | 133.87/132.88/12.25/2.42/7.22 | 34.40/29.98/7.22 | 71.60 | 33.50 | 4.14/7.32/5.27/4.42 | 1.03 | 11.31/15.80% | 0.63/0.40/2.55/0.17 | 8.36 |
+| 2 | 153.01/154.18/52.91/3.31/7.84 | 38.94/46.45/7.84 | 93.24 | 42.42 | 5.25/9.39/7.15/5.37 | 1.45 | 13.81/14.82% | 1.05/0.50/3.05/0.25 | 9.97 |
+| 3 | 172.29/174.39/56.88/3.69/8.38 | 43.42/52.49/8.38 | 104.29 | 48.43 | 5.88/10.61/8.64/5.78 | 1.77 | 15.74/15.09% | 1.14/0.57/3.49/0.29 | 11.39 |
+| 4 | 194.49/193.57/60.46/4.03/8.84 | 48.23/58.21/8.84 | 115.28 | 55.87 | 6.47/11.72/9.48/6.32 | 2.15 | 19.72/17.10% | 1.18/0.64/4.41/0.31 | 14.45 |
+| 5 | 218.13/211.76/63.78/4.33/9.23 | 53.22/63.78/9.23 | 126.23 | 63.80 | 7.05/12.82/10.30/6.85 | 2.57 | 24.21/19.18% | 1.19/0.67/5.45/0.34 | 17.90 |
+| 6 | 240.86/229.14/66.85/4.60/9.61 | 57.81/69.22/9.61 | 136.64 | 71.88 | 7.58/13.85/11.05/7.34 | 3.01 | 29.05/21.26% | 1.26/0.70/6.55/0.37 | 21.57 |
+| 7 | 262.14/245.32/69.65/4.84/9.97 | 62.72/73.56/9.97 | 146.24 | 77.32 | 8.15/14.95/11.76/7.98 | 3.18 | 31.31/21.41% | 1.34/0.71/7.06/0.38 | 23.25 |
+| 8 | 280.32/260.57/72.16/5.04/10.31 | 66.86/77.60/10.31 | 154.76 | 82.11 | 8.65/15.95/12.36/8.56 | 3.33 | 33.27/21.50% | 1.42/0.75/7.50/0.39 | 24.71 |
+| 9 | 296.13/274.32/74.40/5.22/10.62 | 70.40/81.23/10.62 | 162.26 | 86.30 | 9.10/16.85/12.86/9.08 | 3.45 | 34.97/21.55% | 1.53/0.77/7.87/0.40 | 25.94 |
+| 10 | 308.66/286.22/76.41/5.36/10.91 | 73.15/84.40/10.91 | 168.46 | 89.72 | 9.47/17.61/13.23/9.54 | 3.54 | 36.33/21.57% | 1.67/0.79/8.15/0.41 | 26.89 |
+
+| P | Capex / WC investment / other / borrowing | Owner cash flow / PV | Operating cash / core WC | Collateral / reserves | Productive / other net assets | Invested capital | Debt / minorities / common |
+|---:|---|---|---|---|---|---:|---|
+| 1 | 0.71/0.44/13.77/7.95 | 2.42/2.21 | 3.17/−2.79 | 14.37/16.95 | 32.59/14.34 | 44.74 | 23.82/3.13/17.79 |
+| 2 | 1.54/0.73/−0.58/0.13 | 9.86/8.24 | 4.12/−2.72 | 16.30/19.17 | 33.56/12.89 | 44.98 | 23.95/3.13/17.90 |
+| 3 | 2.40/0.27/0.44/0.73 | 10.78/8.25 | 4.61/−2.65 | 18.22/21.37 | 35.28/12.23 | 46.32 | 24.68/3.13/18.51 |
+| 4 | 2.88/0.69/−0.84/0.31 | 14.19/9.93 | 5.10/−2.60 | 19.21/22.22 | 37.13/10.27 | 46.89 | 24.99/3.13/18.77 |
+| 5 | 3.41/0.78/0.87/1.36 | 16.77/10.73 | 5.58/−2.56 | 19.97/22.72 | 39.11/10.01 | 49.39 | 26.35/3.13/19.91 |
+| 6 | 3.96/0.87/0.89/1.48 | 20.33/11.90 | 6.04/−2.53 | 20.41/22.78 | 41.21/9.75 | 52.10 | 27.83/3.13/21.14 |
+| 7 | 4.09/0.51/1.38/1.53 | 21.97/11.76 | 6.47/−2.51 | 21.39/23.69 | 43.77/9.49 | 54.90 | 29.36/3.13/22.42 |
+| 8 | 4.18/0.51/2.42/2.06 | 22.99/11.25 | 6.84/−2.51 | 22.11/24.29 | 47.04/9.49 | 58.68 | 31.42/3.13/24.13 |
+| 9 | 4.22/0.50/3.47/2.58 | 23.79/10.65 | 7.18/−2.51 | 22.60/24.61 | 51.27/9.49 | 63.42 | 34.00/3.13/26.29 |
+| 10 | 4.21/0.48/4.76/3.22 | 24.19/9.91 | 7.45/−2.52 | 22.81/24.61 | 56.71/9.49 | 69.33 | 37.22/3.13/28.98 |
+
+### C — Fleets Control Distribution
+
+**$43.12 per share**, both unfloored and floored. Explicit present value is **$37.71 billion** and terminal present value is **$38.93 billion**. Mobility revenue contracts in periods 4–8 as direct fleets win trips and extract better access terms. Delivery keeps growing. From period 7, Uber reduces overhead and incentives against the smaller Mobility network, so consolidated margin recovers from its period-6 low.
+
+| P | Bookings | Segment revenue | Total revenue | Gross profit | Operating expenses | D&A | EBIT / margin | Interest / collateral income / tax / minority earnings | Net income to common |
+|---:|---|---|---:|---:|---|---:|---|---|---:|
+| 1 | 133.87/132.88/12.25/2.42/7.22 | 34.40/29.98/7.22 | 71.60 | 33.50 | 4.14/7.32/5.27/4.43 | 1.03 | 11.30/15.78% | 0.63/0.40/2.54/0.17 | 8.35 |
+| 2 | 148.78/151.98/52.66/3.26/7.78 | 37.64/45.63/7.78 | 91.06 | 40.16 | 5.31/9.45/6.71/5.51 | 1.41 | 11.78/12.93% | 1.13/0.50/2.56/0.23 | 8.35 |
+| 3 | 156.58/168.63/55.93/3.59/8.25 | 38.99/50.34/8.25 | 97.58 | 42.46 | 5.89/10.52/7.48/5.94 | 1.66 | 10.96/11.24% | 1.22/0.59/2.38/0.26 | 7.70 |
+| 4 | 153.60/182.87/58.78/3.88/8.64 | 36.81/54.19/8.64 | 99.64 | 42.62 | 6.28/11.09/7.53/6.13 | 1.66 | 9.94/9.97% | 1.25/0.67/2.15/0.28 | 6.93 |
+| 5 | 144.93/195.76/61.31/4.13/9.00 | 33.38/57.68/9.00 | 100.06 | 42.08 | 6.56/11.45/7.42/6.20 | 1.63 | 8.81/8.80% | 1.23/0.69/1.90/0.30 | 6.07 |
+| 6 | 136.22/207.64/63.58/4.34/9.33 | 30.10/60.91/9.33 | 100.35 | 41.60 | 6.83/11.79/7.29/6.25 | 1.61 | 7.85/7.82% | 1.26/0.69/1.67/0.31 | 5.29 |
+| 7 | 131.96/218.50/65.61/4.53/9.65 | 29.03/63.67/9.65 | 102.35 | 42.54 | 6.88/11.86/7.31/6.34 | 1.59 | 8.57/8.37% | 1.29/0.69/1.83/0.32 | 5.82 |
+| 8 | 131.30/228.31/67.45/4.69/9.95 | 28.75/66.15/9.95 | 104.86 | 43.73 | 6.97/11.99/7.36/6.47 | 1.57 | 9.37/8.93% | 1.31/0.70/2.01/0.33 | 6.41 |
+| 9 | 133.21/236.88/69.07/4.82/10.23 | 29.04/68.31/10.23 | 107.57 | 45.03 | 7.08/12.14/7.43/6.61 | 1.56 | 10.22/9.50% | 1.35/0.71/2.20/0.34 | 7.04 |
+| 10 | 136.83/244.51/70.52/4.92/10.47 | 29.69/70.22/10.47 | 110.38 | 46.40 | 7.18/12.29/7.50/6.75 | 1.55 | 11.13/10.08% | 1.40/0.73/2.41/0.35 | 7.70 |
+
+| P | Capex / WC investment / other / borrowing | Owner cash flow / PV | Operating cash / core WC | Collateral / reserves | Productive / other net assets | Invested capital | Debt / minorities / common |
+|---:|---|---|---|---|---|---:|---|
+| 1 | 0.71/0.44/13.78/7.95 | 2.41/2.20 | 3.17/−2.79 | 14.37/16.95 | 32.59/14.35 | 44.74 | 23.82/3.13/17.79 |
+| 2 | 1.41/0.82/−0.45/0.20 | 8.18/6.84 | 4.03/−2.74 | 16.87/19.53 | 33.36/13.12 | 45.11 | 24.02/3.13/17.96 |
+| 3 | 2.05/0.34/0.01/0.40 | 7.36/5.63 | 4.32/−2.72 | 19.07/21.70 | 34.66/12.23 | 45.85 | 24.42/3.13/18.30 |
+| 4 | 1.99/0.35/−1.19/−0.28 | 7.16/5.01 | 4.41/−2.71 | 19.63/22.01 | 35.75/10.27 | 45.34 | 24.15/3.13/18.06 |
+| 5 | 1.90/0.34/0.37/0.53 | 5.62/3.60 | 4.43/−2.70 | 19.77/21.84 | 36.65/10.01 | 46.32 | 24.68/3.13/18.51 |
+| 6 | 1.81/0.34/0.24/0.43 | 4.93/2.89 | 4.44/−2.70 | 19.85/21.59 | 37.35/9.75 | 47.10 | 25.10/3.13/18.86 |
+| 7 | 1.79/0.07/0.33/0.33 | 5.54/2.97 | 4.53/−2.69 | 20.06/21.83 | 38.15/9.49 | 47.70 | 25.43/3.13/19.14 |
+| 8 | 1.78/0.08/0.78/0.58 | 5.92/2.90 | 4.64/−2.67 | 20.40/22.22 | 39.14/9.49 | 48.77 | 26.02/3.13/19.63 |
+| 9 | 1.77/0.07/1.10/0.76 | 6.41/2.87 | 4.76/−2.67 | 20.81/22.68 | 40.46/9.49 | 50.16 | 26.77/3.13/20.26 |
+| 10 | 1.77/0.07/1.55/1.00 | 6.87/2.81 | 4.88/−2.67 | 21.24/23.18 | 42.23/9.49 | 52.00 | 27.77/3.13/21.09 |
+
+### D — Rival Marketplace Parity
+
+**$46.12 per share**, both unfloored and floored. Explicit present value is **$42.61 billion** and terminal present value is **$40.18 billion**. Volumes hold up better than in C, while competing bundles and merchant channels compress both Mobility and Delivery contribution. Periods 7–10 reflect a lower-cost response and slower market growth, with ongoing promotional spending limiting margin recovery.
+
+| P | Bookings | Segment revenue | Total revenue | Gross profit | Operating expenses | D&A | EBIT / margin | Interest / collateral income / tax / minority earnings | Net income to common |
+|---:|---|---|---:|---:|---|---:|---|---|---:|
+| 1 | 133.87/132.88/12.25/2.42/7.22 | 34.40/29.98/7.22 | 71.60 | 33.50 | 4.14/7.32/5.27/4.44 | 1.03 | 11.29/15.77% | 0.63/0.40/2.54/0.17 | 8.35 |
+| 2 | 149.22/149.78/52.47/3.25/7.78 | 38.05/44.61/7.78 | 90.45 | 39.80 | 5.20/9.47/6.45/5.46 | 1.31 | 11.90/13.16% | 1.11/0.50/2.60/0.22 | 8.48 |
+| 3 | 160.85/162.50/55.35/3.54/8.25 | 40.70/47.80/8.25 | 96.75 | 41.97 | 5.69/10.63/6.97/5.84 | 1.45 | 11.39/11.78% | 1.19/0.59/2.48/0.23 | 8.08 |
+| 4 | 170.49/172.01/57.57/3.77/8.64 | 42.57/50.03/8.64 | 101.24 | 43.30 | 6.07/11.46/7.30/6.14 | 1.48 | 10.84/10.71% | 1.18/0.66/2.38/0.24 | 7.71 |
+| 5 | 178.52/179.81/59.47/3.96/9.00 | 43.97/51.81/9.00 | 104.78 | 44.12 | 6.40/12.22/7.55/6.39 | 1.50 | 10.06/9.60% | 1.13/0.71/2.22/0.25 | 7.17 |
+| 6 | 185.34/186.50/61.13/4.12/9.33 | 45.04/53.27/9.33 | 107.64 | 44.57 | 6.70/12.92/7.75/6.59 | 1.51 | 9.10/8.46% | 1.14/0.74/2.00/0.26 | 6.45 |
+| 7 | 191.59/192.78/62.72/4.25/9.65 | 46.41/54.93/9.65 | 111.00 | 45.96 | 6.87/13.25/7.96/6.78 | 1.50 | 9.61/8.66% | 1.14/0.78/2.13/0.27 | 6.85 |
+| 8 | 197.18/198.60/64.16/4.36/9.95 | 47.62/56.46/9.95 | 114.03 | 47.20 | 7.02/13.53/8.14/6.94 | 1.48 | 10.10/8.85% | 1.16/0.80/2.24/0.27 | 7.22 |
+| 9 | 202.44/204.10/65.51/4.45/10.23 | 48.74/57.90/10.23 | 116.86 | 48.37 | 7.15/13.78/8.30/7.09 | 1.46 | 10.58/9.05% | 1.19/0.82/2.35/0.28 | 7.58 |
+| 10 | 207.53/209.23/66.82/4.54/10.47 | 49.81/59.25/10.47 | 119.53 | 49.47 | 7.27/14.01/8.45/7.23 | 1.43 | 11.06/9.26% | 1.24/0.84/2.45/0.29 | 7.92 |
+
+| P | Capex / WC investment / other / borrowing | Owner cash flow / PV | Operating cash / core WC | Collateral / reserves | Productive / other net assets | Invested capital | Debt / minorities / common |
+|---:|---|---|---|---|---|---:|---|
+| 1 | 0.71/0.44/13.78/7.96 | 2.40/2.20 | 3.17/−2.79 | 14.37/16.95 | 32.59/14.35 | 44.74 | 23.82/3.13/17.79 |
+| 2 | 0.99/0.83/−0.67/−0.09 | 8.55/7.15 | 4.00/−2.73 | 16.77/19.42 | 32.85/13.11 | 44.58 | 23.73/3.13/17.72 |
+| 3 | 1.16/0.34/−0.38/−0.18 | 8.23/6.30 | 4.28/−2.69 | 18.96/21.58 | 33.06/12.23 | 44.26 | 23.56/3.13/17.57 |
+| 4 | 1.25/0.30/−1.53/−0.79 | 8.38/5.86 | 4.48/−2.66 | 20.20/22.74 | 33.26/10.27 | 42.80 | 22.76/3.13/16.91 |
+| 5 | 1.33/0.31/0.11/0.13 | 7.06/4.52 | 4.63/−2.63 | 21.25/23.67 | 33.45/10.01 | 43.04 | 22.89/3.13/17.02 |
+| 6 | 1.40/0.31/0.04/0.13 | 6.34/3.71 | 4.76/−2.61 | 22.18/24.44 | 33.64/9.75 | 43.29 | 23.03/3.13/17.13 |
+| 7 | 1.44/0.20/0.29/0.23 | 6.66/3.56 | 4.91/−2.58 | 22.83/25.07 | 34.13/9.49 | 43.72 | 23.26/3.13/17.32 |
+| 8 | 1.48/0.19/0.84/0.56 | 6.76/3.31 | 5.04/−2.56 | 23.41/25.61 | 34.97/9.49 | 44.74 | 23.82/3.13/17.79 |
+| 9 | 1.52/0.18/1.16/0.77 | 6.94/3.11 | 5.17/−2.54 | 23.94/26.10 | 36.19/9.49 | 46.15 | 24.59/3.13/18.43 |
+| 10 | 1.55/0.18/1.52/0.99 | 7.09/2.90 | 5.29/−2.53 | 24.44/26.54 | 37.83/9.49 | 47.97 | 25.58/3.13/19.26 |
+
+### E — Creditor Restructuring
+
+**$0.00 per share**, with an **unfloored deficit of $1.22 per share**. The stress waterfall assumes **$26.0 billion** of realizations from $6.0 billion of accessible cash, $2.0 billion of investments and $18.0 billion of sale proceeds. The business sale is a judgment using $3.0 billion of stressed EBITDA and a 6× distressed realization multiple. Ahead of common are **$28.5 billion** of claims, comprising $23.0 billion of funded debt, $3.5 billion of residual operating and collateral claims, and $2.0 billion of other priority claims and costs. The resulting **$2.5 billion** deficiency leaves common with zero at any discount rate tested. Uber’s filed debt and restricted assets, contemplated acquisition borrowing and the Hertz creditor process anchor the types of claims. The specific realization and claims assumptions are judgments. [Uber, Q3 2026 Form 10-Q, balance sheet, Notes 5 and 11, and liquidity discussion](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Hertz, May 2020 Form 8-K, Chapter 11 proceedings](https://www.sec.gov/Archives/edgar/data/1657853/000110465920068931/tm2021592d1_8k.htm)
+
+### Period 11 and valuation bridge
+
+Owner cash flow equals normalized net income to common plus D&A, less capex, working-capital investment and other reinvestment, plus net borrowing. In period 11, total net investment equals `g / R × NOPAT`. Capex and D&A keep the period-10 revenue ratios, and the closing working-capital balances grow at `g`. Other capital spending fills the remaining reinvestment requirement. Period-11 interest uses opening debt and opening restricted collateral. The perpetuity grows period-11 owner cash flow at `g`. Interest and leverage after period 11 are implicit in that steady-state approximation.
+
+| ID | P10 revenue growth / g | r / R | P11 NOPAT reinvested | P11 revenue / EBIT / NOPAT | P11 interest / collateral income / net income | P11 capex / D&A / WC / other | P11 net investment / borrowing / owner cash flow | Terminal value at P10 | PV P1–10 / PV terminal |
+|---|---|---|---:|---|---|---|---|---:|---|
+| A | 3.30% / 2.50% | 9.34% / 15.00% | 16.67% | 164.21/32.33/24.89 | 1.34/0.93/24.15 | 2.30/1.97/−0.01/3.83 | 4.15/2.26/22.26 | 325.49 | 97.87/133.27 |
+| B | 3.82% / 2.75% | 9.34% / 13.00% | 21.15% | 173.09/37.33/28.74 | 1.84/0.80/27.52 | 4.33/3.63/0.09/5.30 | 6.08/3.31/24.75 | 375.60 | 94.83/153.79 |
+| C | 2.61% / 2.00% | 9.34% / 9.34% | 21.41% | 112.59/11.35/8.74 | 1.46/0.74/7.83 | 1.80/1.58/0.01/1.64 | 1.87/1.02/6.98 | 95.09 | 37.71/38.93 |
+| D | 2.29% / 2.00% | 9.34% / 9.34% | 21.41% | 121.92/11.28/8.69 | 1.30/0.86/8.05 | 1.58/1.46/0.01/1.73 | 1.86/1.01/7.20 | 98.13 | 42.61/40.18 |
+
+For A–D, add **$11.925370 billion** of excess assets to the two present values and divide by **2.053858070 billion shares**. On the same operating-capital convention, Uber’s FY2025 and LTM historical ROIC estimates were **20.35%** and **20.31%**, respectively. That is `EBIT × 77% / average operating invested capital`, using FY2024, FY2025 and September 2026 endpoint capital of **$17.894 billion, $24.228 billion and $29.111 billion**. The LTM figure uses FY2025 and September 2026 capital as an endpoint approximation. Airbnb’s FY2025 marketplace benchmark is **40.59%** using its $2.544 billion of EBIT taxed at the same 23% over average gross assets less customer funds and treasury liquidity above $0.50 billion. That different denominator makes it a directional benchmark. A’s **15%** and B’s **13%** allow for competition, with B also carrying more fleet and infrastructure exposure. C retains local Delivery advantages in some markets, but the midpoint provides insufficient evidence that those advantages protect a segment-wide incremental return above `r`. Mature growth of 2.00%–2.75% allows for inflation and limited real growth, and all period-10 forecasts are within two percentage points of their terminal rate. [Uber, FY2025 Form 10-K, balance sheets, statements of operations and Note 6](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm) · [Uber, Q3 2026 Form 10-Q, balance sheet and MD&A](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Airbnb, FY2025 Form 10-K, consolidated balance sheets and statements of operations](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm) · [Federal Reserve, September 2026 Summary of Economic Projections, longer-run GDP and PCE rows](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm)
+
+## Material assumptions and evidence
+
+All sources were retrieved November 30, 2026. Filings and company releases supply the historical inputs and announced terms. Forward operating rates, funding draws, cash recoveries, acquisition accounting proxies and returns on new capital are judgments unless marked derived. The new SSW financing disclosure changes the closing cash bridge. The shareholder paths and odds from Weigh remain applicable.
+
+### Period one, opening cash and transactions
+
+| Assumption | Outcomes | Value and basis |
+|---|---|---|
+| **Q4 2026 operating bridge** | A–D | Gross bookings of **31.35 / 31.08 / 1.82** for Mobility / Delivery / Freight sum to **64.25**, the midpoint of Uber’s **63.25–65.25** guidance. Revenue capture is **25.65% / 19.35% / 100%**, close to Q3’s filed mix after the UK shift. Normalized revenue, EBIT and net income to common are **15.875 / 2.406 / 1.767**. A reporting comparison adds **0.55** SBC and **0.25** D&A to EBIT, yielding **3.206** versus guided adjusted EBITDA of **3.13–3.23**. On a closer company-style EPS comparison, using **0.08** acquired amortization addback and **0.18** total interest income, EPS is **$0.92** versus guidance of **$0.95–$0.99**. The model retains a recurring legal and cost allowance and uses the observed normalized tax rate. [Uber, Q3 2026 earnings release, Q4 outlook, segment tables and non-GAAP definitions](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/) · [Uber, Q3 prepared remarks, pp. 8–9](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q3/transcript/Uber-Q3-26-Prepared-Remarks.pdf) |
+| **First forecast period** | A–D | December is **one-third** of modeled Q4. January–November is **11/12** of modeled FY2027. FY2026 segment bookings start from 9M actuals of **84.894 / 81.994 / 4.673** plus the Q4 judgments above. FY2027 volume grows **13% / 16% / 9%**, bookings per unit grow **2.5% / 1.9% / 2.0%**, and revenue capture is **25.7% / 19.6% / 100%**. FY2027 standalone revenue is **68.018**. Delivery Hero contributes **three months** and ezCater **ten months** in period 1. Period 2 includes full-year contributions, which is the principal reason for its reported growth step. Average monthly seasonality is an approximation. [Uber, Q3 earnings supplemental slides 5–6 and 11–13](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q3/supplemental-info/Uber-Q3-26-Earnings-Supplemental-Data.pdf) · [Uber, November 27 tender results, expected second-half 2027 closing](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Secures-Approximately-87-of-Delivery-Hero-Shares-Following-End-of-Additional-Acceptance-Period/default.aspx) · [Uber and ezCater, October 6 announcement, closing conditions](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-to-Acquire-ezCater-as-it-Brings-Catering-to-Uber-Eats/default.aspx) |
+| **October–November cash and excess assets** | A–D | Start with filed cash and short-term investments of **10.068**, hold **2.500** as minimum operating cash, and add **1.275** of modeled October–November owner cash less **0.500** estimated buybacks. The elapsed estimate prorates Q4 using capex **0.15**, D&A **0.25**, working-capital investment **0.08**, other investment **0.18**, and normalized earnings including collateral income. It gives **8.343** of excess cash. Add **3.5825** of realizable investments, using **80% × 1.667** for Grab, **65% × 2.061** for DiDi, **35% × 2.297** for other private holdings, **50% × 0.126** for other equity-method investments and **90% × 0.047** for unrestricted debt securities. Those factors allow for liquidity, realization and tax uncertainty. The pooled **1.080** other listed line receives zero because its accessible share was unverified and includes lock-ups. Aurora’s **0.870** is pledged. Delivery Hero holdings and swaps enter acquisition accounting. The October–November cash and repurchase amounts are estimates since no intervening balance sheet was available. [Uber, Q3 2026 Form 10-Q, balance sheet, cash flows, Notes 2, 3, 5 and 7](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) |
+| **Delivery Hero and SSW purchase cash** | A–D | Use **314 million** fully diluted shares at **€41.50**, translated at Research’s **$1.0894 per €1**, for **14.196** on a full-equity basis. Using **87.13%** secured less **24.5%** already held gives **8.891** gross incremental tender cash. The model assumes cash settlement of the swaps at **1.477**, treats **3.30** as target net claims to refinance within Uber’s disclosed **4.2** aggregate enterprise bridge, budgets **0.35** costs, and models SSW’s **1.60** purchase proceeds alongside a **1.30** Uber seller loan. The loan returns **0.26** annually in periods 3–7, with no interest credit given undisclosed terms. Including the **2.30** ezCater purchase makes combined closing cash investment **13.064**. The forecast carries **1.827** target minority capital, and recognizes **12.87%** of target after-tax operating earnings as minority income in addition to Uber’s existing minorities. Exact closing shares, derivative payoff and target closing net debt remain unverified. [Uber, July 16 transaction presentation, slides 3–5 and 12](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000382/e26302_ex99-2.htm) · [Uber, Q3 2026 Form 10-Q, Notes 2–3 and MD&A](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Uber, November 27 tender results](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Secures-Approximately-87-of-Delivery-Hero-Shares-Following-End-of-Additional-Acceptance-Period/default.aspx) · [ECB, November 30 EUR/USD reference rate](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.nb.html) |
+| **Acquired operating contribution** | A–D | Uber’s perimeter-specific FY2025 Delivery Hero bookings of **42.00** grow **8%** in FY2026 and FY2027. ezCater starts at **2.90** annualized bookings against disclosed LTM bookings above **2.50**. Revenue capture is **28%** and **22%**, respectively. Direct gross contribution and operating expenses use the acquired booking base. P1/P3/P6/P10 recurring Delivery Hero synergies are **0.04/0.40/0.65/0.72** in A, **0.04/0.38/0.60/0.68** in B, **0.03/0.22/0.34/0.36** in C, and **0.02/0.15/0.22/0.25** in D. These are below management’s announced synergy objective and reflect integration costs, retained-market scope and weaker cross-sell in C and D. [Uber, July 16 transaction presentation, slides 4, 5, 9 and 11](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000382/e26302_ex99-2.htm) · [Uber and ezCater, October 6 acquisition announcement, bookings and profitability](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-to-Acquire-ezCater-as-it-Brings-Catering-to-Uber-Eats/default.aspx) · [Delivery Hero, Q3 trading update, operating highlights](https://ir.deliveryhero.com/news/delivery-hero-hits-one-billion-orders-in-q3-as-growth-accelerates-further-raises-full-year-guidance/570346a6-5fee-4330-b7e1-b5a40b8b9d4c) |
+
+### Revenue and margin mechanics
+
+For periods 2–10, each segment’s prior bookings multiply by `(1 + volume growth) × (1 + bookings per unit growth)`. Freight volume and revenue per load follow that same construction, with gross recognition approximated at 100%. The script contains the complete annual rates. The volume series below are percentages, in order from P2 through P10.
+
+| ID | Mobility trip growth | Legacy Delivery order growth | Freight load growth | Evidence for the path |
+|---|---|---|---|---|
+| A | 10.5/8.6/7.4/6.1/5.4/4.7/3.9/3.2/2.5 | 13.0/10.5/8.6/7.1/6.0/5.1/4.3/3.5/2.6 | 6.5/4.5/3.2/2.6/2.2/2.0/1.8/1.5/1.3 | Existing growth is volume-led. Density and cross-sell support expansion, with slower gains as penetration increases. [Uber, Q3 2026 Form 10-Q, MD&A segment results](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) |
+| B | 11.2/10.5/11.4/11.3/10.2/8.4/6.3/4.8/3.2 | 13.2/11.0/9.0/7.5/6.4/5.4/4.7/3.9/3.1 | 6.5/4.8/3.5/2.7/2.4/2.2/2.0/1.7/1.5 | Commercial expansion accelerates Mobility around P4–P5. Lower blended fares and revenue capture reflect the shift to fleet partners. [Uber, Zagreb AV launch, operating roles](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Launches-Autonomous-Rides-in-Europe/default.aspx) · [Uber, Q3 call, fleet financing and utilization Q&A](https://s23.q4cdn.com/407969754/files/doc_events/2026/Nov/04/Uber-Q3-Earnings-Call-Transcript.pdf) |
+| C | 8.6/4.2/−1.8/−4.5/−3.8/−1.7/0.1/1.2/1.6 | 11.7/9.1/6.7/5.4/4.5/3.8/3.2/2.6/2.2 | 5.8/4.1/3.0/2.5/2.2/2.0/1.8/1.5/1.3 | Direct operators capture trips and reprice overlapping routes. Residual coverage and Delivery slow the consolidated decline. [Waymo, Florida direct-booking launch](https://waymo.com/blog/2026/04/floridas-new-way-to-ride/) · [Tesla, Q3 2026 Form 10-Q, Robotaxi and fleet infrastructure](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) |
+| D | 8.6/6.1/4.6/3.6/3.0/2.5/2.0/1.7/1.5 | 10.3/7.1/4.7/3.6/3.0/2.6/2.2/1.9/1.6 | 5.8/4.1/3.0/2.5/2.2/2.0/1.8/1.5/1.3 | Price and rewards competition reduce capture and order growth, with no abrupt displacement of driver-led supply. [Lyft Go launch, DashPass and rewards](https://investor.lyft.com/news-events-presentations/press-releases/detail/209/lyft-launches-lyft-go-a-best-in-class-rideshare-and-delivery-membership-program-in-partnership-with-doordash) · [DoorDash, Form 8-K, Instacart merger agreement](https://www.sec.gov/Archives/edgar/data/1792789/000114036126041111/ef20084547_8k.htm) |
+
+The anchors below are **P1/P3/P6/P10** and interpolate between periods. Gross contribution is revenue less direct cost per booking. P1 uses the December/FY2027 blend, including the separate acquired-business cost structure. Q3 2026 consolidated gross profit before D&A was **$6.417 billion**, derived from $14.766 billion revenue less $8.349 billion cost of revenue. Q3 operations and support, sales and marketing, R&D and G&A were **$0.875 / $1.563 / $1.273 / $1.047 billion**. These anchor the cost build. The 2025 and LTM GAAP margins were **10.70%** and **12.44%**. The P1 normalized margin allows for seasonality, acquisition contribution, lower insurance cost per mile in Mobility and the absence of some Q3 discrete charges, with SBC and a recurring legal allowance retained. [Uber, Q3 2026 Form 10-Q, statement of operations, Note 10 and MD&A segment costs](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Uber, FY2025 Form 10-K, consolidated statement of operations](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm)
+
+| ID | Nominal per-unit growth anchors, Mobility / Delivery | Revenue capture anchors, Mobility / legacy Delivery | Direct gross contribution anchors, Mobility / legacy Delivery | Judgment behind the margin |
+|---|---|---|---|---|
+| A | 2.5/2.2/1.9/1.2% · 1.9/1.9/1.7/1.2% | 25.7/25.8/26.2/25.9% · 19.6/20.4/21.5/21.3% | 14.4/15.0/15.6/15.1% · 9.4/10.0/10.9/10.6% | Utilization and ads improve contribution through P6. Sales and R&D recover modestly as a share of bookings after P6 to maintain service and defend pricing. |
+| B | 2.5/1.9/0.2/1.0% · 1.9/1.9/1.7/1.2% | 25.7/25.2/24.0/23.7% · 19.6/20.5/21.6/21.6% | 14.4/14.5/16.3/16.3% · 9.4/10.1/11.1/10.9% | Technology and integration lift early R&D. Higher utilization reduces direct cost after fleet payments, despite lower fares and a lower fee share. This retained contribution is the largest operating judgment in B. |
+| C | 2.5/1.0/−2.3/1.1% · 1.9/1.7/1.5/1.0% | 25.7/24.9/22.1/21.7% · 19.6/20.1/20.3/20.2% | 14.4/13.1/10.3/10.5% · 9.4/9.7/10.1/10.1% | Suppliers capture more of the fare and Uber continues spending on access and incentives. Later support, sales and R&D savings attach to a smaller Mobility base. |
+| D | 2.5/1.6/0.8/1.0% · 1.9/1.3/0.7/0.9% | 25.7/25.3/24.3/24.0% · 19.6/19.4/18.9/18.9% | 14.4/13.5/12.0/11.8% · 9.4/9.2/8.8/8.8% | Both marketplaces fund retention. Sales spending remains elevated even after stock-based and other overhead costs normalize as a share of bookings. |
+
+Freight’s modeled bookings-per-load growth starts at **2.0%** and ends at **1.2%** in A/B and **1.1%** in C/D. Its direct gross contribution is **8.0%** at P1 and **9.1% / 9.2% / 8.7% / 8.6%** by P10 in A/B/C/D. The Q3 2026 filing attributes Freight growth to both price and loads and shows most incremental revenue going to carriers. C.H. Robinson’s own per-shipment gross-profit disclosure supports the use of a brokerage-spread driver. Delivery Hero starts at **8.0%** gross contribution and ends at **8.8% / 8.8% / 8.5% / 7.9%**. ezCater starts at **8.5%** and ends at **9.0% / 9.0% / 8.8% / 8.5%**. Acquired contribution, support and overhead estimates are judgments because the retained businesses’ cost allocations are unavailable. [Uber, Q3 Form 10-Q, Note 10 and Freight MD&A](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [C.H. Robinson, Q3 2026 results, North American Surface Transportation](https://investor.chrobinson.com/news/press-releases/news-details/2026/C-H--Robinson-Reports-2026-Third-Quarter-Results/default.aspx) · [Uber, Delivery Hero presentation, retained operating scope](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000382/e26302_ex99-2.htm) · [Uber, ezCater acquisition terms](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-to-Acquire-ezCater-as-it-Brings-Catering-to-Uber-Eats/default.aspx)
+
+### Cash conversion, reinvestment and funding
+
+| Assumption | Outcomes | Value and basis |
+|---|---|---|
+| **Opening operating capital and liabilities** | A–D | September IC **29.111** equals operating cash **2.500** plus core WC **−2.852**, collateral **11.372** less insurance reserves **13.709**, productive assets **18.612**, deferred tax assets **10.118**, VAT receivable **1.900** and other net operating assets **1.070**. Operating leases remain in operating assets and liabilities, with their expense inside operating costs. Finance leases add an estimated **0.200** to financing debt, allocated **0.120** current and **0.080** noncurrent. The interim filing bundles those balances, so the estimate uses the FY2025 **0.222** and disclosed interim repayments as anchors. Driver pension contributions and other ordinary compensation costs are operating. The interim balance sheet identifies no separate material funded pension borrowing. Payables, accruals, insurance reserves and other operating liabilities reduce IC. Matched insurance collateral remains operating and the modeled yield is **3.5%** on opening collateral. Portfolio gains, excess-asset income and interest on the SSW loan receive zero forecast credit. November opening IC is **29.014** and opening debt is **15.864**. Common operating equity rolls by net income less owner distributions, with a contribution when owner cash flow is negative. [Uber, Q3 2026 Form 10-Q, balance sheet, cash flows and Notes 2, 5–6 and 11](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Uber, FY2025 Form 10-K, Notes 1 and 6](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm) |
+| **Taxes and minority distributions** | A–D | Normalized book tax is **23%** of positive pretax income, anchored by the **21%** U.S. federal statutory rate, the company’s Q3 **23%** non-GAAP effective rate and **28%** 9M GAAP rate. LTM cash taxes of **0.517** divided by LTM pretax income of **4.919** were about **10.5%**. Target cash rates start at **10%, 12%, 15%, 17%, 19%, 21%, 22.5%, 23%, 23%, 23%**, subject to a **3.50** September usable-benefit pool. After October–November use, **3.297** remains, and the model exhausts it in P3 in each going concern. Reductions in the operating DTA capture the cash benefit. The residual DTA receives no additional terminal tax credit. The filing lists U.S. federal, state and foreign losses and research credits with geographic, timing and ownership restrictions. Existing minorities receive **0.15** in P1, growing at **3%**, and modeled minority earnings are distributed. [IRS, Form 1120 instructions, Schedule J line 1a](https://www.irs.gov/instructions/i1120) · [Uber, Q3 earnings release, effective-tax reconciliation](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/) · [Uber, FY2025 Form 10-K, Note 12](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm) · [Uber, Q3 2026 Form 10-Q, cash flows and income statement](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) |
+| **Working capital and UK VAT** | A–D | Incremental operating cash plus core WC uses **4.5%** of added revenue at P1 and **3.5% / 4.3% / 4.4% / 4.9%** by P10. Research found **0.341** LTM WC investment excluding the reserve cash effect. Reserve and collateral ratios begin at **6.25% / 5.30%** of insured legacy and ezCater bookings and end at **5.7%/4.9%** in A, **4.1%/3.8%** in B, **6.0%/5.5%** in C and **6.3%/5.8%** in D. Delivery Hero’s local costs and working capital stay in its operating and core WC estimates. B transfers more insurance exposure to fleets. The forecast assumes the announced **1.50** HMRC payment occurs in December and an uncertain **1.70** partial recovery occurs in P4. The remaining receivable earns no modeled recovery. [Uber, Q3 Form 10-Q, cash flows, insurance and Note 11](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Uber, Q3 prepared remarks, p. 9](https://s23.q4cdn.com/407969754/files/doc_earnings/2026/q3/transcript/Uber-Q3-26-Prepared-Remarks.pdf) |
+| **Capex, D&A and strategic capital** | A–D | P1 annual rates before the December adjustment are **1.0% capex and 1.4% D&A** of revenue. P6 capex/D&A ratios are **1.30%/1.40%**, **2.90%/2.20%**, **1.80%/1.60%**, **1.30%/1.40%** in A/B/C/D. P10 ratios are **1.40%/1.20%**, **2.50%/2.10%**, **1.60%/1.40%**, **1.30%/1.20%**. They begin from LTM cash capex of **0.314** and D&A of **0.797**, with acquired assets, fleet infrastructure and software requiring more cash than legacy PP&E. P1 strategic spending is **0.65**. P3/P6 spend is **0.55/0.45**, **1.10/1.15**, **0.90/0.50**, **0.50/0.30**. B assumes materially more owned infrastructure and deployment capital, with third-party fleet ownership carrying the rest. From P7 to P10 other recurring growth investment moves toward the `g/R` requirement, reaching **3.58 / 4.76 / 1.55 / 1.52** in P10. That amount is an economic budget for recurring purchased technology, capacity and tuck-in assets. Its required return is judgment and separate vendor and fleet economics remain undisclosed. [Uber, Q3 Form 10-Q, cash flows and purchase commitments](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm) · [Uber, Q3 call, Goldman Sachs fleet financing exchange](https://s23.q4cdn.com/407969754/files/doc_events/2026/Nov/04/Uber-Q3-Earnings-Call-Transcript.pdf#page=5) · [Hertz and Uber, fleet management agreement](https://investor.uber.com/news-events/news/press-release-details/2026/Hertz-and-Uber-Partner-to-Power-Autonomous-Robotaxi-and-Driver-Led-Fleet-Operations/default.aspx) |
+| **Debt issuance and servicing** | A–D | Ordinary net borrowing is `L × net investment`. P1 uses a **7.50** acquisition-specific draw against committed facilities, including the **€4.0 billion** term commitment plus part of the bridge. The seller loan receives no separate closing draw. Other owner funding follows the modeled borrowing rule. Opening legacy debt costs **4.00%** in P1–2 and **4.50%** from P3 after refinancing. New debt costs **5.00% / 5.25% / 6.25% / 6.00%** in A/B/C/D. Rates are judgments anchored by September’s euro coupons and the facility pricing mechanics. Only opening debt earns period interest, so opening-balance convention defers interest on acquisition draws until P2. C’s weaker middle years exceed management’s announced deal leverage objective on the model’s EBITDA-after-SBC basis. This is a financing risk, with higher interest and positive owner cash flow in the midpoint. The P1 borrowing estimate reflects committed capacity and later ordinary draws are modeled on book investment. Routine refinancings preserve opening principal in the no-new-borrowing sensitivity. [Uber, August 2026 Form 8-K, Item 1.01, commitment and covenant terms](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000414/e26328_uber-8k.htm) · [Uber, September 2026 Euro Senior Notes final term sheet, coupon and maturity table](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000479/e26381_uber-fwp.htm) · [Uber, Delivery Hero transaction presentation, financing slide](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000382/e26302_ex99-2.htm) |
+
+The sensitivity columns change one assumption at a time. The discount cases use **8.34%** and **10.34%** throughout, including the terminal denominator. C and D keep `R = r` under each discount rate, while A and B keep their benchmark returns. No new borrowing removes incremental draws and terminal borrowing, with lower future interest and fixed diluted shares. The pre-fade case holds **P6** operating margin, capex, D&A and working-capital parameters from P7 onward. It preserves each outcome’s revenue path. That sensitivity is lower in B, C and D because their P6 margins precede some of the modeled improvement.
+
+## Persistence
+
+| ID | Period-10 operating margin | What the margin rests on | Moat beyond period 10 | Return on new capital R | Benchmark or peer for R |
+|---|---:|---|---|---:|---|
+| A | **19.69%** | Local driver utilization, Delivery ad monetization, shared overhead and margins below the P6 peak. | Local liquidity and shared Mobility–Delivery distribution and infrastructure. | **15.00%** | Uber FY2025/LTM operating ROIC of **20.35% / 20.31%** and Airbnb’s **40.59%** marketplace benchmark, with allowance for Uber’s supply costs and competition. |
+| B | **21.57%** | Higher fleet utilization and lower direct costs per booking, after supplier payments, ongoing infrastructure and R&D. | Hybrid local density and pooled demand across competing fleets. | **13.00%** | Same marketplace benchmarks as A, with more capital and supplier bargaining exposure. |
+| C | **10.08%** | Residual Mobility coverage and profitable Delivery, with lower selling and technology expense after the competitive transition. | None credited at consolidated scale. | **9.34%** | None at `r`. |
+| D | **9.26%** | Leaner overhead with lasting pressure from incentives, merchant concessions and competing rewards. | None credited at consolidated scale. | **9.34%** | None at `r`. |
+
+## Sensitivities
+
+USD per diluted share.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| A | 139.42 | 102.69 | 109.56 | 123.64 |
+| B | 151.41 | 108.86 | 113.68 | 125.79 |
+| C | 48.73 | 38.78 | 38.48 | 37.50 |
+| D | 52.01 | 41.54 | 41.70 | 44.03 |
+| E | 0.00 | 0.00 | 0.00 | N/A |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Local Networks Hold | 0.45 | $118.35 |
+| B | Uber Aggregates Autonomy | 0.25 | $126.86 |
+| C | Fleets Control Distribution | 0.20 | $43.12 |
+| D | Rival Marketplace Parity | 0.08 | $46.12 |
+| E | Creditor Restructuring | 0.02 | $0.00 |
+| **Total** | **Probability-weighted fair value** | **1.00** | **$97.29** |

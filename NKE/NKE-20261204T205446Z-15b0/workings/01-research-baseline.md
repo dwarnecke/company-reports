@@ -1,0 +1,7 @@
+## Baseline
+
+PowerShell date: 2026-12-04, America/Chicago. NIKE, Inc. is an Oregon corporation. Value its NYSE-listed Class B common stock, NKE, in USD per share. Consolidated statements are USD under U.S. GAAP. Last filed quarter ended August 31, 2026; the November quarter is scheduled to report December 17.
+
+The latest verified basic share count, September 28, is 1,203,921,077 Class B and 281,387,752 Class A, convertible one-for-one into Class B. The model starting diluted denominator is about 1,485.9m Class B equivalents, the 1,485.309m basic total plus the August quarter's 0.6m incremental dilution. The filed quarter averages were 1,483.6m basic and 1,484.2m diluted; 84.0m awards were excluded as antidilutive. December 4 spot dilution is unavailable.
+
+Sources retrieved December 4, 2026. [NIKE FY2026 Form 10-K, cover and Note 1](https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm), [NIKE August 2026 Form 10-Q, cover, income statement and Note 6](https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm), [NIKE 2026 proxy, Voting Rights of Class A and Class B Stock](https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm), [NIKE November 20 announcement of fiscal Q2 results date](https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call).

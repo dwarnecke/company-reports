@@ -1,0 +1,9 @@
+[
+  {"name": "Platform compounds", "probability": 0.55, "fair_value": 959.11},
+  {"name": "Regulated volume", "probability": 0.20, "fair_value": 476.83},
+  {"name": "Competitive turnover", "probability": 0.10, "fair_value": 305.46},
+  {"name": "Patent breach", "probability": 0.05, "fair_value": 264.50},
+  {"name": "Capacity misfire", "probability": 0.05, "fair_value": 320.02},
+  {"name": "Safety restriction", "probability": 0.04, "fair_value": 174.27},
+  {"name": "Financial restructuring", "probability": 0.01, "fair_value": 0.00}
+]

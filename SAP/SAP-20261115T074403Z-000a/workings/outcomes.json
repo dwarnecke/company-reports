@@ -1,0 +1,6 @@
+[
+  {"name": "Suite migration compounding", "probability": 0.47, "fair_value": 170.52},
+  {"name": "Migration deferral", "probability": 0.25, "fair_value": 100.92},
+  {"name": "AI platform breakout", "probability": 0.18, "fair_value": 250.71},
+  {"name": "Agent disintermediation", "probability": 0.10, "fair_value": 39.91}
+]

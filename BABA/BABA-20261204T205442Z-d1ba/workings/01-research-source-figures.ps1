@@ -1,0 +1,59 @@
+$ErrorActionPreference = 'Stop'
+$fx = [decimal]'6.6710'
+# RMB millions, except where noted. See financials and capital source notes.
+$amounts = [ordered]@{
+    Fiscal26CustomerManagement = 343867
+    Fiscal25CustomerManagement = 326769
+    CurrentHalfCustomerManagement = 157580
+    CurrentHalfMarketplaceAndDirect = 209397
+    CurrentHalfQuickCommerce = 112052
+    CurrentHalfInternationalRetail = 53484
+    CurrentHalfGlobalWholesale = 28166
+    CurrentHalfEcommerce = 403099
+    PriorHalfEcommerce = 392241
+    CurrentHalfCommerceAdjustedEbita = 78600
+    PriorHalfCommerceAdjustedEbita = 51324
+    CurrentHalfCloud = 109410
+    PriorHalfCloud = 73332
+    CurrentHalfCloudAdjustedEbita = 14466
+    CurrentHalfAILabsRevenue = 7773
+    CurrentHalfAILabsAdjustedEbitaLoss = 24364
+    CurrentHalfOtherRevenue = 56517
+    CurrentHalfOtherAdjustedEbitaLoss = 6644
+    CurrentQuarterCloud = 60973
+    CurrentQuarterAIProducts = 17900
+    CurrentHalfGoodwill = 4458
+    CurrentHalfImpairmentAndOther = 8541
+    Fiscal26InvestmentGain = 66089
+    CurrentHalfInvestmentIncome = 82309
+    PriorHalfInvestmentIncome = 37468
+    Fiscal24Impairment = 22610
+    Fiscal25DisposalLoss = 21509
+    Fiscal26Impairment = 11244
+    Fiscal26InterestExpense = 9793
+    CurrentHalfAntDividend = 3286
+    Fiscal25RepurchaseCash = 86662
+    Fiscal24RepurchaseCash = 88745
+    Fiscal25AdvertisingMarketing = 144021
+    Fiscal26AdvertisingMarketing = 245023
+    SeptemberCingleotDraw = 4814
+    Fiscal26PPECommitments = 54136
+    HistoricalChinaGMV = 7976000
+    ChinaTotalRetail2025 = 50120200
+    ChinaOnlinePhysical2025 = 13092300
+    PDDRevenue2025 = 431845.7
+    PDDRevenue2024 = 393836.1
+    JDRetailOperatingIncome = 15100
+    MeituanProfit2026Q3 = 2070.515
+    MeituanLoss2025Q3 = 18632.088
+    CAICTCloud2024 = 828800
+    CAICTCloud2030 = 3198600
+    CloudInfrastructureCommitment = 380000
+}
+foreach ($name in $amounts.Keys) {
+    '{0} = ${1:F3}bn' -f $name, ([decimal]$amounts[$name] / $fx / 1000)
+}
+$domesticPenalty = [decimal]$amounts.CurrentHalfImpairmentAndOther - $amounts.CurrentHalfGoodwill
+'DSA provision implied by bridge = ${0:F3}bn' -f ($domesticPenalty / $fx / 1000)
+'Net consolidated cash and short-term investments over debt = ${0:F3}bn' -f (([decimal]192143 + 168017 - 267209) / $fx / 1000)
+'FY24, FY25, FY26, TTM GAAP operating margins: {0:P2} | {1:P2} | {2:P2} | {3:P2}' -f ([decimal]113350/941168),([decimal]140905/996347),([decimal]50150/1023670),([decimal]54074/1068695)

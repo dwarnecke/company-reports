@@ -1,0 +1,9 @@
+[
+  {"name": "Protected Franchise", "probability": 0.40, "fair_value": 695.52},
+  {"name": "Successor Franchise", "probability": 0.20, "fair_value": 953.62},
+  {"name": "Durable Coverage", "probability": 0.15, "fair_value": 777.14},
+  {"name": "Branded Displacement", "probability": 0.15, "fair_value": 367.58},
+  {"name": "Early Generics", "probability": 0.06, "fair_value": 386.53},
+  {"name": "Safety Fracture", "probability": 0.03, "fair_value": 247.91},
+  {"name": "Balance Sheet Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

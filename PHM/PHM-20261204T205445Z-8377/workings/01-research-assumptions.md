@@ -1,0 +1,10 @@
+﻿| ID | Driver | What the outcome assumes | Evidence and comparables |
+|---|---|---|---|
+| A | Revenue and costs | Regain pace and add communities in the existing footprint. Incentives and SG&A deleverage through trough then partially unwind. | PHM 2025 10-K Item 7; PHM Q3 2026 10-Q MD&A; D.R. Horton fiscal 2026. |
+| A | Reinvestment, financing, moat | Replenish lots on acceptable terms, manage exposure between owned and optioned, refinance on commercial terms. M1 rolls as finite projects; M2 persists through P10 and conditionally beyond. | PHM 2025 investor presentation pp. 14–16; PHM Q3 2026 10-Q notes 2 and 4. |
+| B | Revenue and costs | Demonstrate the new community rollout across multiple independent markets, spreading amenity cost over volumes; use lighter lot finance. More openings and healthy absorption drive most incremental sales. | PHM 2025 Explore launch and 2026 Utah opening; D.R. Horton FY2015/FY2026; Lennar Millrose. |
+| B | Reinvestment, financing, moat | Higher gross opening and option deposit spend, more external land capital with reasonable takedowns. Earlier cuts to buybacks if needed. M1 renews and M2 persists through P10 and conditionally beyond. | PHM Q3 2026 notes 2 and 4; Lennar 2025 10-K and Millrose. |
+| C | Revenue and costs | Persistent density/land sourcing disadvantage through a normal industry recovery. Scale down marginal communities, weaker pricing and higher unit overhead. | PHM FY25 Item 7 Texas, West, Florida; Lennar and D.R. Horton peer land models. |
+| C | Reinvestment, financing, moat | Walk from options and release capital where possible, impair some owned projects; preserve liquidity and refinancing. M2 fails by P5. M1 expires normally with no material incremental protection to renew. | PHM FY25 and Q3 2026 filings; PHM FY2011 inventory impairment precedent. |
+| D | Financing, operating assets and moat | Large owned-land marks and slow conversion outlast liquidity; warehouse or revolver liquidity shrinks before replacement. Sell assets or reorganize. Exclusive sites may transfer. | PHM FY2011 10-K and Q3 FY2026 notes 2 and 4; TOUSA Jan. 2008 8-K. |
+

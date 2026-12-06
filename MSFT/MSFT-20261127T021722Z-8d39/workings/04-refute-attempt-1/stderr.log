@@ -1,0 +1,6 @@
+2026-11-27T03:18:06.718705Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MSFT\MSFT-20261127T021722Z-8d39\workings\04-refute-recompute.ps1:
+foreach ($Case in $Cases) {
+    $Base = $CorrectedResults[$Case.Id]
+    $S = $CorrectedSensitivity[$Case.Id]
+    [pscustomobject]@{Id=$Case.Id;Modeled=$ModeledValues[$Case.Id];Corrected=$Base.PerShare;Change=([decimal]$Base.PerShare-[decimal]$ModeledValues[$Case.Id]);P11Nopat=$Base.P11Nopat;TerminalReinvestmentShare=$Base.TerminalReinvestmentShare;P11NetInvestment=$Base.P11NetInvestment;TerminalValue=$Base.TerminalValue;Minus100bp=$S[0].PerShare;Plus100bp=$S[1].PerShare;NoBorrow=$S[2].PerShare;HoldPeriod5=$S[3].PerShare;MaxBalanceError=$Base.MaxBalanceError} | Format-List
+}

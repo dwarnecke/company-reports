@@ -1,0 +1,10 @@
+# Capital and moats
+
+At September 30 cash equivalents were $3.39bn and deposits lifted available-before-restrictions gross liquidity to $7.72bn. Debt was $3.26bn carrying value excluding leases. The $1.5bn USD face amount matures in three $500m tranches in 2030, 2031 and 2036. Current bank borrowings were $878m and long-term bank borrowings were $881m. Latest reported Q3 weighted diluted ADS equivalents are 1.580bn. Point-in-time roll-forward proxy is approximately 1.55bn using disclosed buybacks and EPS dilution. Undrawn committed facilities and the December 4 exact diluted count are unverified.
+
+| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability |
+|---|---|---|---|---|---|---|
+| M1. Listener history and distribution | Music | Customer captivity | Retention and lower reacquisition cost | Rebuilding collections/history and repeat discovery, reinforced by existing Tencent-linked distribution | Functional portability or a rival captures discovery and converts repeat listeners. Multihoming is already possible. | Outcome-dependent |
+| M2. First-release windows | Music | Legal and regulatory position | Temporary differentiated access that can aid conversion | Signed time-limited early release rights on specific tracks | Individual window expires, consumer relevance fades or regulator restricts rights | Time-boxed |
+
+Sources retrieved 2026-12-04. [TME FY2025 20-F, Items 3.D, 4.B and 5, Notes 11, 22 and 25](https://www.sec.gov/Archives/edgar/data/1744676/000119312526160257/tme-20251231.htm), [TME interim 2026, Notes 18, 21 and 25](https://www.sec.gov/Archives/edgar/data/1744676/000119312526378354/d18190dex991.htm), [TME Q3 2026 6-K, pp. 7–10](https://www.sec.gov/Archives/edgar/data/1744676/000095010326017589/dp256931_ex9901.htm), [TME Q3 prepared remarks, pp. 2–6](https://filecache.investorroom.com/mr5irasia_tencent_tc/221/download/TME%20Transcript%203Q26.pdf), [SAMR Ximalaya decision, §§III, IV and VI](https://www.samr.gov.cn/fldes/tzgg/ftj/art/2026/art_871d4600a487446587a93e044216a5e5.html).

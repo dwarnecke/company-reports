@@ -1,0 +1,6 @@
+[
+  {"name": "Repeat Consolidation", "probability": 0.30, "fair_value": 7.70},
+  {"name": "Focused Integration", "probability": 0.50, "fair_value": 7.54},
+  {"name": "Network Erosion", "probability": 0.15, "fair_value": 2.31},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

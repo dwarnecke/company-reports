@@ -1,0 +1,7 @@
+[
+  {"name": "Oncology Platform", "probability": 0.34, "fair_value": 47.13},
+  {"name": "Melanoma Franchise", "probability": 0.41, "fair_value": 15.26},
+  {"name": "Vaccine Pivot", "probability": 0.17, "fair_value": 5.28},
+  {"name": "Funded Retrenchment", "probability": 0.06, "fair_value": 0.00},
+  {"name": "Capital Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

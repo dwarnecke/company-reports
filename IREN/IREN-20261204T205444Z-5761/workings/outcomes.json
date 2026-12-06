@@ -1,0 +1,7 @@
+[
+  {"name": "Power Led Cloud", "probability": 0.30, "fair_value": 131.36},
+  {"name": "Competitive Cloud", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Powered Hosting", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Contract Reset", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

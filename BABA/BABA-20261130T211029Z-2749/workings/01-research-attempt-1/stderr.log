@@ -1,0 +1,8 @@
+2026-11-30T21:18:13.962444Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BABA\BABA-20261130T211029Z-2749\workings\01-research-baseline.ps1:
+$baselineRows = foreach ($line in $annual.Keys) {
+    [pscustomobject] @{
+2026-11-30T21:19:47.477813Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:19:47.941218Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:20:56.752089Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:20:59.569304Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:24:15.345296Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

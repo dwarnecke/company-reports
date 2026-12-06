@@ -1,0 +1,12 @@
+﻿# Independent challenge frozen before outside valuation research
+
+Valuation date and retrieval date 2026-12-04. Independently rebuilt FY28 fiscal quarters, partial year standalone and acquired revenues, recurring revenue cohorts, operating costs, tax, opening-debt interest, operating balance sheet and every discounted owner cash flow. The independent initial run matches all six original valuations and the $52.523389187 weighted value. Verified 9.70% discount rate, probabilities totalling one, and period 5/10 revenue differences under 25%. No changes to the six mutually exclusive operating paths, probabilities or terminal moat assumptions supported by primary evidence.
+
+- Confirmed an early federal research-credit timing error. Cap modeled credits to residual eligible U.S. federal liability; the $100m amount remains available over time. First correction produces $52.522520056 weighted.
+- Confirmed debt-vintage and day-count errors. Borrowing and repayment totals stay fixed, but prepayment goes against callable CRWD notes in P1 under the base scheduled-refinance case. Preserve the full target convertible face to scheduled refinancing. Track the remaining original legacy face rather than assigning new draws the legacy coupon. Use 224/366 and 142/366 in leap-year P2. After both corrections weighted value $52.522425452.
+- Target 10-Q confirms a share-exchange event with a post-close conversion right and possible capped-call adjustments. Base still assumes cash principal and scheduled refinancing; holder elections and actual cap application are unresolved. These are contingency mechanics inside closing paths, not distinct operating causes.
+- Microsoft Windows endpoint platform documentation confirms provider-level deployment standardization while CrowdStrike remains a participant. It does not establish portability of Falcon customer policies, records, integrations or workflows. Keep the conditional moat gate and no premium for displaced outcomes.
+- Official sources reviewed: CRWD and ZS October 2026 quarterly filings, CRWD November 23 earnings release, ZS merger filing and investor communications, IRS Form 3800 instructions, December Treasury daily curve, Damodaran December 1 adjusted payout; no verified post-valuation fact was found that changes an outcome.
+
+Independent recomputation from drivers only: 03-refute-recompute.ps1. Stage 0 prior conventions; stage 1 federal credit correction; stage 2 debt correction.
+

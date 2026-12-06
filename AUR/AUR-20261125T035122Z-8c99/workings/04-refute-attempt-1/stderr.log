@@ -1,0 +1,5 @@
+2026-11-25T04:35:15.758010Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AUR\AUR-20261125T035122Z-8c99\workings\04-refute-audit.ps1:
+        [decimal]$ExcessAssets,
+        [bool]$CorrectAmortization,
+        [bool]$HoldPreFadeRatios = $false,
+        [bool]$NoBorrowing = $false

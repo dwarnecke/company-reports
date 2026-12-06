@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Cloud", "probability": 0.30, "fair_value": 253.06},
+  {"name": "Partner Platform", "probability": 0.10, "fair_value": 144.46},
+  {"name": "Commodity Compute", "probability": 0.45, "fair_value": 0.00},
+  {"name": "Buildout Retrenchment", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

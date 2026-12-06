@@ -1,0 +1,8 @@
+2026-11-10T01:10:36.881914Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\XOM\XOM-20261109T234035Z-9bb3\workings\06-review-final.ps1:
+        $terminalNetIncome = $terminalRevenue * [decimal]$Scenario.TerminalNetMargin
+        $terminalDa = $terminalRevenue * [decimal]$Scenario.TerminalDaRatio
+        $terminalEndingNwc = $terminalRevenue * [decimal]$Scenario.TerminalNwcRatio
+        $terminalWcInvestment = $terminalEndingNwc - [decimal]$row10.InvestedCapital + [decimal]$row10.InvestedCapital - $openingNwc
+        # The preceding identity leaves terminal NWC change stated from the
+        # terminal revenue and the period-10 NWC ratio.
+        $terminalOtherReinvestment = $terminalRevenue * [decimal]$Scenario.OtherRatio[9]

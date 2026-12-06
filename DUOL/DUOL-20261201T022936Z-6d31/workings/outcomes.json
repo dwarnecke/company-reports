@@ -1,0 +1,7 @@
+[
+  {"name": "Language Franchise", "probability": 0.55, "fair_value": 120.89},
+  {"name": "Multi-Subject Platform", "probability": 0.15, "fair_value": 150.95},
+  {"name": "Habit Displacement", "probability": 0.25, "fair_value": 40.29},
+  {"name": "Gatekeeper Capture", "probability": 0.04, "fair_value": 78.32},
+  {"name": "Forced Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

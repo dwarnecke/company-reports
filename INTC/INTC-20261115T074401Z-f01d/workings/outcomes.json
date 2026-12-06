@@ -1,0 +1,7 @@
+[
+  {"name": "External scale", "probability": 0.18, "fair_value": 27.84},
+  {"name": "Product engine", "probability": 0.32, "fair_value": 20.34},
+  {"name": "Fab-lite reset", "probability": 0.25, "fair_value": 17.21},
+  {"name": "Capital drag", "probability": 0.20, "fair_value": 0.23},
+  {"name": "Forced restructuring", "probability": 0.05, "fair_value": 0.00}
+]

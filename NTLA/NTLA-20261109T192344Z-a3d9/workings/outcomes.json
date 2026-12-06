@@ -1,0 +1,51 @@
+[
+  {
+    "id": "O1",
+    "name": "Dual franchise",
+    "description": "Lonvo-z forms a broad positive-cash HAE franchise and nex-z also becomes a positive-cash ATTR franchise without a capital break.",
+    "probability": 0.16,
+    "fair_value": 24.26
+  },
+  {
+    "id": "O2",
+    "name": "HAE franchise",
+    "description": "Lonvo-z forms a broad positive-cash HAE franchise while nex-z does not become a qualifying ATTR franchise and no capital break occurs.",
+    "probability": 0.4,
+    "fair_value": 15.41
+  },
+  {
+    "id": "O3",
+    "name": "ATTR rescue",
+    "description": "Lonvo-z does not form a broad HAE franchise, but nex-z becomes the positive-cash ATTR franchise without a capital break.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Niche HAE",
+    "description": "Lonvo-z launches but remains a niche or uneconomic HAE product, nex-z does not qualify, and no replacement platform or capital break supersedes it.",
+    "probability": 0.18,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Platform renewal",
+    "description": "Neither lead asset becomes a franchise, but another owned or partnered program reaches the partition rule's qualifying validation event without a capital break.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O6",
+    "name": "Asset runoff",
+    "description": "No capital break occurs, neither lead asset qualifies, lonvo-z does not otherwise launch, and no replacement program validates before P10.",
+    "probability": 0.07,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O7",
+    "name": "Capital break",
+    "description": "Bankruptcy, liquidation, accelerated default, creditor restructuring or another insolvency event materially impairs common equity by P10.",
+    "probability": 0.06,
+    "fair_value": 0.0
+  }
+]

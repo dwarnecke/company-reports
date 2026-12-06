@@ -1,0 +1,7 @@
+[
+  {"name": "Hybrid Expansion", "probability": 0.60, "fair_value": 57.20},
+  {"name": "Franchise Acceleration", "probability": 0.20, "fair_value": 66.10},
+  {"name": "Platform Dependence", "probability": 0.15, "fair_value": 29.80},
+  {"name": "KFC Exclusivity Loss", "probability": 0.03, "fair_value": 34.18},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

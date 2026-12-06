@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Exchange Flywheel",
+    "description": "Broad lawful Predictions access and repaid cohorts combine with the scaled sportsbook and iGaming core to produce positive sustainable owner cash.",
+    "probability": 0.23,
+    "fair_value": 61.28
+  },
+  {
+    "id": "O2",
+    "name": "Core Harvest",
+    "description": "DraftKings withdraws materially from sports Predictions while the licensed sportsbook and iGaming core compounds with positive sustainable owner cash.",
+    "probability": 0.34,
+    "fair_value": 30.89
+  },
+  {
+    "id": "O3",
+    "name": "Costly Coexistence",
+    "description": "Sports Predictions remains active under fragmented legal access, taxes, restrictions and continuing promotion while consolidated owner cash stays positive.",
+    "probability": 0.27,
+    "fair_value": 19.44
+  },
+  {
+    "id": "O4",
+    "name": "Platform Erosion",
+    "description": "Predictions losses and competitive spending erode the core, leaving the solvent business without sustainable terminal owner cash.",
+    "probability": 0.13,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Financial Restructuring",
+    "description": "Negative owner cash and unavailable ordinary refinancing trigger a distressed exchange, restructuring, bankruptcy or liquidation with zero common recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Capital-light network", "probability": 0.23, "fair_value": 20.52},
+  {"name": "Deposit-bank expansion", "probability": 0.39, "fair_value": 14.09},
+  {"name": "Checkout commoditization", "probability": 0.24, "fair_value": 2.05},
+  {"name": "Credit retrenchment", "probability": 0.11, "fair_value": 0.00},
+  {"name": "Resolution event", "probability": 0.03, "fair_value": 0.00}
+]

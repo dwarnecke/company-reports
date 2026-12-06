@@ -1,0 +1,37 @@
+[
+  {
+    "id": "EC",
+    "name": "Ecosystem Compounding",
+    "description": "Commerce investment raises frequency, conversion and seller density, logistics and ads monetize that activity, and seasoned card cohorts support durable operating and owner-cash margin expansion.",
+    "probability": 0.28,
+    "fair_value": 2535.98
+  },
+  {
+    "id": "BA",
+    "name": "Balanced Adaptation",
+    "description": "MercadoLibre remains a leading multi-country commerce and fintech platform, selectively reprices and reallocates investment, and coexists profitably with strong rivals without meeting the compounding tests.",
+    "probability": 0.4,
+    "fair_value": 1103.4
+  },
+  {
+    "id": "PS",
+    "name": "Platform Squeeze",
+    "description": "Commerce remains viable and credit avoids retrenchment, but persistent subsidies, low-price supply, take-rate discounts, marketing or platform operating costs suppress margins and owner cash.",
+    "probability": 0.19,
+    "fair_value": 195.89
+  },
+  {
+    "id": "CR",
+    "name": "Credit Retrenchment",
+    "description": "Underwriting losses, credit funding or regulation forces a material non-defaulting loan and card contraction while commerce survives with a smaller fintech loop.",
+    "probability": 0.11,
+    "fair_value": 472.98
+  },
+  {
+    "id": "FF",
+    "name": "Funding Failure",
+    "description": "A default, distressed exchange, enforcement, restructuring, insolvency, resolution, liquidation or going-concern funding failure leaves common equity with no supported recovery.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

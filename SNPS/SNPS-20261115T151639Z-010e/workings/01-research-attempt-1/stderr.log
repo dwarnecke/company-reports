@@ -1,0 +1,2 @@
+2026-11-15T15:37:48.840480Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SNPS\SNPS-20261115T151639Z-010e\workings\01-research-baseline.ps1:
+$ttm.MechanicalOwnerCashBeforeOtherReinvestment = $ttm.NetIncomeAttributable + $ttm.DepreciationAmortization - $ttm.Capex - $ttm.NarrowWorkingCapitalInvestment + $ttm.NetBorrowing

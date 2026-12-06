@@ -1,0 +1,7 @@
+[
+  {"name": "Research Supplier", "probability": 0.45, "fair_value": 2.82},
+  {"name": "Competitive Utility", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Protected Platform", "probability": 0.15, "fair_value": 0.37},
+  {"name": "Software Pivot", "probability": 0.10, "fair_value": 3.27},
+  {"name": "Financial Failure", "probability": 0.10, "fair_value": 0.00}
+]

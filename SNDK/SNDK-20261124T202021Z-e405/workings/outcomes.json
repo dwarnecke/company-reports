@@ -1,0 +1,7 @@
+[
+  {"name":"Contracted Platform","probability":0.25,"fair_value":273.68},
+  {"name":"Cycle Normalizes","probability":0.45,"fair_value":105.83},
+  {"name":"HBF Platform","probability":0.10,"fair_value":252.85},
+  {"name":"Moat Erosion","probability":0.15,"fair_value":25.18},
+  {"name":"Financial Distress","probability":0.05,"fair_value":0.00}
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Dual-engine renewal",
+    "description": "FICO retains its mortgage-score standard while Platform renewal produces a second durable growth engine.",
+    "probability": 0.29,
+    "fair_value": 684.34
+  },
+  {
+    "id": "O2",
+    "name": "Score-funded plateau",
+    "description": "FICO retains meaningful score pricing and paid share, but Platform renewal fails and Software remains a weak contributor.",
+    "probability": 0.24,
+    "fair_value": 557.69
+  },
+  {
+    "id": "O3",
+    "name": "Software-led pivot",
+    "description": "Mortgage-score economics are displaced or commoditized while successful Platform renewal becomes the replacement engine.",
+    "probability": 0.18,
+    "fair_value": 299.96
+  },
+  {
+    "id": "O4",
+    "name": "Franchise contraction",
+    "description": "Score economics are displaced and Platform renewal fails, leaving a smaller and lower-margin franchise.",
+    "probability": 0.24,
+    "fair_value": 163.33
+  },
+  {
+    "id": "O5",
+    "name": "Capital restructuring",
+    "description": "A P2 capital break restructures or extinguishes old common equity, with retained pre-event cash producing no separate common receipt.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  }
+]

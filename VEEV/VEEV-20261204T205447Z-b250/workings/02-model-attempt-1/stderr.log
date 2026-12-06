@@ -1,0 +1,5 @@
+2026-12-04T21:34:43.756815Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:44.471576Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:45.540331Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:47:45.601963Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\VEEV\VEEV-20261204T205447Z-b250\workings\02-model-dcf.ps1:
+param([switch]$Schedules, [switch]$Screen, [switch]$WriteTables)

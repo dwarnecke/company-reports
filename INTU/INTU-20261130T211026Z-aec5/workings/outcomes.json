@@ -1,0 +1,7 @@
+[
+  {"name": "Embedded Workflows", "probability": 0.50, "fair_value": 411.22},
+  {"name": "Expert Conversion", "probability": 0.20, "fair_value": 458.38},
+  {"name": "Consumer Bypass", "probability": 0.20, "fair_value": 305.99},
+  {"name": "Ledger Displacement", "probability": 0.09, "fair_value": 168.89},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

@@ -1,0 +1,14 @@
+# Falsification directions before the targeted source review
+
+Initial one-at-a-time ranking was retained spread, acquisition price, refinancing spread, SBC, and organic price/mix/volume. Opening revenue level is also a candidate after adding a separate bridge sensitivity. The order will be checked with the complete tax and scenario model. Entries below are written before looking up new test sources.
+
+| Input | Evidence that raises it | Evidence that lowers it |
+|---|---|---|
+| Retained spread | Same-perimeter cost and delivery savings verified after integration, with gross-spread retention and limited customer concessions. | Significant price concessions, margin parity following integration, higher structural labor, freight or supplier cost, or an installed mix shift that explains the apparent spread. |
+| Purchase cost per retained revenue | Cash-free/debt-free arm's-length adjacent deals, including assumed debt and earnouts, near premium platform cost per sales, or proven retention losses at low quoted multiples. | Closed repeatable bolt-ons with disclosed sales, low all-in cost and credible retention. |
+| Refinancing spread | Recent issuer or close-peer unsecured issue spreads, SOFR floors and documented stress lending costs above the starting blend after adjusting for collateral. | New issue terms with similar leverage, tenor, lien position and issuance costs at or below the assumed spread, or signed repricing. |
+| Economic SBC | Contracted grant, vesting and compensation economics implying recurring annual expense above the modeled rate on a full-perimeter base. | Large front-loaded retention and transformation awards rolling off, accompanied by lower recurring new grant volumes and scaled peer compensation. |
+| Organic growth increment | Branch-normalized unit or job growth that persists beyond weather and acquisitions, durable penetrated account sales or price/mix after rebates. | Flat or negative unit demand even with positive reported dollars, pronounced contraction in serviceable end markets or evidence of losing local share. |
+| P1 starting revenue level | Underlying fourth-quarter and winter sales or booked commercial backlog that justify sales materially beyond the Q3 seasonality bridge. | Weak demand or productivity restrictions, short weather-selling windows, or weak comparable quarterly progression despite holding perimeter constant. |
+
+Other candidates if the rank changes include terminal incremental return, tax, reinvestment and financing. Return rises with invested-capital-inclusive incremental cash returns and falls with expensive repeat goodwill. The cash tax rate rises with structural disallowance or state burden and falls with reachable tax attributes. Cash reinvestment rises with fleet refresh and selling inventory requirements and falls with proven higher turns or lower maintenance rates. Greater borrowing only adds value if funded at a sustainable spread.

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Formal Restructuring",
+    "description": "A formal default, restructuring or liquidation occurs by P4 after cash and ordinary funding prove insufficient.",
+    "probability": 0.01,
+    "fair_value": 198.99
+  },
+  {
+    "id": "O2",
+    "name": "Supply Fracture",
+    "description": "Operations continue until the 2034 Flash Ventures boundary, when inadequate replacement wafer rights cause a material supply fracture.",
+    "probability": 0.04,
+    "fair_value": 868.17
+  },
+  {
+    "id": "O3",
+    "name": "HBF Platform",
+    "description": "HBF reaches at least two commercial customers, 10% of revenue and positive gross profit by P5 before fading to cycle economics.",
+    "probability": 0.14,
+    "fair_value": 2341.23
+  },
+  {
+    "id": "O4",
+    "name": "Competitive Displacement",
+    "description": "Firm-specific qualification and customer losses cause Sandisk to undergrow NAND demand and contract before stabilizing.",
+    "probability": 0.09,
+    "fair_value": 688.41
+  },
+  {
+    "id": "O5",
+    "name": "Contract Reset",
+    "description": "NBM expiry or renegotiation returns most bits and earnings to cyclical market pricing while Sandisk remains solvent and supplied.",
+    "probability": 0.22,
+    "fair_value": 942.66
+  },
+  {
+    "id": "O6",
+    "name": "Contracted Incumbent",
+    "description": "NBMs renew, wafer supply continues and conventional data-center NAND remains the main earnings engine without a structural terminal moat.",
+    "probability": 0.5,
+    "fair_value": 1908.9
+  }
+]

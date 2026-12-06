@@ -1,0 +1,57 @@
+﻿{
+    "Historical":  {
+                       "NetDebtCarryingIncludingFinanceLeasesSeptember":  43.338,
+                       "JuneNetDebtComparable":  29.750,
+                       "NetIncome":  -2.527,
+                       "NetDebtPrincipalSeptember":  43.321,
+                       "EBIT":  -0.076,
+                       "VertexWeightedSeptemberDebtAndShares":  12.744276898093416155542023874,
+                       "CashCapex":  27.618,
+                       "Revenue":  9.886,
+                       "VertexBullSeptemberDebtAndShares":  63.721384490467080777710119369
+                   },
+    "Consensus":  [
+                      {
+                          "P":  1,
+                          "Revenue":  26.256934782608695652173913044,
+                          "NetIncome":  -1.8672891304347826086956521739,
+                          "EPS":  -3.0455240374725863054730552684,
+                          "ConsensusImpliedTax":  0.0944804347826086956521739130,
+                          "CaseBTax":  0.0354415693865396069088743300,
+                          "BRevenue":  23.627712924359737939249553305,
+                          "BIncome":  -2.7400178149267893281563847117,
+                          "BEPS":  -4.4689330551180549197710463567,
+                          "GoingConcernWeight":  0.80,
+                          "WeightedRevenueContribution":  18.757941572364502680166765932,
+                          "WeightedIncomeContribution":  -2.2716504644865972358028524601,
+                          "ConditionalRevenue":  23.447426965455628350208457415,
+                          "ConditionalIncome":  -2.8395630806082465447535655751,
+                          "ConditionalEPS":  -4.631290075521682963596493262,
+                          "Gap":  0.8727286844920067194607325378,
+                          "Scale":  -0.3049010606341738563057604801,
+                          "UnallocatedBasisAndMargin":  1.1776297451261805757664930179
+                      },
+                      {
+                          "P":  2,
+                          "Revenue":  43.930195652173913043478260870,
+                          "NetIncome":  -0.4587425000000000000000000000,
+                          "EPS":  -0.7482029900934314737706226138,
+                          "ConsensusImpliedTax":  -0.3162094565217391304347826087,
+                          "CaseBTax":  0.050160,
+                          "BRevenue":  33.44,
+                          "BIncome":  -3.0281757693220545584217553009,
+                          "BEPS":  -4.9389148926363666294675890991,
+                          "GoingConcernWeight":  0.80,
+                          "WeightedRevenueContribution":  25.524125,
+                          "WeightedIncomeContribution":  -3.0519861978721017437306489943,
+                          "ConditionalRevenue":  31.90515625,
+                          "ConditionalIncome":  -3.8149827473401271796633112429,
+                          "ConditionalEPS":  -6.2221867359460637793486401541,
+                          "Gap":  2.5694332693220545584217553009,
+                          "Scale":  -0.9499448651124584623412858846,
+                          "UnallocatedBasisAndMargin":  3.5193781344345130207630411855
+                      }
+                  ],
+    "Printed":  "[{\"name\":\"Platform Adoption\",\"probability\":0.15,\"fair_value\":4.74},{\"name\":\"Contracted Specialist\",\"probability\":0.40,\"fair_value\":0.00},{\"name\":\"Commodity Provider\",\"probability\":0.25,\"fair_value\":0.00},{\"name\":\"Balance Sheet Restructuring\",\"probability\":0.20,\"fair_value\":0.00}]",
+    "WeightedFromPrinted":  0.7110
+}

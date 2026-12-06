@@ -1,0 +1,7 @@
+[
+  {"name":"Platform Standard","probability":0.20,"fair_value":4.64},
+  {"name":"Compute Leader","probability":0.25,"fair_value":0.00},
+  {"name":"Research Franchise","probability":0.30,"fair_value":0.00},
+  {"name":"Modality Eclipse","probability":0.20,"fair_value":1.92},
+  {"name":"Capital Failure","probability":0.05,"fair_value":0.00}
+]

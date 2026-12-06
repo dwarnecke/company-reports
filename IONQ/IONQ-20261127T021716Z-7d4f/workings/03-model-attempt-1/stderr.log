@@ -1,0 +1,2 @@
+2026-11-27T03:00:41.840818Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\IONQ\IONQ-20261127T021716Z-7d4f\workings\03-model-dcf.ps1:
+        $sbc = $revenue * $Case.SBC[$ratioIndex]

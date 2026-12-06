@@ -1,0 +1,6 @@
+2026-11-10T21:22:48.971343Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\PHM\PHM-20261110T211347Z-7d1a\workings\01-research-baseline.ps1:
+foreach ($c in $competitors) {
+    Write-Output ("{0}: closings {1:N0}; approximate share {2:N2}%; ASP {3}; reported gross margin {4:N2}%" -f $c.Name,$c.Closings,($c.Closings/$usNewHomesSold*100),$aspText,$c.GrossMargin)
+}
+2026-11-10T21:25:44.390021Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\PHM\PHM-20261110T211347Z-7d1a\workings\01-research-baseline.ps1:
+Write-Output ("TTM home gross margin {0:N2}%; ASP ${1:N1}k; gross profit/home ${2:N1}k" -f $ttmGrossMargin,$ttmAspThousands,$ttmGrossProfitPerHomeThousands)

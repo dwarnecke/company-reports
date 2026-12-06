@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated Flywheel",
+    "description": "Stars, CenterWell, and value-based care produce persistent cost, retention, and center-economics advantages, and the P5/P10 integrated-care tests pass.",
+    "probability": 0.28,
+    "fair_value": 478.2
+  },
+  {
+    "id": "O2",
+    "name": "Bid Recovery",
+    "description": "Benefit pricing, targeted exits, acquisition-cost normalization, and overhead reduction restore ordinary payer economics without passing the integrated-care test.",
+    "probability": 0.47,
+    "fair_value": 330.83
+  },
+  {
+    "id": "O3",
+    "name": "Repricing Loop",
+    "description": "Funding and cost trend repeatedly outrun bids, causing further benefit reductions, exits, and weak scale economics while the company remains solvent.",
+    "probability": 0.23,
+    "fair_value": 72.56
+  },
+  {
+    "id": "O4",
+    "name": "Capital Break",
+    "description": "A severe underwriting, legal, or regulatory loss triggers default, recapitalization, restructuring, or statutory intervention by P3 and old common receives no recovery.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,13 @@
+# Evidence to look for before targeted searches
+
+The initial one-at-a-time screen at 9.70% ranks A cloud price, A paid cloud accounts, A installed-system price, A/B cash cloud delivery cost, and A system acceptances. These tests vary separate price, volume or cash cost drivers. The low and high bounds are conditional operating levels, not changes to scenario probabilities.
+
+| Driver | Evidence that would raise the figure | Evidence that would lower it |
+|---|---|---|
+| A annual revenue per paying organization, $2.60m at P10 | Signed multiyear production capacity commitments at million-dollar annual fees, or verified reserved-hour utilization and long-term fees | Effective per-hour price cuts, inexpensive comparable alternatives, or available contracts mostly for small test credit allocations |
+| A paying organizations, 600 at P10 | Several hundred paid organizations with renewal or repeated workload use at enough contract value, or credible early conversion path in a close compute analogue | Access sign-ups materially exceeding purchasing organizations, narrow procurement counts or heavy concentration in a small set of national buyers |
+| A recognized revenue per installation, $40m at P10 | Recent binding system-only procurement or contract allocations in the tens of millions with customer acceptance terms and an upgrade premium | Signed fully outfitted competing systems well below the midpoint, purchase rather than publicity values, or large bundle values largely allocated to recurring service |
+| A/B mature cloud cash delivery cost, A anchor 32% of neutral cloud revenue | Low paid utilization, energy, outside hosting and support costs, or audited pre-depreciation direct cost ratios consistently above one third at scale | High occupied capacity, auditable low incremental costs and a cloud fleet recovering more than two-thirds of revenue before depreciation |
+| A P10 installed systems annually, 25 | Independent awards, deployments and factory output supporting repeatable annual double-digit production and commissioning | Customer/industrial records showing multi-year installation lead times, narrow install base, or vendor capacity remaining in single digits |
+
+After the two price revisions, I also test the direct cost of installed systems. A higher estimate would be supported by filed contracts or segment disclosures showing recurring field labor, fabrication yield or outsourced bill of materials above one half of system economics. A lower estimate would be supported by contract manufacturer build cost, repeat installation hours or system costs at a scaled supplier below the midpoint. I will distinguish gross margin inclusive of depreciation from a hardware cash cost per accepted system.

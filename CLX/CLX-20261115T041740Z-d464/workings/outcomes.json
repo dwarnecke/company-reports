@@ -1,0 +1,7 @@
+[
+  {"name": "Health-led Renewal", "probability": 0.25, "fair_value": 112.41},
+  {"name": "Managed Repair", "probability": 0.45, "fair_value": 83.00},
+  {"name": "Brand Erosion", "probability": 0.18, "fair_value": 45.14},
+  {"name": "Acquisition Strain", "probability": 0.09, "fair_value": 29.95},
+  {"name": "Financing Break", "probability": 0.03, "fair_value": 0.00}
+]

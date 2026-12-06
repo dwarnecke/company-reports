@@ -1,0 +1,11 @@
+[
+  {"name": "Selective Continuity", "probability": 0.35, "fair_value": 317.75},
+  {"name": "Acquisition Program", "probability": 0.15, "fair_value": 322.07},
+  {"name": "Contracted Power Buildout", "probability": 0.10, "fair_value": 322.00},
+  {"name": "Auto Cost Disadvantage", "probability": 0.10, "fair_value": 304.16},
+  {"name": "Reinsurance Capacity Loss", "probability": 0.05, "fair_value": 295.95},
+  {"name": "Rail Gateway Erosion", "probability": 0.10, "fair_value": 305.25},
+  {"name": "Utility Capital Restriction", "probability": 0.10, "fair_value": 309.09},
+  {"name": "Aerospace Supplier Substitution", "probability": 0.04, "fair_value": 310.37},
+  {"name": "Parent Financial Distress", "probability": 0.01, "fair_value": 0.00}
+]

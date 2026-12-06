@@ -1,0 +1,11 @@
+2026-11-15T07:45:37.890961Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:45:52.920049Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:47:48.526412Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:47:56.555219Z ERROR codex_core::tools::router: error=Fatal error: http 429 Too Many Requests: Some("{\"detail\":\"Rate limit exceeded\"}")
+2026-11-15T07:50:38.849114Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\ANT\ANT-20261115T074401Z-b434\workings\01-research-baseline.ps1:
+# Preliminary post-offering economic shares from the prospectus cover/capitalization.
+[decimal]$classA = 6626640437
+[decimal]$classN = 5307329452
+$economicShares = $classA + $classN
+Write-Output ("Post-offering economic shares before option/RSU dilution: {0} + {1} = {2}" -f
+    $classA,$classN,$economicShares)

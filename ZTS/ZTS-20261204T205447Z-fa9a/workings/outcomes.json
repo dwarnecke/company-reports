@@ -1,0 +1,8 @@
+[
+  {"name": "Franchise Renewal", "probability": 0.25, "fair_value": 123.49},
+  {"name": "Core Retention", "probability": 0.40, "fair_value": 96.51},
+  {"name": "Channel Displacement", "probability": 0.20, "fair_value": 70.41},
+  {"name": "Portfolio Rotation", "probability": 0.09, "fair_value": 95.44},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Pain Restriction", "probability": 0.05, "fair_value": 85.51}
+]

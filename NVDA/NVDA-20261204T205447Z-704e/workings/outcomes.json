@@ -1,0 +1,8 @@
+[
+  {"name": "Platform Standard", "probability": 0.40, "fair_value": 198.66},
+  {"name": "Substitutable Compute", "probability": 0.30, "fair_value": 87.39},
+  {"name": "Funding Retrenchment", "probability": 0.15, "fair_value": 83.95},
+  {"name": "Export Fragmentation", "probability": 0.10, "fair_value": 69.42},
+  {"name": "Foundry Interruption", "probability": 0.04, "fair_value": 59.13},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

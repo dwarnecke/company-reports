@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Power platform",
+    "description": "Data-center and gas-power demand converts the capacity build into utilization, service growth, and durable owner-cash margins.",
+    "probability": 0.3,
+    "fair_value": 371.14
+  },
+  {
+    "id": "O2",
+    "name": "Core persists",
+    "description": "Power growth normalizes while construction, mining, services, and dealer economics persist without another outcome's qualifying disruption.",
+    "probability": 0.39,
+    "fair_value": 254.63
+  },
+  {
+    "id": "O3",
+    "name": "Cycle resets",
+    "description": "A broad equipment-cycle contraction creates at least a 15% revenue drawdown and compressed owner cash flow before recovery.",
+    "probability": 0.19,
+    "fair_value": 182.84
+  },
+  {
+    "id": "O4",
+    "name": "Power overbuild",
+    "description": "Caterpillar completes much of its power capacity build but demand or utilization disappoints, producing power weakness and low cash margins.",
+    "probability": 0.07,
+    "fair_value": 126.77
+  },
+  {
+    "id": "O5",
+    "name": "Ecosystem erosion",
+    "description": "Rival, open-ecosystem, or repair-access displacement persistently erodes dealer and service capture and compresses margins.",
+    "probability": 0.04,
+    "fair_value": 152.14
+  },
+  {
+    "id": "O6",
+    "name": "Solvency break",
+    "description": "Severe operating and financing stress causes default or restructuring with no common-equity recovery.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "AI Expansion",
+    "description": "Search and advertising remain durable while Cloud and TPU scale with productive AI investment and improving owner-cash margins.",
+    "probability": 0.42,
+    "fair_value": 369.71
+  },
+  {
+    "id": "O2",
+    "name": "Cloud Transition",
+    "description": "Search economics erode, but Cloud, Workspace, security and TPU become the principal productive growth and owner-cash engines.",
+    "probability": 0.18,
+    "fair_value": 207.79
+  },
+  {
+    "id": "O3",
+    "name": "Costly Defense",
+    "description": "Search remains durable, but hardware-heavy or overbuilt AI infrastructure earns inadequate returns and suppresses owner cash.",
+    "probability": 0.25,
+    "fair_value": 85.91
+  },
+  {
+    "id": "O4",
+    "name": "Dual Erosion",
+    "description": "Search and advertising erode while Cloud capacity also earns poor returns, forcing retrenchment and weak owner cash.",
+    "probability": 0.12,
+    "fair_value": 14.07
+  },
+  {
+    "id": "O5",
+    "name": "Forced Separation",
+    "description": "A binding remedy separates a core business, creating transaction costs, duplicated overhead and successor securities for common holders.",
+    "probability": 0.025,
+    "fair_value": 167.9
+  },
+  {
+    "id": "O6",
+    "name": "Financial Distress",
+    "description": "A severe operating, legal, cyber or financing shock causes default, restructuring or liquidation with zero modeled common recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

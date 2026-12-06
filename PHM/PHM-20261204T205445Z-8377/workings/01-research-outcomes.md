@@ -1,0 +1,7 @@
+﻿| ID | Name | Operating path | Probability | Rationale (for and against) | Resolved by |
+|---|---|---|---:|---|---|
+| A | Local Franchise | existing scale and entitled-location pipeline renew through the cycle | 0.65 | demonstrated volume and economics; weaker productivity, competitive incentives | restored absorption with positive relative margin and repeatable option renewal by FY2031–36 |
+| B | Community Replication | repeatable rollout of large-format/master-planned communities into additional submarkets with third-party land | 0.15 | proven comparable scaling and actual Explore openings; unproven local economics, execution and lot costs | multiple opening cohorts earn attractive returns while volume grows disproportionately, observable by FY2031 |
+| C | Land Advantage Erodes | competition equalizes lot access and prices away the local margin edge; company withdraws from lower-return communities | 0.15 | peer land financing replication, recent regional deterioration; high starting margin and multi-market diversification | sustained relative margin and pace weakness, lost community economics through next demand recovery, by FY2031–36 |
+| D | Liquidity Break | asset drawdown and unavailable credit force default, creditor-led restructuring or liquidation | 0.05 | TOUSA and Pulte’s crisis losses establish the mechanism; cash, undrawn facility and maturity profile argue against | missed payment, forced exchange/restructuring or court filing through December 2036 |
+

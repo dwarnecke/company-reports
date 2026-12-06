@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Portfolio Renewal",
+    "description": "New protected medicines replace legacy erosion, at least two MedTech platforms scale, and the Orthopaedics separation is completed without a capital constraint.",
+    "probability": 0.36,
+    "fair_value": 179.01
+  },
+  {
+    "id": "O2",
+    "name": "Managed Transition",
+    "description": "Product successes and failures offset, legacy erosion is substantially but incompletely replaced, and MedTech grows near procedure demand without major margin expansion.",
+    "probability": 0.46,
+    "fair_value": 112.63
+  },
+  {
+    "id": "O3",
+    "name": "Erosion Dominates",
+    "description": "Patent and price erosion overwhelms new-product revenue while MedTech competition prevents recovery, but the company remains solvent.",
+    "probability": 0.1,
+    "fair_value": 68.71
+  },
+  {
+    "id": "O4",
+    "name": "Liability Constraint",
+    "description": "Operations remain viable, but incremental legal, regulatory, or product liabilities force financing or capital-allocation constraints.",
+    "probability": 0.075,
+    "fair_value": 91.86
+  },
+  {
+    "id": "O5",
+    "name": "Financial Distress",
+    "description": "A compound operating and liability shock causes default, coercive exchange, restructuring, bankruptcy, or liquidation.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

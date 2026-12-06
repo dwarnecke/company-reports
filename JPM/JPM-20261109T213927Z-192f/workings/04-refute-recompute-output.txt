@@ -1,0 +1,45 @@
+DECIMAL TEST: 10/4=2.5
+BASELINE RECOMPUTATION
+Revenue|FY2025=182,447.0|9M26=157,355.0|9M25=136,649.0|TTM=203,153.0
+CommonNI|FY2025=55,681.0|9M26=51,837.0|9M25=42,991.0|TTM=64,527.0
+DA|FY2025=8,821.0|9M26=7,584.0|9M25=6,509.0|TTM=9,896.0
+CapexProxy|FY2025=10,132.0|9M26=7,562.5|9M25=7,388.0|TTM=10,306.5
+WorkingCapitalInvestmentProxy|FY2025=244,341.0|9M26=271,541.0|9M25=340,743.0|TTM=175,139.0
+LongTermNetBorrowing|FY2025=12,661.0|9M26=34,021.0|9M25=6,402.0|TTM=40,280.0
+TTM mechanical owner cash=-70,742.5
+RATE|Treasury=4.8800%|ERP=4.4100%|r=9.2900%
+PROBABILITY TOTAL=1.0000000000
+FINANCING CLASSIFICATION
+Reported model debt=531,499.0; less client structured notes=168,999.0; corrected debt=362,500.0; FHLB not reclassified=15,102.0
+Corrected IC=734,868.0; L=49.32858690%; IC/RWA=33.74799542%; owner funding/RWA=17.10058617%
+INDEPENDENT RECOMPUTATION
+O1|modeled=350.91876080|recomputed=350.91876080|difference=0.00000000|unfloored=933,447.2|max balance error=0.00000000
+O2|modeled=294.76548434|recomputed=294.76548434|difference=0.00000000|unfloored=784,079.0|max balance error=0.00000000
+O3|modeled=149.97157940|recomputed=149.97157940|difference=0.00000000|unfloored=398,925.8|max balance error=0.00000000
+O4|modeled=170.80785092|recomputed=170.80785092|difference=0.00000000|unfloored=454,350.5|max balance error=0.00000000
+O5|modeled=0.00000000|recomputed=0.00000000|difference=0.00000000|unfloored=-722,050.3|max balance error=0.00000000
+UNAPPLIED STRUCTURED-NOTE CLASSIFICATION SENSITIVITY
+O1|value=350.91876080|unfloored=933,447.2|difference vs modeled=0.00000000
+O2|value=294.76548434|unfloored=784,079.0|difference vs modeled=0.00000000
+O3|value=149.97157940|unfloored=398,925.8|difference vs modeled=0.00000000
+O4|value=170.80785092|unfloored=454,350.5|difference vs modeled=0.00000000
+O5|value=0.00000000|unfloored=-647,456.1|difference vs modeled=0.00000000
+NOPAT TERMINAL DIAGNOSTICS (corrected debt classification)
+O1|NOPAT=125,740.9|net investment=35,767.8|reinvestment rate=28.4457%|g/rate RONIC=10.5464%|delta-NOPAT RONIC=10.2495%
+O2|NOPAT=104,824.9|net investment=29,722.1|reinvestment rate=28.3540%|g/rate RONIC=9.8751%|delta-NOPAT RONIC=9.6245%
+O3|NOPAT=50,410.7|net investment=7,568.9|reinvestment rate=15.0145%|g/rate RONIC=6.6602%|delta-NOPAT RONIC=6.5943%
+O4|NOPAT=86,993.1|net investment=20,484.9|reinvestment rate=23.5478%|g/rate RONIC=8.4934%|delta-NOPAT RONIC=8.1664%
+NOPAT TERMINAL DIAGNOSTICS (original debt classification, isolates formula correction)
+O1|NOPAT=136,094.9|net investment=43,993.4|reinvestment rate=32.3256%|g/rate RONIC=9.2806%|delta-NOPAT RONIC=9.0186%
+O2|NOPAT=113,985.3|net investment=36,557.3|reinvestment rate=32.0720%|g/rate RONIC=8.7304%|delta-NOPAT RONIC=8.5075%
+O3|NOPAT=57,973.8|net investment=9,309.5|reinvestment rate=16.0582%|g/rate RONIC=6.2273%|delta-NOPAT RONIC=6.1657%
+O4|NOPAT=95,925.1|net investment=25,195.9|reinvestment rate=26.2662%|g/rate RONIC=7.6143%|delta-NOPAT RONIC=7.3346%
+PRE-FADE SENSITIVITY RECOMPUTATION
+O1|reported=354.95389315|P6 ratios incl provision rate=360.45774726|P6 growth and ratios=366.44787719
+O2|reported=294.76548434|P6 ratios incl provision rate=299.16727476|P6 growth and ratios=301.38489121
+O3|reported=153.41300303|P6 ratios incl provision rate=158.86522168|P6 growth and ratios=158.20709279
+O4|reported=170.80785092|P6 ratios incl provision rate=174.44741515|P6 growth and ratios=175.40206291
+O5|reported=0.00000000|P6 ratios incl provision rate=0.00000000|P6 growth and ratios=0.00000000
+PRE-FADE WEIGHTED|reported=280.51629104|corrected=288.11031945|change=7.59402841
+WEIGHTED|modeled=278.89278050|recomputed=278.89278050|corrected classification=278.89278050
+O5 ZERO-BORROW CORRECTION|P1 borrowing removed=18,077.3|PV removed=16,540.7|unfloored before=-722,050.3|unfloored after=-738,591.0|reported value=0.00

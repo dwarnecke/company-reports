@@ -1,0 +1,7 @@
+[
+  {"name": "Durable coexistence", "probability": 0.50, "fair_value": 115.79},
+  {"name": "Checkout regains placement", "probability": 0.20, "fair_value": 182.62},
+  {"name": "Default shifts away", "probability": 0.25, "fair_value": 49.99},
+  {"name": "Wallet rules reset", "probability": 0.04, "fair_value": 82.44},
+  {"name": "Franchise distress", "probability": 0.01, "fair_value": 0.00}
+]

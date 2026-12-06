@@ -1,0 +1,8 @@
+# Independent challenge before outside estimates
+
+- All five original values independently reproduced to the cent from the source amounts and raw scenario drivers. December 3 Treasury 5.08% plus December 1 adjusted-payout ERP 4.62% is 9.70%. No probabilities changed.
+- The displayed old table weights to 78.6743, which prints as $78.67. This corrects the former headline display of $78.68 on the new printed-table basis.
+- The original FY2026 post-valuation stub includes 23 regular days and the separately guided 53rd week in revenue and EBIT, while D&A was charged on the regular days only. Add 47/13 or $3.615m of extra-week D&A under the existing straight-line convention. Roll the full adjustment through financing and PP&E. The corrected printed table weights to $78.71.
+- All scenario sizes remain inside 25%. The January succession and announced rival investment map to the existing outcomes. Transaction recovery and distribution portability are uncertain but distinguish the conditional paths. No evidence established a qualifying new outcome or unjustified probability rationale.
+- Walmart's ROI adds rent and D&A to its numerator, so its 15.4% headline does not independently justify a 12% after-tax terminal incremental return. Replace that benchmark with a lease-inclusive calculation from Natural Grocers' filed operating income and capital, together with Sprouts' own historical ROIC. This does not move modeled R or margin.
+- D's shortfalls represent owner contributions under the prescribed convention. Owner willingness is unverified. Sprouts' 3.0x minimum interest-coverage covenant means a credit limit is not evidence that a loss-making operator could draw the revolver freely.

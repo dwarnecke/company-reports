@@ -1,0 +1,44 @@
+[
+  {
+    "id": "A",
+    "name": "AI Platform",
+    "description": "Paid Firefly, Acrobat AI, enterprise agents, credits and freemium conversion become incremental engines while both customer franchises remain healthy.",
+    "probability": 0.27,
+    "fair_value": 486.79
+  },
+  {
+    "id": "B",
+    "name": "Workflow Franchise",
+    "description": "Adobe\u2019s installed workflows retain customers and AI preserves relevance without becoming a separately dominant revenue engine.",
+    "probability": 0.46,
+    "fair_value": 369.83
+  },
+  {
+    "id": "C",
+    "name": "Professional Erosion",
+    "description": "Competing creative, marketing and agentic workflows structurally erode professional seats, pricing or retention while document demand survives.",
+    "probability": 0.15,
+    "fair_value": 208.83
+  },
+  {
+    "id": "D",
+    "name": "Document Displacement",
+    "description": "Chatbots, browsers, office suites and free interfaces structurally displace paid document workflows while professional creation and marketing remain intact.",
+    "probability": 0.055,
+    "fair_value": 238.41
+  },
+  {
+    "id": "E",
+    "name": "Dual Displacement",
+    "description": "Both professional and document franchises lose paid workflow control to general agents and vertically integrated platforms.",
+    "probability": 0.06,
+    "fair_value": 99.91
+  },
+  {
+    "id": "F",
+    "name": "Solvency Failure",
+    "description": "Adobe cannot fund operations or refinance and enters default, distressed restructuring, bankruptcy or liquidation.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

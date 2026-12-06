@@ -1,0 +1,56 @@
+﻿
+
+Period                   : 1
+ConsensusRevenue         : 9481.582033020438715731439569
+ConsensusNI              : 546.79152270070272189126280047
+ConsensusEPS             : 1.8226384090023424063042093349
+WeightedRevenue          : 9470.194233206941240320
+WeightedNI               : 465.2462214513972589868902400
+WeightedEPS              : 1.5508207381713241966229674667
+ARevenue                 : 9533.0019562327073280
+ANI                      : 481.04433306148764812226560
+AEPS                     : 1.6034811102049588270742186667
+Gap                      : 65.74718963921507376899720047
+Scale                    : -2.5946981634202506266578096373
+UnassignedBasisAndMargin : 68.341887802635324395655010107
+FY27SalesFraction        : 0.35896080090242526790750141
+FY28SalesFraction        : 0.3579122082141469788466292333
+FY27NIFraction           : 0.3316119259106245266129587551
+FY28NIFraction           : 0.3611643048640367675220222137
+
+Period                   : 2
+ConsensusRevenue         : 9503.927923155701522053889889
+ConsensusNI              : 568.86231328992723094599770203
+ConsensusEPS             : 1.8962077109664241031533256734
+WeightedRevenue          : 9520.263236461566010062523554
+WeightedNI               : 466.80143521551434875499374104
+WeightedEPS              : 1.5560047840517144958499791368
+ARevenue                 : 9654.669330650830180826890467
+ANI                      : 506.91124085767102747104503739
+AEPS                     : 1.6897041361922367582368167913
+Gap                      : 61.95107243225620347495266464
+Scale                    : -7.9145656163903504767320152347
+UnassignedBasisAndMargin : 69.865638048646553951684679875
+FY27SalesFraction        : 0.35896080090242526790750141
+FY28SalesFraction        : 0.3579122082141469788466292333
+FY27NIFraction           : 0.3316119259106245266129587551
+FY28NIFraction           : 0.3611643048640367675220222137
+
+
+
+
+
+BeforePrinted  : 19.1220
+AfterPrinted   : 19.1125
+WeightedCents  : 19.11
+ProbabilitySum : 1.00
+
+
+
+[
+  {"name": "Pantry Brands Hold", "probability": 0.55, "fair_value": 23.07},
+  {"name": "Snacks Route Recovery", "probability": 0.20, "fair_value": 28.28},
+  {"name": "Retailer Substitution", "probability": 0.20, "fair_value": 3.84},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]
+

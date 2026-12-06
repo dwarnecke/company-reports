@@ -1,0 +1,7 @@
+[
+  {"name":"Oncology transition","probability":0.45,"fair_value":71.24},
+  {"name":"Respiratory equilibrium","probability":0.25,"fair_value":29.11},
+  {"name":"Rare-disease foothold","probability":0.10,"fair_value":34.26},
+  {"name":"Managed contraction","probability":0.15,"fair_value":14.23},
+  {"name":"Balance-sheet restructuring","probability":0.05,"fair_value":0.00}
+]

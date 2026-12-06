@@ -1,0 +1,11 @@
+2026-12-04T22:06:29.708268Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-04T22:09:38.314903Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:40.355635Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:42.734413Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:44.871443Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:48.700746Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:24:39.870091Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 208.1 seconds
+Output:
+Failed to write file C:\Users\Dylan\projects\company-reports\LAR\LAR-20261204T205447Z-c6fd\workings\03-refute-recompute.ps1
+

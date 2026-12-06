@@ -1,0 +1,6 @@
+2026-11-12T00:05:59.511567Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\TSLA\TSLA-20261111T225602Z-2387\workings\04-refute-audit.ps1:
+    [decimal]$nwc=$openingNWC
+    [decimal]$pv=0
+    $rows=@()
+
+    for ($i=0; $i -lt 10; $i++) {

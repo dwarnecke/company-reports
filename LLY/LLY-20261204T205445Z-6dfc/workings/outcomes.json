@@ -1,0 +1,7 @@
+[
+  {"name": "Differentiated Care", "probability": 0.45, "fair_value": 590.50},
+  {"name": "Prevention Standard", "probability": 0.20, "fair_value": 856.84},
+  {"name": "Formulary Substitution", "probability": 0.25, "fair_value": 360.21},
+  {"name": "Early Generics", "probability": 0.07, "fair_value": 277.32},
+  {"name": "Safety Restriction", "probability": 0.03, "fair_value": 223.70}
+]

@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Deployment", "probability": 0.30, "fair_value": 272.15},
+  {"name": "Competitive Expansion", "probability": 0.40, "fair_value": 153.80},
+  {"name": "Power Bottleneck", "probability": 0.15, "fair_value": 101.21},
+  {"name": "Open Procurement", "probability": 0.09, "fair_value": 73.74},
+  {"name": "Compute Retrenchment", "probability": 0.05, "fair_value": 76.51},
+  {"name": "Financial Distress", "probability": 0.01, "fair_value": 0.00}
+]

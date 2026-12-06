@@ -1,0 +1,9 @@
+[
+  {"name": "Integrated Network", "probability": 0.32, "fair_value": 4.46},
+  {"name": "Network Anchor", "probability": 0.28, "fair_value": 2.05},
+  {"name": "Merger Overreach", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Capital Restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Launch Prime", "probability": 0.12, "fair_value": 6.38},
+  {"name": "Standalone Platform", "probability": 0.08, "fair_value": 6.48},
+  {"name": "Standalone Retrenchment", "probability": 0.02, "fair_value": 4.51}
+]

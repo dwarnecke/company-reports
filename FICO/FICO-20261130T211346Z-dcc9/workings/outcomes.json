@@ -1,0 +1,6 @@
+[
+  {"name": "Standard Holds", "probability": 0.50, "fair_value": 663.63},
+  {"name": "Lender Substitution", "probability": 0.40, "fair_value": 350.67},
+  {"name": "Bureau Squeeze", "probability": 0.08, "fair_value": 166.43},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

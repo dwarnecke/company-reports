@@ -1,0 +1,7 @@
+[
+  {"name": "Scaled flywheel", "probability": 0.24, "fair_value": 527.94},
+  {"name": "Competitive balance", "probability": 0.45, "fair_value": 376.19},
+  {"name": "Recruiting treadmill", "probability": 0.22, "fair_value": 287.04},
+  {"name": "Service fracture", "probability": 0.07, "fair_value": 132.60},
+  {"name": "Funding break", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,6 @@
+[
+  {"name": "Channel reset", "probability": 0.40, "fair_value": 21.22},
+  {"name": "Portfolio renewal", "probability": 0.20, "fair_value": 36.00},
+  {"name": "Generic decline", "probability": 0.30, "fair_value": 0.00},
+  {"name": "Capital restructuring", "probability": 0.10, "fair_value": 0.00}
+]

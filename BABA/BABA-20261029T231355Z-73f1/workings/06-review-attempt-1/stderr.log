@@ -1,0 +1,5 @@
+2026-10-30T00:03:50.733430Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:08:25.742819Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:13:00.760972Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:17:35.769633Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:25:31.442547Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\BABA-20261029T231355Z-73f1\review_calc_output_check.txt: invalid utf-8 sequence of 1 bytes from index 0

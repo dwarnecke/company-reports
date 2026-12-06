@@ -1,0 +1,121 @@
+# JFrog Ltd. | Compare | November 30, 2026
+
+The probability-weighted fair value is **$25.76 per Nasdaq ordinary share**. The rebased analyst consensus implies higher revenue and lower net income than Repository Anchor in both forecast periods. The difference warrants scrutiny of compensation, operating costs and taxes. The public estimates do not identify those components on a common basis, and the primary evidence did not warrant a change to any outcome, probability or model input. The valuation carries forward Refute’s corrections for buyer reinvestment in Strategic Sale and qualifying Israeli cash taxes in A–D. [Refute audit](C:/Users/Dylan/projects/company-reports/FROG/FROG-20261130T211348Z-16d6/04-refute.md), [Compare calculations](C:/Users/Dylan/projects/company-reports/FROG/FROG-20261130T211348Z-16d6/workings/05-compare-diagnostics.ps1).
+
+## Source quality and factual checks
+
+All external sources were retrieved November 30, 2026. SEC filings and exhibits control the reported financials, share counts and guidance. The issuer’s call transcript gives direct access to sell-side questions and management’s answers. The public record I reviewed did not contain full broker models, so their forecast and valuation conventions could only be examined through the published aggregates. MarketScreener and Stock Analysis are secondary sources for consensus. Simply Wall St and Morningstar are the sources for their own valuation and rating methods. Morningstar’s JFrog report is quantitative research. Sikuli and Golden Door are independent research, with the latter’s full valuation behind a paywall. Stockrow, ValueInvesting.io, ATLAS and USA Economy Now are automated valuation sources. Their outputs have less weight on company-specific economics than a filing or an identified customer’s account of a purchasing decision. [JFrog, Q3 2026 call, pp. 5–7 and 11–12, 21–23](https://s21.q4cdn.com/528621000/files/content_files/JFrog-Third-Quarter-2026-Financial-Results-Conference-Call_Transcript_Corrected.pdf), [Stock Analysis, FROG Forecast, data sources and adjusted EPS note](https://stockanalysis.com/stocks/frog/forecast/), [Morningstar, JFrog Quantitative Equity Research Report, pp. 1 and 4](https://foss-quote-hk-public-1321201288.cos.ap-hongkong.myqcloud.com/morningstar_rating_sync/prod/quantitative/79508434802207.pdf?_t=1793949663), [Golden Door, JFrog Q3 research, public summary and access terms](https://www.goldendoorasset.com/research/frog-cloud-growth-accelerates-but-stock-pay-still-takes-most-cash).
+
+- **Shares and cash.** The November 6 Form 10-Q cover shows **124.622515 million** ordinary shares outstanding on October 30. The run’s **133.685892 million** constant diluted denominator is derived by adding **0.761775 million** options, **8.050150 million** unvested RSUs and **0.251452 million** acquisition-related shares. The model’s excess assets include the associated **$9.195 million** in estimated option proceeds. Sikuli’s approximately **131 million** matches the scale of management’s **Q4 weighted-average diluted guidance count**. Stockrow’s **121.91 million** matches the filed **nine-month weighted-average GAAP count** to its displayed precision. The September balance sheet reports **$880.888 million** in cash and short-term investments and no funded borrowings. The model’s **$859.284 million** of excess assets is a valuation-date estimate after the October–November cash roll and provisions for operating and unavailable cash. Refute classified leases as operating and set \(L=0\). [JFrog Q3 2026 Form 10-Q, cover, balance sheet and Notes 10–11](https://www.sec.gov/Archives/edgar/data/1800667/000119312526451981/frog-20260930.htm), [JFrog Q3 results, Financial Outlook and weighted-average share rows](https://www.sec.gov/Archives/edgar/data/1800667/000119312526449797/frog-ex99_1.htm).
+- **Trailing financials and cash-flow basis.** FY2025 plus 9M2026 less 9M2025 gives **$642.225 million** revenue, a **$49.351 million** operating loss, a **$21.089 million** net loss, **$215.421 million** operating cash flow, **$8.040 million** capex and **$161.940 million** SBC. CFO less capex gives **$207.381 million**. Deducting booked SBC gives **$45.441 million**, a historical cash diagnostic. Golden Door’s emphasis on compensation has a filed basis. Nine-month SBC of **$120.997 million** was **76.8%** of the issuer’s **$157.526 million** headline free cash flow. The corrected model already expenses SBC. ATLAS displays **$600 million** of trailing revenue, which is stale for the September trailing period used here. [JFrog FY2025 Form 10-K, pp. 71 and 74](https://www.sec.gov/Archives/edgar/data/1800667/000119312526051382/frog-20251231.htm), [JFrog Q3 Form 10-Q, pp. 4 and 8](https://www.sec.gov/Archives/edgar/data/1800667/000119312526451981/frog-20260930.htm), [JFrog Q3 results, cash-flow and free-cash-flow reconciliations](https://www.sec.gov/Archives/edgar/data/1800667/000119312526449797/frog-ex99_1.htm), [ATLAS, FROG, Key numbers](https://www.atlas-stocks.com/stocks/FROG).
+- **Operating alternatives.** Sikuli’s upside case emphasizes AI agents increasing artifact volumes. Its downside case emphasizes customers optimizing cloud use or shifting to bundled registries. These correspond to possibilities already tested in Weigh. JFrog reported **60% cloud growth**, **124% net dollar retention** and **$812.4 million** in remaining performance obligations. Management described discounts for larger commitments and a telecom customer that migrated to the cloud and then added security and governance. The published figures do not isolate AI-generated usage or the renewal rate on paid controls. Usage and optimization therefore remain conditions in A–C. Recurring purchases of controls distinguish B. A named migration to Cloudsmith and GitHub’s free container hosting support C’s separate displacement mechanism. The evidence leaves room for all three paths and supports retaining their existing probabilities. [Sikuli Research, November 23 JFrog note, The one metric that matters and valuation cases](https://sikuliresearch.com/research/FROG_report), [JFrog Q3 10-Q, Note 8 and MD&A](https://www.sec.gov/Archives/edgar/data/1800667/000119312526451981/frog-20260930.htm), [JFrog Q3 call, pp. 5–7, 11–12 and 22–23](https://s21.q4cdn.com/528621000/files/content_files/JFrog-Third-Quarter-2026-Financial-Results-Conference-Call_Transcript_Corrected.pdf), [Cloudsmith, ConstructConnect migration](https://cloudsmith.com/customers/cloudsmith-and-constructconnect), [GitHub, Packages Billing](https://docs.github.com/en/billing/concepts/product-billing/github-packages).
+- **Moat and capital needs.** Morningstar’s November report assigns no quantitative moat and flags capital needs. JFrog’s production-replication case and its own federation export documentation show what creates switching work today. The named Cloudsmith migration shows that customers can overcome it. The model’s returns on new capital above the cost of equity remain conditional on the repository barrier persisting in A or paid enforcement becoming embedded in B. C already puts terminal \(R\) at the cost of equity. Trailing physical capex captures only part of the cost of growth. The model also charges R&D and SBC and requires terminal reinvestment. The quantitative rating supplies no company-specific evidence that changes those assumptions or the probabilities. [Morningstar, JFrog Quantitative Equity Research Report, p. 1, November 14 moat commentary and November 24 fair-value data](https://foss-quote-hk-public-1321201288.cos.ap-hongkong.myqcloud.com/morningstar_rating_sync/prod/quantitative/79508434802207.pdf?_t=1793949663#page=1), [JFrog, financial-services case, Multi-Site Replication and Scanning](https://jfrog.com/usecase/leading-financial-services-company-scales-enterprise-software-with-the-jfrog-platform/), [JFrog, Import and Export Repositories, Federation Considerations](https://docs.jfrog.com/artifactory/docs/import-export-repositories).
+
+## Consensus alignment
+
+P1 is December 2026 through November 2027. P2 is December 2027 through November 2028. I used MarketScreener’s published quarterly net sales and net income, with one-third of each boundary quarter assigned to December. This is a timing judgment because the source publishes no monthly consensus. In USD millions, the Q4 2026 through Q3 2028 revenue inputs are **184.6, 188.5, 197.9, 210.5, 218.6, 224.8, 234.8 and 247.2**. The corresponding net-income inputs are **−7.191, −4.998, −5.029, −3.103, −6.036, 4.9, 4.5 and 5.9**. Q4 2028 is derived as the FY2028 aggregate less Q1–Q3, yielding **$266.3 million** revenue and **$6.57 million** net income. That residual combines aggregates with undisclosed contributor overlap. EPS in the tables is calculated from the rebased net income and **133.685892 million** shares. The separate S&P EPS series is explicitly adjusted. MarketScreener’s income series reproduces historical GAAP net income, while contributor-level forecast definitions and share counts are undisclosed. [MarketScreener, JFrog Financials, Projected Income Statement annual and quarterly, and Forecast Financial Ratios](https://www.marketscreener.com/quote/stock/JFROG-LTD-112440355/finances/), [Stock Analysis, FROG Forecast, November 16 snapshot, EPS basis](https://stockanalysis.com/stocks/frog/forecast/).
+
+The four published FY2027 quarters sum to **$815.5 million** revenue and **−$19.166 million** net income. The FY2027 annual series reports **$819.2 million** and **−$12.51 million**. As a timing and aggregation check, I rebased the annual FY2026–FY2028 series using one-third of FY2026 consensus less filed nine-month results for December 2026, and the model’s 9% December share of the annual forecast thereafter. That gives P1 **$807.00 million** revenue, **−$13.64 million** net income and **−$0.102** EPS, and P2 **$959.25 million**, **$18.78 million** and **$0.140**. Both versions put sales above A and earnings below A. The quarterly version uses more of the published timing detail. [MarketScreener, Projected Income Statement, annual and quarterly](https://www.marketscreener.com/quote/stock/JFROG-LTD-112440355/finances/), [JFrog Q3 2026 Form 10-Q, p. 4, nine-month results](https://www.sec.gov/Archives/edgar/data/1800667/000119312526451981/frog-20260930.htm).
+
+The gap is **consensus minus A**. Scale is the revenue gap multiplied by A’s net margin. Share count has **$0** effect on aggregate net income. The model excludes excess-asset income and expenses SBC. JFrog disclosed interest income of **$8.4 million** for Q3 and **$23.3 million** for the first nine months, and Q3 SBC of **$41.793 million**. These are historical amounts. The public forecast does not disclose comparable forward investment income, compensation adjustments, acquisition items or jurisdictional tax assumptions. The model’s SBC decline from **25.2% of trailing sales** to about **19.9% in A’s first period** remains a judgment, and **$351.9 million** of unrecognized award expense at September 30 makes execution material. I cannot allocate the residual between basis and operating margin. Their combined gaps are **−$29.674 million** in P1 and **−$41.236 million** in P2. A and B assume operating leverage to different degrees. C covers weaker pricing and lower absorption of operating costs. The published annual and quarterly net-income series supply no new evidence about which mechanism is occurring. [JFrog Q3 10-Q, Interest and Other Income and Note 11](https://www.sec.gov/Archives/edgar/data/1800667/000119312526451981/frog-20260930.htm), [JFrog Q3 results, reconciliation of GAAP to non-GAAP net income](https://www.sec.gov/Archives/edgar/data/1800667/000119312526449797/frog-ex99_1.htm), [Model, SBC assumptions](C:/Users/Dylan/projects/company-reports/FROG/FROG-20261130T211348Z-16d6/03-model.md).
+
+## Valuation methods
+
+Each bridge starts at the corrected **$25.759364584**. Effects are sequential within a publisher’s method and are derived using the run’s operating paths and weights. The base uses a November 30 valuation date, a ten-year explicit period, **9.34%** cost of equity, owner cash flow after SBC and the run’s diluted denominator. Market price and analyst targets did not enter the calculations. [U.S. Treasury, November 30, 2026, 10-year par yield](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611), [Aswath Damodaran, November 1, 2026, adjusted-payout implied ERP](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm), [Compare calculations](C:/Users/Dylan/projects/company-reports/FROG/FROG-20261130T211348Z-16d6/workings/05-compare-diagnostics.ps1).
+
+- **Simply Wall St** published **$88.44** in its November 25 snapshot, using ten fiscal years through 2036, levered FCF and **8.59%** cost of equity. Its **$780.6 million** final explicit cash flow and **$17.3 billion** terminal value imply approximately **3.90%** Gordon growth from its published formula and rounded outputs. The reported FCF convention warrants a cash-basis diagnostic. I added modeled SBC back in the explicit and terminal cash flows to illustrate the effect of a CFO-based convention, including A’s standalone cash flows inside D’s buyer value. That step does not establish how every contributing analyst treats awards. The final step uses the filed October basic count as a proxy for the method’s shares-on-issue denominator. [Simply Wall St, JFrog Valuation, Discounted Cash Flow, November 25 snapshot](https://simplywall.st/stocks/us/software/nasdaq-frog/jfrog/valuation), [Simply Wall St, Future Growth, FCF definition](https://support.simplywall.st/hc/en-us/articles/8840230551951-Understanding-The-Future-Growth-Section).
+- **Morningstar** published a quantitative fair value of **$103.39**, with fair-value data as of November 24 in its November 28 report. I mapped the no-moat rating to \(R=r\) in A and B and in D’s buyer value, holding the operating margins in place. The report’s quantitative mapping supplies no JFrog-specific discount rate, explicit forecast or denominator for a fuller bridge. [Morningstar, JFrog Quantitative Equity Research Report, pp. 1 and 4](https://foss-quote-hk-public-1321201288.cos.ap-hongkong.myqcloud.com/morningstar_rating_sync/prod/quantitative/79508434802207.pdf?_t=1793949663).
+- **Sikuli** published **$95** on November 23 using calendar FY2027 revenue, **8.5×–19.5× EV/sales**, gross September cash and about **131 million** diluted shares. The denominator and cash scope can be bridged. The exit multiples depend on the selected market comparisons and do not provide a schedule of capital needs or a discount rate. **Stockrow** published a **$13.88** forward base case using September trailing cash after stock pay, a ten-year horizon, **9.0%** discount rate, **2.5%** terminal growth, gross September net cash and **121.91 million** shares. I used its forward conventions shown below. Its separate price-implied exercise was excluded. [Sikuli Research, November 23 note, Valuation](https://sikuliresearch.com/research/FROG_report), [Stockrow, FROG Valuation, Base case and How we got there](https://stockrow.com/FROG/valuation).
+- **ValueInvesting.io** displayed **−$35.40**, a five-year growth-exit DCF with a selected **7.9%** discount rate and **4.0%** terminal growth. I moved the standalone terminal date to P5, used P5 economics to form P6 and retained the model’s temporary tax treatment. D already closes in P5 and retains its buyer economics. E already settles in P5. In C, the original terminal formula applied at P5 produces negative normalized P6 NOPAT and mechanically implies a capital release. That is a limitation of truncating the path before it matures. **ATLAS** displayed **$54.84** from a ten-year DCF and a multiples method. Its published formula and displayed **1.31** beta give an **11.00%** rate proxy using the run’s Treasury yield, ATLAS’s beta shrinkage and its **5%** premium. Exact snapshot inputs and the component multiples valuation are undisclosed. [ValueInvesting.io, FROG DCF Valuation, Growth Exit 5Y, Selected column](https://valueinvesting.io/FROG/valuation/dcf-growth-exit-5y), [ATLAS, FROG, Key numbers and estimate](https://www.atlas-stocks.com/stocks/FROG), [ATLAS, Fair Value Methodology, Methods 1 and 2](https://www.atlas-stocks.com/methodology/fair-value).
+- **Other public views.** Public broker targets are twelve-month price forecasts. The available summaries lack comparable cash-flow and discount assumptions. The USA Economy Now page publishes selectable growth and rate illustrations, and Golden Door’s public excerpt withholds the valuation schedules. These sources supplied no further company-specific conventions that could be carried across. [Financial Times, JFrog Forecasts, price-target horizon](https://markets.ft.com/data/equities/tearsheet/forecasts?s=FROG:NSQ), [USA Economy Now, FROG Estimated Fair Value](https://www.usaeconomynow.com/fairvalue/frog), [Golden Door, JFrog Q3 research, Full Access](https://www.goldendoorasset.com/research/frog-cloud-growth-accelerates-but-stock-pay-still-takes-most-cash).
+
+## Findings
+
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| C1 | Outside discrepancy | The MarketScreener consensus aggregator puts earnings below A despite higher revenue, with forecast accounting and operating components unavailable for a like-for-like correction. [Projected Income Statement](https://www.marketscreener.com/quote/stock/JFROG-LTD-112440355/finances/) | Rejected | $0.00 |
+| C2 | Outside discrepancy | Sikuli’s independent research gives AI volumes and customer optimization more weight as standalone valuation cases than the disclosed usage and renewal evidence supports. [Valuation cases](https://sikuliresearch.com/research/FROG_report) | Rejected | $0.00 |
+| C3 | Outside discrepancy | Morningstar’s quantitative no-moat rating supplies insufficient evidence to remove the conditional repository and enforcement barriers in A and B. [Quantitative Equity Research Report, p. 1](https://foss-quote-hk-public-1321201288.cos.ap-hongkong.myqcloud.com/morningstar_rating_sync/prod/quantitative/79508434802207.pdf?_t=1793949663#page=1) | Rejected | $0.00 |
+| C4 | Outside discrepancy | Simply Wall St’s aggregator DCF uses a lower rate and a published FCF series whose treatment of shareholder compensation cannot replace the run’s owner-cash-flow basis. [Discounted Cash Flow](https://simplywall.st/stocks/us/software/nasdaq-frog/jfrog/valuation) | Rejected | $0.00 |
+| C5 | Outside discrepancy | The denominator and liquidity conventions in Sikuli’s independent research and Stockrow’s automated base case mix period share counts with gross September liquidity. [Sikuli, Valuation](https://sikuliresearch.com/research/FROG_report), [Stockrow, How we got there](https://stockrow.com/FROG/valuation) | Rejected | $0.00 |
+| C6 | Outside discrepancy | Sikuli’s independent EV/sales cases supply no incremental cost, reinvestment or competitive evidence for changing the run’s outcome values. [Valuation](https://sikuliresearch.com/research/FROG_report) | Rejected | $0.00 |
+| C7 | Outside discrepancy | ValueInvesting.io’s automated negative five-year DCF uses a shorter horizon and leaves the operating and claim-recovery assumptions needed to revise the run undisclosed. [Growth Exit 5Y](https://valueinvesting.io/FROG/valuation/dcf-growth-exit-5y) | Rejected | $0.00 |
+| C8 | Outside discrepancy | ATLAS’s automated blend displays a stale trailing revenue figure and withholds the FROG inputs needed to attribute its valuation difference to company economics. [FROG, Key numbers](https://www.atlas-stocks.com/stocks/FROG), [Fair Value Methodology](https://www.atlas-stocks.com/methodology/fair-value) | Rejected | $0.00 |
+
+## Consensus
+
+USD millions except EPS in USD per diluted share. The A–D contribution uses the original weights and covers 99% probability. E has only a recovery schedule, so full five-outcome operating aggregates are not computable.
+
+| Period | Series | Revenue | Net income | EPS |
+|---|---|---:|---:|---:|
+| P1 | Rebased consensus | 804.17 | −19.55 | −0.146 |
+| P1 | Full probability-weighted model | NC | NC | NC |
+| P1 | Weighted contribution from A–D | 786.80 | −1.10 | −0.008 |
+| P1 | Model conditional on A–D | 794.75 | −1.11 | −0.008 |
+| P1 | A — Repository Anchor | 800.46 | 10.08 | 0.075 |
+| P2 | Rebased consensus | 957.20 | 17.67 | 0.132 |
+| P2 | Full probability-weighted model | NC | NC | NC |
+| P2 | Weighted contribution from A–D | 914.27 | 35.96 | 0.269 |
+| P2 | Model conditional on A–D | 923.51 | 36.32 | 0.272 |
+| P2 | A — Repository Anchor | 928.92 | 57.16 | 0.428 |
+
+## Gaps
+
+USD millions. NC means not computable from the disclosed forecast.
+
+| Period | Net income gap | Basis | Scale | Margin |
+|---|---:|---|---:|---|
+| P1 | −29.627 | NC | +0.047 | NC individually. Basis and margin sum to −29.674 |
+| P2 | −39.496 | NC | +1.740 | NC individually. Basis and margin sum to −41.236 |
+
+## Bridge
+
+Each row shows the signed change and the resulting diagnostic value in USD per share.
+
+| Outside method | Convention changed, one at a time | Per-share effect | Not recomputable |
+|---|---|---:|---|
+| Simply Wall St, $88.44 | Cost of equity to 8.59% | +$2.87 → $28.63 | |
+| Simply Wall St | Gordon growth to approximately 3.90% | +$0.87 → $29.50 | Unrounded terminal input |
+| Simply Wall St | Illustrative SBC addback | +$18.25 → $47.75 | Individual analyst cash-flow and reinvestment treatments |
+| Simply Wall St | Filed basic share count as shares-on-issue proxy | +$3.47 → $51.23 | Exact vendor share denominator and cash scope |
+| Morningstar quantitative, $103.39 | Set terminal \(R\) to cost of equity where a moat had raised it | −$1.97 → $23.79 | Proprietary peer mapping and issuer-specific cash-flow conventions |
+| Sikuli, $95 | Denominator to 131 million | +$0.53 → $26.29 | |
+| Sikuli | Cash scope to gross September liquidity in solvent outcomes | +$0.16 → $26.45 | EV/sales multiples and scenario weighting as DCF conventions |
+| Stockrow forward base, $13.88 | Discount rate to 9.0% | +$1.21 → $26.97 | |
+| Stockrow | Terminal growth to 2.5% | −$0.72 → $26.25 | |
+| Stockrow | Cash scope to gross September liquidity in solvent outcomes | +$0.16 → $26.41 | |
+| Stockrow | Denominator to 121.91 million | +$2.55 → $28.96 | Mechanical growth of one trailing cash measure has no outcome-level revenue or reinvestment counterpart |
+| ValueInvesting.io, −$35.40 | Five-year standalone horizon | −$5.04 → $20.72 | |
+| ValueInvesting.io | Discount rate to 7.9% | +$4.59 → $25.31 | |
+| ValueInvesting.io | Terminal growth to 4.0% | +$1.73 → $27.04 | Vendor forecast cash flows, cash scope and share denominator |
+| ATLAS blend, $54.84 | Apply its rate formula at this run’s date using its displayed beta as proxy | −$4.39 → $21.37 | Exact ATLAS snapshot WACC |
+| ATLAS | Terminal growth to 2.5% | −$0.20 → $21.17 | Selected starting cash-flow normalization, forecast path and multiples component |
+
+## Sensitivities
+
+Carried forward from Refute. USD per share after the equity floor. The ratios are held at P7.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| A | $27.43 | $21.70 | $24.13 | $25.72 |
+| B | $54.01 | $39.28 | $45.39 | $47.30 |
+| C | $6.83 | $6.32 | $6.54 | $6.31 |
+| D | $29.83 | $23.28 | $26.05 | $27.57 |
+| E | $0.00 | $0.00 | $0.00 | $0.00 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Repository Anchor | 0.50 | $24.13 |
+| B | Policy Standard | 0.25 | $45.39 |
+| C | Repository Displacement | 0.20 | $6.54 |
+| D | Strategic Sale | 0.04 | $26.05 |
+| E | Distressed Restructuring | 0.01 | $0.00 |
+| **Total** | **Probability-weighted fair value** | **1.00** | **$25.76** |
+
+## Change log
+
+| Finding | ID | Probability before → after | Value before → after |
+|---|---|---|---|
+| No adopted discrepancies | — | — | — |

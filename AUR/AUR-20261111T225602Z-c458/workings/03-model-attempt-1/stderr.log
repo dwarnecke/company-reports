@@ -1,0 +1,2 @@
+2026-11-11T23:32:21.719082Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AUR\AUR-20261111T225602Z-c458\workings\03-model-dcf.ps1:
+[decimal]$impliedERP = D '0.0420'

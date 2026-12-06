@@ -1,0 +1,5 @@
+2026-11-30T21:20:57.777175Z ERROR codex_core::tools::router: error=gRPC code-mode host timed out waiting for execution outcome response
+2026-11-30T21:20:59.912479Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:21:00.527138Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:21:01.427455Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:21:07.668059Z ERROR codex_core::tools::router: error=The exec runtime was replaced. Stored values and running cells were lost. Prior external tool operations may have completed; inspect their results before retrying. You may continue with a fresh exec call.

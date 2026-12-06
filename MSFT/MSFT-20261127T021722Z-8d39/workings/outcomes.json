@@ -1,0 +1,6 @@
+[
+  {"name": "Stack Compounds", "probability": 0.40, "fair_value": 456.92},
+  {"name": "Compute Utility", "probability": 0.30, "fair_value": 290.50},
+  {"name": "Agent Displacement", "probability": 0.15, "fair_value": 177.21},
+  {"name": "Regulated Access", "probability": 0.15, "fair_value": 236.35}
+]

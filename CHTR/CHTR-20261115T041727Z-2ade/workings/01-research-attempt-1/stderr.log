@@ -1,0 +1,3 @@
+2026-11-15T04:30:57.403807Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CHTR\CHTR-20261115T041727Z-2ade\workings\01-research-calculations.ps1:
+$ttmNetBorrowing = $netBorrowingFY25 + $netBorrowing9M26 - $netBorrowing9M25
+$reportedOwnerCash = $ttmNetIncome + $ttmDA - $ttmCapex - $ttmWcInvestment + $ttmNetBorrowing

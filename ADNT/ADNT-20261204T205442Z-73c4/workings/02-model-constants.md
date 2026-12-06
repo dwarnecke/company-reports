@@ -1,0 +1,5 @@
+# Constants and valuation convention
+
+December 4, 2026 valuation. Treasury 5.08% on December 3, latest official available at research retrieval, and December 1 Damodaran TTM adjusted-payout implied ERP 4.62%, giving r = 0.0970. USD nominal millions except per-share values and model units. Share count 76.090776 million diluted ordinary shares from research. September principal $2,383m divided by $3,911m of invested capital gives L about 60.93%. December pre-distribution cash $828m and excess assets $378m after $350m operating cash and a $100m remittance and local availability reserve. Terminal growth 2.50% and R = r under the prescribed rule. Sources retrieved December 4, 2026.
+
+[U.S. Treasury Daily Par Yield Curve](https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve), [Damodaran monthly implied ERP](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm), [Adient FY2026 Form 10-K, balance sheet and Note 9](https://www.sec.gov/Archives/edgar/data/1670541/000167054126000122/adnt-20260930.htm).

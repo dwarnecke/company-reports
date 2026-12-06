@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Continuity", "probability": 0.50, "fair_value": 151.09},
+  {"name": "Siri Monetization", "probability": 0.15, "fair_value": 167.23},
+  {"name": "App Fee Reset", "probability": 0.15, "fair_value": 141.22},
+  {"name": "Search Payment Reset", "probability": 0.10, "fair_value": 139.50},
+  {"name": "Ecosystem Unbundles", "probability": 0.09, "fair_value": 71.80},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

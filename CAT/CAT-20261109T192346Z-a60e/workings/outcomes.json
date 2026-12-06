@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Power Platform",
+    "description": "Long-dated power orders convert, the power-generation and services tests are achieved, and the installed dealer and service base produces durable cash generation.",
+    "probability": 0.32,
+    "fair_value": 468.31
+  },
+  {
+    "id": "O2",
+    "name": "Diversified Conversion",
+    "description": "Backlog substantially converts across the diversified segments, but power and services do not satisfy the full platform tests and normal cyclicality continues.",
+    "probability": 0.37,
+    "fair_value": 366.33
+  },
+  {
+    "id": "O3",
+    "name": "Capacity Overhang",
+    "description": "Power backlog initially ships before cancellations, deferrals or substitutes leave new engine and turbine capacity underutilized and margins recover after investment is cut.",
+    "probability": 0.16,
+    "fair_value": 234.26
+  },
+  {
+    "id": "O4",
+    "name": "Industrial Retrenchment",
+    "description": "Construction and mining demand contract, dealers destock and Cat Financial credit weakens while Power and Energy avoids the specific capacity-overhang mechanism.",
+    "probability": 0.14,
+    "fair_value": 271.15
+  },
+  {
+    "id": "O5",
+    "name": "Financial Distress",
+    "description": "A combined industrial, capacity and financing shock causes qualifying default, coercive restructuring, insolvency or liquidation with zero common recovery.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

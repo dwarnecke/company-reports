@@ -1,0 +1,7 @@
+[
+  {"name":"Durable platform","probability":0.15,"fair_value":268.41},
+  {"name":"Contracted utility","probability":0.40,"fair_value":78.03},
+  {"name":"Capacity glut","probability":0.20,"fair_value":0.00},
+  {"name":"Delivery stall","probability":0.15,"fair_value":0.00},
+  {"name":"Capital restructuring","probability":0.10,"fair_value":0.00}
+]

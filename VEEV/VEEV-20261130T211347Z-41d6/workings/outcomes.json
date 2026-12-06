@@ -1,0 +1,8 @@
+[
+  {"name": "Suite Expansion", "probability": 0.45, "fair_value": 183.66},
+  {"name": "Labor Automation", "probability": 0.15, "fair_value": 185.65},
+  {"name": "Commercial Fragmentation", "probability": 0.25, "fair_value": 152.23},
+  {"name": "Workflow Displacement", "probability": 0.09, "fair_value": 89.65},
+  {"name": "Horizontal CRM", "probability": 0.05, "fair_value": 178.39},
+  {"name": "Liquidity Failure", "probability": 0.01, "fair_value": 0.00}
+]

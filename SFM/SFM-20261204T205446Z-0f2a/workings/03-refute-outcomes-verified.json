@@ -1,0 +1,7 @@
+﻿[
+  {"name": "National Replication", "probability": 0.20, "fair_value": 132.73},
+  {"name": "Cluster Expansion", "probability": 0.50, "fair_value": 82.26},
+  {"name": "Advantage Erodes", "probability": 0.25, "fair_value": 43.32},
+  {"name": "Safety Reset", "probability": 0.03, "fair_value": 6.85},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

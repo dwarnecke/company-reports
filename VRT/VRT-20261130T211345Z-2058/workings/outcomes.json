@@ -1,0 +1,6 @@
+[
+  {"name": "Service Advantage", "probability": 0.55, "fair_value": 190.12},
+  {"name": "Open Sourcing", "probability": 0.25, "fair_value": 100.28},
+  {"name": "Investment Reset", "probability": 0.15, "fair_value": 59.64},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

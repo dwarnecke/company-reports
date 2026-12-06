@@ -1,0 +1,4 @@
+﻿Protected NOPAT share needed at benchmark: 41.78%; peer proxy: 36.62%
+Case A protected P10 EBIT 55.86B; share 44.3%
+Case B protected P10 EBIT 36.40B; share 54.5%
+Case C protected P10 EBIT 30.60B; share 115.7%

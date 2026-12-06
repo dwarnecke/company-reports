@@ -1,0 +1,8 @@
+[
+  {"name": "Competitive Expansion", "probability": 0.50, "fair_value": 778.81},
+  {"name": "Durable Co-Design", "probability": 0.20, "fair_value": 1007.86},
+  {"name": "Memory-Light Inference", "probability": 0.15, "fair_value": 501.65},
+  {"name": "Supplier Displacement", "probability": 0.10, "fair_value": 451.02},
+  {"name": "Taiwan Dislocation", "probability": 0.04, "fair_value": 448.56},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

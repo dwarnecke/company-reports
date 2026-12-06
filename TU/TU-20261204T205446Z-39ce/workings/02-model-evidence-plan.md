@@ -1,0 +1,19 @@
+# Tests recorded before the new assumption research
+
+| Input | Evidence that would raise the model figure | Evidence that would lower the model figure |
+|---|---|---|
+| Long-run phone revenue per line | Realized service ARPU above current TELUS levels at mature operators that maintain share, or customer cohorts moving to sustainably higher tiers at stable churn | Broad matching residential prices below TELUS's realized level, realized peer ARPU erosion, or a similar incumbent losing mix after challenger expansion |
+| Fixed Internet revenue per line | Actual independent subscriber revenues and retained renewal prices above the forecast after including cable and wholesale substitutes | Competing access bundles and observed realized price series materially below the forecast, with migration at scale |
+| Indirect network, sales and administration cost | Audited gross-to-EBITDA results showing fee pressure, fixed cost under-utilization or high recurring acquisition and labour cost | Verifiable delivery of savings, equivalent customer coverage with smaller indirect expense, or observed labour/network productivity after migration |
+| Direct service and equipment cost | Reports of equipment revenue below landed cost, more valuable subsidies, wholesale step-ups or recurring support pressure | Same-plan support and distribution costs fall as customers shift to BYOD, owned local density improves or lower equipment costs are retained |
+| Period-10 customer counts | More subscriber additions per newly serviceable premise or sustained better share of carrier activations | Flat adds, competitor gains in TELUS regions, churn or much weaker address growth |
+| Marginal borrowing cost | Recent comparable long-duration new issues and capital-structure costs materially above the modeled blended economic yield | Evidence that staggered replacement and issuer financing sustain a lower cash cost |
+| Terminal nominal growth | Sustained real connectivity volume growth and realized price increases, at mature penetration and broad customer coverage | Address and population stagnation, falling realized service prices and disappearing legacy receipts |
+| Terminal marginal return | A mature comparable with sustained lease-adjusted capital returns comfortably above cost and evidence of repeatable new deployment economics | Weak incremental returns, mandated pricing or local density convergence that makes new capital earn near the discount rate |
+| Mobile and fixed investment per line | Replacement cohort costs, installation costs, license payments and site capacity requirements above the model | Independent capex and unit cost disclosures supporting the same coverage and reliability with materially lower cash burden |
+| Working capital | Increasing instalment funding balance net of secured advances, lengthening receivable days or less advance billing | Faster collections, improved device financing offsets or materially stronger advances |
+| Post-RBS net sales proceeds | Binding comparable sales at stronger product-specific economics and evidence of limited stranded costs and tax leakage | Failed bids, discounted book values, consent conditions or material taxes and stranded costs |
+| Effective cash-tax rate | Structural withholding, loss ring-fencing and higher domestic rates | Identified, usable carryforwards and available recurring credits |
+| Compute sales | Paid committed accelerator capacity, funded MW and achievable realized utilization | Delayed connections, cheaper competing GPUs and lack of bankable take-or-pay |
+| Digital sales | Recurring outside-client volumes, new AI data bookings, and limited termination exposure | Continued customer in-sourcing or automation faster than paid replacements |
+| Excess asset realization and operating liquidity | Observable third-party sales and consistently lower operating cash needs | Transfer restrictions, debt support obligations or greater operating liquidity by season |

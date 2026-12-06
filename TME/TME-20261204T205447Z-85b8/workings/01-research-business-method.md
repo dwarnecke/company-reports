@@ -1,0 +1,13 @@
+# Business and method
+
+Music membership has grown through conversion and tier mix while reach has fallen. Ximalaya adds spoken audio and paid and ad-funded customers, changing comparability after May 18, 2026. Merchandise and shows raise opportunity per fan while adding artist, venue and fulfillment costs. Live gifting's contraction is a structural change following product and compliance revisions. The dominant recorded music service has no observed repeating industrial cycle.
+
+| Segment or revenue line | Revenue build | Margin costs | Capital drivers | Accounting |
+|---|---|---|---|---|
+| Paid music | Paid cohorts by tier × recognized monthly price × 12 | Rights guarantees and variable royalties, payment fees, delivery, acquisition, R&D | Rights prepayments, software and server use, prepaid membership | Recognize memberships over service term and reflect bundling and discounts |
+| Marketing and consumption | Inventory × fill × eCPM, shows × tickets × realized price or net fee, merchandise units × realized price, and residual licensing | Sales commissions, guarantees, venue, production and inventory costs | Advances, deferred tickets, inventory and cash for rights | Apply gross/net revenue by control and principal-versus-agent status |
+| Spoken audio | Active accounts × conversion × effective price, ad slots × fill × yield and licensing | Creator shares, audiobook and literary rights, royalty amortization, support and distribution | Prepayments, licensed intangibles and acquisition consideration | Consolidate Ximalaya from May 18, 2026 and rebuild organic base separately |
+| Social and other | Active users × pay rate × payer spend plus other ads/services | Host and agency share, safety and compliance, delivery | Deferred balances and settlement timing | Match gift/service recognition and creator payout |
+| Group | Sum above | Shared R&D, G&A, sales costs and recurring SBC | Operating working capital, tangible capex, purchased rights and committed M&A | Strip treasury interest and investing gains from operating profit, retain recurring SBC, avoid double counting leases and content cash costs |
+
+Sources retrieved 2026-12-04. [TME FY2025 20-F, Items 4.B and 5.A, Notes 2, 5, 8](https://www.sec.gov/Archives/edgar/data/1744676/000119312526160257/tme-20251231.htm), [TME June 2026 interim report, Notes 8 and 25](https://www.sec.gov/Archives/edgar/data/1744676/000119312526378354/d18190dex991.htm), [MIDiA, Global Music Forecasts, methodology and ARPU](https://www.midiaresearch.com/blog/midia-research-20262033-global-music-forecasts-a-diversifying-market), [Damodaran, User Valuation, pp. 35–42](https://pages.stern.nyu.edu/~adamodar/pdfiles/country/UserValuation2018New.pdf).

@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Platform", "probability": 0.24, "fair_value": 487.49},
+  {"name": "Index Compounding", "probability": 0.50, "fair_value": 358.44},
+  {"name": "Workflow Squeeze", "probability": 0.20, "fair_value": 214.73},
+  {"name": "Benchmark Break", "probability": 0.05, "fair_value": 135.60},
+  {"name": "Capital Distress", "probability": 0.01, "fair_value": 55.11}
+]

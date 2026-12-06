@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform flywheel",
+    "description": "Execution repair succeeds and at least two of Clover, Commerce Hub, and new Financial platforms achieve scaled adoption while owner-cash margins clear the platform test.",
+    "probability": 0.14,
+    "fair_value": 143.76
+  },
+  {
+    "id": "O2",
+    "name": "Operational repair",
+    "description": "Service, delivery, and stability improve enough for delayed wins and recurring processing to support moderate growth and restored owner-cash margins without a broad platform flywheel.",
+    "probability": 0.4,
+    "fair_value": 99.04
+  },
+  {
+    "id": "O3",
+    "name": "Cash harvest",
+    "description": "The installed base persists without broad growth as Fiserv selectively exits products and harvests durable but low-growth processing cash flows.",
+    "probability": 0.28,
+    "fair_value": 64.74
+  },
+  {
+    "id": "O4",
+    "name": "Franchise erosion",
+    "description": "Persistent service and legacy-technology gaps enable competitor displacement, producing revenue contraction and sustained owner-cash margin erosion without a qualifying restructuring.",
+    "probability": 0.15,
+    "fair_value": 20.25
+  },
+  {
+    "id": "O5",
+    "name": "Capital distress",
+    "description": "Operating impairment plus a financing or legal shock causes covenant or refinancing failure and restructuring, leaving common equity with no recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

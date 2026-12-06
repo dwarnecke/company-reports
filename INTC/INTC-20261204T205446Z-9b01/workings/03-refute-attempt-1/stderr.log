@@ -1,0 +1,9 @@
+2026-12-04T22:09:27.538663Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T22:09:36.744874Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:40.106579Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:41.292237Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:43.224439Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:46.673889Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:29:17.926483Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\INTC\INTC-20261204T205446Z-9b01\workings\03-refute-independent.ps1:
+    $parsed = @(ConvertFrom-Json $json)
+2026-12-04T22:44:24.910299Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 10, Update hunk does not contain any lines

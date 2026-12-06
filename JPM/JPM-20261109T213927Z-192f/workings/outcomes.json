@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Investment flywheel",
+    "description": "Branch, adviser, Apple, wholesale and technology investments mature into additional primary relationships and fee and spread revenue.",
+    "probability": 0.3,
+    "fair_value": 350.92
+  },
+  {
+    "id": "O2",
+    "name": "Franchise compounding",
+    "description": "Existing funding, switching costs and efficient scale persist while new investments earn mixed returns through ordinary credit and market cycles.",
+    "probability": 0.47,
+    "fair_value": 294.77
+  },
+  {
+    "id": "O3",
+    "name": "Moat erosion",
+    "description": "Deposit substitution, payments and market-making competition weaken customer captivity and scale economics while defensive spending rises.",
+    "probability": 0.12,
+    "fair_value": 149.97
+  },
+  {
+    "id": "O4",
+    "name": "Capital reset",
+    "description": "A severe credit, counterparty, operational, cyber or legal loss absorbs capital but the franchise survives and recovers.",
+    "probability": 0.1,
+    "fair_value": 170.81
+  },
+  {
+    "id": "O5",
+    "name": "Resolution event",
+    "description": "Default, receivership, bail-in or coercive recapitalization impairs existing common equity and ordinary external financing is unavailable.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

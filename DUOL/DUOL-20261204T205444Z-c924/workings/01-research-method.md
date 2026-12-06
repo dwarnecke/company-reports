@@ -1,0 +1,11 @@
+# Method
+
+| Segment or stream | How to build revenue | Costs to build the margin from | What drives capital | Accounting that changes what counts as operating |
+|---|---|---|---|---|
+| Subscriptions | Active learner cohorts by geography and primary subject, times paid penetration and recognized annual revenue per payer. Track trials, churn, renewal, family mix, local pricing and billing channel. | Processor take rate, AI usage times unit inference cost, hosting and support | Annual prepayments, deferred processor costs, processor receivables and development investment | Revenue and related deferred processing cost generally spread over service term. Track bookings and deferred revenue for cash. |
+| Ads | Eligible free-user sessions times impressions, fill and realized CPM | Hosting, ad operations and yield tooling | Ad-tech development, payment timing | Advertising recognized when delivered. Paid users and protected child cohorts need distinct ad assumptions. |
+| In-app purchases and other | Eligible cohorts times buyer penetration, frequency and average order value | Processor fees and design/live events | Content, software and receivables | Recognize consumable goods at use and apply terms to other sales. |
+| English Test | Eligible application cohort times institutional acceptance and candidate take-up, then certified exams times realized fee | Proctoring, scoring, security, support and distribution | Exam development, institutional validation and unproctored prepaid tests | Cash receipts are deferred until proctored. |
+| Whole company | Add stream revenues | Engineering, content, growth marketing and G&A including economic SBC. Include rent. | PP&E, capitalized software and optional acquisition spending. Model incremental operating working capital explicitly. | Exclude interest on surplus securities from operating cash flow. Avoid double counting existing equity awards, future SBC and operating leases. |
+
+Sources retrieved 2026-12-04. [Duolingo FY2025 Form 10-K, Item 7 and Notes 2 and 5](https://www.sec.gov/Archives/edgar/data/1562088/000162828026012494/duol-20251231.htm), [Aswath Damodaran, User/Subscriber Economics: Value Dynamics](https://aswathdamodaran.blogspot.com/2017/07/usersubscriber-economics-value-dynamics.html).

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Power Platform",
+    "description": "Bloom scales a diversified onsite-power platform, converts multiple repeat customers and sustains high manufacturing throughput.",
+    "probability": 0.4,
+    "fair_value": 92.29
+  },
+  {
+    "id": "O2",
+    "name": "Contract Harvest",
+    "description": "Bloom harvests signed contracts but customer concentration and moderate repeat demand limit scale and mature owner-cash margins.",
+    "probability": 0.35,
+    "fair_value": 19.97
+  },
+  {
+    "id": "O3",
+    "name": "Permission Bottleneck",
+    "description": "External permitting, interconnection and site constraints prevent contract demand from becoming operating capacity at scale.",
+    "probability": 0.14,
+    "fair_value": 3.16
+  },
+  {
+    "id": "O4",
+    "name": "Execution Impairment",
+    "description": "Bloom-specific execution, supply or product failures delay capacity, damage economics and keep owner-cash margins impaired.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Restructuring",
+    "description": "Liquidity and operating deterioration culminate in a qualifying default or restructuring with no common-equity recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

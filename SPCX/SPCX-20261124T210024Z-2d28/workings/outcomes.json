@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated flywheel", "probability": 0.20, "fair_value": 48.32},
+  {"name": "Connectivity core", "probability": 0.25, "fair_value": 15.06},
+  {"name": "Terrestrial SI", "probability": 0.15, "fair_value": 74.90},
+  {"name": "Tesla combination", "probability": 0.25, "fair_value": 14.50},
+  {"name": "Moat erosion", "probability": 0.10, "fair_value": 4.30},
+  {"name": "Financial restructuring", "probability": 0.05, "fair_value": 0.00}
+]

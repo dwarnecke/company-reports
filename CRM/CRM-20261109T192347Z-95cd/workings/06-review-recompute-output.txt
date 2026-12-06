@@ -1,0 +1,116 @@
+SMOKE decimal=2.5 prior_rate=0.0927 treasury=0.0488 ERP=0.0441 rate=0.0929 valuation_date=2026-11-09
+BASELINE revenue=43938 NI=9662 DandA=3922 capex=596 WC=-3562 gross_contract=3097 contract_amortization=2281 owner_cash=15734
+CHECK probability_sum=1.000 max_value_change_from_compare=2.53 max_balance_error=0.00 max_bridge_error=0.00
+SCHEDULE O1
+ROW O1 P1 end=2027-11-09 revenue=51,801.60 NI=6,924.23 DandA=4,247.73 capex=777.02 WC=-518.02 other=6,359.61 borrow=1,410.49 owner_cash=5,963.84 debt=40,698.49 IC=68,409.89
+ROW O1 P2 end=2028-11-09 revenue=58,730.32 NI=8,608.14 DandA=4,580.97 capex=880.95 WC=-587.30 other=754.86 borrow=-2,101.53 owner_cash=10,039.06 debt=38,596.96 IC=64,877.44
+ROW O1 P3 end=2029-11-09 revenue=66,199.96 NI=10,673.47 DandA=4,832.60 capex=993.00 WC=-595.80 other=813.79 borrow=-2,154.57 owner_cash=12,140.51 debt=36,442.39 IC=61,255.83
+ROW O1 P4 end=2030-11-09 revenue=73,817.66 NI=13,020.91 DandA=5,019.60 capex=1,107.26 WC=-664.36 other=829.92 borrow=-2,229.03 owner_cash=14,538.65 debt=34,213.36 IC=57,509.06
+ROW O1 P5 end=2031-11-09 revenue=81,384.59 NI=15,536.78 DandA=5,127.23 capex=1,220.77 WC=-651.08 other=824.39 borrow=-2,220.93 owner_cash=17,049.00 debt=31,992.43 IC=53,775.91
+ROW O1 P6 end=2032-11-09 revenue=88,908.25 NI=18,217.62 DandA=4,747.70 capex=1,333.62 WC=-711.27 other=819.68 borrow=-1,966.61 owner_cash=19,556.68 debt=30,025.82 IC=50,470.25
+ROW O1 P7 end=2033-11-09 revenue=96,384.52 NI=20,679.95 DandA=4,221.64 capex=1,445.77 WC=-674.69 other=814.52 borrow=-1,568.24 owner_cash=21,747.76 debt=28,457.58 IC=47,834.20
+ROW O1 P8 end=2034-11-09 revenue=103,855.18 NI=23,239.99 DandA=3,551.85 capex=1,557.83 WC=-726.99 other=813.90 borrow=-1,134.58 owner_cash=24,012.52 debt=27,323.00 IC=45,927.10
+ROW O1 P9 end=2035-11-09 revenue=111,571.51 NI=25,957.14 DandA=2,744.66 capex=1,673.57 WC=-669.43 other=840.67 borrow=-535.34 owner_cash=26,321.65 debt=26,787.66 IC=45,027.25
+ROW O1 P10 end=2036-11-09 revenue=119,680.70 NI=28,867.20 DandA=1,795.21 capex=1,795.21 WC=-718.08 other=883.47 borrow=98.39 owner_cash=28,800.21 debt=26,886.05 IC=45,192.63
+TERMINAL O1 revenue=125,664.73 NI=30,360.73 DandA=1,884.97 capex=1,884.97 WC=-628.32 other=1,280.26 net_investment=651.94 borrow=387.85 owner_cash=30,096.64 reinvestment_rate=2.07pct incremental_return=229.70pct
+VALUE O1 explicit=102,918.29 terminal=288,573.54 excess_assets=11,324.00 equity=402,815.82 per_share=510.15 expected=512.68
+SCHEDULE O2
+ROW O2 P1 end=2027-11-09 revenue=49,780.68 NI=6,405.80 DandA=4,231.36 capex=746.71 WC=-398.25 other=6,139.44 borrow=1,342.47 owner_cash=5,491.72 debt=40,630.47 IC=68,295.55
+ROW O2 P2 end=2028-11-09 revenue=53,806.57 NI=7,343.40 DandA=4,358.33 capex=807.10 WC=-430.45 other=438.61 borrow=-2,107.85 owner_cash=8,778.63 debt=38,522.61 IC=64,752.47
+ROW O2 P3 end=2029-11-09 revenue=57,487.69 NI=8,402.46 DandA=4,426.55 capex=862.32 WC=-459.90 other=401.05 borrow=-2,155.45 owner_cash=9,870.10 debt=36,367.16 IC=61,129.38
+ROW O2 P4 end=2030-11-09 revenue=61,217.47 NI=9,607.16 DandA=4,468.88 capex=918.26 WC=-428.52 other=406.35 borrow=-2,125.53 owner_cash=11,054.42 debt=34,241.63 IC=57,556.59
+ROW O2 P5 end=2031-11-09 revenue=64,617.32 NI=10,805.84 DandA=4,458.60 capex=969.26 WC=-452.32 other=370.40 borrow=-2,124.61 owner_cash=12,252.48 debt=32,117.02 IC=53,985.33
+ROW O2 P6 end=2032-11-09 revenue=67,987.97 NI=11,789.35 DandA=3,956.90 capex=1,019.82 WC=-407.93 other=367.22 borrow=-1,771.55 owner_cash=12,995.59 debt=30,345.47 IC=51,007.55
+ROW O2 P7 end=2033-11-09 revenue=71,094.54 NI=12,732.70 DandA=3,369.88 capex=1,066.42 WC=-426.57 other=338.45 borrow=-1,422.80 owner_cash=13,701.47 debt=28,922.67 IC=48,615.97
+ROW O2 P8 end=2034-11-09 revenue=74,090.34 NI=13,663.69 DandA=2,711.71 capex=1,111.36 WC=-370.45 other=326.38 borrow=-978.30 owner_cash=14,329.81 debt=27,944.37 IC=46,971.55
+ROW O2 P9 end=2035-11-09 revenue=76,982.52 NI=14,578.63 DandA=1,986.15 capex=1,154.74 WC=-384.91 other=315.09 borrow=-536.16 owner_cash=14,943.70 debt=27,408.21 IC=46,070.31
+ROW O2 P10 end=2036-11-09 revenue=79,987.58 NI=15,521.44 DandA=1,199.81 capex=1,199.81 WC=-399.94 other=327.39 borrow=-43.16 owner_cash=15,550.83 debt=27,365.05 IC=45,997.77
+TERMINAL O2 revenue=82,787.14 NI=16,105.21 DandA=1,241.81 capex=1,241.81 WC=-331.15 other=718.94 net_investment=387.79 borrow=230.70 owner_cash=15,948.13 reinvestment_rate=2.25pct incremental_return=150.09pct
+VALUE O2 explicit=70,680.44 terminal=113,299.22 excess_assets=11,324.00 equity=195,303.66 per_share=247.35 expected=248.20
+SCHEDULE O3
+ROW O3 P1 end=2027-11-09 revenue=48,577.84 NI=5,654.85 DandA=4,372.01 capex=728.67 WC=-242.89 other=6,008.39 borrow=1,262.52 owner_cash=4,795.21 debt=40,550.52 IC=68,161.17
+ROW O3 P2 end=2028-11-09 revenue=51,867.99 NI=5,565.26 DandA=4,927.46 capex=829.89 WC=-259.34 other=6,358.45 borrow=1,190.76 owner_cash=4,754.48 debt=41,741.28 IC=70,162.71
+ROW O3 P3 end=2029-11-09 revenue=55,596.19 NI=5,937.89 DandA=5,448.43 capex=889.54 WC=-222.38 other=7,406.17 borrow=1,561.61 owner_cash=4,874.60 debt=43,302.89 IC=72,787.61
+ROW O3 P4 end=2030-11-09 revenue=59,618.10 NI=6,592.03 DandA=5,842.57 capex=1,013.51 WC=-238.47 other=8,438.17 borrow=2,005.26 owner_cash=5,226.66 debt=45,308.15 IC=76,158.24
+ROW O3 P5 end=2031-11-09 revenue=64,078.91 NI=7,351.28 DandA=6,087.50 capex=1,089.34 WC=-192.24 other=9,485.99 borrow=2,555.54 owner_cash=5,611.23 debt=47,863.70 IC=80,453.84
+ROW O3 P6 end=2032-11-09 revenue=69,059.55 NI=8,157.99 DandA=6,283.33 capex=1,174.01 WC=-207.18 other=10,542.62 borrow=3,109.14 owner_cash=6,040.99 debt=50,972.83 IC=85,679.97
+ROW O3 P7 end=2033-11-09 revenue=74,560.41 NI=9,127.36 DandA=6,546.78 capex=1,342.09 WC=-149.12 other=11,599.30 borrow=3,715.57 owner_cash=6,597.44 debt=54,688.40 IC=91,925.46
+ROW O3 P8 end=2034-11-09 revenue=80,581.89 NI=10,193.25 DandA=6,812.40 capex=1,450.47 WC=-161.16 other=12,656.02 borrow=4,243.53 owner_cash=7,303.85 debt=58,931.94 IC=99,058.40
+ROW O3 P9 end=2035-11-09 revenue=84,624.40 NI=10,961.11 DandA=6,986.45 capex=1,523.24 WC=-169.25 other=13,440.42 borrow=4,645.12 owner_cash=7,798.27 debt=63,577.05 IC=106,866.35
+ROW O3 P10 end=2036-11-09 revenue=88,688.35 NI=11,745.10 DandA=7,196.39 capex=1,596.39 WC=-177.38 other=14,442.75 borrow=5,155.22 owner_cash=8,234.93 debt=68,732.27 IC=115,531.73
+TERMINAL O3 revenue=91,349.00 NI=11,947.40 DandA=3,188.08 capex=1,644.28 WC=-182.70 other=4,149.36 net_investment=2,422.87 borrow=1,441.42 owner_cash=10,965.94 reinvestment_rate=16.02pct incremental_return=18.18pct
+VALUE O3 explicit=36,933.76 terminal=71,711.87 excess_assets=11,324.00 equity=119,969.63 per_share=151.94 expected=152.44
+SCHEDULE O4
+ROW O4 P1 end=2027-11-09 revenue=47,003.88 NI=5,062.65 DandA=3,995.33 capex=705.06 WC=0.00 other=5,836.92 borrow=1,515.05 owner_cash=4,031.06 debt=40,803.05 IC=68,585.64
+ROW O4 P2 end=2028-11-09 revenue=47,513.54 NI=3,916.90 DandA=3,896.11 capex=712.70 WC=237.57 other=55.53 borrow=-1,719.51 owner_cash=5,087.70 debt=39,083.54 IC=65,695.33
+ROW O4 P3 end=2029-11-09 revenue=46,925.83 NI=2,394.67 DandA=3,660.21 capex=656.96 WC=469.26 other=-64.03 borrow=-1,545.62 owner_cash=3,447.07 debt=37,537.92 IC=63,097.31
+ROW O4 P4 end=2030-11-09 revenue=45,891.88 NI=956.10 DandA=3,350.11 capex=642.49 WC=917.84 other=-112.65 borrow=-1,131.80 owner_cash=1,726.74 debt=36,406.13 IC=61,194.88
+ROW O4 P5 end=2031-11-09 revenue=44,434.82 NI=581.17 DandA=3,021.57 capex=577.65 WC=888.70 other=-158.74 borrow=-1,019.67 owner_cash=1,275.46 debt=35,386.46 IC=59,480.92
+ROW O4 P6 end=2032-11-09 revenue=42,608.11 NI=1,194.16 DandA=2,445.71 capex=553.91 WC=639.12 other=-199.01 borrow=-863.64 owner_cash=1,782.21 debt=34,522.82 IC=58,029.23
+ROW O4 P7 end=2033-11-09 revenue=40,858.43 NI=1,750.51 DandA=1,912.17 capex=531.16 WC=408.58 other=-190.62 borrow=-691.92 owner_cash=2,221.64 debt=33,830.89 IC=56,866.17
+ROW O4 P8 end=2034-11-09 revenue=39,586.70 NI=2,290.20 DandA=1,433.04 capex=514.63 WC=316.69 other=-138.55 borrow=-440.40 owner_cash=2,590.06 debt=33,390.49 IC=56,125.90
+ROW O4 P9 end=2035-11-09 revenue=38,750.24 NI=2,529.09 DandA=992.01 capex=503.75 WC=232.50 other=-91.13 borrow=-206.37 owner_cash=2,669.60 debt=33,184.12 IC=55,779.02
+ROW O4 P10 end=2036-11-09 revenue=38,321.38 NI=2,789.58 DandA=574.82 capex=498.18 WC=191.61 other=-46.72 borrow=40.60 owner_cash=2,761.93 debt=33,224.72 IC=55,847.27
+TERMINAL O4 revenue=38,704.60 NI=2,829.25 DandA=580.57 capex=580.57 WC=116.11 other=333.01 net_investment=449.12 borrow=267.19 owner_cash=2,647.32 reinvestment_rate=10.76pct incremental_return=9.20pct
+VALUE O4 explicit=18,464.43 terminal=13,135.51 excess_assets=11,324.00 equity=42,923.94 per_share=54.36 expected=54.45
+SCHEDULE O5
+ROW O5 P1 end=2027-11-09 revenue=46,300.00 NI=2,463.01 DandA=4,167.00 capex=463.00 WC=926.00 other=5,760.23 borrow=1,774.19 owner_cash=1,254.98
+ROW O5 P2 end=2028-11-09 revenue=43,000.00 NI=-313.73 DandA=3,870.00 capex=430.00 WC=1,290.00 other=-359.52 borrow=-1,492.97 owner_cash=702.82
+ROW O5 P3 end=2029-11-09 revenue=38,000.00 NI=-4,274.15 DandA=3,040.00 capex=190.00 WC=1,520.00 other=-544.73 borrow=0.00 owner_cash=-2,399.42
+VALUE O5 explicit=-101.37 unfloored=-0.13 reported=0.00
+SCHEDULE O6
+ROW O6 P1 end=2027-11-09 revenue=20,000.00 NI=-4,357.28 DandA=800.00 capex=0.00 WC=1,000.00 other=-2,765.07 borrow=0.00 owner_cash=-6,792.21
+VALUE O6 explicit=-6,214.85 unfloored=-7.87 reported=0.00
+WEIGHTED exact=260.60 exact_raw=260.60411627839753295991245559 from_rounded_table=260.61 rounded_raw=260.6062
+RATE_EFFECT O1 raw=-2.52717510880482605424309052 rounded=-2.53
+RATE_EFFECT O2 raw=-0.85173852417646389201983099 rounded=-0.85
+RATE_EFFECT O3 raw=-0.50214857546571835261732641 rounded=-0.50
+RATE_EFFECT O4 raw=-0.085933946446160807386945943 rounded=-0.09
+RATE_EFFECT O5 raw=0 rounded=0.00
+RATE_EFFECT O6 raw=0 rounded=0.00
+JSON_CHECK parsed=6 unique_ids=6 numeric=pass matches_table=pass
+JSON
+[
+    {
+        "id":  "O1",
+        "name":  "Agentic Control",
+        "description":  "Agentforce becomes the control layer for enterprise workflows, Data Cloud supplies at least half of organic growth, and switching costs sustain expanding margins without material acquisitions after Informatica.",
+        "probability":  0.23,
+        "fair_value":  510.15
+    },
+    {
+        "id":  "O2",
+        "name":  "Workflow Incumbent",
+        "description":  "Salesforce remains the workflow incumbent with moderate organic growth, disciplined costs, and no acquisition trigger or persistent platform bypass.",
+        "probability":  0.43,
+        "fair_value":  247.35
+    },
+    {
+        "id":  "O3",
+        "name":  "Acquisition Treadmill",
+        "description":  "Subscale organic growth and repeated material acquisitions make purchased revenue and reinvestment the dominant mechanism.",
+        "probability":  0.2,
+        "fair_value":  151.94
+    },
+    {
+        "id":  "O4",
+        "name":  "Platform Bypass",
+        "description":  "AI agents and alternative data layers persistently bypass Salesforce workflows, weakening growth and margins without causing a formal restructuring.",
+        "probability":  0.12,
+        "fair_value":  54.36
+    },
+    {
+        "id":  "O5",
+        "name":  "Debt Restructuring",
+        "description":  "An acquisition obligation, operating deterioration, legal loss, or refinancing shock causes default, distressed exchange, or reorganization during periods 1 through 10, with no modeled recovery for common equity.",
+        "probability":  0.015,
+        "fair_value":  0
+    },
+    {
+        "id":  "O6",
+        "name":  "Liquidation",
+        "description":  "Refinancing and operating recovery fail by period 10, the enterprise is sold or wound down, and common equity receives no modeled recovery.",
+        "probability":  0.005,
+        "fair_value":  0
+    }
+]

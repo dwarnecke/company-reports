@@ -1,0 +1,17 @@
+# Assumption tests written before additional primary-source research
+
+The initial ranges use the operating history, comparable formats and market data collected during research. Each endpoint will be repriced by itself and ranked by its effect on weighted value. The direction here refers to the operating input, not to the stock price.
+
+| Input | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|
+| A/B merchandise cost net of allowances | Public price investments that cut shelf prices while supplier costs remain sticky, or a specialty chain's price repositioning that lowered retained gross profit | Contractual cost savings, funded promotions, direct distribution benefits or evidence of lower landed costs at similar basket pricing |
+| A/B mature transaction growth | Same-store transaction gains measured after a comparable affordability program, or sustained volume-led traffic at a mature specialty chain | Mature comparable growth mainly from ticket, persistent customer leakage after pricing, or shrinking units per trip |
+| A/B store openings | Opening delivery and signed pipeline materially above forecast with successful economics in unproven markets | Lower starts than announced, material closures/cannibalization, tighter site underwriting or dependence on a few supply clusters |
+| A/B paid hours per store | Comparable independently disclosed hours or staffing imply heavier service requirements, or compensation rates rise faster than sales per labor hour | Credible measured reductions in labor hours or increased productivity from inventory, scheduling or self-service while traffic is sustained |
+| Annual mature-ticket starting point | Verified higher typical checkout receipts for analogous specialty baskets, or foods-per-trip data implying larger baskets | Smaller comparable receipts, fewer items per visit, or a measured top-up share large enough to lower the checkout average |
+| Opening capex | Disclosed buildout cost by Sprouts or similarly sized tenants above the assumed net cost, especially after landlord contributions | A smaller box format documents lower opening equipment, tenant build-out or landlord-funded commitments |
+| Maintenance and distribution capital | Equipment replacement data, cooling compliance or sustained remodel spending requiring a higher ongoing amount | Verified low replacement burden or reported capex with growth removed at mature comparable grocers |
+| Terminal demand growth | Higher long-run growth of U.S. households or real per-household food-at-home quantities, with long-run prices also higher | Flat or falling food-at-home volume, slower household growth or persistently muted grocery inflation |
+| Terminal incremental return | A comparable grocer's mature-capital return or incremental store/DC return sustainably exceeds the draft at similar expansion risk | Comparable economic returns converge on financing costs after leases and price investment |
+| Tax, finance and operating working capital | Higher state burden or tighter tax credits, contracted financing spreads, or slower inventory clearance/shorter payable terms | Demonstrated recurring tax benefits, lower contracted interest, or faster inventory turns/longer terms |
+| C/D merchandise costs and ramp | A measured sustained price response or a less productive opening curve at a comparable operator | Gross margin protection at comparable operators and high first-year productivity evidenced by store cohort disclosures |

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Agentic Control",
+    "description": "Agentforce becomes the control layer for enterprise workflows, Data Cloud supplies at least half of organic growth, and switching costs sustain expanding margins without material acquisitions after Informatica.",
+    "probability": 0.23,
+    "fair_value": 510.15
+  },
+  {
+    "id": "O2",
+    "name": "Workflow Incumbent",
+    "description": "Salesforce remains the workflow incumbent with moderate organic growth, disciplined costs, and no acquisition trigger or persistent platform bypass.",
+    "probability": 0.43,
+    "fair_value": 247.35
+  },
+  {
+    "id": "O3",
+    "name": "Acquisition Treadmill",
+    "description": "Subscale organic growth and repeated material acquisitions make purchased revenue and reinvestment the dominant mechanism.",
+    "probability": 0.2,
+    "fair_value": 151.94
+  },
+  {
+    "id": "O4",
+    "name": "Platform Bypass",
+    "description": "AI agents and alternative data layers persistently bypass Salesforce workflows, weakening growth and margins without causing a formal restructuring.",
+    "probability": 0.12,
+    "fair_value": 54.36
+  },
+  {
+    "id": "O5",
+    "name": "Debt Restructuring",
+    "description": "An acquisition obligation, operating deterioration, legal loss, or refinancing shock causes default, distressed exchange, or reorganization during periods 1 through 10, with no modeled recovery for common equity.",
+    "probability": 0.015,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O6",
+    "name": "Liquidation",
+    "description": "Refinancing and operating recovery fail by period 10, the enterprise is sold or wound down, and common equity receives no modeled recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

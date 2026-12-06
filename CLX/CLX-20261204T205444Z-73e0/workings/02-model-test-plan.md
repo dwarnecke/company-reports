@@ -1,0 +1,19 @@
+# Pre-search tests of model assumptions
+
+Written after initial construction and before looking for new primary evidence. Use the model's one-at-a-time screen to select the five largest ranges. Favor company-specific realized economics and contractual counterparties.
+
+| Assumption | Evidence that would move the assumption upward | Evidence that would move it downward |
+|---|---|---|
+| FY27 gross starting point | Logged vendor input relief, sustained positive gross-margin pricing, lower packing or freight costs, improved production absorption | Rising weighted input costs, unrecouped price or sourcing changes, or less recovery indicated by a company cost bridge |
+| Long-run retained retail gross margin | Comparable cleaning and household products sustain net pricing through promotion, independently observable recurring productivity and lower commodity cost | Comparable realized price deteriorates under promotions, or retained savings fail to cover increased trade pressure and costs |
+| Shared overhead savings | Durable gross-to-net back office simplification or realized and disclosed competitor savings after ERP and consolidation of a similar-sized brand portfolio | Material recurring incremental systems or route-to-market costs, sales dis-synergies, or relevant comparable costs reappearing after completion |
+| Terminal nominal growth | Long-run central bank and government evidence of broad inflation and consumption above modeled assumptions, with credible household formation | Lower household formation, likely real category volume decline, or evidence of sustained input and consumer inflation below those underpinning sizing |
+| Retail unit and repeat growth | New primary sell-through, narrow scanner competitor data showing switch-back, or replenishment volumes improving with stable pricing and normal inventory | Primary supplier shipment or independently measured retailer scanner data showing sustained volume loss, relevant alternative format growth, or company share deterioration |
+| Blended new and reset borrowing rate | Contemporary unsecured staple issuance and short-term credit rates above the model, with little evidence peers receive better rollover terms | Current commercial paper and near-term issue coupons below base, cheaper verified facilities, or more of the mix held at favorable rates for longer |
+| Professional gross economics | Facility contracts and productivity evidence show retention at stable realized refill prices with low install cost | Competitive multi-year bids and concessions, higher equipment and supply cost, or adverse sales mix |
+| Matched refill volume | Confirmed net installs, refill repeat volume, or new contract commitments | Substitution or account loss evidenced in renewal results or procurement awards |
+| Return on new terminal capital | Peer or benchmark operating ROIC net of sustained maintenance and growth intangibles above case input | Peer or measured incremental returns closer to cost of equity after accounting for paid capital |
+| Normal cash taxes | Recurring cash taxes closer to federal plus higher state and foreign tax with no offsets | Sustained deductions or jurisdiction mix supporting lower tax, without double counting expensed reinvestment |
+| Capital intensity | Filings disclose replacement and contract acquisition capex above embedded levels | A like-for-like investment record supports lower sustainable capital needs |
+| Operating working capital | More inventory or receivables for a given realized sale or shortening supplier terms | Shorter cash conversion and sustainable contracted payment terms |
+| Near-term cash tax benefit | Disclosed realizable tax pools and schedules, distinct from recurring tax-rate calibration | Restricted or expired credits, or evidence the tax benefits are already captured through the recurring cash tax rate |

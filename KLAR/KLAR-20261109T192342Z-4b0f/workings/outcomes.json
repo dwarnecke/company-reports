@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Commerce Network",
+    "description": "Card, memberships, shopping, advertising and other direct consumer services become a material second profit pool while current data and regulatory advantages extend into repeat direct use.",
+    "probability": 0.15,
+    "fair_value": 28.08
+  },
+  {
+    "id": "O2",
+    "name": "Funded Compounder",
+    "description": "Core checkout and consumer credit remain dominant while deposits, licences, data, short duration and renewable risk-transfer funding enable profitable growth without material common-equity financing.",
+    "probability": 0.38,
+    "fair_value": 16.66
+  },
+  {
+    "id": "O3",
+    "name": "Checkout Utility",
+    "description": "Klarna remains a scaled payment and credit option, but customer multi-homing and partner distribution power constrain growth and owner returns.",
+    "probability": 0.3,
+    "fair_value": 0.28
+  },
+  {
+    "id": "O4",
+    "name": "Regulated Retrenchment",
+    "description": "Binding regulation, remediation, credit or funding pressure, or a material partner loss forces product or geographic contraction without formal restructuring.",
+    "probability": 0.14,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Capital Break",
+    "description": "Default, resolution, coercive recapitalization, distressed sale or liquidation interrupts the operating path and leaves common equity with no recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

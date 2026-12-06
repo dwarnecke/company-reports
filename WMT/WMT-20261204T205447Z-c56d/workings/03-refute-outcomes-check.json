@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Store Network", "probability": 0.55, "fair_value": 42.85},
+  {"name": "Commerce Platform", "probability": 0.25, "fair_value": 54.00},
+  {"name": "Delivery Parity", "probability": 0.15, "fair_value": 32.36},
+  {"name": "Supplier Terms Reset", "probability": 0.04, "fair_value": 32.99},
+  {"name": "Liquidity Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

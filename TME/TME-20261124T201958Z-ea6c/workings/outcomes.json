@@ -1,0 +1,6 @@
+[
+  {"name": "Ecosystem Compounds", "probability": 0.25, "fair_value": 20.52},
+  {"name": "Durable Utility", "probability": 0.50, "fair_value": 16.26},
+  {"name": "Moat Erodes", "probability": 0.20, "fair_value": 11.21},
+  {"name": "ADS Severance", "probability": 0.05, "fair_value": 2.51}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Platform takeoff", "probability": 0.30, "fair_value": 241.07},
+  {"name": "Operations breakout", "probability": 0.17, "fair_value": 212.01},
+  {"name": "Core compounding", "probability": 0.41, "fair_value": 180.82},
+  {"name": "Open-stack erosion", "probability": 0.11, "fair_value": 54.86},
+  {"name": "Funding break", "probability": 0.01, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Control Tower", "probability": 0.35, "fair_value": 82.09},
+  {"name": "Captive Core", "probability": 0.40, "fair_value": 48.25},
+  {"name": "Agent Bypass", "probability": 0.20, "fair_value": 15.96},
+  {"name": "Federal Exclusion", "probability": 0.04, "fair_value": 29.10},
+  {"name": "Debt Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

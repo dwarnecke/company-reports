@@ -1,0 +1,14 @@
+2026-12-04T20:54:53.260119Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:03.584992Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-04T20:55:03.611241Z ERROR codex_skills_extension::loader::host: failed to scan skill path file:///C:/Users/Dylan/.codex/skills/.system/openai-docs/references: The system cannot find the file specified. (os error 2)
+2026-12-04T20:55:18.452358Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T20:55:48.467272Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T20:59:28.281587Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:04:03.335915Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:38.350967Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:12:33.794736Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\PYPL\PYPL-20261204T205447Z-910c\workings\01-research-size.ps1:
+    @{ ID = 'A'; Probability = [decimal]0.50; P5 = 640, 0.0255d, 1000, 0.0152d, 10.5d; P10 = 780, 0.0245d, 1300, 0.0145d, 13 }
+    @{ ID = 'B'; Probability = [decimal]0.20; P5 = 820, 0.026d, 1140, 0.0155d, 12.5d; P10 = 1220, 0.0255d, 1660, 0.015d, 17.5d }
+    @{ ID = 'C'; Probability = [decimal]0.25; P5 = 420, 0.023d, 960, 0.0138d, 9; P10 = 330, 0.02d, 1160, 0.0125d, 10.5 }
+    @{ ID = 'D'; Probability = [decimal]0.04; P5 = 580, 0.0238d, 980, 0.015d, 9.5d; P10 = 670, 0.0225d, 1260, 0.0143d, 11.8d }
+2026-12-04T21:17:46.111999Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

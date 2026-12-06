@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "OEM Platform",
+    "description": "Tier-1 hardware and at least one OEM reach series production, with customer-owned DaaS producing most paid miles and owner-cash margins scaling before terminal excess returns fade.",
+    "probability": 0.44,
+    "fair_value": 5.75
+  },
+  {
+    "id": "O2",
+    "name": "Corridor Hybrid",
+    "description": "Aurora remains in paid driverless freight, but an Aurora-controlled or mixed narrow-corridor model dominates and fails the sustained OEM-platform tests.",
+    "probability": 0.23,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O3",
+    "name": "Solvent Retreat",
+    "description": "Technical, commercial, partner, safety, or regulatory failure causes a solvent program cut, IP or asset sale, or orderly wind-down.",
+    "probability": 0.23,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Funding Failure",
+    "description": "Aurora cannot fund commercialization or an orderly retreat and enters bankruptcy, insolvent liquidation, or a common-impairing restructuring.",
+    "probability": 0.1,
+    "fair_value": 0.0
+  }
+]

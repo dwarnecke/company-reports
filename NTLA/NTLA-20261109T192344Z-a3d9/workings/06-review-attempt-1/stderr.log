@@ -1,0 +1,4 @@
+2026-11-09T20:57:48.600594Z ERROR rmcp::transport::worker: worker quit with fatal: unexpected server response: HTTP 504: error code: 504
+, when send initialized notification
+2026-11-09T21:01:13.183190Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NTLA\NTLA-20261109T192344Z-a3d9\workings\06-review-final.ps1:
+        description = "NTLA-3002 is not commercially meaningful by the partition rule’s P10 test, but surviving early-stage programs renew the platform without reaching meaningful commercial scale by P10."

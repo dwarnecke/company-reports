@@ -1,0 +1,6 @@
+[
+  {"name": "Preferred Platform", "probability": 0.15, "fair_value": 7.30},
+  {"name": "Competitive Licensing", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Dedicated Freight", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Forced Restructuring", "probability": 0.30, "fair_value": 0.00}
+]

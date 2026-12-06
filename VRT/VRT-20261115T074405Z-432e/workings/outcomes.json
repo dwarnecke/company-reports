@@ -1,0 +1,8 @@
+[
+  {"name": "Systems leader", "probability": 0.31, "fair_value": 155.15},
+  {"name": "Competitive parity", "probability": 0.38, "fair_value": 106.56},
+  {"name": "Power bottleneck", "probability": 0.11, "fair_value": 92.04},
+  {"name": "Buyer control", "probability": 0.08, "fair_value": 61.59},
+  {"name": "Demand reset", "probability": 0.06, "fair_value": 52.07},
+  {"name": "Execution fracture", "probability": 0.06, "fair_value": 41.95}
+]

@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Renewal", "probability": 0.60, "fair_value": 111.98},
+  {"name": "Carbon Network", "probability": 0.10, "fair_value": 112.32},
+  {"name": "Acreage Advantage Erodes", "probability": 0.15, "fair_value": 93.99},
+  {"name": "Concession Erosion", "probability": 0.06, "fair_value": 93.39},
+  {"name": "Integration Advantage Erodes", "probability": 0.08, "fair_value": 99.03},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

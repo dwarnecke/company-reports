@@ -1,0 +1,9 @@
+[
+  {"name": "Steady Harvest", "probability": 0.18, "fair_value": 2.35},
+  {"name": "Modular Growth", "probability": 0.27, "fair_value": 3.49},
+  {"name": "Cauchari Buildout", "probability": 0.14, "fair_value": 6.41},
+  {"name": "PPG First", "probability": 0.13, "fair_value": 5.06},
+  {"name": "Dual Buildout", "probability": 0.18, "fair_value": 9.14},
+  {"name": "Operating Impairment", "probability": 0.08, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

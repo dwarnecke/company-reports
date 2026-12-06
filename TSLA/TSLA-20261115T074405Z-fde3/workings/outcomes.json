@@ -1,0 +1,8 @@
+[
+  {"name": "Autonomous Network", "probability": 0.30, "fair_value": 178.82},
+  {"name": "Robotics Scale", "probability": 0.08, "fair_value": 84.73},
+  {"name": "Industrial Expansion", "probability": 0.37, "fair_value": 29.00},
+  {"name": "Energy Pivot", "probability": 0.13, "fair_value": 17.23},
+  {"name": "Capital Impairment", "probability": 0.10, "fair_value": 1.09},
+  {"name": "Funding Failure", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform breakout",
+    "description": "At least two live platforms become material by P5 and produce sustained positive operating leverage without a qualifying adverse trigger.",
+    "probability": 0.17,
+    "fair_value": 437.96
+  },
+  {
+    "id": "O2",
+    "name": "Franchise compounding",
+    "description": "The existing franchise compounds through ordinary cycles while partial innovations help but no breakout or persistent adverse trigger occurs.",
+    "probability": 0.49,
+    "fair_value": 334.1
+  },
+  {
+    "id": "O3",
+    "name": "Utility squeeze",
+    "description": "Interface, funding, fee, capital-rule, or defensive-spend pressure structurally compresses economics while the bank remains viable.",
+    "probability": 0.18,
+    "fair_value": 201.53
+  },
+  {
+    "id": "O4",
+    "name": "Credit impairment",
+    "description": "Credit, counterparty, or market losses cause a multi-year earnings and capital impairment followed by survival and rebuilding.",
+    "probability": 0.1,
+    "fair_value": 207.45
+  },
+  {
+    "id": "O5",
+    "name": "Franchise fracture",
+    "description": "A company-specific control, conduct, cyber, or operational failure causes multiyear restrictions or persistent customer and mandate erosion.",
+    "probability": 0.05,
+    "fair_value": 122.34
+  },
+  {
+    "id": "O6",
+    "name": "Formal resolution",
+    "description": "Parent bankruptcy, Title II or FDIC resolution, or forced recapitalization impairs common equity even if operating subsidiaries continue.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

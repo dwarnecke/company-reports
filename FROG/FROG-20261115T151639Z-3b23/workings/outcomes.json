@@ -1,0 +1,5 @@
+[
+  {"name":"AI control plane","probability":0.3,"fair_value":35.26},
+  {"name":"Artifact specialist","probability":0.5,"fair_value":18.57},
+  {"name":"Suite displacement","probability":0.2,"fair_value":4.18}
+]

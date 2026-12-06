@@ -1,0 +1,22 @@
+﻿[
+    {
+        "name":  "Licensed transition",
+        "probability":  0.55,
+        "fair_value":  22.58
+    },
+    {
+        "name":  "Direct service expansion",
+        "probability":  0.20,
+        "fair_value":  32.96
+    },
+    {
+        "name":  "Captive network shift",
+        "probability":  0.20,
+        "fair_value":  12.54
+    },
+    {
+        "name":  "Financial restructuring",
+        "probability":  0.05,
+        "fair_value":  0
+    }
+]

@@ -1,0 +1,6 @@
+2026-11-15T09:16:09.594948Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\DKNG\DKNG-20261115T074401Z-c93b\workings\06-review-final.ps1:
+function ReviewBuildAndValue($spec) {
+    # Rebuild operating statements and balance sheet from registered outcome drivers.
+    $built = RefBuild $spec $reviewCosts $reviewP1Revenue
+2026-11-15T09:16:34.644599Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\DKNG\DKNG-20261115T074401Z-c93b\workings\06-review-final.ps1:
+foreach($result in $reviewResults){

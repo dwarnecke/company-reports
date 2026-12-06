@@ -1,0 +1,9 @@
+2026-12-04T22:09:42.307808Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:43.187816Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:46.190752Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request
+2026-12-04T22:09:46.496269Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:49.012710Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:52.752588Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:11:21.703294Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MELI\MELI-20261204T205447Z-83c3\workings\03-refute-recompute.ps1:
+param([switch]$Export, [switch]$BaselineOnly, [switch]$NoBankPremium)
+2026-12-04T22:22:17.851157Z ERROR codex_models_manager::manager: failed to renew cache TTL: EOF while parsing a value at line 1 column 0

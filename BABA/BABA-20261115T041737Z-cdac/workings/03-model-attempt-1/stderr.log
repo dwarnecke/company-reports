@@ -1,0 +1,4 @@
+2026-11-15T05:08:59.401287Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BABA\BABA-20261115T041737Z-cdac\workings\03-model-baba-dcf.ps1:
+$baseGrossSegments = Sum-Values $baseSegments
+$eliminationRate = (D '73080') / $baseGrossSegments
+$baseRevenue = $baseGrossSegments * ((D '1') - $eliminationRate)

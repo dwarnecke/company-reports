@@ -1,0 +1,44 @@
+[
+  {
+    "id": "C1",
+    "name": "Full-stack network",
+    "description": "A timely Iridium close avoids acquisition strain through P4 and Neutron becomes dependable by P5, creating a recurring-network, launch, and space-systems platform.",
+    "probability": 0.3443112,
+    "fair_value": 6.48
+  },
+  {
+    "id": "C2",
+    "name": "Network-led prime",
+    "description": "A timely Iridium close avoids acquisition strain through P4, but Neutron is not dependable by P5, leaving Iridium, Electron/HASTE, and Space Systems to carry the business.",
+    "probability": 0.2493288,
+    "fair_value": 3.46
+  },
+  {
+    "id": "C3",
+    "name": "Acquisition strain",
+    "description": "A timely Iridium close is followed by an acquisition-strain signal by P4 without a capital-impairment event.",
+    "probability": 0.23086,
+    "fair_value": 0.0
+  },
+  {
+    "id": "C4",
+    "name": "Independent medium-lift",
+    "description": "Iridium does not close on time, while independent Rocket Lab makes Neutron dependable by P5 alongside Electron/HASTE and Space Systems.",
+    "probability": 0.091665,
+    "fair_value": 8.93
+  },
+  {
+    "id": "C5",
+    "name": "Electron-space core",
+    "description": "Iridium does not close on time and Neutron is not dependable by P5, leaving an Electron/HASTE and Space Systems core.",
+    "probability": 0.053835,
+    "fair_value": 7.1
+  },
+  {
+    "id": "C6",
+    "name": "Capital impairment",
+    "description": "A capital-impairment event occurs by a period end from P1 through P10 and takes precedence over every operating branch.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

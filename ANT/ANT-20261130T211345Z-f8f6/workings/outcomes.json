@@ -1,0 +1,7 @@
+[
+  {"name": "Workflow Platform", "probability": 0.35, "fair_value": 83.15},
+  {"name": "Competitive Inference", "probability": 0.35, "fair_value": 18.46},
+  {"name": "Restricted Frontier", "probability": 0.15, "fair_value": 10.66},
+  {"name": "Adoption Plateau", "probability": 0.10, "fair_value": 7.80},
+  {"name": "Funding Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Convergence recovery", "probability": 0.23, "fair_value": 736.61},
+  {"name": "Managed runoff", "probability": 0.42, "fair_value": 433.42},
+  {"name": "Costly defense", "probability": 0.20, "fair_value": 108.73},
+  {"name": "Network displacement", "probability": 0.12, "fair_value": 0.00},
+  {"name": "Debt restructuring", "probability": 0.03, "fair_value": 0.00}
+]

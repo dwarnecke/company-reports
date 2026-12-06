@@ -1,0 +1,3 @@
+2026-11-27T02:46:56.097278Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid patch: multiple operations target C:\Users\Dylan\projects\company-reports\UBER\UBER-20261127T021737Z-8af1\workings\03-model-dcf.ps1
+2026-11-27T02:50:13.563447Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\UBER\UBER-20261127T021737Z-8af1\workings\03-model-dcf.ps1:
+    Write-Output ("VALUE|{0}|ExplicitPV={1}|TerminalPV={2}|Excess={3}|EquityUnfloored={4}|EquityFloored={5}|PerShare={6}" -f $case.Id,(Fmt $value.ExplicitPV),(Fmt $value.TerminalPV),(Fmt $ExcessAssets),(Fmt $value.EquityUnfloored),(Fmt $value.EquityFloored),(Fmt $value.PerShare))

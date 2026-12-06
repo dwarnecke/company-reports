@@ -1,0 +1,3 @@
+2026-11-15T08:57:23.559020Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SFM\SFM-20261115T074405Z-cc6d\workings\04-refute-dcf.ps1:
+"VALUES"
+foreach($x in $Results){

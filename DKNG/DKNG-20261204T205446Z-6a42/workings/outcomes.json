@@ -1,0 +1,7 @@
+[
+  {"name": "State Gates", "probability": 0.35, "fair_value": 32.31},
+  {"name": "Integrated Exchange", "probability": 0.30, "fair_value": 38.71},
+  {"name": "Broker Displacement", "probability": 0.25, "fair_value": 10.51},
+  {"name": "Wagering Retrenchment", "probability": 0.08, "fair_value": 3.98},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

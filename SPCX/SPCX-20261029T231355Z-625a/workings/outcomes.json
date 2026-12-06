@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Combination Deal",
+    "description": "A non-distress combination closes before any distress event, using the retained neutral P2 exchange representative path because transaction terms remain unavailable.",
+    "probability": 0.12,
+    "fair_value": 61.36
+  },
+  {
+    "id": "O2",
+    "name": "Dual Engines",
+    "description": "Compute repays its P1-P5 investment and reusable Starship makes Space and Connectivity repay their P1-P6 investment.",
+    "probability": 0.2,
+    "fair_value": 112.57
+  },
+  {
+    "id": "O3",
+    "name": "Compute Pivot",
+    "description": "Compute becomes the principal cash engine while Starship fails the orbital test.",
+    "probability": 0.29,
+    "fair_value": 61.54
+  },
+  {
+    "id": "O4",
+    "name": "Orbital Network",
+    "description": "Compute is curtailed while reusable Starship and the orbital network make Space and Connectivity self-funding.",
+    "probability": 0.14,
+    "fair_value": 36.51
+  },
+  {
+    "id": "O5",
+    "name": "Core Retrenchment",
+    "description": "Neither growth engine repays capital, but Falcon, Dragon, and the existing Starlink business survive after contraction.",
+    "probability": 0.2,
+    "fair_value": 4.08
+  },
+  {
+    "id": "O6",
+    "name": "Capital Spiral",
+    "description": "Cash burn and fixed claims cause default, coercive restructuring, or liquidation before a non-distress combination.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  }
+]

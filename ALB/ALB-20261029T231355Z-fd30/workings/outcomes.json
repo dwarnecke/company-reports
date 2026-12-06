@@ -1,0 +1,44 @@
+[
+  {
+    "id": "R1",
+    "name": "Scarcity Expansion",
+    "description": "EV and storage demand persistently outgrow operable supply while Albemarle successfully phases resource-backed expansion, producing high but ultimately fading owner-cash returns.",
+    "probability": 0.27,
+    "fair_value": 181.53
+  },
+  {
+    "id": "R2",
+    "name": "Adaptive Cycle",
+    "description": "Alternating shortage and surplus conditions prompt disciplined idling, restarts and selective brownfield investment without one mechanism dominating.",
+    "probability": 0.35,
+    "fair_value": 66.48
+  },
+  {
+    "id": "R3",
+    "name": "Supply Abundance",
+    "description": "Commissioned mine, conversion and recycling supply persistently outruns growing demand, forcing curtailments, impairments and weak owner cash.",
+    "probability": 0.2,
+    "fair_value": 19.83
+  },
+  {
+    "id": "R4",
+    "name": "Demand Displacement",
+    "description": "Chemistry substitution, recycling, policy reversal or weak deployment persistently displaces lithium demand and shrinks the operating portfolio.",
+    "probability": 0.08,
+    "fair_value": 2.58
+  },
+  {
+    "id": "R5",
+    "name": "Operating Fracture",
+    "description": "An Albemarle-specific resource, permit, partner, operating or project failure causes persistent relative volume or cost underperformance while the company remains solvent.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  },
+  {
+    "id": "R6",
+    "name": "Financial Restructuring",
+    "description": "A formal default, distressed exchange, creditor-led restructuring, bankruptcy or liquidation leaves common equity with no modeled recovery.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

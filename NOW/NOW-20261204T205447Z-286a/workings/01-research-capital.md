@@ -1,0 +1,21 @@
+﻿# Capital
+
+September 30, 2026 filed data in USD millions. Debt principal 7,600 and carrying value 7,524. Cash 2,393, current marketable securities 2,214 and long-term marketable securities 2,354 (6,961 total). Principal net of that pool 639 before operating cash needs. Strategic investments of 2,050 are excluded from liquidity. The 3,000 revolver is undrawn, expires April 1, 2031 and has a conditional 2,000 accordion. Commercial paper had a 62-day weighted remaining term and 4.05% weighted rate. Replacing all of it with the revolver uses 2,100 of the 3,000 capacity. Treat as alternative liquidity.
+
+| Instrument | Principal | Fixed coupon or rate | Due |
+| --- | ---: | ---: | --- |
+| Commercial paper | 2,100 | 4.05% snapshot average | Short-term |
+| Notes | 750 | 4.25% | May 2028 |
+| Notes | 1,500 | 1.40% | September 2030 |
+| Notes | 600 | 4.70% | August 2031 |
+| Notes | 650 | 5.05% | May 2033 |
+| Notes | 1,250 | 5.40% | May 2036 |
+| Notes | 750 | 6.30% | May 2056 |
+
+TTM interest 158 and GAAP EBIT coverage 9.45×. At filed face balances and rates, coupons plus annualized paper interest imply 313.70 and trailing EBIT coverage of 4.76×, excluding financing fee amortization and changes in CP rates. No short-term paper maturity update was available for the two months after the balance sheet. Pricing term sheet shows expected A2 by Moody's and A by S&P, USD senior notes in May 2026. City of Los Angeles Office of Finance July 15, 2026 investment report p. 32 lists A-1/P-1 for a ServiceNow CP position (S&P/Moody's). Revolver has customary restrictions, and compliance at quarter end. Credit agreement Article VI lists liens, fundamental changes, subsidiary debt and nature of business; no ratio maintenance test identified. Notes limit specified secured borrowings and sale-leasebacks, with 101% change-of-control purchase offer where triggered.
+
+Common stock point in time 1,037.917 million, reported diluted Q3 weighted average 1,043.011 million, incremental Q3 diluters 8.069 million, estimated valuation-date diluted 1,045.986 million using the September point-in-time shares plus quarter dilution. No public December point-in-time count. Dilution proxy excludes anti-dilutive securities and cannot remeasure as of December. Historic common shares outstanding 1,023.621m FY23, 1,032.437m FY24, 1,047.278m FY25. Cash buybacks FY23 $538m for 4.500m, FY24 $696m for 3.955m, FY25 $1,840m for 10.297m, 9M26 $2,225m for ~20.1m. Prices $119.56, $175.98, $178.69, $110.70 respectively (derived; last approximate). 2026 ASR $107.97 company disclosed. Relative to FY25 December, outstanding down 0.89%, and up 1.40% from FY23. FY25 cash use at buybacks coexisted with 13.235m shares issued for acquisitions.
+
+Core returns are indicated by increasing revenue per customer and historical margin expansion. A conventional net operating capital proxy excluding liquid assets, strategic investments and deferred tax assets is −632 in FY24 and 1,802 in FY25, with customer advances and purchase timing weakening a simple ROIC comparison. Recent M&A economics are unverified. Armis $7.637bn provisional vs announced $7.75bn; December announcement ARR exceeded $340m. Veza $1.237bn provisional. Moveworks $2.407bn at close in Note 5, versus the $2.85bn announced transaction value. No acquired stand-alone post-close cash flows or pro forma were given. Model cloud commitments as operating cash requirements. Related operating lease liabilities $891m and future noncancelable cloud payments of $262m rest of 2026, $432m FY27, $606m FY28, $737m FY29 and about $2.8bn FY30, and $1.6bn equipment commitments through 2030.
+
+All retrieved December 4, 2026. ServiceNow 2025 Form 10-K Item 7 p. 62, statements pp. 70–73 and Notes 5 and 14. ServiceNow Q3 2026 Form 10-Q p. 1, cover, Notes 5, 11, 13, 16 and 18. Notes term sheet: https://www.sec.gov/Archives/edgar/data/1373715/000119312526219884/d322541dfwp.htm. Revolver credit agreement Arts VI and VII: https://www.sec.gov/Archives/edgar/data/1373715/000137371526000030/exh101-creditagreement.htm. CP credit ratings: https://cityclerk.lacity.org/onlinedocs/2026/26-0792_rpt_oof_7-15-26.pdf#page=32. Reproducible calculations in 01-research-capital.ps1.

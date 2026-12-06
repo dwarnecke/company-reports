@@ -1,0 +1,10 @@
+# Cycles
+
+| Downturn | U.S. internet advertising | Prices and volumes | Capacity use, inventories and capex | Reddit operating margins | Recovery |
+|---|---|---|---|---|---|
+| 2000–2002 dot-com bust | $8.087B to $6.010B, down 25.68% | Market price and impression series unavailable. DoubleClick ad management revenue fell 20% in 2002 as clients exited. | Perishable ad inventory, no comparable industry utilization or capex series. The early market and funding shock limit comparability. | Pre-founding | Annual recovery in 2004, two years from trough |
+| 2008–2009 financial crisis | $23.448B to $22.661B, down 3.36% | H1 down 5.3%. Google paid clicks +15% and cost per click -7%. | No stockpiled impressions or industry capacity series. Google capex fell from $2.359B to $0.810B. Search/display resilience and Q4 demand marked the turn. | No public statements for dates | Same-quarter Q4 2009 and fiscal 2010 annual recovery |
+| Q1–Q2 2020 pandemic interruption | Q1 $31.0B to Q2 $28.4B, down 5.2% against same quarter 2019. Full year up 12.2%. | Facebook Q2 price down 21%, impressions up 40%. | More engagement generated more perishable inventory. Advertisers resumed spending in H2. Industry utilization and capex unavailable. | No public statements for dates | Q3 2020, one quarter after trough |
+| 2021–2022 platform price downturn | No annual aggregate contraction; $189.3B to $209.7B. Meta FY2022 total revenue down 1%. | Meta price down 16%, impressions up 18%. | Meta capex incl. finance leases rose to $32.04B. Utilization unavailable. Ads repriced as demand and tracking weakened while inventory grew. | FY2021 -26.23%; 2022 -25.82%; 2023 -17.43%; 2021–23 sales-weighted -22.48%. | Aggregate kept growing. Meta FY2023 revenue exceeded FY2021. |
+
+Sources retrieved 2026-12-04. IAB/PwC FY2002 annual and quarterly revenue, FY2009 executive summary, FY2020 slide 6 and FY2023 p. 5. DoubleClick FY2002 annual report p. 2. Google FY2010 Form 10-K Item 7 advertising and investing cash flow. Meta Q2 2020 Form 10-Q and FY2022 and FY2023 Forms 10-K Item 7. Reddit March 2024 Form S-1/A MD&A quarterly results and audited statements.

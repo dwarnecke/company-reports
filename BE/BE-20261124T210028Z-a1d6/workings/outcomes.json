@@ -1,0 +1,7 @@
+[
+  {"name": "Onsite Standard", "probability": 0.25, "fair_value": 86.96},
+  {"name": "Competitive Supplier", "probability": 0.45, "fair_value": 33.32},
+  {"name": "Gas Retreat", "probability": 0.15, "fair_value": 7.68},
+  {"name": "Hydrogen Pivot", "probability": 0.05, "fair_value": 48.58},
+  {"name": "Contract Restructuring", "probability": 0.10, "fair_value": 0.00}
+]

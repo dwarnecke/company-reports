@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Broad oncology",
+    "description": "Melanoma intismeran succeeds and validates in at least one additional tumor, while vaccines and scale support a broad oncology franchise.",
+    "probability": 0.3,
+    "fair_value": 60.55
+  },
+  {
+    "id": "O2",
+    "name": "Melanoma franchise",
+    "description": "Intismeran becomes a sustained melanoma franchise but does not achieve qualifying second-tumor validation within the decision window.",
+    "probability": 0.36,
+    "fair_value": 19.37
+  },
+  {
+    "id": "O3",
+    "name": "Alternative therapy",
+    "description": "Intismeran does not create a qualifying franchise, but another nonseasonal Moderna therapy reaches approval and recurring revenue.",
+    "probability": 0.06,
+    "fair_value": 21.08
+  },
+  {
+    "id": "O4",
+    "name": "Seasonal self-funding",
+    "description": "No qualifying therapy emerges, but respiratory vaccines and government partnerships make the business self-funding.",
+    "probability": 0.13,
+    "fair_value": 12.31
+  },
+  {
+    "id": "O5",
+    "name": "Controlled runoff",
+    "description": "No qualifying therapy or self-funding vaccine mechanism emerges, but the company remains solvent while shrinking and harvesting assets.",
+    "probability": 0.12,
+    "fair_value": 1.72
+  },
+  {
+    "id": "O6",
+    "name": "Financial distress",
+    "description": "Operating losses exhaust available funding and produce creditor-controlled distress by Period 4 with no common recovery.",
+    "probability": 0.03,
+    "fair_value": 0.01
+  }
+]

@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Custom Silicon Compounds", "probability": 0.35, "fair_value": 231.12},
+  {"name": "Rack Platform Wins", "probability": 0.20, "fair_value": 292.46},
+  {"name": "Design Wins Erode", "probability": 0.15, "fair_value": 115.03},
+  {"name": "VMware Renewals Break", "probability": 0.10, "fair_value": 203.60},
+  {"name": "Lease Credit Breaks", "probability": 0.10, "fair_value": 145.49},
+  {"name": "Broadcom Restructures", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Compute Payback Fails", "probability": 0.08, "fair_value": 136.70}
+]

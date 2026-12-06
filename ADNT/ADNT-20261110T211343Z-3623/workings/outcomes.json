@@ -1,0 +1,37 @@
+[
+  {
+    "id": "W1",
+    "name": "Localized Renewal",
+    "description": "Americas onshoring and Chinese local-OEM programs launch profitably; EMEA is rightsized; automation and recovery offset price-downs. Revenue rises from about $14.9bn P1 to $19.0bn P10; EBITDA margin reaches 6.8%; owner-cash margin rises from 1.0% to 2.6%. Internally funded with no structural increase in debt.",
+    "probability": 0.23,
+    "fair_value": 53.25187656729
+  },
+  {
+    "id": "W2",
+    "name": "Incumbent Balance",
+    "description": "Wins broadly replace losses; program switching costs and installed scale retain incumbent demand, while price-downs and weak EMEA restrain returns. Revenue reaches about $16.7bn P10; EBITDA margin settles at 5.8%; owner-cash margin about 1.2%. Ordinary refinancing remains available.",
+    "probability": 0.45,
+    "fair_value": 22.769947921371
+  },
+  {
+    "id": "W3",
+    "name": "Footprint Erosion",
+    "description": "Program attrition, Chinese legacy/JV decline, incomplete recovery and European overcapacity cause continuing closures. Revenue falls toward $12.5bn P10; EBITDA margin bottoms near 4.5% and recovers only to 4.8%; owner cash is near zero before stabilizing around 0.3%. Temporary borrowing funds retreat, but no creditor restructuring occurs.",
+    "probability": 0.21,
+    "fair_value": 3.185565441351
+  },
+  {
+    "id": "W4",
+    "name": "Strategic Combination",
+    "description": "A non-distressed merger, change of control, acquisition, JV contribution or disposal changes at least 20% of consolidated revenue or more than half of EMEA. Economics depend on consideration, taxes, stranded costs and the remaining perimeter; FY2026 EMEA reference is $4.742bn revenue and $125m EBITDA.",
+    "probability": 0.08,
+    "fair_value": 22.769947921371
+  },
+  {
+    "id": "W5",
+    "name": "Creditor Reset",
+    "description": "Severe program/volume and recovery failures exhaust cash and make ordinary refinancing unavailable; missed payment, coercive exchange, creditor recapitalization, examinership, bankruptcy or liquidation follows. Current equity is valued through recovery rather than a continuing DCF.",
+    "probability": 0.03,
+    "fair_value": 0
+  }
+]

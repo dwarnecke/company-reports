@@ -1,0 +1,6 @@
+﻿[
+  {"name": "Pantry Brands Hold", "probability": 0.55, "fair_value": 23.07},
+  {"name": "Snacks Route Recovery", "probability": 0.20, "fair_value": 28.28},
+  {"name": "Retailer Substitution", "probability": 0.20, "fair_value": 3.84},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

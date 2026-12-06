@@ -1,0 +1,10 @@
+2026-12-04T20:54:49.070833Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:54:49.085956Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:04.491535Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:19.138880Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: route-aware request timed out")))
+2026-12-04T20:56:41.132590Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:56:53.440196Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:59:24.095465Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:03:59.122837Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:34.149278Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:17:40.204057Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

@@ -1,0 +1,6 @@
+[
+  {"name":"Network compounds","probability":0.30,"fair_value":22.31},
+  {"name":"Competitive utility","probability":0.45,"fair_value":6.95},
+  {"name":"Credit retrenchment","probability":0.20,"fair_value":1.19},
+  {"name":"Bank resolution","probability":0.05,"fair_value":0.72}
+]

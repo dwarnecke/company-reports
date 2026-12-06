@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform compounding",
+    "description": "FIS realizes its Issuer cost and revenue synergies and sustains at least 4% recurring growth without later client erosion or capital restructuring.",
+    "probability": 0.27,
+    "fair_value": 82.17
+  },
+  {
+    "id": "O2",
+    "name": "Sticky plateau",
+    "description": "Long contracts and switching costs retain clients, but recurring growth and margins remain modest and no other outcome test is met.",
+    "probability": 0.53,
+    "fair_value": 64.04
+  },
+  {
+    "id": "O3",
+    "name": "Portfolio separation",
+    "description": "A qualifying sale, merger or spin removes at least 15% of valuation-date pro forma revenue from consolidated FIS and consideration is delivered to common holders.",
+    "probability": 0.08,
+    "fair_value": 62.91
+  },
+  {
+    "id": "O4",
+    "name": "Client erosion",
+    "description": "Persistent deconversion, competitive replacement, consolidation, insourcing or implementation failure leaves recurring revenue below its prior peak through period 10.",
+    "probability": 0.1,
+    "fair_value": 20.21
+  },
+  {
+    "id": "O5",
+    "name": "Capital restructuring",
+    "description": "A payment default, distressed exchange, supervised restructuring, bankruptcy or liquidation impairs the common equity claim.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

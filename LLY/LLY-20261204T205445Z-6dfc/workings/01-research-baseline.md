@@ -1,0 +1,3 @@
+# Baseline
+
+PowerShell `Get-Date -Format yyyy-MM-dd` returned 2026-12-04. Value Eli Lilly and Company common stock (NYSE: LLY, no ADS conversion). The company files consolidated U.S. GAAP financial statements in U.S. dollars, so no valuation-date currency conversion is needed for its financials. The latest periodic statements available are for the quarter ended September 30, 2026. The fifth and tenth periods end December 4, 2031 and December 4, 2036. Retrieved December 4, 2026. [Lilly Form 10-Q, cover and Part I, Item 1](https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm)

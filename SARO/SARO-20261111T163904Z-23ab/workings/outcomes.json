@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform flywheel",
+    "description": "LEAP reaches scale, LEAP and CFM56 stop diluting Engine Services, repair and CRS content compound, and owner-cash margins strengthen without borrowing beyond policy financing.",
+    "probability": 0.33,
+    "fair_value": 30.28
+  },
+  {
+    "id": "O2",
+    "name": "Mixed-fleet carry",
+    "description": "Mature and mid-life platforms carry the portfolio while LEAP, CRS and new licences improve gradually and owner-cash margins remain moderate.",
+    "probability": 0.47,
+    "fair_value": 20.52
+  },
+  {
+    "id": "O3",
+    "name": "OEM squeeze",
+    "description": "OEMs, suppliers and customers capture more value, holding down revenue and owner cash while the company continues servicing or refinancing debt without creditor control.",
+    "probability": 0.17,
+    "fair_value": 8.13
+  },
+  {
+    "id": "O4",
+    "name": "Creditor control",
+    "description": "Operating cash and financing deteriorate into bankruptcy, coercive restructuring, liquidation or creditor ownership, leaving common equity with no modeled recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

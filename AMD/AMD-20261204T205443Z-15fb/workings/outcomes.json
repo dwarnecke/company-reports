@@ -1,0 +1,9 @@
+[
+  {"name": "Merchant Platform", "probability": 0.25, "fair_value": 224.76},
+  {"name": "Competitive Multisourcing", "probability": 0.35, "fair_value": 117.62},
+  {"name": "Closed Stacks", "probability": 0.15, "fair_value": 71.36},
+  {"name": "Compatibility Break", "probability": 0.08, "fair_value": 46.42},
+  {"name": "Foundry Disruption", "probability": 0.04, "fair_value": 36.24},
+  {"name": "Commitment Restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Capacity Retrenchment", "probability": 0.10, "fair_value": 66.23}
+]

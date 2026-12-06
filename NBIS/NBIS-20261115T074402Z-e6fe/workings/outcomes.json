@@ -1,0 +1,6 @@
+[
+  {"name": "Platform scale", "probability": 0.24, "fair_value": 89.60},
+  {"name": "Contracted build", "probability": 0.46, "fair_value": 0.00},
+  {"name": "Capacity trap", "probability": 0.22, "fair_value": 0.00},
+  {"name": "Delivery break", "probability": 0.08, "fair_value": 0.00}
+]

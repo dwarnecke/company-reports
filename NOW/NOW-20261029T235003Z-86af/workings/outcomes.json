@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "AI execution standard",
+    "description": "ServiceNow becomes a recurring cross-vendor AI execution and governance layer while retaining at least 97% renewal and an owner-cash margin of at least 18% through P10.",
+    "probability": 0.3,
+    "fair_value": 110.86
+  },
+  {
+    "id": "O2",
+    "name": "Workflow compounder",
+    "description": "Installed-workflow switching costs sustain compounding, but ServiceNow never satisfies the AI-execution-standard gates and avoids a qualifying fracture, displacement, or capital reset.",
+    "probability": 0.49,
+    "fair_value": 70.91
+  },
+  {
+    "id": "O3",
+    "name": "Open-agent squeeze",
+    "description": "External AI or workflow vendors displace ServiceNow, producing two consecutive sub-7% growth tests during P3 through P10 and growth below 5% at P10.",
+    "probability": 0.12,
+    "fair_value": 19.55
+  },
+  {
+    "id": "O4",
+    "name": "Integration fracture",
+    "description": "A named acquisition, implementation, security, or compliance failure causes customer or asset impairment and owner-cash margin below 8% for two consecutive periods.",
+    "probability": 0.08,
+    "fair_value": 13.34
+  },
+  {
+    "id": "O5",
+    "name": "Capital reset",
+    "description": "A financing or solvency event causes restructuring, liquidation, or an equity-wiping recapitalization.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

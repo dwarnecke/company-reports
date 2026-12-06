@@ -1,0 +1,9 @@
+# Valuation inputs
+
+December 4, 2026. Discount rate 9.70% = 5.08% December 3 nominal Treasury 10-year par yield + 4.62% December 1 Damodaran trailing 12-month adjusted-payout implied U.S. ERP. [U.S. Treasury December par curve, 10 Yr column](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202612&type=daily_treasury_yield_curve). [Damodaran Online, Equity Risk Premiums December 1 entry](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm). Retrieved December 4, 2026.
+
+3.543514042bn diluted TSLA shares per research. Tesla financing debt $6.224bn divided by $52.346bn net operating invested capital gives L of 11.890115768%. Financial-statement and forecast units USD billions, equity values USD/share. Terminal nominal growth 3.50%.
+
+Opening excess assets are $36.426174bn in standalone cases. $45.447bn cash and short-term investments plus a ($0.847826bn) October 1 to December 4 cash move, less $8bn operating cash and $4bn trapped cash reserve, plus $0.962bn digital and $2.865bn equity stake. F retains $33.561174bn of Tesla excess cash and digital assets for original holders, cancels the standalone stake, and allocates a 50% share in $20bn SpaceX excess assets expected at the end of period 1. That adds $9.115770bn PV in F. G uses an all-inclusive claims waterfall.
+
+The Q4 template implies $27.383bn revenue and ($0.005bn) EBIT. Q4 cash from operations of $6bn and cash capex of $7.2bn imply FY26 capex of $20.214bn and a $1.20bn quarterly cash outflow before financing/nonoperating movements. 65/92 of that is charged to starting excess cash. Period 1 combines 27/92 of Q4 with 338/365 of the FY27 operating plan. [Tesla Q3 2026 Form 10-Q, balance sheets, cash flows, Notes 7–9 and capex outlook](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm).

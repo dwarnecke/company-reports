@@ -1,0 +1,8 @@
+2026-11-30T21:20:57.580718Z ERROR codex_core::tools::router: error=gRPC code-mode host timed out waiting for execution outcome response
+2026-11-30T21:21:00.229291Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:21:00.671713Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:21:01.585812Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:21:06.130824Z ERROR codex_core::tools::router: error=The exec runtime was replaced. Stored values and running cells were lost. Prior external tool operations may have completed; inspect their results before retrying. You may continue with a fresh exec call.
+2026-11-30T21:27:53.817909Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:27:54.471924Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:30:04.439548Z ERROR codex_core::tools::router: error=write_stdin failed: Unknown process id 41989

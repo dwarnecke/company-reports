@@ -1,0 +1,7 @@
+[
+  {"name": "Platform flywheel", "probability": 0.28, "fair_value": 19.63},
+  {"name": "Diversified conversion", "probability": 0.40, "fair_value": 17.27},
+  {"name": "Reinvestment treadmill", "probability": 0.21, "fair_value": 15.35},
+  {"name": "OEM squeeze", "probability": 0.09, "fair_value": 6.33},
+  {"name": "Debt restructuring", "probability": 0.02, "fair_value": 0.00}
+]

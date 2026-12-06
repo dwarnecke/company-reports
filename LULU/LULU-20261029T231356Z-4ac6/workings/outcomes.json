@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Product Renewal",
+    "description": "New product and operating leadership restore differentiated assortments and full-price Americas demand by P6, with recovery persisting through P10.",
+    "probability": 0.3,
+    "fair_value": 161.45
+  },
+  {
+    "id": "O2",
+    "name": "Global Rebalance",
+    "description": "Americas renewal fails, but international reaches at least 40% of revenue by P6 and offsets the weakness through P10.",
+    "probability": 0.25,
+    "fair_value": 129.22
+  },
+  {
+    "id": "O3",
+    "name": "Managed Maturity",
+    "description": "Neither timely renewal, international dominance nor persistent erosion occurs, and cost action and store selectivity preserve a stable low-growth franchise.",
+    "probability": 0.27,
+    "fair_value": 119.52
+  },
+  {
+    "id": "O4",
+    "name": "Brand Erosion",
+    "description": "Persistent Americas and global demand impairment drives margin contraction and an internally funded shrinkage path without formal distress.",
+    "probability": 0.17,
+    "fair_value": 53.51
+  },
+  {
+    "id": "O5",
+    "name": "Solvency Event",
+    "description": "Formal distress occurs in P4, operations terminate, and common equity receives only the modeled residual recovery.",
+    "probability": 0.01,
+    "fair_value": 0.5
+  }
+]

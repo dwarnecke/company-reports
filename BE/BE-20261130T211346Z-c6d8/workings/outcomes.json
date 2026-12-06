@@ -1,0 +1,7 @@
+[
+  {"name": "Repeat Deployments", "probability": 0.40, "fair_value": 94.56},
+  {"name": "Competitive Market", "probability": 0.35, "fair_value": 35.69},
+  {"name": "Financing Retrenchment", "probability": 0.15, "fair_value": 21.77},
+  {"name": "Input Shortfall", "probability": 0.05, "fair_value": 21.96},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

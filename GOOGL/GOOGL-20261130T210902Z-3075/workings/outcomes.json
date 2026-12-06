@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Advantage", "probability": 0.40, "fair_value": 274.91},
+  {"name": "Search Anchored", "probability": 0.30, "fair_value": 189.70},
+  {"name": "Compute Reanchoring", "probability": 0.15, "fair_value": 160.46},
+  {"name": "Dual Erosion", "probability": 0.10, "fair_value": 64.08},
+  {"name": "Mandated Separation", "probability": 0.04, "fair_value": 168.81},
+  {"name": "Distressed Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

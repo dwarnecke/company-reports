@@ -1,0 +1,7 @@
+2026-12-04T21:30:20.814018Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\OPEN\OPEN-20261204T205447Z-2412\workings\02-model-inputs.ps1:
+$acceptedCloseRate = [decimal]0.78
+2026-12-04T21:43:35.259794Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 193.1 seconds
+Output:
+Failed to write file C:\Users\Dylan\projects\company-reports\OPEN\OPEN-20261204T205447Z-2412\workings\02-model-dcf.ps1
+

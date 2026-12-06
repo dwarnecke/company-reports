@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated flywheel", "probability": 0.15, "fair_value": 52.18},
+  {"name": "Terrestrial platform", "probability": 0.38, "fair_value": 21.36},
+  {"name": "Connectivity refuge", "probability": 0.29, "fair_value": 22.26},
+  {"name": "Tesla combination", "probability": 0.06, "fair_value": 21.36},
+  {"name": "Capital impairment", "probability": 0.10, "fair_value": 3.92},
+  {"name": "Financing reorganization", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Design Franchise", "probability": 0.55, "fair_value": 197.80},
+  {"name": "Lifecycle Platform", "probability": 0.25, "fair_value": 264.16},
+  {"name": "Seat Compression", "probability": 0.10, "fair_value": 107.94},
+  {"name": "Workflow Displacement", "probability": 0.09, "fair_value": 57.62},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

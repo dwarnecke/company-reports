@@ -1,0 +1,3 @@
+# Baseline
+
+The security is Cadence Design Systems, Inc. Delaware common stock, $0.01 par, CDNS on the Nasdaq Global Select Market. The valuation date is December 4, 2026, read from the PowerShell clock in Central Time. The statements use U.S. dollars. Each unit is one common share. The last filed quarter ended September 30, 2026. [Cadence FY2025 Form 10-K, cover and Item 8](https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm) and [Cadence September 2026 Form 10-Q, cover and Part I Item 1](https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm), retrieved December 4, 2026.

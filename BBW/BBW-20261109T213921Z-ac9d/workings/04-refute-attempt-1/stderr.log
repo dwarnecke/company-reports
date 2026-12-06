@@ -1,0 +1,1 @@
+2026-11-09T22:41:55.403903Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\projects\company-reports\BBW\BBW-20261109T213921Z-ac9d\workings\04-refute-recompute-output.txt: invalid utf-8 sequence of 1 bytes from index 0

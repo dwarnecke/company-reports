@@ -1,0 +1,10 @@
+[
+  {"name": "Embedded Workflows", "probability": 0.45, "fair_value": 423.54},
+  {"name": "Midmarket Platform", "probability": 0.20, "fair_value": 521.16},
+  {"name": "Ledger Unbundling", "probability": 0.15, "fair_value": 285.40},
+  {"name": "Tax Commoditization", "probability": 0.10, "fair_value": 371.47},
+  {"name": "Distribution Displacement", "probability": 0.02, "fair_value": 206.80},
+  {"name": "Mailchimp Retained", "probability": 0.02, "fair_value": 419.11},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Referral Bypass", "probability": 0.05, "fair_value": 377.54}
+]

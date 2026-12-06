@@ -1,0 +1,51 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Leader",
+    "description": "Four or more XPU customers reach production and at least three successor relationships persist beyond P5 while VMware avoids a sustained revenue fracture.",
+    "probability": 0.3,
+    "fair_value": 366.67
+  },
+  {
+    "id": "O2",
+    "name": "Silicon Leader",
+    "description": "AI durability passes, but VMware suffers two consecutive periods below P1 software revenue from migration, competition, or regulatory remedy.",
+    "probability": 0.1,
+    "fair_value": 272.92
+  },
+  {
+    "id": "O3",
+    "name": "Contract Harvest",
+    "description": "Announced AI contracts are substantially delivered but fail the successor test, VMware remains viable, and no Broadcom-specific displacement trigger is established.",
+    "probability": 0.25,
+    "fair_value": 142.08
+  },
+  {
+    "id": "O7",
+    "name": "Silicon Displacement",
+    "description": "VMware remains viable, but by P5 Broadcom AI revenue falls below half its P1\u2013P3 peak because rival design wins, insourcing, or replacement technology displaces its silicon.",
+    "probability": 0.07,
+    "fair_value": 62.78
+  },
+  {
+    "id": "O4",
+    "name": "Funding Break",
+    "description": "A material customer-financing, rack-residual, power, export, or supply break disrupts deployment without a creditor-loss restructuring.",
+    "probability": 0.13,
+    "fair_value": 87.7
+  },
+  {
+    "id": "O5",
+    "name": "Dual Erosion",
+    "description": "AI durability fails while VMware also suffers the observable software-fracture test, producing simultaneous semiconductor and software erosion.",
+    "probability": 0.11,
+    "fair_value": 41.46
+  },
+  {
+    "id": "O6",
+    "name": "Restructuring Event",
+    "description": "Debt, residual-support, or customer losses cause bankruptcy, coercive exchange, or creditor-loss recapitalization, leaving common recovery at zero.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  }
+]

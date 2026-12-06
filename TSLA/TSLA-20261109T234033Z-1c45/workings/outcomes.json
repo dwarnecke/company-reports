@@ -1,0 +1,44 @@
+[
+  {
+    "id": "D",
+    "name": "Financial Distress",
+    "description": "Tesla enters default, a distressed exchange, restructuring, receivership or liquidation, so common equity is valued by recoveries rather than a going-concern terminal value.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  },
+  {
+    "id": "X",
+    "name": "SpaceX Combination",
+    "description": "Tesla combines with SpaceX or xAI in a transaction that changes the asset perimeter, minority claims, dilution and funding.",
+    "probability": 0.06,
+    "fair_value": 27.49
+  },
+  {
+    "id": "A",
+    "name": "Physical AI",
+    "description": "Paid autonomous transportation, FSD software or Optimus becomes economically material after a heavy buildout and produces positive late-period owner cash.",
+    "probability": 0.22,
+    "fair_value": 107.49
+  },
+  {
+    "id": "E",
+    "name": "Energy Leader",
+    "description": "Energy storage becomes Tesla's largest gross-profit source while autonomy remains sub-material and the company generates positive owner cash.",
+    "probability": 0.18,
+    "fair_value": 25.95
+  },
+  {
+    "id": "O",
+    "name": "Strategic Overreach",
+    "description": "SI and product investment fails to monetize, automotive weakens and cumulative owner cash stays negative without a qualifying restructuring.",
+    "probability": 0.16,
+    "fair_value": 0.0
+  },
+  {
+    "id": "C",
+    "name": "Core Electrification",
+    "description": "Tesla remains principally a vehicle, charging, service and storage company while physical AI remains economically sub-material.",
+    "probability": 0.36,
+    "fair_value": 27.49
+  }
+]

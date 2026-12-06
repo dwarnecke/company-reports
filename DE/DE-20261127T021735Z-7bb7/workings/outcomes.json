@@ -1,0 +1,7 @@
+[
+  {"name": "Platform leadership", "probability": 0.25, "fair_value": 368.12},
+  {"name": "Cyclical incumbent", "probability": 0.50, "fair_value": 291.58},
+  {"name": "Open-stack erosion", "probability": 0.15, "fair_value": 190.93},
+  {"name": "Finance retrenchment", "probability": 0.08, "fair_value": 177.38},
+  {"name": "Severe restructuring", "probability": 0.02, "fair_value": 0.00}
+]

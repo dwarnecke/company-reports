@@ -1,0 +1,7 @@
+[
+  {"name": "Compute Platform", "probability": 0.20, "fair_value": 7.13},
+  {"name": "Competitive Compute", "probability": 0.30, "fair_value": 0.00},
+  {"name": "Specialty Foundry", "probability": 0.35, "fair_value": 1.37},
+  {"name": "Foundry Separation", "probability": 0.10, "fair_value": 3.47},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

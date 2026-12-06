@@ -1,0 +1,2 @@
+2026-12-04T21:46:28.500590Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NKE\NKE-20261204T205446Z-15b0\workings\02-model-dcf.ps1:
+                        $cell.Price *= 1 + [decimal]$scenario.Price[$j]

@@ -1,0 +1,2 @@
+2026-11-09T22:24:12.567622Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AUR\AUR-20261109T213917Z-1d91\workings\03-model-dcf.ps1:
+if ($r -ne (D '0.0908')) { throw 'Hurdle-rate addition failed.' }

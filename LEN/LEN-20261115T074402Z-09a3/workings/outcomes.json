@@ -1,0 +1,6 @@
+[
+  {"name": "Manufacturing Flywheel", "probability": 0.27, "fair_value": 178.74},
+  {"name": "Incentive Equilibrium", "probability": 0.50, "fair_value": 59.18},
+  {"name": "Land-Bank Unwind", "probability": 0.21, "fair_value": 0.00},
+  {"name": "Funding Break", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,9 @@
+2026-12-04T20:54:53.527034Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:03.714416Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-04T20:55:03.734594Z ERROR codex_skills_extension::loader::host: failed to scan skill path file:///C:/Users/Dylan/.codex/skills/.system/skill-installer/agents: The system cannot find the file specified. (os error 2)
+2026-12-04T20:55:04.400550Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:18.624194Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T20:55:33.762520Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:59:28.724705Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:04:03.741986Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:38.760001Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

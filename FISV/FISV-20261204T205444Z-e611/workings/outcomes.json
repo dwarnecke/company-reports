@@ -1,0 +1,8 @@
+[
+  {"name": "Franchise Repair", "probability": 0.50, "fair_value": 91.82},
+  {"name": "Commerce Breakout", "probability": 0.20, "fair_value": 156.27},
+  {"name": "Core Displacement", "probability": 0.15, "fair_value": 25.54},
+  {"name": "Merchant Displacement", "probability": 0.10, "fair_value": 42.36},
+  {"name": "Platform Fracture", "probability": 0.02, "fair_value": 11.99},
+  {"name": "Financial Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

@@ -1,0 +1,11 @@
+2026-11-15T15:24:00.788917Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FROG\FROG-20261115T151639Z-3b23\workings\01-research-baselines.ps1:
+# Diluted shares as of 2026-09-30 using treasury-stock method at an explicit
+# $100 reference price. This is a dilution estimator, not a valuation input.
+$referencePrice = [decimal]100
+$coverShares = [decimal]124.621715
+$options = [decimal]0.761775
+$optionStrike = [decimal]12.07
+$rsus = [decimal]8.050150
+$acquisitionIssuable = [decimal]0.251452
+$optionIncremental = $options * (1 - ($optionStrike / $referencePrice))
+$dilutedDateCount = $coverShares + $optionIncremental + $rsus + $acquisitionIssuable

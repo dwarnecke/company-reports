@@ -1,0 +1,7 @@
+[
+  {"name": "Portfolio Renewal", "probability": 0.25, "fair_value": 33.34},
+  {"name": "Launch Replacement", "probability": 0.10, "fair_value": 14.80},
+  {"name": "Formulation Defense", "probability": 0.25, "fair_value": 12.45},
+  {"name": "Off Patent", "probability": 0.25, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.15, "fair_value": 0.00}
+]

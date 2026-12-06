@@ -1,0 +1,12 @@
+﻿# Internal challenge locked before reading outside analyst research
+
+Valuation date 2026-12-04. The independent PowerShell reconstruction imports only the model's raw operating anchors. Comparison to the archived model schedule runs after calculation. It reproduced the original A–E values and checked 80 balance sheets.
+
+- F1. The original printed outcome values sum to 2181.3565 dollars per share after weighting. At cents precision this is 2181.36. The original headline 2181.35 came from unrounded values.
+- F2. Period-1 tax used a calendar-weighted rate on combined earnings. Weight the quarterly and annual rates by their own forecast taxable earnings. This changes the year-end tax and values, with no change in displayed weighted cents on this step.
+- F3. Opening depreciable and amortizable assets published by MELI are 2.998 billion of net property and equipment and 0.011 billion of net intangibles. Reclassify the unexplained 0.081 billion out of the productive asset model into other operating capital. Opening invested capital, financing debt and excess cash are unaffected.
+- F4. In Primary Banking, the modeled commerce contribution is about 49% of terminal EBIT and net credit operating capital is about 53% of invested capital, even before payment capital. The terminal premium follows from future account relationships that lack evidence of a durable barrier today. Use r for new capital in B. Preserve banking operations, margins, and the probability. A and D have commerce as most terminal EBIT (67% and 78%) and the current density and network mechanisms remain their operating assumptions.
+- No change to outcome definitions or weights. Rival scale and banking economics have separate causes and there is no new confirmed event that creates a separate outcome. Keep the opening matched-funding split and liquidity reserve as explicit estimates, given the filing's limitations.
+- Corrected probability-weighted value from printed scenario values: 2165.32 dollars per share, before the outside-view comparison.
+
+Sources verified for internal claims: 2026 Q3 Form 10-Q cover, statements, Notes 4, 6, 10–12, and MD&A; FY2025 Form 10-K; Dec. 4 H.15; Damodaran Dec. 1 ERP; December 2 Argentina banking license announcement; BCB Open Finance/mobile credit portability; Walmart October 2026 ROI detail; eBay FY2025 statements. Post-date issuer check covered EDGAR and issuer news through the audit date.

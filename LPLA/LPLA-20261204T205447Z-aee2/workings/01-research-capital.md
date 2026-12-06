@@ -1,0 +1,9 @@
+# Capital
+
+September 30 corporate debt principal $7.836bn, carrying value $7.803bn. The November prospectus capitalization table updates principal to $8.2534bn on a pro forma basis through the note sale and revolver use. It includes an additional $411m of draws through November 13 and repayment from the $743.6m expected net proceeds of a $750m November issue at 5.85%. The resulting pro forma revolver balance is $283.4m. Pro forma maturity principal in billions is $0.900 in 2027, $2.270 in 2028, $1.9334 in 2029, $1.250 in 2030, $0.400 in 2031, $0.500 in 2034 and $1.000 in 2035.
+
+September cash $1.059bn, of which $562.8m classified as Corporate Cash and $45.0m held directly at parent. Separately $1.694bn segregated and $150m restricted. September holding company committed availability $1.633bn, plus $1.0bn committed at the broker-dealer and $200m disclosed uncommitted with two additional lines of unspecified limit. The adjusted revolver implies about $1.966bn unused before later movements and letter-of-credit changes. Broker net capital was $506.4m against $27.8m minimum. Covenant leverage 1.93x versus 4.0x maximum and interest coverage 9.34x versus 3.0x minimum. TTM operating income/corporate interest 5.56x. Ratings Baa3, BBB-, BBB, all stable.
+
+Latest verified basic count 77,868,413 at October 27. Add Q3 weighted-average dilutive increment of 310,000 for a derived 78,178,413 share proxy. September quarter weighted average diluted shares were 78,968,000. True December 4 outstanding dilution is unavailable.
+
+Sources retrieved December 4, 2026. [LPL September 2026 Form 10-Q cover, MD&A Liquidity and Capital Resources, and Notes 9, 11, 13](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm) [LPL November 2026 Form 424B5, pp. S-23–S-24](https://investor.lpl.com/static-files/a6d7227c-1350-41b6-a9c8-97a3c0efe330#page=25) [LPL debt and ratings table](https://investor.lpl.com/stock-information/debt-information)

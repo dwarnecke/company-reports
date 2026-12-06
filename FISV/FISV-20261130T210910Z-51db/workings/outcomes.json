@@ -1,0 +1,7 @@
+[
+  {"name": "Franchise Repair", "probability": 0.40, "fair_value": 93.64},
+  {"name": "Workflow Adoption", "probability": 0.20, "fair_value": 111.94},
+  {"name": "Merchant Commoditization", "probability": 0.20, "fair_value": 65.19},
+  {"name": "Core Displacement", "probability": 0.15, "fair_value": 51.94},
+  {"name": "Financing Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

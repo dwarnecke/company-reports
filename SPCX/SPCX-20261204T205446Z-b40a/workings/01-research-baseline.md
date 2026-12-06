@@ -1,0 +1,3 @@
+# SPCX research baseline
+
+Space Exploration Technologies Corp., Texas corporation, Class A common stock, par value $0.001, SPCX on Nasdaq Global Select Market and Nasdaq Texas. One traded U.S. common share is the valuation unit. Class B converts one-for-one and belongs in the economic denominator. The shell date was December 4, 2026, America/Chicago (UTC−06:00). The accounts use U.S. dollars under U.S. GAAP. FX is inapplicable. [SpaceX, Form 10-Q for September 30, 2026, cover and Note 12](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) [SpaceX, Form 424B4, cover and Notes 1–2, June 12, 2026 filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm). Retrieved December 4, 2026.

@@ -1,0 +1,33 @@
+﻿r=9.7000%; g=3.50%; operating capital Oct=357.550; Dec cash=7740.051; Excess=7454.051; L=0.000%; Weighted=209.5419
+Dec opening capital 492.623; trade NWC -352.586; fixed assets 81.415; intangibles 49.644
+A: 10 years P5=6982.17 P10=10704.62 Last=10704.62 Growth=5.48% EBIT=37.83% R=16.00% Reinvest=21.88% NOPATterm=3185.56 Investmentterm=696.84 Ownerterm=2488.72 TV=40140.59 PV explicit=12332.46 PV TV=15904.41 Raw=212.8895 Floor=212.8895
+B: 10 years P5=6030.77 P10=8745.32 Last=8745.32 Growth=5.45% EBIT=33.54% R=15.00% Reinvest=23.33% NOPATterm=2307.14 Investmentterm=538.33 Ownerterm=1768.81 TV=28529.17 PV explicit=9375.58 PV TV=11303.76 Raw=167.8102 Floor=167.8102
+C: 20 years P5=8097.07 P10=15286.27 Last=31031.05 Growth=4.85% EBIT=36.15% R=18.00% Reinvest=19.44% NOPATterm=8824.17 Investmentterm=1715.81 Ownerterm=7108.36 TV=114650.91 PV explicit=29530.00 PV TV=17998.86 Raw=327.9625 Floor=327.9625
+D: 10 years P5=4728.84 P10=5179.76 Last=5179.76 Growth=3.45% EBIT=27.82% R=9.70% Reinvest=36.08% NOPATterm=1133.38 Investmentterm=408.95 Ownerterm=724.43 TV=11684.37 PV explicit=5978.39 PV TV=4629.55 Raw=107.7363 Floor=107.7363
+E unallocated residual at year 5: -200.00; raw=-0.7509; floor=0.0000
+| ID | r - 100 bp | r + 100 bp | No new borrowing | Pre-fade ratios |
+|---|---:|---:|---:|---:|
+| A | 245.96 | 188.93 | 212.89 | 213.08 |
+| B | 191.38 | 150.71 | 167.81 | 160.46 |
+| C | 393.25 | 281.16 | 327.96 | 337.21 |
+| D | 115.43 | 101.52 | 107.74 | 106.48 |
+| E | 0.00 | 0.00 | 0.00 | 0.00 |
+RDQDeployments | A-D | 0.78..1.22 | 189.607 | 229.477 | 39.870 | Large buyers stay on split suites and rollouts slip / broad multi-module rollout across sponsors, CROs and plants
+Engineering | A-D | -0.032..0.035 | 221.217 | 196.773 | 24.444 | Mature code reuse and lower support intensity / ongoing validated product breadth needs persistent engineering
+SubscriptionDelivery | A-D | -0.024..0.036 | 216.675 | 198.843 | 17.832 | Low marginal cloud and data costs or supplier savings / persistent content, hosting and controlled-process cost
+SellingOverhead | A-D | -0.022..0.024 | 217.568 | 200.786 | 16.783 | Shared account coverage and lean operations / competition and dedicated teams raise spending
+SBC | A-D | -0.027..0.018 | 219.393 | 202.975 | 16.418 | Lower employee equity intensity at later scale / sustained talent cost and recurring grants
+TerminalROIC | A-C | 0.12..0.23 | 202.069 | 216.383 | 14.313 | Long-run incremental capital returns converge faster / switching friction and sales leverage preserve higher returns
+Tax | A-D | 0.21..0.27 | 215.993 | 203.091 | 12.901 | Recurring US credits and deductible development / lower credits or higher state and foreign burden
+TerminalGrowth | A-D | 0.025..0.042 | 202.988 | 215.459 | 12.471 | Lower long-run real demand with slow inflation pass-through / higher activity and sustained price realization
+ContentDataUsage | A-D | 0.77..1.25 | 203.939 | 215.632 | 11.692 | Products unbundle or data rights restrict usage / content and measurement expand across buyers
+CRMSeats | A-D | 0.7..1.2 | 204.151 | 213.136 | 8.985 | Rival selections represent large paid populations / strong retained production seats and seat expansion
+ServiceEffort | A-D | -0.06..0.07 | 212.494 | 206.097 | 6.397 | Certified partners and utilization gains / multi-system deployments remain labor-intensive
+TradeNwc | A-D | -0.07..0.1 | 212.127 | 205.849 | 6.278 | More advance billing / shorter terms, longer collections and weaker cash float
+AIRevenue | C | 0.6..1.45 | 207.271 | 212.096 | 4.825 | Pilots fail to scale or usage monetization lags / multiyear deployed work expands
+AIDelivery | C | 0.2..0.43 | 211.293 | 206.817 | 4.476 | Routine work with low inference and review cost / significant manual review and expensive inference
+CashFloor | A-D | 125..350 | 210.542 | 207.541 | 3.001 | Reliable annual collections / higher seasonal liquidity requirement
+GrossCapex | A-D | -0.003..0.008 | 210.291 | 208.139 | 2.152 | Hosted infrastructure keeps owned capital low / more software and operating assets must be owned
+RecentCash | A-D | -100..75 | 208.951 | 209.985 | 1.033 | Large buybacks or poorer collections / more option proceeds and stronger collections after Oct
+OrdinaryDA | A-D | -0.002..0.002 | 209.921 | 209.163 | 0.758 | Lower capital amortization / shorter economic lives and higher amortization
+InsolvencyClaims | E | 3000..4700 | 209.546 | 209.542 | 0.004 | Lower enforceable claims and capital available / larger losses and legal priority claims

@@ -1,0 +1,5 @@
+2026-12-04T21:26:24.086173Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\COST\COST-20261204T205442Z-f241\workings\02-model-dcf.ps1:
+    Hold = 0d
+2026-12-04T21:34:43.758149Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:44.790439Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:45.802360Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown

@@ -1,0 +1,22 @@
+﻿# Method and Moats
+
+## Method
+
+| Segment (or whole company) | How to build revenue | Costs to build the margin from | What drives capital | Accounting that changes what counts as operating (or none) |
+|---|---|---|---|---|
+| Commerce, by reporting geography | Buyers × orders per buyer × items per order × price gives GMV. Separate third-party marketplace commissions and service fees, paid fulfillment and shipping, first-party units × selling price, Ads impressions × monetization, and subscription revenue. | Landed product cost, parcel cost by fulfillment route, shipping support, returns and fraud, traffic acquisition, tech and overhead. | Fulfillment throughput, warehouse capacity and leases, sortation/IT, first-party inventory and merchant settlements. | First-party gross revenue versus marketplace commission revenue, mixed gross/net shipping cost. Keep lease treatment consistent with valuation. |
+| Fintech payments and services | Off-platform acquiring TPV × net merchant yield by channel, plus funding/settlement fees, financial yields on eligible balances and small device sales. Model on-platform payments once. | Network and processor expense, settlement funding, merchant subsidies, fraud, service, compliance and tech. | Settlement timing, required liquidity and safeguarded wallet balances, terminals and software. | Operating yield on permitted reserves; pair restricted assets with corresponding liabilities. Float is unavailable to fund commerce. |
+| Fintech credit / licensed banking | Average gross balances × effective asset yield by country, vintage and product, plus eligible fees. | Funding rate and mix, cohort lifetime loss and charge-offs, collections, credit card rewards and acquisition, servicing and regulatory cost. | Retained required equity and buffers, loan/commitment growth, funding, collateral and liquidity. | Treat lending funding interest as operating within credit. Model credit cash available to equity, avoid double deduction of financing and loss versus loan cash investment. |
+| Group and eliminations | Reconcile business lines to geographic contribution and group. | Shared product, technology, corporate costs, actual cash retention expense. | Corporate liquidity and debt, central investment, no separate intercompany value. | Separate parent residual debt and excess cash from lending funding and operating reserves. |
+
+Method source locators, retrieved 2026-12-04. MercadoLibre FY2025 Form 10-K Notes 2 and 7; Q3 2026 Form 10-Q Notes 2, 4, 9 and 10; Aswath Damodaran, Valuing Financial Service Firms, pp. 3–8 and 17–22, https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/finfirm09.pdf.
+
+## Moats
+
+| Item | Segment (or whole company) | Bucket | Benefit | Barrier | End condition | Durability class |
+|---|---|---|---|---|---|---|
+| M1 Local buyer and seller network | Commerce | Strategic position | Organic purchase frequency, assortment and seller willingness to pay for conversion and ads. | Local high-intent traffic brings repeat sellers, reviews and available inventory, which in turn bring buyers. A rival needs both sides in the same catchments. | Rivals or open storefronts sustain comparable selection, conversion and repeat buying in core markets. Sellers can already list elsewhere and ad budgets can move. | Outcome-dependent |
+| M2 Dense fulfillment routes | Commerce | Cost and scale | Delivery speeds and predictability at a lower cost per comparable parcel. | Orders concentrated locally pool warehouse throughput and delivery stops. The entrant needs volume on the same routes before it can match cost and service together. | Rival or shared third-party networks reach comparable route-level utilization and service, or customers stop valuing delivery speed. Shopee is building density. | Outcome-dependent |
+| M3 First-party transaction histories | Fintech credit | Scarce resources and know-how | Lower acquisition cost from known merchants and better risk selection on those borrowers. | Historical proprietary purchase and seller cash-flow data plus live settlement and repayment feedback are costly to reproduce for the same accounts. | Interoperability and competing relationships replicate signals, or defaults in externally sourced cohorts absorb the advantage. No public matched-loss comparison. | Outcome-dependent |
+
+The present evidence for M3 is strongest for embedded merchant finance. A mass-market card franchise and cheap primary deposits are conditional. No exclusive regulatory, IP or switching barrier was established.

@@ -1,0 +1,14 @@
+﻿# Final evidence and valuation
+All material endpoints were rerun one at a time in decimal arithmetic. The top five were unchanged when the coverage was expanded to 28 inputs.
+
+| ID | Assumption | Tested range | Weighted low input / high input | Final judgment |
+|---|---|---|---|---|
+| N1 | A mature selling, 24.8% ex SBC | 21.8%–28.0% | $197.04 / $180.07 | Kept. H1 expenses ex SBC fell as a share but the channel commissions continued rising and some savings are redeployed. Adobe benchmark 24.95% is consistent. |
+| N2 | R&D common end shift, 0 pp | −1.5 to +2.0 pp | $196.07 / $179.17 | Kept. Autodesk H1 ex-SBC R&D 18.22% vs 18.67% supports onset and continuing demand; peer range depends on design intensity and acquisition. |
+| N3 | Terminal growth 2.5% | 1.8%–3.2% | $181.52 / $197.76 | Kept. Fed longer run 2% PCE / 2% real, CBO slower real potential; portfolio prices, role growth and productivity below aggregate output growth. |
+| N4 | SBC common end shift, 0 pp | −1.4 to +1.9 pp | $195.59 / $179.65 | Kept. Autodesk H1 8.52%, Adobe FY25 8.17%; future acquisition and labor intensity vary by path. |
+| N5 | Delivery cost common end shift, 0 pp | −1.2 to +1.8 pp | $194.62 / $180.14 | Kept. APS paid usage/passthrough and hardware throughput support unit economics, Procore documents $3.2m quarterly increase in hosting; vendor contract and demand mix unavailable. |
+
+Final model applies r 9.70%, g 2.50% and opening principal debt L = 4500/6445. Equity values A $183.28 (59%), B $270.79 (25%), C $86.63 (15%), D $0.00 (1%). Probability-weighted $188.83. D estate impairment $950m before limited liability, or −$4.55/share. Borrowing assumption is the stipulated constant share of net investment; this is material in the perpetuity and should be challenged in Refute. Contract-level unit economics and direct translation of long-run taxable income are unverified. The source dates, logic, and full schedules are in the final answer and workings.
+
+Primary checks retrieved Dec 4, 2026: Autodesk Q2 FY27 Form 10-Q https://www.sec.gov/Archives/edgar/data/769397/000076939726000061/adsk-20260731.htm; Autodesk January 2026 8-K https://www.sec.gov/Archives/edgar/data/769397/000076939726000006/adsk-20260122.htm; Adobe FY25 Form 10-K https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm; Federal Reserve September 2026 SEP https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm; CBO 2026–36 outlook https://www.cbo.gov/publication/62105; Autodesk APS Oct. 5 passthrough https://aps.autodesk.com/blog/introducing-passthrough-billing-more-flexible-way-manage-api-usage-costs-aps; Procore Sept. 2026 10-Q https://www.sec.gov/Archives/edgar/data/1611052/000161105226000003/pcor-20260930.htm; AWS G7e https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-g7e-instances-generally-available/.

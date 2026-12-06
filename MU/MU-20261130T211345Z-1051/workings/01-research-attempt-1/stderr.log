@@ -1,0 +1,8 @@
+2026-11-30T21:19:47.374922Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:19:47.844404Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:20:56.739400Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:20:59.622277Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:31:41.289740Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MU\MU-20261130T211345Z-1051\workings\01-research-baseline.ps1:
+        CompanyNetCapex = if ($null -ne $year.DisposalProceeds) { $afterIncentivesCapex - $year.DisposalProceeds }
+        CompanyAdjustedFreeCashFlow = if ($null -ne $year.DisposalProceeds) { [decimal]$year.CashFromOperations - $afterIncentivesCapex + [decimal]$year.DisposalProceeds }
+2026-11-30T21:34:41.452479Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

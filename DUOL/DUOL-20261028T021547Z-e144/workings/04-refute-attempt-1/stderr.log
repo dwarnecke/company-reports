@@ -1,0 +1,6 @@
+2026-10-28T03:06:49.932768Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\DUOL-20261028T021547Z-e144\refute.md:
+| Correct P1 working-capital revenue comparator from FY2026 guidance to valuation-date LTM | O1 | 0.15 → 0.15 | $215.497 → **$215.578** |
+| Correct P1 working-capital revenue comparator from FY2026 guidance to valuation-date LTM | O2 | 0.46 → 0.46 | $148.176 → **$148.257** |
+| Correct P1 working-capital revenue comparator from FY2026 guidance to valuation-date LTM | O3 | 0.27 → 0.27 | $53.437 → **$53.498** |
+| Correct P1 working-capital revenue comparator from FY2026 guidance to valuation-date LTM | O4 | 0.11 → 0.11 | $23.467 → **$23.508** |
+| Correct P1 working-capital revenue comparator from FY2026 guidance to valuation-date LTM | O5 | 0.01 → 0.01 | $0.000 → **$0.000** |

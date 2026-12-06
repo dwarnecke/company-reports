@@ -1,0 +1,2 @@
+2026-10-30T01:34:09.435560Z ERROR codex_models_manager::manager: failed to load models cache: EOF while parsing a value at line 1 column 0
+2026-10-30T01:34:14.351825Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

@@ -1,0 +1,3 @@
+﻿# Baseline
+
+The valuation date is December 4, 2026, from the local PowerShell date. The security is The Campbell's Company capital stock, $0.0375 par value, Nasdaq Stock Market LLC, CPB. The instrument is the domestic share and the accounts are in USD, so one security equals one share and no exchange rate applies. The latest disclosed financial period is August 2, 2026. Fiscal Q1 2027 results were scheduled for December 9, 2026. Periods 5 and 10 end December 4, 2031 and December 4, 2036. [Campbell FY2026 Form 10-K, cover and Item 8](https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm). [Investor relations, events](https://investor.thecampbellscompany.com/). Retrieved December 4, 2026.

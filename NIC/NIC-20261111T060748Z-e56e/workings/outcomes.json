@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Compounding",
+    "description": "MidWestOne relationships are retained, the cost program and cross-selling work, and organic growth sustains strong normalized returns with adequate capital.",
+    "probability": 0.33,
+    "fair_value": 135.46
+  },
+  {
+    "id": "O2",
+    "name": "Mature Regional",
+    "description": "Integration is adequate but produces a mature regional bank with modest growth, normalized margins and capital returns rather than a broad moat.",
+    "probability": 0.45,
+    "fair_value": 97.83
+  },
+  {
+    "id": "O3",
+    "name": "Franchise Erosion",
+    "description": "Customer or banker attrition weakens acquired deposits and loans, raising funding and expense pressure and depressing normalized owner cash.",
+    "probability": 0.12,
+    "fair_value": 66.16
+  },
+  {
+    "id": "O4",
+    "name": "Credit Impairment",
+    "description": "Commercial, CRE, agricultural or acquired-loan losses cause a severe but survivable operating impairment without distressed recapitalization.",
+    "probability": 0.08,
+    "fair_value": 53.12
+  },
+  {
+    "id": "O5",
+    "name": "Recap/Resolution",
+    "description": "Losses or deposit outflows require distressed equity, forced sale, restructuring, receivership or liquidation, leaving no value for pre-event common.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

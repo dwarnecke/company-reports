@@ -1,0 +1,3 @@
+2026-11-30T22:20:55.584265Z ERROR codex_core::tools::router: error=invalid type: null, expected struct SearchQuery at line 1 column 170
+2026-11-30T22:22:02.578390Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\TU\TU-20261130T211008Z-d20c\workings\04-refute-telus.ps1:
+# Forecast knots transcribed from the Model document. Each slash pair in a

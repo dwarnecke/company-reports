@@ -1,0 +1,1 @@
+2026-11-15T08:17:37.545777Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\projects\company-reports\BBWI\BBWI-20261115T074401Z-b515\workings\03-model-dcf-output.txt: invalid utf-8 sequence of 1 bytes from index 0

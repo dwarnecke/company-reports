@@ -1,0 +1,2 @@
+2026-11-11T06:46:32.812797Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MU\MU-20261111T060749Z-94d2\workings\03-model-dcf.ps1:
+        Gross=A10 0.54 0.43 0.28 0.25 0.25 0.25 0.24 0.23 0.22 0.21

@@ -1,0 +1,4 @@
+2026-11-15T08:21:41.929457Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NU\NU-20261115T074123Z-66a0\workings\03-model-dcf.ps1:
+    AccountingRevenueFactor = $AccountingRevenueFactor
+    ProbabilityTotal = $ProbabilityTotal
+} | Format-List

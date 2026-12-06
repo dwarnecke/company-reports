@@ -1,0 +1,191 @@
+﻿[
+    {
+        "Assumption":  "CapexPerGW",
+        "Base":  1,
+        "Low":  0.82,
+        "High":  1.21,
+        "WeightedAtLow":  21.471040754597205220671382910,
+        "WeightedAtHigh":  0.00,
+        "Span":  21.471040754597205220671382910
+    },
+    {
+        "Assumption":  "MaturePrice",
+        "Base":  1,
+        "Low":  0.86,
+        "High":  1.12,
+        "WeightedAtLow":  0.00,
+        "WeightedAtHigh":  20.718664194075936376552892637,
+        "Span":  20.718664194075936376552892637
+    },
+    {
+        "Assumption":  "FleetRefresh",
+        "Base":  1,
+        "Low":  0.74,
+        "High":  1.19,
+        "WeightedAtLow":  15.076884884806000053166870714,
+        "WeightedAtHigh":  0.00,
+        "Span":  15.076884884806000053166870714
+    },
+    {
+        "Assumption":  "DeliveryCosts",
+        "Base":  1,
+        "Low":  0.82,
+        "High":  1.18,
+        "WeightedAtLow":  5.1086082414015932471901350856,
+        "WeightedAtHigh":  0.00,
+        "Span":  5.1086082414015932471901350856
+    },
+    {
+        "Assumption":  "RefiRate",
+        "Base":  0.083,
+        "Low":  0.065,
+        "High":  0.102,
+        "WeightedAtLow":  4.5742434239033025121238789234,
+        "WeightedAtHigh":  0.00,
+        "Span":  4.5742434239033025121238789234
+    },
+    {
+        "Assumption":  "SiteRent",
+        "Base":  1,
+        "Low":  0.88,
+        "High":  1.12,
+        "WeightedAtLow":  4.4060569796336637859869036538,
+        "WeightedAtHigh":  0.00,
+        "Span":  4.4060569796336637859869036538
+    },
+    {
+        "Assumption":  "PowerCost",
+        "Base":  1,
+        "Low":  0.8,
+        "High":  1.2,
+        "WeightedAtLow":  3.6231539041774339146656371215,
+        "WeightedAtHigh":  0.00,
+        "Span":  3.6231539041774339146656371215
+    },
+    {
+        "Assumption":  "HardwareLife",
+        "Base":  6,
+        "Low":  5,
+        "High":  7,
+        "WeightedAtLow":  0.00,
+        "WeightedAtHigh":  2.8741724031853552677023669806,
+        "Span":  2.8741724031853552677023669806
+    },
+    {
+        "Assumption":  "CommercialOverhead",
+        "Base":  1,
+        "Low":  0.88,
+        "High":  1.12,
+        "WeightedAtLow":  2.8373838384763257641655448593,
+        "WeightedAtHigh":  0.00,
+        "Span":  2.8373838384763257641655448593
+    },
+    {
+        "Assumption":  "TerminalGrowth",
+        "Base":  0.03,
+        "Low":  0.02,
+        "High":  0.038,
+        "WeightedAtLow":  0.00,
+        "WeightedAtHigh":  2.4783852744180335036318957252,
+        "Span":  2.4783852744180335036318957252
+    },
+    {
+        "Assumption":  "AdvanceRetention",
+        "Base":  1,
+        "Low":  0.65,
+        "High":  1.22,
+        "WeightedAtLow":  0.00,
+        "WeightedAtHigh":  2.2590361786161678524427314712,
+        "Span":  2.2590361786161678524427314712
+    },
+    {
+        "Assumption":  "EarlyCapacity",
+        "Base":  1,
+        "Low":  0.87,
+        "High":  1.14,
+        "WeightedAtLow":  0.0537246671120921180304368785,
+        "WeightedAtHigh":  1.6839285849133336009068671868,
+        "Span":  1.6302039178012414828764303083
+    },
+    {
+        "Assumption":  "PurchaseRenewal",
+        "Base":  1,
+        "Low":  0.89,
+        "High":  1.08,
+        "WeightedAtLow":  1.7656025701422818008416577864,
+        "WeightedAtHigh":  0.1601605461595119459687414092,
+        "Span":  1.6054420239827698548729163772
+    },
+    {
+        "Assumption":  "TradeCapital",
+        "Base":  1,
+        "Low":  0.75,
+        "High":  1.25,
+        "WeightedAtLow":  1.4866209350896697609170866734,
+        "WeightedAtHigh":  0.1750304279758353911705438973,
+        "Span":  1.3115905071138343697465427761
+    },
+    {
+        "Assumption":  "OtherInvestment",
+        "Base":  1,
+        "Low":  0.65,
+        "High":  1.35,
+        "WeightedAtLow":  1.3272026600014848536219974308,
+        "WeightedAtHigh":  0.3344487030640202984656331386,
+        "Span":  0.9927539569374645551563642922
+    },
+    {
+        "Assumption":  "StateTax",
+        "Base":  0.03,
+        "Low":  0.015,
+        "High":  0.05,
+        "WeightedAtLow":  1.1209502022828409276351536792,
+        "WeightedAtHigh":  0.4027667559569904619787942361,
+        "Span":  0.7181834463258504656563594431
+    },
+    {
+        "Assumption":  "NearBorrowing",
+        "Base":  0.6,
+        "Low":  0.43,
+        "High":  0.72,
+        "WeightedAtLow":  0.5866258368291093274965376693,
+        "WeightedAtHigh":  1.0039434191937420457445628201,
+        "Span":  0.4173175823646327182480251508
+    },
+    {
+        "Assumption":  "MoatReturn",
+        "Base":  0.135,
+        "Low":  0.112,
+        "High":  0.16,
+        "WeightedAtLow":  1.0138909618723124019366158623,
+        "WeightedAtHigh":  0.6915368812743918389514670188,
+        "Span":  0.3223540805979205629851488435
+    },
+    {
+        "Assumption":  "CyclePrice",
+        "Base":  0.48,
+        "Low":  0.34,
+        "High":  0.55,
+        "WeightedAtLow":  1.0340497760986275549371727681,
+        "WeightedAtHigh":  0.7292136342498150865971365425,
+        "Span":  0.3048361418488124683400362256
+    },
+    {
+        "Assumption":  "TaxNol",
+        "Base":  5,
+        "Low":  4.3,
+        "High":  7,
+        "WeightedAtLow":  0.8165764061257667836538957958,
+        "WeightedAtHigh":  0.8715378969812834114435852536,
+        "Span":  0.0549614908555166277896894578
+    },
+    {
+        "Assumption":  "Q4Advance",
+        "Base":  6,
+        "Low":  3,
+        "High":  8,
+        "WeightedAtLow":  0.8308256815327525760438152847,
+        "WeightedAtHigh":  0.8308256815327525760438152847,
+        "Span":  0.0000000000000000000000000000
+    }
+]

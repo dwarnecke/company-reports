@@ -1,0 +1,10 @@
+[
+  {"name": "Lipid franchise", "probability": 0.20, "fair_value": 26.85},
+  {"name": "Autoimmune franchise", "probability": 0.10, "fair_value": 12.91},
+  {"name": "Broader blood delivery", "probability": 0.05, "fair_value": 10.21},
+  {"name": "Specialist franchise", "probability": 0.35, "fair_value": 8.87},
+  {"name": "Competitive displacement", "probability": 0.20, "fair_value": 3.98},
+  {"name": "Financial restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Thrombosis franchise", "probability": 0.05, "fair_value": 12.34},
+  {"name": "Patent disruption", "probability": 0.02, "fair_value": 2.72}
+]

@@ -1,0 +1,24 @@
+# Method, capital, moats
+
+| Segment | Revenue build | Costs | Capital | Accounting |
+|---|---|---|---|---|
+| Exar | Grade-banded realized pricing times tonnes sold. Start with pumping, brine grade, recovery, capacity, qualification, inventory. | Reagents, power, labor, pond service, maintenance, logistics, royalties and fixed site burden. | Wellfield and ponds, cash growth vs sustaining, inventory, receivables and tax refunds, closure and rehabilitation. | Equity method at parent, FX derivative/financing separate. Model operating cash and shareholder loan cash waterfall. |
+| PPG | Stage by stage sold tonnes and realized prices, ramp from commissioning. | DLE recovery, water, reagent, staff, energy costs and yield. | Phased development, contingency, working capital, sustaining and closure. | Look through at effective equity including any dilution, retain partner claims. |
+| Corporate | Fee only where earned. | G&A, SBC, risked exploration. | Liquid balances, 2027 and 2032 obligations, counter-guarantees. | Eliminate Exar agency turnover. Debt or conversion by scenario. |
+
+Parent cash $312.332m in Sep, $180m restricted to legacy note redemption. Cash bridge $126.681m before any other movements, or $67.931m after remaining $58.750m principal due Jan 15, 2027. $180m GFL debenture at 4%, due September 15, 2032. Canceled $130m revolver. Latest basic shares 164.2m, diluted with awards 173.1m. Conditional conversion 14.4m GFL plus 3.09m legacy at stated terms, never both debt and shares from same claim. No verified issuer/debt rating or covenant headroom. Exar $357.570m third-party carrying borrowings ($348.5m principal), $253.4m current, $187.1m cash and short-term investments of which $111.6m pledged, ~$134m undrawn facility at Sep. 49% counter-guarantees. Exar LTM EBIT/finance costs 2.78x, parent pre-equity core EBIT negative. Maintain project cash and debt separately. Share count FY23 160.679m, FY24 161.932m, FY25 162.407m, Sep26 164.181m. No identified share buybacks in audited statements. Stage 1 EBIT/original capex 30% LTM vs 0.14% FY25, not a full-cycle return. Project hurdle on later phases should reflect 73% Stage 1 capex overshoot relative to initial estimate and longer ramp.
+
+| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability |
+|---|---|---|---|---|---|---|
+| M1 producing concessions | Exar | Legal and regulatory | Sole right to extract from permitted deposit | Provincial titles and operating permissions | Revocation, depletion or loss of productive access | Structural |
+| M2 favorable brine + in-place evaporation infrastructure | Exar Stage 1 | Scarce resources and know-how | Cash cost and throughput resilience | Specific salar hydrogeology, established ponds, wells, plant and proven flow | Water limits or poorer brine, or cheaper rival extraction erodes relative advantage | Outcome-dependent |
+| M3 Stage 2 RIGI | Exar expansion | Legal and regulatory | Better after-tax/export cash conversion | Project-specific approval and statutory fiscal assurances | Breach of investment obligations, expiration or adverse enforcement | Outcome-dependent |
+
+See Q3 6-K Exhibit 99.1 notes 7, 8, 13–14, 22–23 and Exhibit 99.2 liquidity and current share data. Stage 1 technical report Chapter 1 and 21; Argentine resolution 825/2026. Retrieved December 4, 2026.
+
+Subsequent Exar financing found in Minera Exar Class III Prospectus Supplement dated Dec 2, 2026 (pp. 13–14, 37–38, 46–47), and CNV Últimas colocaciones on Dec 3. Prospectus lists $148.047m secured repos, $100m export prefinancing, $118m international bank loans, and $50m Class I notes ($3.1m held in treasury). The CNV shows $50.075864m of Class III placed, maturing December 10, 2029. Working-capital use in Argentina. No assumption that placement cash was received by Dec 4. Prospectus shows a $32m bank draw after September and 25% of bondholders can accelerate following default. FIX affirmed/raised local credit on Nov 6 to AA+(arg), stable, and Moody's Local AA.ar stable on issuer with AA.ar assigned to Class III Dec 2. No parent public rating verified. The ministry's full order used a 5 kt starter, $1.167bn qualifying investment and estimated plant start December 2028. September sponsor scoping used $1.0bn for full expansion with different scope and an accelerated 10 kt proposal. The final model should accommodate the funding and permit gap.
+https://www.bbva.com.ar/content/dam/public-web/argentina/documents/ON_MINERA_EXAR_CLASE_3_SUPLEMENTO_DE_PROSPECTO.pdf
+https://www.cnv.gov.ar/SitioWeb/Empresas/Empresa/30709667587
+https://www.fixscr.com/reportes-web/view?id=60875
+https://moodyslocal.com/en/reports/rating-action/moody-s-local-argentina-asigna-una-calificacion-de-aa-ar-a-las-on-clase-iii-de-minera-exar-s-a-e477183c-aaed-f111-84ea-6045bd3b94d2
+https://www.boletinoficial.gob.ar/detalleAviso/primera/342818/20260605

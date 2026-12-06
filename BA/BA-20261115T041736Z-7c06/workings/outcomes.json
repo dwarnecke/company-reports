@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated recovery", "probability": 0.33, "fair_value": 125.80},
+  {"name": "Defense drag", "probability": 0.22, "fair_value": 91.05},
+  {"name": "Bottleneck plateau", "probability": 0.30, "fair_value": 38.74},
+  {"name": "Quality relapse", "probability": 0.11, "fair_value": 13.51},
+  {"name": "Capital reset", "probability": 0.04, "fair_value": 0.00}
+]

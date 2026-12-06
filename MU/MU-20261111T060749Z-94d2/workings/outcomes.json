@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Lock-in",
+    "description": "Successive platform qualifications and custom memory renewals preserve product-specific lock-in and strong owner cash after rival capacity arrives.",
+    "probability": 0.18,
+    "fair_value": 1888.01
+  },
+  {
+    "id": "O2",
+    "name": "Contracted Scarcity",
+    "description": "Binding supply agreements and slow capacity ramps sustain scarcity economics through P4 before margins moderate without durable platform dominance.",
+    "probability": 0.3,
+    "fair_value": 952.43
+  },
+  {
+    "id": "O3",
+    "name": "Managed Reversion",
+    "description": "Strong near-term results give way to a conventional capacity and pricing downturn, followed by recovery without permanent competitive impairment.",
+    "probability": 0.38,
+    "fair_value": 446.47
+  },
+  {
+    "id": "O4",
+    "name": "Competitive Erosion",
+    "description": "Rival supply, substitution, qualification losses, regulation, or contract erosion causes persistent weak owner-cash economics despite continued solvency.",
+    "probability": 0.12,
+    "fair_value": 153.01
+  },
+  {
+    "id": "O5",
+    "name": "Solvency Failure",
+    "description": "A severe operating or geopolitical shock and contract failure close ordinary financing and transfer value or control to creditors.",
+    "probability": 0.02,
+    "fair_value": 51.3
+  }
+]

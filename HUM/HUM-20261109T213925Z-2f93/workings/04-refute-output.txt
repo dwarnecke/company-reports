@@ -1,0 +1,124 @@
+﻿TTM RECOMPUTATION
+
+
+Revenue                 : 154185
+NetIncome               : 1246
+DandA                   : 763
+Capex                   : 592
+WCInvestment            : -1040
+SBC                     : 231
+AcquisitionReinvestment : 1083
+NetBorrowing            : 602
+OwnerCashBeforeAcq      : 3059
+OwnerCashAfterAcq       : 1976
+
+
+
+RATE AND FINANCING
+
+
+OriginalTreasury : 0.0486
+OriginalERP      : 0.042
+OriginalR        : 0.0906
+CorrectTreasury  : 0.0488
+CorrectERP       : 0.0441
+CorrectR         : 0.0929
+Debt             : 12504
+InvestedCapital  : 31301
+OriginalL        : 0.3994760550781125203667614453
+ProFormaL        : 0.3870652544569409061758861805
+
+
+
+OUTCOME RECOMPUTATION
+
+ID Reported Recomputed Difference ExplicitPV TerminalPV UnflooredPS
+-- -------- ---------- ---------- ---------- ---------- -----------
+O1   512.08     512.08          0    26710.2    35651.8      512.08
+O2   378.35     378.35          0    21221.1    24848.5      378.35
+O3    72.84      72.84          0     4052.1     4794.4       72.84
+O4        0          0          0    -9893.6     1871.9      -65.61
+O5        0          0          0   -13165.1          0     -107.83
+
+
+APPLIED RATE CORRECTION
+Correct Treasury: 0.0488; correct ERP: 0.0441; corrected r: 0.0929
+
+ID  OldPS CorrectRatePS RateEffectPS
+--  ----- ------------- ------------
+O1 512.08        493.03       -19.04
+O2 378.35        365.38       -12.97
+O3  72.84          70.5        -2.34
+O4      0             0            0
+O5      0             0            0
+
+
+APPLIED GENTIVA CORRECTION
+Pretax proceeds: 900; conservative modeled net proceeds: 670.500; P1 PV: 613.50535273126544057095800165
+
+ID CorrectRatePS AfterGentivaPS GentivaEffectPS GrossUpperEffectPS
+-- ------------- -------------- --------------- ------------------
+O1        493.03         498.07            5.04               6.76
+O2        365.38         370.42            5.04               6.76
+O3          70.5          75.54            5.04               6.76
+O4             0              0               0                  0
+O5             0              0               0                  0
+
+
+APPLIED BLACKROCK FINANCING-SHARE CORRECTION
+Original L: 0.3994760550781125203667614453; pro forma L: 0.3870652544569409061758861805; implied capital increase: 1003.630436393272579091649997; pro forma invested capital: 32304.630436393272579091649997
+
+ID AfterGentivaPS FinalCorrectedPS BlackRockEffectPS
+-- -------------- ---------------- -----------------
+O1         498.07           496.05             -2.02
+O2         370.42           369.24             -1.18
+O3          75.54            75.26             -0.28
+O4              0                0                 0
+O5              0                0                 0
+
+
+FINAL CORRECTED PV COMPONENTS
+
+ID ExplicitPV TerminalPV UnflooredPS ReportedPS
+-- ---------- ---------- ----------- ----------
+O1    26927.5    33481.6      496.05     496.05
+O2    21537.5    23421.9      369.24     369.24
+O3     4592.5     4548.5       75.26      75.26
+O4    -9253.2     1797.8      -60.96          0
+O5   -12540.3          0      -102.7          0
+
+
+FULL PRE-FADE-RATIO HOLD SENSITIVITY
+
+ID CorrectedPS HoldPS EffectPS HoldUnflooredPS
+-- ----------- ------ -------- ---------------
+O1      496.05  554.4    58.35           554.4
+O2      369.24  415.3    46.06           415.3
+O3       75.26  63.94   -11.32           63.94
+O4           0      0        0         -133.85
+O5           0      0        0          -102.7
+
+
+Weighted full-hold sensitivity effect: 30.1
+Reported weighted value: 290.31
+Corrected weighted value: 283.72
+Weighted rate effect: -10.14
+Weighted Gentiva effect: 4.53
+Weighted BlackRock effect: -0.98
+Weighted signed effect: -6.59
+TENDER SENSITIVITY
+
+ID SignedPerShare
+-- --------------
+O1           -3.6
+O2          -3.89
+O3          -4.35
+O4              0
+O5              0
+
+
+Tender weighted signed per-share estimate: -3.56
+Probability sum: 1
+Maximum owner-cash bridge error: 0
+Maximum operating-balance-sheet identity error: 0.000000000000000000000002
+Known decimal test: 1.21

@@ -1,0 +1,20 @@
+# Assumption tests before the follow-up search
+
+These are the tests used to rank drivers with one-at-a-time weighted values. Bounds are provisional judgments tied to the historical records and market definitions in the research part. A rate sensitivity of one percentage point is a separate prescribed test.
+
+| Input field | Calculation-unit interpretation | Evidence that would raise the figure | Evidence that would lower it |
+|---|---|---|---|
+| Price | Platform Standard terminal NVIDIA vendor content per deployed MW and common relative content shift | Published firm equipment economics supporting higher content per MW, durable fabric substitution cost and lower customer total cost despite a premium | Competitive systems pricing per MW after utilization/power normalization, volume bundling concessions and effective open fabric |
+| Market | Funded annual deployed/refresh GW at P10, with same relative change to other physical markets | Energized capacity and lease contracts that clear power and funding and studies showing shorter economic refresh | Utility deferrals, double-counting in connection queues, depreciation-life extensions and weak conversion of signed power into active load |
+| Ashare | Capture of all new and refreshed global server MW in A | Independent evidence of repeat merchant platform deployments in multiple clouds and NVIDIA wins over internal capacity | Accelerating independent TPU/ASIC or merchant adoption and production-grade portability, including evidence from actual separated customer workloads |
+| DCcost | Additive fraction of reference merchant Data Center sales in P10 manufacturing cost at the base hardware price | Foundry/memory bills, capacity prepayment and third-party system economics implying higher input content | Actual lower launch costs or stable output/benign supply pricing, improved packaging and yield |
+| G | Terminal sustainable nominal growth for all going concerns | Independent long-range nominal final-demand evidence and sustained real computing expansion after competitive price dilution | Long-run demand, inflation or substitution studies implying slower nominal vendor growth |
+| Return | A mature incremental NOPAT return | Persistently high lease- and acquisition-adjusted returns on incremental capital for analogous surviving platforms | Normal-cycle incremental returns near the market hurdle once recurring reinvestment and acquisitions are included |
+| Cycle | Lost exposed cohort volume relative to no-cycle plan | Larger verified historical purchasing corrections or cancellations of dated firm orders | Broader contracted utilization at adoption and resilient replacement demand |
+| Tax | Terminal normalized effective cash tax | Binding additional minimum tax and smaller recurring export or R&D tax benefits | Durable export deductions, recurring R&D credits and lower blended geography rates |
+| ARDays | Incremental days versus P10 base across outcomes | Longer commercial terms in financed projects, slowing collections | Cash-before-delivery contracts and normalized debtor turnover |
+| Capex | P10 difference as a share of sales | Irreversible in-house tests/engineering capex and more hardware ownership | External/cloud outsourcing priced in operating cost plus sustained fabless throughput |
+| Claims | Nominal cash losses relative to scenario schedules | Drawn guarantees, weaker tenants and large inventory or obligation cancellations | Investment-grade takeout, step-down, credible substitution/recovery or cancellations before guarantees attach |
+| Private | Realization of nonmarketable portfolio | Independent arm's-length conversion, monetization or financing on similar terms | Senior preference stack, transfer curbs or material investee impairment |
+| CashReserve | Required starting operating cash | Higher validated payroll/procurement buffers or restricted operating cash | Short settlement and ready plain debt-security liquidity |
+| RD | P10 incremental R&D share of sales | Evidence complex fabless design, libraries and test-bed need escalating spend | Reuse across generations, lower facility unit costs or defensible scale economies |

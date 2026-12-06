@@ -1,0 +1,4 @@
+2026-12-04T21:34:43.756825Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:45.028048Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:36:05.414399Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MU\MU-20261204T205444Z-5df0\workings\02-model-dcf.ps1:
+        StubCashIncrease = $cashSinceClose; Cash = $cash; Excess = $cash - $settings.OperatingCash +

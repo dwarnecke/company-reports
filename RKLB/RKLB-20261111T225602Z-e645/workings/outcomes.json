@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated network",
+    "description": "Iridium closes and Neutron achieves reliable reuse and rising cadence, enabling integrated launch, spacecraft, L-band, PNT, D2D and owned-service growth.",
+    "probability": 0.23,
+    "fair_value": 12.74
+  },
+  {
+    "id": "O2",
+    "name": "Balanced platform",
+    "description": "Iridium closes and Neutron reaches service more slowly, with Iridium, launch and Space Systems remaining mostly parallel businesses.",
+    "probability": 0.35,
+    "fair_value": 5.7
+  },
+  {
+    "id": "O3",
+    "name": "Network-led reset",
+    "description": "Iridium closes but Neutron is materially delayed, impaired or abandoned, leaving network services and the existing core to preserve solvency.",
+    "probability": 0.16,
+    "fair_value": 1.73
+  },
+  {
+    "id": "O4",
+    "name": "Independent launcher",
+    "description": "Iridium does not close, Rocket Lab retains transaction cash, and Neutron becomes a viable external-customer launcher alongside Space Systems and Electron/HASTE.",
+    "probability": 0.12,
+    "fair_value": 8.97
+  },
+  {
+    "id": "O5",
+    "name": "Core retrenchment",
+    "description": "Iridium does not close and Neutron is delayed or abandoned, after which Rocket Lab retrenches around Electron/HASTE and Space Systems.",
+    "probability": 0.08,
+    "fair_value": 5.81
+  },
+  {
+    "id": "O6",
+    "name": "Leveraged distress",
+    "description": "Following an Iridium close, acquisition, service, interest or constellation-capital stress causes restructuring or default before a sustainable operating recovery.",
+    "probability": 0.06,
+    "fair_value": 0.0
+  }
+]

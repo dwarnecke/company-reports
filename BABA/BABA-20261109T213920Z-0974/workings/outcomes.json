@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "AI Flywheel",
+    "description": "Commerce data and distribution, cloud switching costs, proprietary compute and profitable Qwen applications reinforce one another while the build becomes self-funding.",
+    "probability": 0.2,
+    "fair_value": 201.83
+  },
+  {
+    "id": "O2",
+    "name": "Cloud Utility",
+    "description": "Cloud and AI compute become a profitable utility while applications lack independent high-return economics and commerce remains stable.",
+    "probability": 0.37,
+    "fair_value": 118.33
+  },
+  {
+    "id": "O3",
+    "name": "Commerce Retrenchment",
+    "description": "Alibaba durably cuts AI, data-center and quick-commerce expansion and restores commerce-led cash generation.",
+    "probability": 0.24,
+    "fair_value": 119.12
+  },
+  {
+    "id": "O4",
+    "name": "Capital Spiral",
+    "description": "Alibaba sustains an AI, cloud and quick-commerce arms race without adequate monetization, forcing external financing or asset depletion.",
+    "probability": 0.17,
+    "fair_value": 65.88
+  },
+  {
+    "id": "O5",
+    "name": "Claim Failure",
+    "description": "Default, restructuring, sanctions, or VIE, control, or remittance failure prevents ADS holders from receiving material operating economics.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

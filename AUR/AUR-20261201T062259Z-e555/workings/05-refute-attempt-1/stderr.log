@@ -1,0 +1,2 @@
+2026-12-01T07:24:07.121227Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AUR\AUR-20261201T062259Z-e555\workings\05-refute-rebuild.ps1:
+param([ValidateSet('Prior','Tax','Corrected','Flows','History')][string]$Mode='Corrected')

@@ -1,0 +1,6 @@
+[
+  {"name": "Dealer Retention", "probability": 0.65, "fair_value": 266.50},
+  {"name": "Precision Monetization", "probability": 0.25, "fair_value": 326.42},
+  {"name": "Fleet Interoperability", "probability": 0.08, "fair_value": 189.09},
+  {"name": "Funding Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

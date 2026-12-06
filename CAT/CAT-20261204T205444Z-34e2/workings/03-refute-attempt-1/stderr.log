@@ -1,0 +1,4 @@
+2026-12-04T22:09:13.527849Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:17.284000Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:40.421118Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request
+2026-12-04T22:16:04.755415Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 13, Unexpected line found in update hunk: '*** Add File: 03-refute-findings.md'. Every line should start with ' ' (context line), '+' (added line), or '-' (removed line)

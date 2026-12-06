@@ -1,0 +1,10 @@
+[
+  {"name": "Dual Expansion", "probability": 0.30, "fair_value": 9.66},
+  {"name": "Connectivity Leads", "probability": 0.20, "fair_value": 8.13},
+  {"name": "Compute Diversifies", "probability": 0.10, "fair_value": 4.36},
+  {"name": "Competitive Reset", "probability": 0.10, "fair_value": 2.48},
+  {"name": "Integrated Combination", "probability": 0.20, "fair_value": 8.98},
+  {"name": "Contested Combination", "probability": 0.05, "fair_value": 3.70},
+  {"name": "Orbital Compute", "probability": 0.04, "fair_value": 11.65},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

@@ -1,0 +1,6 @@
+2026-12-04T22:09:41.149578Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:42.713948Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:44.004495Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:47.313910Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:50.667851Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:21:05.357883Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update C:\Users\Dylan\projects\company-reports\CRWV\CRWV-20261204T205444Z-35fc\workings\03-refute-consensus-and-checks.ps1: The system cannot find the file specified. (os error 2)

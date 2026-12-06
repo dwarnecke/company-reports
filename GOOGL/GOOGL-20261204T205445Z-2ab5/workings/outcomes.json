@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Search", "probability": 0.45, "fair_value": 141.19},
+  {"name": "Agent Bypass", "probability": 0.20, "fair_value": 73.83},
+  {"name": "Distribution Reset", "probability": 0.10, "fair_value": 94.50},
+  {"name": "TPU Ecosystem", "probability": 0.15, "fair_value": 144.52},
+  {"name": "Compute Commoditization", "probability": 0.09, "fair_value": 126.19},
+  {"name": "Capital Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

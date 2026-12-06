@@ -1,0 +1,2 @@
+2026-12-01T03:28:49.595223Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\COST\COST-20261201T022936Z-5649\workings\04-refute-recompute.ps1:
+    if($correction -ge 3){ $fixedAssets+=$f.DeferredAsset; $fixedLiabs+=$f.DeferredLiab }

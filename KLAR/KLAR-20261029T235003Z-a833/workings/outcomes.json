@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Network compounds",
+    "description": "Default PSP distribution and attributed engagement compound GMV and transaction margin until owner-cash margins exceed the partition thresholds.",
+    "probability": 0.27,
+    "fair_value": 21.83
+  },
+  {
+    "id": "O2",
+    "name": "Payment utility",
+    "description": "Distribution expands payment volume, but incomplete monetization and competition limit transaction-margin and owner-cash conversion.",
+    "probability": 0.45,
+    "fair_value": 8.17
+  },
+  {
+    "id": "O3",
+    "name": "Credit retreat",
+    "description": "Credit losses or funding stress force lending retrenchment before the smaller business gradually stabilizes.",
+    "probability": 0.17,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Trust fracture",
+    "description": "A trust or conduct failure triggers partner or regulatory restrictions, contracting consumers and merchants while owner cash remains negative.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Resolution loss",
+    "description": "A combined credit and funding breakdown reaches formal resolution by Period 3 and leaves common shareholders no recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

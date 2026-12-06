@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Capital reset",
+    "description": "Operations and program losses force a bankruptcy, restructuring, coercive exchange, payment default, or rescue-capital reset of the current common claim.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O2",
+    "name": "Regulatory rupture",
+    "description": "A Boeing-caused safety or manufacturing failure brings a qualifying prolonged certificate, production, or delivery intervention while outside capital prevents an O1 reset.",
+    "probability": 0.07,
+    "fair_value": 1.01
+  },
+  {
+    "id": "O3",
+    "name": "Factory stall",
+    "description": "Regulatory permission and demand remain, but supplier, labor, Spirit, quality, or internal-flow constraints prevent sustained 737 and 787 production and inventory conversion.",
+    "probability": 0.19,
+    "fair_value": 25.88
+  },
+  {
+    "id": "O4",
+    "name": "Legacy cost trap",
+    "description": "Core 737 and 787 production recovers, but 777X and legacy fixed-price defense programs continue absorbing margin and cash.",
+    "probability": 0.18,
+    "fair_value": 65.39
+  },
+  {
+    "id": "O5",
+    "name": "Disciplined recovery",
+    "description": "Existing commercial, defense, and services franchises recover without a qualifying new platform, with stable production, improving margins, and abating legacy charges.",
+    "probability": 0.43,
+    "fair_value": 129.71
+  },
+  {
+    "id": "O6",
+    "name": "Franchise renewal",
+    "description": "Core recovery is followed by a demonstrated new installed franchise through funded profitable fighter production or a launched and certified commercial successor.",
+    "probability": 0.1,
+    "fair_value": 128.82
+  }
+]

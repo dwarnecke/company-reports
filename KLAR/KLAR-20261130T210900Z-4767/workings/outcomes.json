@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Network", "probability": 0.30, "fair_value": 25.61},
+  {"name": "Checkout Services", "probability": 0.10, "fair_value": 11.64},
+  {"name": "Selective Credit", "probability": 0.35, "fair_value": 13.06},
+  {"name": "Payment Utility", "probability": 0.20, "fair_value": 3.63},
+  {"name": "Forced Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

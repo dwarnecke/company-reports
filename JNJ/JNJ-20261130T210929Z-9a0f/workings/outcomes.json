@@ -1,0 +1,7 @@
+[
+  {"name": "Protected Renewal", "probability": 0.50, "fair_value": 139.53},
+  {"name": "Device Displacement", "probability": 0.20, "fair_value": 129.00},
+  {"name": "Drug Displacement", "probability": 0.20, "fair_value": 97.80},
+  {"name": "Dual Displacement", "probability": 0.08, "fair_value": 88.50},
+  {"name": "Parent Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Underwriting Repair", "probability": 0.55, "fair_value": 467.28},
+  {"name": "Integrated Advantage", "probability": 0.20, "fair_value": 687.15},
+  {"name": "Network Erosion", "probability": 0.15, "fair_value": 122.95},
+  {"name": "Payment Reset", "probability": 0.08, "fair_value": 177.66},
+  {"name": "Capital Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

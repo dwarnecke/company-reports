@@ -1,0 +1,1 @@
+2026-11-09T20:39:30.363025Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\projects\company-reports\CRM\CRM-20261109T192347Z-95cd\workings\04-refute-recompute-output.txt: invalid utf-8 sequence of 1 bytes from index 0

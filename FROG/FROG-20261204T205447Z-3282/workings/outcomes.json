@@ -1,0 +1,6 @@
+[
+  {"name": "Release Governance Standard", "probability": 0.25, "fair_value": 67.30},
+  {"name": "Embedded Artifact Platform", "probability": 0.55, "fair_value": 21.49},
+  {"name": "Portable Artifact Repositories", "probability": 0.15, "fair_value": 9.36},
+  {"name": "Trust Failure Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

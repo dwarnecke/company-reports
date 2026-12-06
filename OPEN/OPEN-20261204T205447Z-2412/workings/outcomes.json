@@ -1,0 +1,7 @@
+[
+  {"name": "National Resale Scale", "probability": 0.15, "fair_value": 0.70},
+  {"name": "Selective Home Resale", "probability": 0.30, "fair_value": 0.00},
+  {"name": "Regulated Fee Pivot", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Voluntary Fee Pivot", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Distressed Resolution", "probability": 0.10, "fair_value": 0.00}
+]

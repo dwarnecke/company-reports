@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated flywheel",
+    "description": "Starship achieves repeatable full reuse and high cadence while Connectivity and SI scale together into positive owner cash flow.",
+    "probability": 0.28,
+    "fair_value": 84.58
+  },
+  {
+    "id": "O2",
+    "name": "Compute pivot",
+    "description": "Terrestrial compute and applications scale successfully while Starship remains development-bound and Connectivity stays largely Falcon-dependent.",
+    "probability": 0.17,
+    "fair_value": 49.23
+  },
+  {
+    "id": "O3",
+    "name": "Connectivity anchor",
+    "description": "SI scarcity pricing normalizes and investment is curtailed while launch, broadband, aviation, government, and selective V3 deployment remain durable.",
+    "probability": 0.3,
+    "fair_value": 20.43
+  },
+  {
+    "id": "O4",
+    "name": "Capital overbuild",
+    "description": "Large compute and space programs continue absorbing capital without adequate returns while ordinary financing remains available.",
+    "probability": 0.2,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Balance-sheet break",
+    "description": "Refinancing fails after continued cash burn, forcing restructuring and leaving common equity with no supported recovery.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  }
+]

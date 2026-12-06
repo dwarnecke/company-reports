@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Merchant Breakthrough", "probability": 0.25, "fair_value": 22.17},
+  {"name": "Captive Recovery", "probability": 0.30, "fair_value": 11.85},
+  {"name": "Outsourced Transition", "probability": 0.25, "fair_value": 11.88},
+  {"name": "Platform Erosion", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Foundry Pivot", "probability": 0.03, "fair_value": 3.69},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

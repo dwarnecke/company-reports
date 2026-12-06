@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Core Flywheel",
+    "description": "AI improves recommendations and ad conversion inside Family of Apps while direct AI revenue remains supplemental and investment normalizes.",
+    "probability": 0.42,
+    "fair_value": 611.82
+  },
+  {
+    "id": "O2",
+    "name": "Direct AI",
+    "description": "Agents, enterprise and API services, paid messaging, subscriptions, devices, or external compute make direct AI revenue at least 15% of consolidated revenue and owner-cash positive.",
+    "probability": 0.17,
+    "fair_value": 584.73
+  },
+  {
+    "id": "O3",
+    "name": "Compute Overbuild",
+    "description": "Attention and advertising remain viable, but AI infrastructure, model-serving, and Reality Labs reinvestment absorb returns and cause retrenchment, impairments, or exits.",
+    "probability": 0.21,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Attention Migration",
+    "description": "Competing short-form video and operating-system agents take attention and commercial discovery, causing sustained real advertising and engagement declines.",
+    "probability": 0.09,
+    "fair_value": 20.46
+  },
+  {
+    "id": "O5",
+    "name": "Regulatory Fragmentation",
+    "description": "Binding separation, interoperability, API-access, or adult data and advertising restrictions remove cross-app integration economics.",
+    "probability": 0.1,
+    "fair_value": 62.89
+  },
+  {
+    "id": "O6",
+    "name": "Funding Reset",
+    "description": "Legal, collateral, contractual, and operating cash demands cause a distressed exchange, default, bankruptcy, or liquidation affecting current common equity.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

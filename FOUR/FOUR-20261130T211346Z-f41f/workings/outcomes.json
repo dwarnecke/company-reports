@@ -1,0 +1,7 @@
+[
+  {"name": "Embedded Continuity", "probability": 0.45, "fair_value": 56.07},
+  {"name": "Retail Distribution", "probability": 0.20, "fair_value": 82.92},
+  {"name": "Processor Substitution", "probability": 0.20, "fair_value": 11.94},
+  {"name": "Refund Bypass", "probability": 0.10, "fair_value": 36.94},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

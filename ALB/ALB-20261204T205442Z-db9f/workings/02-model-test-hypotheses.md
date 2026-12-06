@@ -1,0 +1,9 @@
+﻿# Model assumptions to test before searching independent evidence
+
+- Full-cycle realized lithium price and contract capture. Raise if binding independent floors or realized mix persist above the long-run midpoint. Lower if actual clears and competitors' delivered prices demonstrate sustained lower prices or ceilings.
+- Delivered conversion and feed costs. Raise unit cost if commercial facilities show energy, reagent, feed and conversion charges above the baseline. Lower if audited running sites achieve better costs on a comparable product and ownership basis.
+- Mature saleable tonnes. Raise if licensed, financed mines and conversion trains show repeat qualified production. Lower if transport, permitted throughput, recovery or realized ramp conversion constrain saleable tonnes.
+- Sustaining and growth capex. Raise if a comparable built or firmly committed mine/converter has higher replacement intensity or a material reserve renewal gap. Lower if delivered brownfield projects and reported actual sustaining expenditure show fewer dollars per saleable tonne.
+- Affiliate earnings and retained reinvestment. Raise if affiliate mine economics and regular paid distributions support extracting more value. Lower if affiliate debt, capex, governance, lower grades or equity-method inventory lag consume more earnings.
+- Other candidates screened if material are terminal growth and return, cash taxes, working-capital intensity, and pre-valuation cash movement. Higher sustainable physical growth or resource returns raise terminal parameters. Competitive entry and diminishing low-cost reserves lower them. Taxes rise with territorial losses or valuation allowances and fall with usable same-jurisdiction credits. Longer lead times, more pre-funding and advance-payment run-off raise working capital, and verified permanent supplier terms or inventory turns lower it. Issuer cash reports and paid dividends delimit the opening cash bridge.
+

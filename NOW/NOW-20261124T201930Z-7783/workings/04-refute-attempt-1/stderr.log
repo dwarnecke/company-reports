@@ -1,0 +1,4 @@
+2026-11-24T21:09:46.165476Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NOW\NOW-20261124T201930Z-7783\workings\04-refute-recompute.ps1:
+[decimal]$OpeningGoodwill = 10012
+[decimal]$OpeningIntangibles = 3594
+[decimal]$OpeningPPE = 2145

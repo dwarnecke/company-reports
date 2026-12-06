@@ -1,0 +1,2 @@
+2026-11-30T21:52:09.790966Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AMD\AMD-20261130T211345Z-3c1a\workings\03-model-dcf.ps1:
+$distressPerShare = [decimal]::Max(0,$rawDistress)/$shares

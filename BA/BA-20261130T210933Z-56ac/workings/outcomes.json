@@ -1,0 +1,6 @@
+[
+  {"name": "Commercial Recovery", "probability": 0.55, "fair_value": 150.39},
+  {"name": "Defense Reorientation", "probability": 0.20, "fair_value": 147.85},
+  {"name": "Fleet Displacement", "probability": 0.20, "fair_value": 68.07},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

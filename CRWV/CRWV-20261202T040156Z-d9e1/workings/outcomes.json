@@ -1,0 +1,6 @@
+[
+  {"name": "Merchant Compute", "probability": 0.50, "fair_value": 0.00},
+  {"name": "Embedded Platform", "probability": 0.20, "fair_value": 163.48},
+  {"name": "Capacity Harvest", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Credit Restructuring", "probability": 0.15, "fair_value": 0.00}
+]

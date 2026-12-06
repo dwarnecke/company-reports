@@ -1,0 +1,119 @@
+# Humana Inc. (NYSE: HUM) | Compare
+
+The corrected probability-weighted value as of **November 30, 2026 is $427.09 per common share**, down **$0.42** from Refute. The change reflects two open, Humana-specific Medicare Advantage audit recommendations. The five outcome probabilities still apply. The consensus comparisons and valuation bridges are diagnostics.
+
+## Source quality and alignment
+
+1. **Primary records.** Humana’s SEC filings establish reported income, debt, shares and management’s guidance. CMS and HHS OIG establish what the government proposed, what it found in particular audits and where collection stands.
+2. **Original analyst research.** Morningstar’s published Humana analysis and equity valuation methodology provide the strongest independent valuation comparison. Its October Stars note and November public recap disclose **$502** and a narrow moat. The public November 19 audit-note preview gives no updated valuation inputs. The TD Cowen, KeyBanc and Oppenheimer views are available through secondary coverage, with limited access to their underlying models. [Morningstar, November recap, Humana section](https://www.morningstar.com/stocks/10-stocks-with-largest-fair-value-estimate-increases-during-q3-earnings-2) · [Morningstar, November 19 report preview](https://finance.yahoo.com/research/reports/MS_0P000002QF_AnalystReport_1795056447000) · [eOption, November 24 Market Review, managed care](https://www.eoption.com/market-review-november-24-2026/) · [Kiplinger, November 18, Oppenheimer comments](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks).
+3. **Aggregators and formula valuations.** Humana’s IR estimates page hosts analyst aggregates, with separate annual and quarterly panels. MarketScreener provides a second set of fiscal statements. Stock Analysis reports S&P Global’s **$510.40** mean one-year target and **$280–$602** range. Those targets have a forward pricing horizon and no shared cash-flow or discount convention. Simply Wall St and Alpha Spread publish enough of their own methods to test selected conventions. [Humana IR, Earnings Estimates](https://humana.gcs-web.com/analyst-coverage/earnings-estimates) · [MarketScreener, Projected Income Statement](https://www.marketscreener.com/quote/stock/HUMANA-INC-13000/finances/) · [Stock Analysis, November 30 HUM forecast, Stock Price Forecast](https://stockanalysis.com/stocks/hum/forecast/) · [Simply Wall St, Humana Valuation, Raw Data](https://simplywall.st/stocks/us/healthcare/nyse-hum/humana/valuation) · [Alpha Spread, HUM DCF Model](https://www.alphaspread.com/security/nyse/hum/dcf-valuation/base-case).
+
+All public sources were retrieved **November 30, 2026**. The run discounts ten November-ending years of owner cash at **9.34%**, using **121.83725 million** diluted shares. The November 5 filing count of **120.10325 million** is basic. The run adds the latest quarterly diluted increment of **1.734 million**. Filed September debt is **$12.504 billion**. The run uses **$13.059 billion** of financing debt after including **$0.555 billion** of associated swaps. The provider’s FY2025 net-debt figure of $8.169 billion uses a different date and nets cash. The filed September trailing revenue and common income re-derive to **$154.185 billion** and **$1.246 billion**. Humana IR’s displayed FY2025 actuals of $129.789 billion sales and $2.071 billion net income differ from the filed $129.664 billion and $1.188 billion. The IR page’s $17.14 FY2025 EPS is the company’s adjusted figure. These differences establish why the provider series needs a basis check. [Humana, September 2026 Form 10-Q, cover, consolidated statements, EPS and debt notes](https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/hum-20260930.htm) · [Humana, FY2025 Form 10-K, Item 8 consolidated statements](https://www.sec.gov/Archives/edgar/data/49071/000004907126000009/hum-20251231.htm) · [Humana, FY2025 earnings release, full-year GAAP and adjusted results](https://policy.humana.com/news-and-resources/news-press/2026/humana-reports-fourth-quarter-2025-financial-results--provides) · [Humana IR, Earnings Estimates, Actuals](https://humana.gcs-web.com/analyst-coverage/earnings-estimates) · [MarketScreener, Forecast Balance Sheet](https://www.marketscreener.com/quote/stock/HUMANA-INC-13000/finances/).
+
+## What the outside evidence changes
+
+**C1 — Historical audit cash.** The weigh stage already treated audit recoveries as a condition inside A–D. Refute carried no separate payment in those paths. The November CRUSH proposal gives that condition a concrete enforcement route by proposing extrapolation for payment years 2018 onward without the fee-for-service adjuster. Humana’s filing confirms that CMS selected some of its contracts for several affected years and that the earlier rule was vacated and appealed. For H5216 and H2649, OIG published refund recommendations of **$130.922653 million** and **$6.777385 million**. CMS concurred on both. The recommendations remain open and unimplemented, and Humana disputed them. OIG’s next tracker updates are expected in March and April 2027. [CMS, November 19 CRUSH proposed rule, RADV extrapolation and regulatory impact, pp. 74720–74729 and 74809–74810](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23461.htm) · [Humana, September 2026 Form 10-Q, Note 13, RADV audits](https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/hum-20260930.htm) · [HHS OIG, recommendation 26-A-05-103.01](https://oig.hhs.gov/reports/recommendations/tracker/?page=2) · [HHS OIG, recommendation 24-A-02-107.01](https://www.oig.hhs.gov/reports/recommendations/tracker/?hhs-agency=all&search=A-02-22-01001&view-mode=report-grouped).
+
+I assign a **50% conditional collection probability** to each published amount in A–D. CMS concurrence supports collection risk, while the dispute, open status and unsettled procedure limit what can be assumed about payment. I place the expected **$68.850019 million** cash outflow at period 3 end, November 2029, to allow time for audit and appeal. The probability and timing are judgments. The adjustment assumes any eventual payment is incremental to the cash already modeled, with no separately verified tax offset, dedicated borrowing or reimbursement. It reduces each going-concern value by **$0.4323 per share** and the weighted value by **$0.4237**. E already provides for audit and runoff costs in its creditor waterfall. The settlement or collection notices will resolve the finite exposure modeled here.
+
+CMS’s **$90.2 billion** industry estimate covers 2027–2036 and depends on its audit sample and extrapolation assumptions. The proposed rule gives no allocation to Humana. Applying Humana’s enrollment share would assume uniform coding errors and recoveries across contracts. This evidence supports carrying the documented finite claims and retaining D for durable payment deterioration and E for a concurrent funding failure. Oppenheimer’s reported view that plans can respond through future bids applies to prospective economics. Past-period collections can still reduce cash under a successful bid cycle. [CMS, CRUSH proposed rule, pp. 74809–74810, Tables C-B5 and C-B8](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23461.htm) · [Kiplinger, November 18, Oppenheimer comments](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks).
+
+**2028 recovery and later Stars.** TD Cowen and KeyBanc emphasize 2027 benefit design, the expanded member base and the 2028 bonus. Morningstar’s revision emphasizes the same Stars improvement and margin repair. Humana’s October filing verifies the rating improvement and identifies above-target economics as temporary. Its November remarks target at least a 3% sustainable **individual MA pretax margin** in 2028 and identify the remaining operating work. These are the existing A–B mechanisms. The filings give insufficient evidence to raise retained group margins or increase B’s probability. KeyBanc also sees potential upside from the rules affecting bonus year 2031. CMS proposes a narrower set of measures for 2030 Stars and a 4.5-star threshold for its proposed improvement-measure hold harmless. Contract performance and relative cut points will determine the impact. I retain this as a bid and funding condition inside A–D. Medicare for All appears in introduced legislation and remains within the policy tail of D. [Investing.com, November 20, TD Cowen upgrade and benefit-design thesis](https://za.investing.com/news/stock-market-news/td-cowen-upgrades-humana-stock-rating-on-earnings-outlook-93CH-4587897) · [eOption, November 24, KeyBanc discussion](https://www.eoption.com/market-review-november-24-2026/) · [Humana, October 9 Form 8-K, Item 7.01](https://www.sec.gov/Archives/edgar/data/49071/000004907126000057/hum-20261009.htm) · [Humana, November 6 prepared remarks, individual MA margin and Stars](https://www.sec.gov/Archives/edgar/data/49071/000004907126000064/a3q2026humanaincpostedrema.htm) · [CMS, CMS-4214-P2, Strengthening and Simplifying Star Ratings](https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug) · [GovInfo, H.R. 3069, introduced bill](https://www.govinfo.gov/app/details/BILLS-119hr3069ih).
+
+## Consensus construction
+
+P1 is December 2026–November 2027 and P2 is December 2027–November 2028. As in the model, December is one-third of Q4. The rebase is the current fiscal year plus one-third of prior Q4 less one-third of current Q4. EPS divides the resulting net income by **121.83725 million** shares. The probability-weighted operating comparator is conditional on A–D, which have combined probability **0.98**. E specifies a recovery in 2029 and gives no pre-runoff income statement. Unconditional model revenue, net income and EPS are therefore not computable.
+
+- **P1, Humana IR.** FY2027 consensus is $175.182 billion revenue and $2.231 billion net income. Q4 2026 is $41.588 billion and −$0.921 billion. Subtracting the three published 2027 quarterly means from their respective annual means gives a Q4 2027 proxy of $43.153 billion and −$0.946 billion. The revenue and earnings panels have different contributor counts, so the quarter is inferred. [Humana IR, Earnings Estimates, Analyst Forecasts for Sales and Net Income](https://humana.gcs-web.com/analyst-coverage/earnings-estimates).
+- **P1 and P2, MarketScreener.** For P1, the four explicit 2027 quarterly forecasts sum to $175.629 billion revenue and $2.345 billion net income, versus annual headline figures of $173.952 billion and $1.022 billion. The P1 quarterly diagnostic uses those four forecasts plus the December 2026 stub, with Q4 input pairs of $41.395/−$0.921 billion for 2026 and $44.418/−$0.745 billion for 2027. For P2, the same provider’s FY2028 $189.665/$4.657 billion less the first three quarters’ $140.335/$4.950 billion gives the Q4 2028 proxy of $49.330/−$0.293 billion. Humana IR publishes FY2028 means of $191.833 billion sales, $4.564 billion net income and $39.24 adjusted EPS, but provides too few quarterly observations for a same-feed P2 rebase. The MarketScreener P2 proxy inherits the potential annual-versus-quarter panel mismatch. [MarketScreener, annual and quarterly Projected Income Statement](https://www.marketscreener.com/quote/stock/HUMANA-INC-13000/finances/) · [Humana IR, Earnings Estimates, FY2028 rows](https://humana.gcs-web.com/analyst-coverage/earnings-estimates).
+
+The income gap is consensus minus A. Scale applies A’s normalized net margin to the revenue difference. The share-count difference is removed from EPS by construction and has zero effect on the dollar income gap. The feeds do not disclose analyst-level normalization of investment income, special items or common-share attribution. For example, Humana disclosed a $2.14 per-share Q4 2026 initial HPS option charge, and the IR and filed actuals show different income bases. The amount of that charge embedded in any individual consensus panel is unavailable. The combined basis and margin remainder is shown in the gaps table, since attributing it entirely to margins would overstate what the comparison establishes. [Humana, November 6 Form 8-K Exhibit 99.2, FY2026 GAAP-to-adjusted reconciliation](https://www.sec.gov/Archives/edgar/data/49071/000004907126000064/hum-2026q3xex99x2detailedx.htm) · [Humana IR, Earnings Estimates, GAAP EPS and Net Income sections](https://humana.gcs-web.com/analyst-coverage/earnings-estimates).
+
+## Valuation bridge conventions
+
+Each bridge starts at **$427.09**, changes one convention per row, and uses the run’s own operations. Morningstar describes firm cash flows discounted at WACC, a moat-dependent fade and zero excess returns on incremental capital in perpetuity. I can test the last principle at the run’s period-10 boundary using \(R=r\). Humana-specific WACC, fade length, share count and forecast cash flows are unavailable in the public material. [Morningstar, Equity Research Methodology, Stages I–III](https://developer-beta.morningstar.com/content/hidden-from-navigation/morningstar-stock-analyst-note.pdf#page=9) · [Morningstar, November recap, Humana section](https://www.morningstar.com/stocks/10-stocks-with-largest-fair-value-estimate-increases-during-q3-earnings-2).
+
+Simply Wall St’s November 27 data show **$1,144.37** using ten fiscal years of levered free cash flow and a **7.45%** cost of equity. I use **3.91%** as the terminal growth proxy, consistent with its long-bond-average rule and rounded terminal inputs. Its reported equity and per-share figures imply about **120.07 million** shares, so the bridge uses Humana’s filed basic count as the proxy for shares on issue. I also test its formula’s terminal cash-flow rule and the absence of a separate excess-asset add-on. Its analyst cash flows, based on only one to three contributing analysts in 2027–2030, have no complete reconciliation to owner cash. Alpha Spread’s detailed card shows **$418.35**, a **five-year** insurance template, **8.7%** discount rate and **0%** terminal growth. Its summary shows **$437.88** in a different snapshot. The bridge uses the detailed card’s disclosed conventions, whose exact model date and equity adjustments are unverified. [Simply Wall St, Humana Valuation, November 27 data and Raw Data](https://simplywall.st/stocks/us/healthcare/nyse-hum/humana/valuation) · [Simply Wall St, Valuation Methodology, two-stage DCF formula](https://support.simplywall.st/hc/en-us/articles/4751563581071-Understanding-the-Valuation-section-in-the-company-report) · [Alpha Spread, detailed HUM DCF](https://www.alphaspread.com/security/nyse/hum/dcf-valuation/base-case) · [Alpha Spread, HUM Summary](https://www.alphaspread.com/security/nyse/hum/summary).
+
+For the KeyBanc target-style check, the secondary report identifies **12× FY2028 EPS**. I apply 12× to the model’s P2 normalized EPS as a timing proxy and retain zero common recovery for E. The resulting figure is on the target convention’s nominal basis. KeyBanc’s exact target date, EPS reconciliation and diluted count are unavailable. `05-compare-diagnostics.ps1` reproduces the Refute base, applies C1, and recalculates the bridges and all affected sensitivities in decimal arithmetic. [Investing.com, November 24, KeyBanc upgrade, reported multiple](https://ca.investing.com/news/stock-market-news/keybanc-upgrades-humana-stock-rating-on-2028-earnings-outlook-93CH-4977374).
+
+## Findings
+
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| C1 | Outside discrepancy | The audit cash risk raised in Oppenheimer’s reported sell-side view warrants a finite deduction for two open, quantified claims verified by primary regulator records. [Kiplinger, Oppenheimer comments](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks) · [HHS OIG, H5216](https://oig.hhs.gov/reports/all/2026/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-humanachoice-contract-h5216-submitted-to-cms/) · [HHS OIG, H2649](https://www.oig.hhs.gov/reports/all/2024/medicare-advantage-compliance-audit-of-specific-diagnosis-codes-that-humana-health-plan-inc-contract-h2649-submitted-to-cms/) | Confirmed | −$0.42 |
+| C2 | Outside discrepancy | CMS’s primary industry impact estimate supplies insufficient contract-level evidence for a larger Humana deduction or a higher probability of a durable reset. [CMS, CRUSH proposed rule, regulatory impact](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23461.htm) | Rejected | — |
+| C3 | Outside discrepancy | Morningstar’s original analyst note and the reported TD Cowen and KeyBanc sell-side views support a 2028 recovery mechanism already in the model, with retained group margins still unverified. [Morningstar, Humana section](https://www.morningstar.com/stocks/10-stocks-with-largest-fair-value-estimate-increases-during-q3-earnings-2) · [Humana, October 8-K](https://www.sec.gov/Archives/edgar/data/49071/000004907126000057/hum-20261009.htm) | Rejected | — |
+| C4 | Outside discrepancy | The BY2031 advantage attributed to KeyBanc in secondary coverage remains conditional on contract performance under a proposed CMS measure set. [eOption, November 24](https://www.eoption.com/market-review-november-24-2026/) · [CMS, proposed Star Ratings provisions](https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug) | Rejected | — |
+| C5 | Outside discrepancy | Humana IR’s hosted analyst aggregate and MarketScreener’s aggregator panels use inconsistent income or scope bases and provide insufficient evidence for replacing filed actuals or forecast earnings. [Humana IR, Earnings Estimates](https://humana.gcs-web.com/analyst-coverage/earnings-estimates) · [MarketScreener, projected statements](https://www.marketscreener.com/quote/stock/HUMANA-INC-13000/finances/) | Rejected | — |
+| C6 | Outside discrepancy | MarketScreener’s aggregator net debt and Simply Wall St’s formula-model share count use different definitions from the financing debt and dilution supported by the filing. [MarketScreener, Forecast Balance Sheet](https://www.marketscreener.com/quote/stock/HUMANA-INC-13000/finances/) · [Simply Wall St, Raw Data](https://simplywall.st/stocks/us/healthcare/nyse-hum/humana/valuation) · [Humana, September 10-Q](https://www.sec.gov/Archives/edgar/data/49071/000004907126000066/hum-20260930.htm) | Rejected | — |
+| C7 | Outside discrepancy | Morningstar’s original analyst DCF and the Simply Wall St and Alpha Spread formula models use different valuation conventions without primary support for changing this run’s operating assumptions. [Morningstar, methodology](https://developer-beta.morningstar.com/content/hidden-from-navigation/morningstar-stock-analyst-note.pdf#page=9) · [Simply Wall St, methodology](https://support.simplywall.st/hc/en-us/articles/4751563581071-Understanding-the-Valuation-section-in-the-company-report) · [Alpha Spread, model settings](https://www.alphaspread.com/security/nyse/hum/dcf-valuation/base-case) | Rejected | — |
+| C8 | Outside discrepancy | The S&P Global target aggregate and KeyBanc target reported in secondary coverage provide forward pricing diagnostics without a basis for changing outcome values or odds. [Stock Analysis, forecast](https://stockanalysis.com/stocks/hum/forecast/) · [Investing.com, KeyBanc target method](https://ca.investing.com/news/stock-market-news/keybanc-upgrades-humana-stock-rating-on-2028-earnings-outlook-93CH-4977374) | Rejected | — |
+
+## Consensus
+
+Revenue and net income in USD billions. EPS in USD per diluted share.
+
+| Period | Series | Revenue | Net income | EPS |
+|---|---|---:|---:|---:|
+| P1 | Humana IR, rebased proxy | 174.660 | 2.240 | $18.39 |
+| P1 | MarketScreener, rebased quarterly forecasts | 174.621 | 2.286 | $18.77 |
+| P1 | Model, probability-weighted conditional on A–D | 170.593 | 2.578 | $21.16 |
+| P1 | Model A, Underwriting Repair | 171.140 | 2.744 | $22.52 |
+| P2 | MarketScreener, rebased proxy | 188.028 | 4.506 | $36.99 |
+| P2 | Model, probability-weighted conditional on A–D | 181.328 | 3.801 | $31.20 |
+| P2 | Model A, Underwriting Repair | 183.059 | 4.041 | $33.17 |
+
+## Gaps
+
+USD billions, consensus less outcome A.
+
+| Period | Net income gap | Basis | Scale | Margin |
+|---|---:|---|---:|---|
+| P1, Humana IR | −0.5040 | Not computable | +0.0564 | Not computable separately. Basis plus margin is −0.5604. |
+| P1, MarketScreener quarterly | −0.4576 | Not computable | +0.0558 | Not computable separately. Basis plus margin is −0.5134. |
+| P2, MarketScreener | +0.4650 | Not computable | +0.1097 | Not computable separately. Basis plus margin is +0.3553. |
+
+## Bridge
+
+| Outside method | Convention changed, one at a time | Per-share effect | Not recomputable (name it) |
+|---|---|---:|---|
+| Morningstar, $502 published estimate | Set terminal \(R=r\) at the model’s year-10 boundary. Result $418.42. | −$8.67 | Humana-specific WACC, firm cash flows, explicit horizon, fade duration, capital adjustments and share count |
+| Simply Wall St, $1,144.37 | Change the equity discount rate to 7.45%. Result $634.54. | +$207.45 | Exact daily valuation roll-forward from November 27 |
+| Simply Wall St | Use 3.91% perpetual growth for all going concerns. Result $665.85. | +$31.31 | Exact unrounded terminal growth input |
+| Simply Wall St | Grow year-10 owner cash into the perpetuity. Result $685.50. | +$19.65 | Analyst cash-flow definitions and their funding, SBC and tax adjustments |
+| Simply Wall St | Use 120.10325 million filed basic shares as the shares-on-issue proxy. Result $695.40. | +$9.90 | Exact vendor share denominator |
+| Simply Wall St | Remove the separate Gentiva credit in the cash-flow-only convention. Result $689.08. | −$6.32 | Any Gentiva proceeds embedded in analyst cash flows |
+| Alpha Spread, $418.35 detailed card | Change the discount rate to 8.70%. Result $480.30. | +$53.21 | Exact detailed snapshot date |
+| Alpha Spread | Shorten the explicit horizon from ten years to five. Result $455.89. | −$24.41 | Insurance-template cash-flow series and definition |
+| Alpha Spread | Use zero perpetual growth. Result $361.68. | −$94.21 | Vendor equity adjustments, share count and inputs behind the separate $437.88 snapshot |
+| KeyBanc, $500 reported price target | Replace the DCF with 12× model P2 normalized EPS as a fiscal-year proxy. Result $366.92 on the nominal multiple basis. | −$60.17 | KeyBanc’s exact target date, fiscal EPS adjustments and diluted shares |
+
+## Sensitivities
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| A | $551.58 | $405.05 | $402.98 | $478.42 |
+| B | $828.47 | $585.48 | $583.98 | $700.38 |
+| C | $140.73 | $108.99 | $109.27 | $80.09 |
+| D | $203.35 | $157.78 | $154.52 | $151.49 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Underwriting Repair | 0.55 | $467.28 |
+| B | Integrated Advantage | 0.20 | $687.15 |
+| C | Network Erosion | 0.15 | $122.95 |
+| D | Payment Reset | 0.08 | $177.66 |
+| E | Capital Restructuring | 0.02 | $0.00 |
+| **Total** | **Probability-weighted value** | **1.00** | **$427.09** |
+
+## Change log
+
+| Finding | ID | Probability before → after | Value before → after |
+|---|---|---:|---:|
+| C1 | A | 0.55 → 0.55 | $467.71 → $467.28 |
+| C1 | B | 0.20 → 0.20 | $687.58 → $687.15 |
+| C1 | C | 0.15 → 0.15 | $123.38 → $122.95 |
+| C1 | D | 0.08 → 0.08 | $178.09 → $177.66 |

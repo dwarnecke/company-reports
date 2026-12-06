@@ -1,0 +1,7 @@
+[
+  {"name": "Platform compounding", "probability": 0.25, "fair_value": 44.40},
+  {"name": "Contract harvest", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Funding reset", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Customer unwind", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

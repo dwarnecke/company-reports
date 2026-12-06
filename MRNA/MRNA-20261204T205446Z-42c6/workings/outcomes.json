@@ -1,0 +1,7 @@
+[
+  {"name": "Melanoma Franchise", "probability": 0.35, "fair_value": 14.62},
+  {"name": "Multi-Tumor Adoption", "probability": 0.25, "fair_value": 20.12},
+  {"name": "Respiratory Diversification", "probability": 0.20, "fair_value": 19.03},
+  {"name": "Seasonal Runoff", "probability": 0.15, "fair_value": 10.36},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,6 @@
+[
+  {"name": "Localized renewal", "probability": 0.27, "fair_value": 46.07},
+  {"name": "Managed stagnation", "probability": 0.48, "fair_value": 20.38},
+  {"name": "Customer squeeze", "probability": 0.22, "fair_value": 0.00},
+  {"name": "Refinancing failure", "probability": 0.03, "fair_value": 0.00}
+]

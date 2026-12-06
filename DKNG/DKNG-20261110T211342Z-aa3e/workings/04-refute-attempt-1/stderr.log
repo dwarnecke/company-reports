@@ -1,0 +1,6 @@
+2026-11-10T23:28:10.129384Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:10.573650Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:11.339355Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:12.892499Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:13.036860Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request
+2026-11-11T01:28:04.026820Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

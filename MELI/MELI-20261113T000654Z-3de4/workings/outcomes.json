@@ -1,0 +1,8 @@
+[
+  {"name": "Ecosystem compounding", "probability": 0.27, "fair_value": 2627.56},
+  {"name": "Financial franchise", "probability": 0.14, "fair_value": 2614.46},
+  {"name": "Reinvestment equilibrium", "probability": 0.34, "fair_value": 1005.91},
+  {"name": "Credit retrenchment", "probability": 0.12, "fair_value": 827.77},
+  {"name": "Ecosystem erosion", "probability": 0.10, "fair_value": 230.67},
+  {"name": "Funding rupture", "probability": 0.03, "fair_value": 0.00}
+]

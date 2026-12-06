@@ -1,0 +1,6 @@
+[
+  {"name": "Integrated Compounding", "probability": 0.25, "fair_value": 683.60},
+  {"name": "Insurance Repair", "probability": 0.40, "fair_value": 429.04},
+  {"name": "Structural Squeeze", "probability": 0.30, "fair_value": 14.69},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

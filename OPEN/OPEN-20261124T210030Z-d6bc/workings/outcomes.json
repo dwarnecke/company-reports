@@ -1,0 +1,6 @@
+[
+  {"name": "Scaled platform", "probability": 0.25, "fair_value": 4.48},
+  {"name": "Cyclical merchant", "probability": 0.45, "fair_value": 0.00},
+  {"name": "Asset-light pivot", "probability": 0.20, "fair_value": 0.06},
+  {"name": "Capital restructuring", "probability": 0.10, "fair_value": 0.00}
+]

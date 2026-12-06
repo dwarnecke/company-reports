@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "DaaS Platform",
+    "description": "Binding repeat fleet orders create a predominantly customer-owned per-mile platform while OEM and hardware industrialization shift vehicle capital away from Aurora.",
+    "probability": 0.28,
+    "fair_value": 1.04
+  },
+  {
+    "id": "O2",
+    "name": "Hybrid Operator",
+    "description": "Aurora remains commercially active but retains material fleet, terminal, support, financing or operating responsibility as customer ownership scales slowly.",
+    "probability": 0.37,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O3",
+    "name": "Technology Retreat",
+    "description": "Aurora remains solvent but failed scaled economics or adoption lead it to curtail deployment, license or sell technology, serve a niche, or wind down the program.",
+    "probability": 0.25,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Capital Failure",
+    "description": "Continuing negative owner cash exhausts acceptable financing and leads to restructuring, liquidation or a distressed sale with zero modeled common recovery.",
+    "probability": 0.1,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"name": "Protected Renewal", "probability": 0.25, "fair_value": 25.52},
+  {"name": "Competitive Reset", "probability": 0.45, "fair_value": 12.20},
+  {"name": "Strategic Sale", "probability": 0.05, "fair_value": 11.13},
+  {"name": "Creditor Restructuring", "probability": 0.25, "fair_value": 0.00}
+]

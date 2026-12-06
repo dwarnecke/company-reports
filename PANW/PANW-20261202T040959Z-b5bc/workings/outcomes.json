@@ -1,0 +1,7 @@
+[
+  {"name": "Suite consolidation", "probability": 0.40, "fair_value": 93.95},
+  {"name": "Core retention", "probability": 0.35, "fair_value": 42.20},
+  {"name": "Rival migration", "probability": 0.15, "fair_value": 14.15},
+  {"name": "Secure compute", "probability": 0.09, "fair_value": 81.25},
+  {"name": "Financial restructuring", "probability": 0.01, "fair_value": 0.00}
+]

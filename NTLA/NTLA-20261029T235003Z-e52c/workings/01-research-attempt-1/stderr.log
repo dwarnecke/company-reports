@@ -1,0 +1,6 @@
+2026-10-29T23:57:31.293631Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: A socket operation was attempted to an unreachable network. (os error 10051), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-29T23:57:31.739247Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: A socket operation was attempted to an unreachable network. (os error 10051), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-29T23:57:32.474489Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: A socket operation was attempted to an unreachable network. (os error 10051), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-30T00:03:25.207385Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:08:00.214211Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-10-30T00:12:35.231003Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

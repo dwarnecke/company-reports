@@ -1,0 +1,8 @@
+[
+  {"name": "Grid Bridge", "probability": 0.40, "fair_value": 333.92},
+  {"name": "Dedicated Power", "probability": 0.25, "fair_value": 421.81},
+  {"name": "Utility Substitution", "probability": 0.15, "fair_value": 276.42},
+  {"name": "Compute Retrenchment", "probability": 0.10, "fair_value": 261.56},
+  {"name": "Dealer Erosion", "probability": 0.09, "fair_value": 171.91},
+  {"name": "Credit Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

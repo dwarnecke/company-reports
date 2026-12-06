@@ -1,0 +1,2 @@
+2026-11-27T03:10:55.065484Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NKE\NKE-20261127T021733Z-9f87\workings\06-review-final.ps1:
+if ([decimal]::Abs($ProbabilitySum - [decimal]1.0) -gt $Tolerance) {

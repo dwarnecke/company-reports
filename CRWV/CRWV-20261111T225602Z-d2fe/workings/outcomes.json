@@ -1,0 +1,37 @@
+[
+  {
+    "id": "P1",
+    "name": "Platform Flywheel",
+    "description": "Platform cross-sell and managed inference compound demand while financing remains available and margins fade to a no-excess-return terminal level.",
+    "probability": 0.17,
+    "fair_value": 111.02
+  },
+  {
+    "id": "P2",
+    "name": "Fleet Harvest",
+    "description": "Contracted infrastructure and older-GPU renewals produce cash as growth slows and the fleet is harvested.",
+    "probability": 0.3,
+    "fair_value": 66.41
+  },
+  {
+    "id": "P3",
+    "name": "Capital Treadmill",
+    "description": "Revenue grows, but repeated hardware replacement and constrained margins keep owner returns below the equity hurdle.",
+    "probability": 0.28,
+    "fair_value": 2.85
+  },
+  {
+    "id": "P4",
+    "name": "Capacity Mismatch",
+    "description": "Capacity delivery and demand timing diverge, leaving underutilized assets and no residual common-equity value.",
+    "probability": 0.17,
+    "fair_value": 0.0
+  },
+  {
+    "id": "P5",
+    "name": "Debt Restructuring",
+    "description": "Debt service and refinancing fail, causing restructuring with no recovery for common shareholders.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  }
+]

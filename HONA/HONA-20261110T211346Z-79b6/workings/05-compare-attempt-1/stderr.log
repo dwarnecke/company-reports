@@ -1,0 +1,7 @@
+2026-11-11T01:36:05.096606Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\HONA\HONA-20261110T211346Z-79b6\workings\05-compare-consensus-bridge.ps1:
+$script:r=$baseRate;$script:shares=$baseShares
+[decimal]$g1=$c1.G;[decimal]$g2=$c2.G;[decimal]$g3=$c3.G
+$c1.G=0.025;$c2.G=0.025;$c3.G=0.025
+[decimal]$allG25=WeightedDcf $baseRate
+$c1.G=0.02;$c2.G=0.02;$c3.G=0.02
+[decimal]$allG20=WeightedDcf $baseRate

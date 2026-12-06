@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Brownfield Growth", "probability": 0.60, "fair_value": 103.41},
+  {"name": "Contracted Expansion", "probability": 0.20, "fair_value": 133.93},
+  {"name": "Sodium Substitution", "probability": 0.10, "fair_value": 29.54},
+  {"name": "Chile Curtailment", "probability": 0.07, "fair_value": 58.91},
+  {"name": "Financial Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

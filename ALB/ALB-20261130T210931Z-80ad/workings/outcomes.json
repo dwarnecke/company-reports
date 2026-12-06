@@ -1,0 +1,9 @@
+[
+  {"name": "Integrated Incumbent", "probability": 0.55, "fair_value": 106.01},
+  {"name": "Chilean Extraction", "probability": 0.15, "fair_value": 91.97},
+  {"name": "Atacama Curtailment", "probability": 0.10, "fair_value": 90.35},
+  {"name": "Cost Convergence", "probability": 0.10, "fair_value": 75.70},
+  {"name": "Sodium Substitution", "probability": 0.05, "fair_value": 84.84},
+  {"name": "Flame Retardant Shift", "probability": 0.03, "fair_value": 93.63},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

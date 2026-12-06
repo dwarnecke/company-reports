@@ -1,0 +1,1 @@
+2026-11-15T09:01:02.025768Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\projects\company-reports\WMT\WMT-20261115T074405Z-1637\workings\05-compare-consensus-output.txt: invalid utf-8 sequence of 1 bytes from index 0

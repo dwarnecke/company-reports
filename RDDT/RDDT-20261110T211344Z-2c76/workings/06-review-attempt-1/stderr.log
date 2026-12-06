@@ -1,0 +1,10 @@
+2026-11-11T01:58:42.952705Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\RDDT\RDDT-20261110T211344Z-2c76\workings\06-review-audit.ps1:
+  [decimal[]]$capex = @()
+  [decimal[]]$wcInvestment = @()
+  [decimal[]]$ownerCash = @()
+
+  [decimal]$nolRemaining = $ReviewFederalNol
+  for ($t = 1; $t -le 10; $t++) {
+    $i = $t - 1
+    [decimal]$op = $revenue[$i] * [decimal]$Spec.OpMargin[$i]
+    [decimal]$baseTax = $revenue[$i] * [decimal]$Spec.TaxRate[$i]

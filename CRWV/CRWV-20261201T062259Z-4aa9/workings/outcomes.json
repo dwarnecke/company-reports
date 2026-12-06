@@ -1,0 +1,6 @@
+[
+  {"name": "Workflow Franchise", "probability": 0.20, "fair_value": 93.88},
+  {"name": "Independent Supplier", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Contract Runoff", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.20, "fair_value": 0.00}
+]

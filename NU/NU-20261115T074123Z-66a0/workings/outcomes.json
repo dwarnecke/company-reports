@@ -1,0 +1,8 @@
+[
+  {"name":"Global platform","probability":0.08,"fair_value":28.57},
+  {"name":"Regional leader","probability":0.24,"fair_value":23.68},
+  {"name":"Brazil franchise","probability":0.36,"fair_value":16.58},
+  {"name":"Regulated utility","probability":0.17,"fair_value":7.10},
+  {"name":"Credit retrenchment","probability":0.13,"fair_value":4.94},
+  {"name":"Funding break","probability":0.02,"fair_value":0.00}
+]

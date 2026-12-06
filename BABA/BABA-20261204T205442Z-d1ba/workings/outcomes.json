@@ -1,0 +1,10 @@
+[
+  {"name": "Scaled Utility", "probability": 0.35, "fair_value": 135.83},
+  {"name": "Integrated Leader", "probability": 0.25, "fair_value": 138.73},
+  {"name": "Compute Bottleneck", "probability": 0.10, "fair_value": 124.31},
+  {"name": "Commerce Displacement", "probability": 0.10, "fair_value": 68.39},
+  {"name": "Portable Cloud", "probability": 0.10, "fair_value": 79.95},
+  {"name": "Dual Displacement", "probability": 0.05, "fair_value": 49.38},
+  {"name": "Offshore Severance", "probability": 0.04, "fair_value": 55.25},
+  {"name": "Capital Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

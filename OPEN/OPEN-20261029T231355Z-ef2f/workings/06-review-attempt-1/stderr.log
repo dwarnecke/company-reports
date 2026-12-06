@@ -1,0 +1,2 @@
+2026-10-29T23:59:01.476444Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\OPEN-20261029T231355Z-ef2f\review.md:
+The source facts are the income, cash-flow and impairment tables in Opendoor Technologies Inc., 2025 Form 10-K and Q2 2026 Form 10-Q, retrieved 2026-10-29.

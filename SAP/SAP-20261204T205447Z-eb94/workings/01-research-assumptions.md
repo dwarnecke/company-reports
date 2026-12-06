@@ -1,0 +1,17 @@
+# Assumptions
+
+| ID | Driver | What the outcome assumes | Evidence and comparables |
+|---|---|---|---|
+| A | Revenue | Migrate substantial installed cohorts, win selected new logos and attach modules. Legacy charges run down as the same estates move. Embedded AI aids retention. | SAP Q3 2026 backlog and cloud mix. Nestlé issuer go-live. Adobe FY14/FY17 10-K comparison. |
+| A | Costs and reinvestment | Cloud gross profit dollars rise with volume, mixed private/public hosting limits early margin gains, R&D and contract cash stay material. | SAP FY25 20-F A.3 and F-5, Q3 2026 Cloud Gross Margin, Workday FY26 10-K. |
+| A | Financing and moat | Investment-grade access. M1 and M2 carry through P10 and beyond. | SAP Fixed Income, Nestlé upgrade and SAP Business Network Help. |
+| B | Revenue | Retains the ledger and earns renewed, stand-alone data and workflow fees in other vendors' environments. It converts a broader range of organizations, including lower-spending new clients. | SAP TechEd October 2026, SAP Q3 acquisitions, ServiceNow Q3 2026. |
+| B | Costs and reinvestment | Inference, partner and data-movement costs and integration spending absorb early incremental gross profit. Later operating leverage depends on repeated deployments and utilization. | SAP Q3 margins and acquisitions Dremio/Reltio/Prior Labs. ServiceNow subscription/cRPO. |
+| B | Financing and moat | Operating cash and investment-grade access finance launches and bolt-ons. M1 and M2 persist beyond P10. Paid workflow traction gets no independent terminal moat. | SAP Fixed Income and October TechEd openness. IDC agent survey. |
+| C | Revenue | External interfaces become repeatable paths to core replacement, so fewer primary estates pay SAP and survivors buy fewer adjacent modules. | Transdev implementation, Microsoft FY26 Dynamics and Oracle FY26, SAP open data sharing and EU Data Act. |
+| C | Costs and reinvestment | Lower legacy gross profit, higher retention spending and slower R&D absorption. Reduce expansion capital after market response is clear. | SAP FY25 income statement and historical Siebel filings. |
+| C | Financing and moat | Debt remains serviceable with spending discipline and buyback flexibility. Broad M1 fails after P5 and before P10, with long-lived pockets in complex deployments. M2 remains a narrower procurement benefit. | SAP Fixed Income and FY25 Note E.3, Transdev and SAP Business Network Help. |
+| D | Revenue | Customers increasingly use outside maintenance and continue to run legacy workflows. SAP still converts willing customers, and replacement of operational ledgers remains limited. | EC AT.40823, SAP support policy and DSAG investment survey. |
+| D | Costs and reinvestment | Persistent hybrid support, fewer scale gains, less migration-related commission and hosting investment. | SAP FY25 notes A.3, C.1 and gross margins. Lawson FY10 maintenance persistence. |
+| D | Financing and moat | Remains solvent and reduces discretionary returns if needed. M1 preserves the core position beyond P10, while remedies reduce the ability to tie maintenance to it. M2 persists. | AT.40823 and SAP Fixed Income. |
+| E | Default and recovery | Finance a severe loss first with cash and revolver. Restructure if customer losses persist and the business cannot fund liabilities. Value equity recovery separately. | SAP FY25 liquidity and covenant disclosures, Q3 2026, and Baan 2000 filing. |

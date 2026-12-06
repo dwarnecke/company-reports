@@ -1,0 +1,6 @@
+[
+  {"name": "Category Expansion", "probability": 0.22, "fair_value": 119.38},
+  {"name": "Portfolio Defense", "probability": 0.46, "fair_value": 89.93},
+  {"name": "Competitive Erosion", "probability": 0.26, "fair_value": 64.78},
+  {"name": "Safety Restriction", "probability": 0.06, "fair_value": 49.81}
+]

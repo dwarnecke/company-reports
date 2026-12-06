@@ -1,0 +1,2 @@
+2026-11-24T21:38:46.862969Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SPCX\SPCX-20261124T210024Z-2d28\workings\03-model-dcf.ps1:
+        Space = Segment 8_000

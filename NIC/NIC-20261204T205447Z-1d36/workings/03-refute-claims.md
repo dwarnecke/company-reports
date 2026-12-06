@@ -1,0 +1,19 @@
+# Internal audit before outside research
+
+Valuation date December 4, 2026. All source retrievals on December 4. Independent arithmetic from the issuer's September statement, Q3 income lines, and the prior driver arrays. The independent script imports no prior schedules or functions. The prior values reproduce as A 148.430078, B 137.795387, C 75.668837, D 0.000000 (unfloored -10.313978).
+
+| ID | Checked | Internal decision |
+|---|---|---|
+| F1 | Debit cap timing at the P1 boundary | Apply 157 covered days in 338 FY2027 days, preserving the modeled July 1 compliance assumption. |
+| F2 | December 4 vs December 31 starting exposures, quarter earnings, property reinvestment and credit stub | Apply calendar-aligned average exposure for the FY2027 partial period, consistent Q4 net income $67.679521m and actual modeled quarter proration for capex, recurring depreciation and nonloan provision. |
+| F3 | Acquired intangible amortization and purchase mark income in terminal margin | Use recurring end-state margin. Preserve all explicit amounts. Remove acquired accounting amortization and B's period-10 purchase mark from the terminal base. Loan provisions, staff, other operating expenses and continuing reinvestment remain. |
+| F4 | Treasury, ERP, date and share count | Keep 9.70% and 21.397385m. The latest verifiable dated Treasury row is Dec 3. Statutory quarterly weighted dilution is only a proxy applied to Oct 29 latest basic shares. |
+| F5 | Outcomes, probability basis and omitted paths | Keep. Future acquisitions are separately identifiable, franchise erosion needs no failure and D is a distinct resolution. 5% D is qualitative and cannot be estimated from public Nicolet information. No later issuer event supporting a missing alternative was located. |
+| F6 | Moat and marginal R | Keep. Quarter deposit cost and NIB share support an existing funding benefit in actual banking. Account stickiness beyond P10 depends on the scenario. HBT's period ROE is a benchmark and direct incremental returns are unidentified. No excess R in C. |
+| F7 | Net investment, note interest, SBC and deposit treatment | Keep. Outflows are charged and equity books balance. Filed 92.75m note and stated redemption intent verified. No disclosed completed redemption or priced replacement. Holding-company cash and bank operating liquidity support zero excess assets as used. |
+| F8 | Revenue size, margins, fade and probability totals | Keep forecasts except findings F1-F3. All endpoint revenue sizes stay within 25%. Verified ratios hold after P5 in sensitivity and P11 investment exactly follows g/R * NOPAT. |
+ 
+The internal corrected result was fixed before beginning comparison to outside estimates. Final rounded per-share entries A 148.77, B 140.54, C 75.98 and D 0.00. Their weighted sum rounds to $128.36.
+
+Primary sources: Nicolet [Q3 Form 10-Q, cover and consolidated statements, Notes 2, 3, 7, 8, Tables 2 and 10](https://www.sec.gov/Archives/edgar/data/1174850/000117485026000176/nic-20260930.htm), [October 20 Form 8-K exhibit, filed Q3 release](https://www.sec.gov/Archives/edgar/data/1174850/000117485026000172/exhibit99_13q2026pressrele.htm), [MidWestOne filed deal model, slide 16](https://www.sec.gov/Archives/edgar/data/1174850/000117485025000056/exhibit992nicmofgmergerp.htm), [Federal Reserve Regulation II, section 235.5(a)(3)](https://www.federalreserve.gov/frrs/regulations/section-2355-exemptions.htm), [Treasury nominal yield table, December 3](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date=2026-05-15&page=24&type=daily_treasury_yield_curve), [Damodaran monthly ERP](https://pages.stern.nyu.edu/adamodar/New_Home_Page/home.htm), [HBT FY2025 reported returns](https://www.sec.gov/Archives/edgar/data/775215/000077521526000025/hbt-20251231.htm).
+

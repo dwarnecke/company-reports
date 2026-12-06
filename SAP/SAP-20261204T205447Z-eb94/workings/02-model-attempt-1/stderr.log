@@ -1,0 +1,3 @@
+2026-12-04T21:34:44.867951Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:50:54.065015Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SAP\SAP-20261204T205447Z-eb94\workings\02-model-dcf.ps1:
+param([switch]$SummaryOnly)

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "A",
+    "name": "Fee Platform",
+    "description": "Listing, mortgage, title, escrow and other fee services become primary, principal inventory shrinks, and stabilized owner cash margin reaches 5% to 8% with little working-capital investment.",
+    "probability": 0.18,
+    "fair_value": 0.22
+  },
+  {
+    "id": "B",
+    "name": "Integrated Hybrid",
+    "description": "Cash and Cash Now, More Later remain material alongside growing fee services, facilities remain available, and stabilized owner cash margin reaches 1.5% to 3%.",
+    "probability": 0.2,
+    "fair_value": 0.71
+  },
+  {
+    "id": "C",
+    "name": "Underwriting Scale",
+    "description": "Principal underwriting remains dominant while data and execution lift contribution margin to roughly 6% to 7% and owner cash margin to 2% to 3% with workable financing.",
+    "probability": 0.1,
+    "fair_value": 2.54
+  },
+  {
+    "id": "D",
+    "name": "Marginal Survivor",
+    "description": "The mixed business survives with intermittent contribution coverage and recurring funding needs but no durable economics, leaving normalized owner cash around negative 1% to positive 0.5%.",
+    "probability": 0.26,
+    "fair_value": 0.0
+  },
+  {
+    "id": "E",
+    "name": "Controlled Runoff",
+    "description": "Principal acquisition is wound down without default, inventory sales repay asset debt, and deeply negative runoff cash flow plus an undersized fee business leave common equity at zero.",
+    "probability": 0.18,
+    "fair_value": 0.0
+  },
+  {
+    "id": "F",
+    "name": "Restructuring",
+    "description": "A housing or inventory loss combines with adverse regulation or unavailable funding, causing default or restructuring and no recovery for current common equity.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,12 @@
+﻿# Pre-search tests for valuation drivers, 2026-12-04
+
+- Delivered AI capacity (A/B/C/D/E/G). Raise with metered or accepted systems, power and dated purchases supporting replacement volumes. Lower with canceled starts, utilization shortfalls or loads that other vendors serve.
+- Broadcom AI content per delivered GW (A/B/C/D/E/G). Raise with equipment-only supply scope, higher rack/optics attach, or real contracted system pricing. Lower with buyer-provided equipment, lower silicon prices, power-per-unit inflation or falling performance-adjusted prices.
+- AI direct cost (A/B/C/D/E/G). Raise cost with pass-through HBM/packaging or server integration portfolios. Lower with transferable higher-value IP, client-funded tooling, lower wafer costs or gross margins supported by sufficiently comparable revenue scope.
+- Sustainable nominal growth (all continuing). Raise with higher independent long-run nominal output or persistent hardware/software content growth and a credible durable denominator. Lower with weak long-run real output and pricing, market saturation or commodity replacement pricing.
+- Terminal return spread (A/B/D/E/G). Raise with invested-capital returns after cash, SBC and acquisition costs and observable recurring technical advantages. Lower with incremental returns falling as new capacity builds, acquisition cost or credit intensity grows, or buyer self-supply.
+- Software realized contract value, including renewals (all continuing). Raise with same-cohort retention, committed prices, and paid growth after revenue timing. Lower with migration rates, price concessions, channel exits, or concentration in upfront recognition.
+- Operating capital intensity (all continuing). Raise with disclosed inventory turns, longer customer collection or greater self-funded PP&E; lower with trade financing, prepayments and asset-light suppliers.
+- Tax (all continuing). Raise with booked cash tax and expiring tax incentives; lower with sustainable deductions, exempt income or usable credits.
+- E credit loss. Raise with enforceable calls, advances and poor comparable resale value. Lower with good security remedies, observable pricing and multiple recovery channels.
+- Refinancing rate and F recovery. Raise borrowing cost with issuer coupons and wider spreads, lower with longer fixed-rate funding. Raise F recovery with competitive auctions and transferable operations, lower with senior claims, accelerated purchases or lease-specific assets.

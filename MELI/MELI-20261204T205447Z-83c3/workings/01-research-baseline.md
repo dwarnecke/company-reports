@@ -1,0 +1,3 @@
+﻿# Baseline
+
+Valuation date 2026-12-04, read from PowerShell in America/Chicago. Value MercadoLibre, Inc. Delaware common stock ($0.001 par), Nasdaq Global Select Market, MELI, one common share per listed unit. U.S. GAAP and U.S. dollars, so no ADR ratio or valuation-date currency conversion is required. Source retrieved 2026-12-04, 2026 Q3 Form 10-Q cover and Note 2, https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm. The previous attempt candidate in the folder is empty. The latest fiscal year ended December 31, 2025, and latest reported trailing twelve months end September 30, 2026.

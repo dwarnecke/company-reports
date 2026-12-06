@@ -1,0 +1,7 @@
+[
+  {"name": "Multi-Tumor Oncology", "probability": 0.30, "fair_value": 3.24},
+  {"name": "Melanoma Franchise", "probability": 0.35, "fair_value": 5.94},
+  {"name": "Respiratory Refocus", "probability": 0.20, "fair_value": 13.10},
+  {"name": "Procurement Erosion", "probability": 0.10, "fair_value": 5.08},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

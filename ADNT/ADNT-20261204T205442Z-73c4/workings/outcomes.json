@@ -1,0 +1,6 @@
+[
+  {"name": "Network Renewal", "probability": 0.60, "fair_value": 23.18},
+  {"name": "Platform Conquests", "probability": 0.15, "fair_value": 27.79},
+  {"name": "Network Erosion", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Funding Failure", "probability": 0.05, "fair_value": 0.00}
+]

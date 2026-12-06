@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Rate Repair", "probability": 0.50, "fair_value": 172.41},
+  {"name": "Award Expansion", "probability": 0.20, "fair_value": 251.20},
+  {"name": "Funding Squeeze", "probability": 0.20, "fair_value": 9.95},
+  {"name": "Contract Displacement", "probability": 0.08, "fair_value": 35.04},
+  {"name": "Parent Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

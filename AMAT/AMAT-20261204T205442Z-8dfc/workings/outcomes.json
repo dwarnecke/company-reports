@@ -1,0 +1,10 @@
+[
+  {"name": "Qualified Incumbency", "probability": 0.40, "fair_value": 266.55},
+  {"name": "Integrated Process Wins", "probability": 0.25, "fair_value": 335.08},
+  {"name": "Qualification Erosion", "probability": 0.15, "fair_value": 159.52},
+  {"name": "China Market Closure", "probability": 0.07, "fair_value": 210.04},
+  {"name": "Compute Spending Reset", "probability": 0.05, "fair_value": 201.59},
+  {"name": "Taiwan Capacity Loss", "probability": 0.05, "fair_value": 204.28},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Export Privilege Denial", "probability": 0.02, "fair_value": 219.56}
+]

@@ -1,0 +1,11 @@
+﻿# Independent challenge recorded before outside estimates
+Valuation December 4, 2026. Use the same ECB USD/CAD cross. Rebuild in 03-refute-rebuild.ps1 from primary opening numbers and existing driver judgments. Original owner values reproduced to 1e-9.
+
+- Apply period-1 interest timing. The original model used the FY27 effective interest rate for all 365 days despite a stated October-to-December 2026 annual bridge and $0.265bn Q4 interest. Blend 27/92 of Q4 interest and 338/365 of FY27 interest on opening economic debt. No balance impact when the cash change passes to owner flow.
+- Use a like-for-like diluted Québecor economic interest. Q3 Note 10 shares 74,675,960 plus 148,567,521. Q3 quarter diluted uplift 229.4m minus 223.4m. Use 229.243481m current buyer share equivalents, with 0.17 TU exchange and 1.615bn TU shares. QBR announcement approximately 54%. Cash leg and close year keep their model terms.
+- Form the reported weighted value from printed per-share amounts. Earlier printed seven outcomes imply 6.9157, versus 6.914547 from the earlier unrounded model.
+- R gate passes through M1 spectrum and M2 network density. The CRTC wholesale terms, Bell sharing uncertainty, bundle attrition, workflow captive positions and compute power lead narrow the other moats. Do not assume expiring lead or uncontracted compute earns a terminal premium.
+- The period-5 to period-10 margin gains primarily assume transition and amortization run-off and recovering core mix. Keep rates as evidence cannot isolate a different marginal contribution. Sponsor funding convention is not a borrowing commitment. Near-term adjusted EBITDA guide still works. Reconcile terminal investment to g/R times NOPAT.
+- Distinct causes retained. Route F and E first. For standalone overlaps, choose the branch whose trigger dominates economics. No numerical evidence for further hybrid odds. Alberta objections are a regulatory risk within E. Consider counterbid, cyber disruption, active wireless cases and satellites, with no primary evidence yet for a separate modeled midpoint.
+- Primary cross-checks TELUS Sept 2026 statements/MD&A (operating basis, debt, capex, revolver, SBC, shares, contingent liabilities); Quebecor Q3 statements and proposal; CRTC 2024-180, 2026-77, 2025-245; ISED Nov 16 statement; Treasury December 3 observation and December 1 adjusted-payout ERP.
+

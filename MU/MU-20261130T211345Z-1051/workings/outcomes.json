@@ -1,0 +1,8 @@
+[
+  {"name": "Contract renewal", "probability": 0.20, "fair_value": 1086.29},
+  {"name": "Platform differentiation", "probability": 0.15, "fair_value": 1058.02},
+  {"name": "Competitive cycle", "probability": 0.45, "fair_value": 761.81},
+  {"name": "Competitive displacement", "probability": 0.15, "fair_value": 427.22},
+  {"name": "Regional disruption", "probability": 0.04, "fair_value": 498.59},
+  {"name": "Financial restructuring", "probability": 0.01, "fair_value": 0.00}
+]

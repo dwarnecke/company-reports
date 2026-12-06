@@ -1,0 +1,10 @@
+2026-11-10T21:58:26.763491Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LEN\LEN-20261110T211346Z-cb7e\workings\03-model-dcf.ps1:
+        $fsRevenue = ($deliveries * $CaptureRate[$i] * $FSRevenuePerClosing[$i]) / [decimal]1000
+2026-11-10T22:06:52.812027Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LEN\LEN-20261110T211346Z-cb7e\workings\03-model-dcf.ps1:
+$embeddedInterestPct = [decimal]0.00808 # 9M interest incurred / 9M home sales
+2026-11-10T23:28:11.032010Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:11.489038Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:12.265425Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-10T23:28:13.135649Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request
+2026-11-10T23:28:13.735560Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: No such host is known. (os error 11001), url: wss://chatgpt.com/backend-api/codex/responses
+2026-11-11T01:28:04.027280Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

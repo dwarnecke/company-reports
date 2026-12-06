@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Flywheel", "probability": 0.23, "fair_value": 160.18},
+  {"name": "Federated Durability", "probability": 0.44, "fair_value": 93.94},
+  {"name": "TFS Reset", "probability": 0.10, "fair_value": 47.30},
+  {"name": "Core Erosion", "probability": 0.20, "fair_value": 21.60},
+  {"name": "Capital Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

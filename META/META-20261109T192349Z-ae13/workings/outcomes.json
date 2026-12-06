@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Agent ecosystem",
+    "description": "Paid agent products become a material profitable ecosystem while the advertising franchise remains intact and late owner-cash margins exceed the partition thresholds.",
+    "probability": 0.2,
+    "fair_value": 502.21
+  },
+  {
+    "id": "O2",
+    "name": "Core compounding",
+    "description": "Agent products remain non-material independently, while Family of Apps advertising compounds and infrastructure and Reality Labs spending normalize.",
+    "probability": 0.41,
+    "fair_value": 394.98
+  },
+  {
+    "id": "O3",
+    "name": "Capital sink",
+    "description": "Family of Apps stays competitive, but AI, data-center and Reality Labs investment remains oversized and recurring external financing supports weak pre-borrowing owner cash.",
+    "probability": 0.24,
+    "fair_value": 133.39
+  },
+  {
+    "id": "O4",
+    "name": "Franchise erosion",
+    "description": "Competitive, platform, regulatory, trust or technology pressure erodes the core franchise, producing stagnation or decline and a capital-spending retrenchment.",
+    "probability": 0.1,
+    "fair_value": 112.76
+  },
+  {
+    "id": "O5",
+    "name": "Forced separation",
+    "description": "A final non-stayed structural remedy forces divestiture or durable operating and data separation, with transition costs and separately capitalized successors.",
+    "probability": 0.04,
+    "fair_value": 219.38
+  },
+  {
+    "id": "O6",
+    "name": "Funding failure",
+    "description": "A combined operating, legal and capital-market shock removes refinancing and ordinary equity access, causing restructuring, distressed sale or liquidation with no common recovery.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

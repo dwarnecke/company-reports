@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated engine",
+    "description": "Insurance reaches sustainable economics while CenterWell and Medicaid mature and primary evidence demonstrates that integrated care improves claims, retention, or external-service returns.",
+    "probability": 0.15,
+    "fair_value": 496.05
+  },
+  {
+    "id": "O2",
+    "name": "Pricing recovery",
+    "description": "Annual repricing, Stars, recontracting, and transformation restore adequate returns without requiring demonstrated integration benefits.",
+    "probability": 0.52,
+    "fair_value": 369.24
+  },
+  {
+    "id": "O3",
+    "name": "Medical squeeze",
+    "description": "Humana retains scale, but claims, pharmacy, provider, or funding pressure sustains weak owner cash flow.",
+    "probability": 0.23,
+    "fair_value": 75.26
+  },
+  {
+    "id": "O4",
+    "name": "Scale unwind",
+    "description": "Plan exits and operating disruption cause persistent membership loss, weaker provider leverage, and underused care assets without a default.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Capital failure",
+    "description": "Combined operating and external shocks exhaust funding and cause default, restructuring, or liquidation with no recovery for common equity.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

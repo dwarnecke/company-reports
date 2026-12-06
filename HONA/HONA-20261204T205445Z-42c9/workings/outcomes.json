@@ -1,0 +1,7 @@
+[
+  {"name": "Backlog Conversion", "probability": 0.55, "fair_value": 158.15},
+  {"name": "Persistent Bottlenecks", "probability": 0.20, "fair_value": 96.47},
+  {"name": "Broader Shipsets", "probability": 0.20, "fair_value": 206.37},
+  {"name": "Aftermarket Opens", "probability": 0.04, "fair_value": 60.60},
+  {"name": "Debt Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

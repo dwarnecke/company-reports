@@ -1,0 +1,37 @@
+[
+  {
+    "id": "HYG",
+    "name": "ProCare platform",
+    "description": "GOJO installed-base retention, issued IP and unified ProCare distribution produce professional growth and cross-selling while core brands stabilize and margins recover.",
+    "probability": 0.23,
+    "fair_value": 110.08
+  },
+  {
+    "id": "RES",
+    "name": "Branded resilience",
+    "description": "Mature brands retain demand and generate cash while ProCare remains useful but does not become a separate growth platform.",
+    "probability": 0.45,
+    "fair_value": 79.67
+  },
+  {
+    "id": "GOJ",
+    "name": "GOJO overhang",
+    "description": "GOJO customer growth, cross-selling or synergies fail materially and acquired assets are impaired, curtailed or sold while core brands remain broadly viable.",
+    "probability": 0.15,
+    "fair_value": 51.23
+  },
+  {
+    "id": "ERO",
+    "name": "Brand erosion",
+    "description": "Private-label substitution, retailer power and value seeking erode core pricing and share, requiring sustained promotion and brand spending.",
+    "probability": 0.15,
+    "fair_value": 14.92
+  },
+  {
+    "id": "FIN",
+    "name": "Financing break",
+    "description": "Operating cash and asset actions cannot meet fixed claims, leading to default, distressed exchange, restructuring or liquidation.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

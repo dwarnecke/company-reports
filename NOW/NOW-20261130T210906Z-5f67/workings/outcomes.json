@@ -1,0 +1,6 @@
+[
+  {"name": "Core Retention", "probability": 0.50, "fair_value": 69.05},
+  {"name": "Workflow Consolidation", "probability": 0.25, "fair_value": 126.19},
+  {"name": "Core Replacement", "probability": 0.20, "fair_value": 21.73},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

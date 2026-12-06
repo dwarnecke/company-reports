@@ -1,0 +1,7 @@
+2026-12-01T23:15:08.712284Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-01T23:15:09.214856Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-01T23:15:10.129326Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-01T23:15:11.090805Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request
+2026-12-01T23:15:11.841410Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-02T02:23:57.535560Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-02T02:24:00.745477Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request

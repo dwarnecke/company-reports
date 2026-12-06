@@ -1,0 +1,50 @@
+# Outcomes
+
+Probabilities are judgments. Allocate the cessation of commercial operations with creditor or equity impairment to D first. For going concerns, ask whether ordinary multi-region customer operations are repeatable. A and B assume they are, and differ in whether existing platform and route integration protects Aurora through year 10. C assumes a durable operating-domain ceiling and economic viability on a limited fleet. The three surviving paths need permission to operate in the relevant lanes, hardware supply or an economically workable replacement, adequate safety/insurance and bridge financing. Failure of those premises can cause C or D by how much commercially viable scope remains. A normal freight cycle applies inside each continuing path.
+
+| ID | Name | Operating path | Probability | Rationale | Resolved by |
+|---|---|---|---:|---|---|
+| A | Integrated Platform | Independently validated multiregion deployment and multi-OEM integration make Aurora a preferred supplier and sustain a barrier | 0.20 | Commercial driverless evidence and named OEMs and supplier support. Required MOU conversion, fleet utilization and protected fees remain uncertain and Volvo works with Waabi. | By 2031, binding repeat fleet orders and production programs at multiple OEMs, repeatable site-to-site routes and resilient pricing on renewal through 2036 |
+| B | Competitive Licensing | Broad deployment works but equivalent OEM-ready systems make carriers and OEMs multi-source | 0.40 | Kodiak and Volvo/Waabi are credible alternatives and Torc has Daimler backing. Qualification still gives incumbents a lead and rival pilots are at different stages. | Through 2031–36, multiple equivalent networks, competitive tenders and converging fees and yields |
+| C | Regional Carrier | Driverless freight remains economically viable on defined lanes; difficult duty cycles, regulation or unresolved operations prevent broad replication | 0.20 | Narrow paid deployment is observed and rivals validate the niche. Persistent restrictions and radical cost resizing are required; broader functionality could unlock B or A and lack of cash could tip into D. | By 2031, sustained contribution and cash support in a bounded footprint with limited repeatable adjacent expansion |
+| D | Distressed Exit | Safety/permission failure, unviable unit costs or inability to refinance forces distressed sale, financial restructuring, default or wind-down of the public going concern | 0.20 | Cash burn and failed peers matter. Cash, market fundraising and progress lower near-term risk. | Distressed sale, restructuring, substantial stand-down or liquidity event before self-funding, particularly 2027–30 |
+
+| ID | Driver | What the outcome assumes | Evidence and comparables |
+|---|---|---|---|
+| A | Revenue | Repeat fleet commitments; multimarket site-to-site operation; customer-owned DaaS yields defended by qualification cost. | Aurora September and Q3 exhibits, Volvo/DSV, AUMOVIO November slides. Waymo shows fixed-domain deployment can scale, with different economics. |
+| A | Costs | Utilization spreads technical support and kit cost; factory yield and revised design enable lower service cost. Keep field support, claims, hardware mileage charge and ongoing engineering. | Aurora September exhibit, Hardware; AUMOVIO Q3 slide 5; ATRI 2026 cost survey. |
+| A | Reinvestment | Customer funds tractor and fuel; Aurora finances testing, route launches, software and its share of hardware/spares and working capital. | Aurora 10-K Item 1 and Note 2; AUMOVIO Q3 slide 5. |
+| A | Financing | Additional equity bridges losses before repeat fleet adoption and contribution make ordinary funding feasible. | Aurora Q3 10-Q, liquidity; October prospectus, Plan of Distribution. |
+| A | Moat | M1 survives period 10 through continuing embodied and validated OEM integrations, with alliance renewal and refreshed designs required thereafter. | Aurora Q3 letter, pp. 8–10; Volvo/Waabi and Kodiak establish the counterfactual. |
+| B | Revenue | Several approved OEM-ready stacks compete on the same lanes, with competitive revenue per mile and material Aurora participation. | Volvo/Waabi, Torc 2027 plan, Kodiak Q3 filings and Bot Auto’s paid route. |
+| B | Costs | Factory-cost and utilization improvements partly reach the buyer through lower fees; ongoing engineering and support persist. | Kodiak DaaS disclosures, ATRI trucking cost base, Aurora Q3 letter. |
+| B | Reinvestment | Buyer finances tractor; Aurora still funds integration, route coverage and continuing development to stay on approved platforms. | Aurora 10-K Item 1; Kodiak 10-Q MD&A. |
+| B | Financing | Bridge equity and supplier/asset finance remain available as real paid usage expands. Competitive margins extend the funding need. | Aurora ATM, Kodiak Q3 disclosure. |
+| B | Moat | M1 becomes a cost of participation by period 5 as equivalent validated choices become available. | Volvo/Waabi, Kodiak Western Star, Torc/Daimler. |
+| C | Revenue | Mostly conventional freight billed by Aurora on repeatable lanes, with some customer-owned licenses. Difficult ODDs and customer sites limit footprint and vehicle utilization. | Aurora Q3 letter pp. 3–6; Bot Auto single humanless commercial load; Kodiak Atlas narrow duty cycle. |
+| C | Costs | Facilities, maintenance, fuel, insurance and fallback stay material. R&D and SG&A are resized to a recurring regional product. | ATRI and Schneider cycle margins; Aurora audited cost policy. |
+| C | Reinvestment | Selective tractor and terminal replacement, customer-backed lanes and a lean software and safety maintenance budget. | Aurora 10-Q Note 9, Kodiak Model discussion. |
+| C | Financing | New equity or strategic capital finances the transition, and collateral or dedicated customer commitments fund participating assets where available. | Aurora October ATM; Kodiak customer-owned Atlas program. |
+| C | Moat | No enduring M1 advantage: repeatable corridors can be served by other systems. | Bot Auto and Volvo/Waabi both use the Texas corridor. |
+| D | Drivers | Commercial use halts or has poor contribution, external financing fails or comes through distressed recapitalization, expansion capex stops and existing assets/support obligations enter claims or sale. No recurring moat. | Embark sale and TuSimple U.S. wind-down; Aurora’s cash and filings. |
+
+| ID | Period-5 revenue | Period-10 revenue | Market and period-10 size | Period-10 market share | What the figures rest on |
+|---|---:|---:|---|---:|---|
+| A | $3.11bn | $11.27bn | U.S. combination-truck travel, 224.8bn miles | 7.37% | 24,000/85,000 average trucks, 180k/195k billable miles each, $0.72/$0.68 DaaS per mile. 16.575bn miles in P10. |
+| B | $0.78bn | $3.25bn | Same | 3.36% | 9,000/42,000 trucks, 160k/180k billed miles, $0.54/$0.43 DaaS. 7.560bn miles in P10. |
+| C | $0.18bn | $0.59bn | Same, with regional routes a subset | 0.19% | 1,250/3,500 trucks, 110k/125k dispatched miles; 60% TaaS miles, 84% loaded, $2.15/$2.25 per loaded mile. Remaining miles $0.55/$0.53 DaaS. 0.4375bn miles in P10. |
+| D | — | — | — | — | Distressed outcome, recovery requires separate treatment. |
+
+December 4, 2031 and December 4, 2036 are the size dates. Source denominator: [FHWA Highway Statistics 2024, VM-1](https://highways.fhwa.dot.gov/sites/fhwa.dot.gov/files/highway_statistics_2024_vm1.pdf), 192.520bn all combination truck miles in 2024, compounded by 1.3% for 12 years from [FHWA 2026 VMT Forecast, Table 1, 20-year baseline](https://highways.dot.gov/media/287391). It includes human-driven spot, dedicated and private fleets and empty miles. Dedicated lane market and comparable DaaS fees are unverified. Period-5 and period-10 fee, fleet, utilization and mix inputs are judgments conditional on outcomes, with arithmetic in the PowerShell script.
+
+For each continuing path place a representative freight downturn between the size dates, with trough around P7–P8 and recovery by P10. At trough use 13.5% fewer service miles versus the undisturbed path and a 13.06% linehaul price reduction on exposed TaaS. DaaS at existing contracted fees loses 13.5% mileage revenue. TaaS linehaul loses 24.8% before surcharge effects; C loses about 23% at the P10 illustrative mix if the price effect is applied to the entire freight yield. These shocks use the Cass Dec. 2023 to Dec. 2025 stacked volume measure and the 2023–24 annual linehaul change. The COVID one-month volume drop is a more severe short stress. This study leaves annual forecast values to the model part. [Cass December 2025, shipment table and Truckload Linehaul Index](https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/december-2025).
+
+| Possibility | Evidence | Result |
+|---|---|---|
+| Fleet and OEM qualification scales as a barrier | Aurora and AUMOVIO production work, selected high utilization and customer MOUs | Drives A. Realized repeat orders and rental economics matter. |
+| Multiple OEM-capable stacks | Volvo/Waabi, Torc, Bot Auto and Kodiak deployments | Drives B. Competitors span observed, private-road and planned operations. |
+| Narrow paid service survives | Texas permissions and actual loads, continuing project work for direct site operations | Drives C. Narrow ODD and financing can coexist. |
+| Loss of permission or capital before unit economics work | FMCSA conditional notice, historical Embark and TuSimple exits, Aurora cash consumption | Drives D when it impairs continuation; conditions C when viable lanes remain. |
+| Normal downturn or severe short shock | ATA, Cass, ATRI and carrier cycles | Conditions A–C as temporary utilization, freight pricing and capacity effects. |
+| Passenger robotaxi or other non-freight revenue | Aurora 2021 exhibit and 2025 10-K intended applications | Rejected as principal outcome without paid Aurora scale or customer commitments. |
+| A quoted TAM or precise industry pricing sets Aurora’s scale | McKinsey, WEF/BCG, PitchBook and Steer use different units, scopes and uptake assumptions | Rejected as a sizing shortcut. Use FHWA mileage and conditional deployments and fees. |

@@ -1,0 +1,2 @@
+2026-11-15T09:20:00.827721Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\IREN\IREN-20261115T074402Z-4820\workings\06-review-recompute.ps1:
+        $cumulativeOwnerCash += $ownerCash

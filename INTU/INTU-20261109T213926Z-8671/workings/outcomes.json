@@ -1,0 +1,37 @@
+[
+  {
+    "id": "A",
+    "name": "Agentic expansion",
+    "description": "External AI distribution and the accountant and mid-market ecosystem become material new-customer channels while owner-cash margins remain above 21%.",
+    "probability": 0.17,
+    "fair_value": 664.7
+  },
+  {
+    "id": "C",
+    "name": "Platform compounding",
+    "description": "Existing QuickBooks and tax workflow switching costs support renewed customer acquisition, service attachment, and durable owner cash generation.",
+    "probability": 0.48,
+    "fair_value": 446.69
+  },
+  {
+    "id": "M",
+    "name": "Franchise maturity",
+    "description": "Customer acquisition remains weak, but switching costs preserve a mature cash-generative franchise driven by price, mix, and existing-customer cross-sell.",
+    "probability": 0.27,
+    "fair_value": 295.55
+  },
+  {
+    "id": "E",
+    "name": "Open-stack erosion",
+    "description": "AI, migration tools, low-price tax products, or partner and regulatory displacement persistently erode customer demand, growth, and owner-cash margins.",
+    "probability": 0.075,
+    "fair_value": 111.07
+  },
+  {
+    "id": "D",
+    "name": "Funding failure",
+    "description": "Severe operating, credit, legal, cyber, or partner losses close refinancing access and force default, rescue financing, or creditor-led restructuring.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

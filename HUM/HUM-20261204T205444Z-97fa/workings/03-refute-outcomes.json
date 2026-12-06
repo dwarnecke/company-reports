@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Disciplined Repair", "probability": 0.50, "fair_value": 400.98},
+  {"name": "Franchise Erosion", "probability": 0.25, "fair_value": 83.61},
+  {"name": "Integrated Expansion", "probability": 0.15, "fair_value": 664.02},
+  {"name": "Payment Reset", "probability": 0.08, "fair_value": 66.89},
+  {"name": "Capital Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

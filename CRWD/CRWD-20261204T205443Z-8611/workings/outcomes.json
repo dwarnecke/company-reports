@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Platform", "probability": 0.45, "fair_value": 74.81},
+  {"name": "Federated Platforms", "probability": 0.25, "fair_value": 43.29},
+  {"name": "Postmerger Displacement", "probability": 0.05, "fair_value": 11.16},
+  {"name": "Independent Expansion", "probability": 0.20, "fair_value": 35.47},
+  {"name": "Standalone Displacement", "probability": 0.04, "fair_value": 9.60},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

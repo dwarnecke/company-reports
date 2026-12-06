@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Brands Hold", "probability": 0.50, "fair_value": 90.47},
+  {"name": "Hygiene Expansion", "probability": 0.20, "fair_value": 104.05},
+  {"name": "Retail Displacement", "probability": 0.20, "fair_value": 68.30},
+  {"name": "Dispenser Displacement", "probability": 0.05, "fair_value": 78.27},
+  {"name": "Dual Displacement", "probability": 0.04, "fair_value": 47.62},
+  {"name": "Financing Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

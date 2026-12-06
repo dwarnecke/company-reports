@@ -1,0 +1,7 @@
+[
+  {"name": "Rate repair", "probability": 0.44, "fair_value": 110.89},
+  {"name": "Backlog compounding", "probability": 0.20, "fair_value": 141.02},
+  {"name": "Policy downsizing", "probability": 0.22, "fair_value": 88.19},
+  {"name": "Cost squeeze", "probability": 0.12, "fair_value": 13.85},
+  {"name": "Capital break", "probability": 0.02, "fair_value": 0.00}
+]

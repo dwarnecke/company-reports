@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Product Renewal",
+    "description": "New leadership and faster product development restore durable full-price Americas demand while international operations remain profitable.",
+    "probability": 0.3,
+    "fair_value": 181.21
+  },
+  {
+    "id": "O2",
+    "name": "International Pivot",
+    "description": "Americas demand stays weak but profitable China Mainland and Rest of World growth becomes the substitute profit engine.",
+    "probability": 0.42,
+    "fair_value": 130.37
+  },
+  {
+    "id": "O3",
+    "name": "Managed Retreat",
+    "description": "The company remains solvent while weak demand forces an initial below-depreciation harvest followed by maintenance and growth reinvestment at lower margins.",
+    "probability": 0.26,
+    "fair_value": 59.64
+  },
+  {
+    "id": "O4",
+    "name": "Financial Restructuring",
+    "description": "A severe operating collapse exhausts liquidity and leaves common equity with no recovery after the operating estate passes to creditors.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

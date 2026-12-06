@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Core", "probability": 0.50, "fair_value": 220.37},
+  {"name": "AI Platform Capture", "probability": 0.20, "fair_value": 329.23},
+  {"name": "Cloud Portability", "probability": 0.10, "fair_value": 136.56},
+  {"name": "Commerce Unbundling", "probability": 0.15, "fair_value": 157.14},
+  {"name": "Anchor Contract Failure", "probability": 0.04, "fair_value": 141.58},
+  {"name": "Capital Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

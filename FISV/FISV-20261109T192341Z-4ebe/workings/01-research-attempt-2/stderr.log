@@ -1,0 +1,2 @@
+2026-11-09T19:52:27.219965Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FISV\FISV-20261109T192341Z-4ebe\workings\01-research-fisv-baseline.ps1:
+Write-Output "`n2021-2025 cash paid for treasury stock: $treasuryStockCashTotal"

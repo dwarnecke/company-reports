@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Converged Revival",
+    "description": "Cox integration, converged products and cost execution restore durable internet growth and owner-cash margins while leverage declines.",
+    "probability": 0.24,
+    "fair_value": 543.46
+  },
+  {
+    "id": "O2",
+    "name": "Cash Harvest",
+    "description": "Moderate internet erosion is offset by mobile, pricing, cost savings and lower capital spending, preserving material owner cash without a durable customer revival.",
+    "probability": 0.47,
+    "fair_value": 361.55
+  },
+  {
+    "id": "O3",
+    "name": "Access Erosion",
+    "description": "Fiber, fixed-wireless, satellite or integration pressure erodes access economics faster than Charter can reduce costs while refinancing remains available.",
+    "probability": 0.24,
+    "fair_value": 66.54
+  },
+  {
+    "id": "O4",
+    "name": "Credit Break",
+    "description": "Operating deterioration or a severe shock closes ordinary refinancing and triggers default, restructuring or creditor control of the common claim.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  }
+]

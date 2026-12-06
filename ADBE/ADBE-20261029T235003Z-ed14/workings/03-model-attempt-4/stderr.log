@@ -1,0 +1,2 @@
+2026-10-30T01:34:08.717120Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-10-30T01:34:13.828700Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

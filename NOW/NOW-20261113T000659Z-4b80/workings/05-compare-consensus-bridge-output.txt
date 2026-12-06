@@ -1,0 +1,36 @@
+Known decimal check: 25 PASS
+
+CONSENSUS REBASE
+ImpliedQ4 | Revenue=4337 | StreetNI=1150.64
+P1 | Revenue=18932.39 | NI=4959.56 | EPS=4.74
+P2 | Revenue=22238.46 | NI=5982.88 | EPS=5.72
+ModelWeighted P1 | Revenue=18581.94 | NI=1818.34 | EPS=1.74
+ModelWeighted P2 | Revenue=21532.66 | NI=2344.21 | EPS=2.24
+O2 P1 | Revenue=18729.76 | NI=1822.43 | EPS=1.74
+O2 P2 | Revenue=21890.22 | NI=2447.34 | EPS=2.34
+Federal expected statement decrement P1 | Revenue=95.07 | NI=31.75
+Federal expected statement decrement P2 | Revenue=202.88 | NI=43.82
+
+GAPS (consensus minus corrected O2)
+P1 | Gap=3137.13 | Basis=2563.72 | Scale=19.72 | MarginResidual=553.69 | Check=3137.13
+P2 | Gap=3535.54 | Basis=2659.26 | Scale=38.93 | MarginResidual=837.35 | Check=3535.54
+Basis detail | P1SBC=2635.48 | P1Amort=782.81 | P2SBC=2761.64 | P2Amort=737.38
+
+BRIDGES
+Baseline recomputed weighted=87.99 vs reported=87.99
+Morningstar 5pct years11-20 then 3.75pct | Weighted=93.66 | Effect=5.67
+  O1 effect=8.25
+  O2 effect=6.06
+  O3 effect=2.54
+  O4 effect=3.48
+Henry rate 8.55pct only | Weighted=106.27 | Effect=18.28
+  O1 effect=26.81
+  O2 effect=19.67
+  O3 effect=7.81
+  O4 effect=10.89
+Henry shares 1046.3m only | Weighted=87.96 | Effect=-0.03
+  O1 effect=-0.04
+  O2 effect=-0.03
+  O3 effect=-0.01
+  O4 effect=-0.02
+Outside endpoints vs run (not adopted): Morningstar100=12.01; GLS103.89=15.90; Henry20.53=-67.46

@@ -1,0 +1,8 @@
+[
+  {"name": "Portfolio Refocus", "probability": 0.35, "fair_value": 9.74},
+  {"name": "Integrated Repair", "probability": 0.20, "fair_value": 10.33},
+  {"name": "Access Reset", "probability": 0.20, "fair_value": 6.18},
+  {"name": "Québecor Combination", "probability": 0.15, "fair_value": 11.31},
+  {"name": "Health Recontracting", "probability": 0.05, "fair_value": 8.86},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

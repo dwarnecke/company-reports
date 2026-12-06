@@ -1,0 +1,2 @@
+2026-11-15T04:57:22.234860Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CHTR\CHTR-20261115T041727Z-2ade\workings\03-model-dcf.ps1:
+[decimal]$BaseVideoArpu = $Base.VideoRevenue / $Base.VideoCustomers / 12

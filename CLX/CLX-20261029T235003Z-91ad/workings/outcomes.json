@@ -1,0 +1,44 @@
+[
+  {
+    "id": "H",
+    "name": "Hygiene Platform",
+    "description": "ProCare retains its installed dispenser and distributor base, realizes at least $50 million of synergies, and produces identifiable cross-selling and strong professional growth.",
+    "probability": 0.24,
+    "fair_value": 102.23
+  },
+  {
+    "id": "S",
+    "name": "Core Stability",
+    "description": "ERP distortions clear, legacy brands broadly stabilize, and GOJO grows acceptably without transforming Clorox.",
+    "probability": 0.38,
+    "fair_value": 81.15
+  },
+  {
+    "id": "G",
+    "name": "GOJO Drag",
+    "description": "Legacy Clorox stabilizes but persistent GOJO integration, channel, synergy or impairment problems depress growth and owner cash.",
+    "probability": 0.12,
+    "fair_value": 66.49
+  },
+  {
+    "id": "E",
+    "name": "Brand Erosion",
+    "description": "Persistent value, private-label and retailer pressure causes multi-category legacy share and volume losses despite reinvestment.",
+    "probability": 0.17,
+    "fair_value": 48.5
+  },
+  {
+    "id": "P",
+    "name": "Portfolio Reset",
+    "description": "A non-distressed material sale, spin, acquisition or change of control resets the portfolio and its continuing economics.",
+    "probability": 0.07,
+    "fair_value": 64.46
+  },
+  {
+    "id": "F",
+    "name": "Financial Restructuring",
+    "description": "Operating impairment and refinancing stress lead to default, distressed exchange, bankruptcy or a creditor-led sale with near-zero common recovery.",
+    "probability": 0.02,
+    "fair_value": 1.99
+  }
+]

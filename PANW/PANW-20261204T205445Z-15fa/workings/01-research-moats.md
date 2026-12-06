@@ -1,0 +1,8 @@
+# Moats
+
+| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability class |
+| --- | --- | --- | --- | --- | --- | --- |
+| M1. Installed controls | Network & AI Security and Idira | Customer captivity | Renewal contribution from configured network and privilege controls | Customers must migrate and validate rules, identities and access workflows, retrain teams and manage downtime or compliance risk. | Managed migrations, portable configurations or a loss of trust make replacement cheaper than staying. | Outcome-dependent |
+| M2. Embedded security operations | Cortex | Customer captivity | Renewal and module expansion with deployed workflow, telemetry and response integrations | Replacing deployed SIEM/SOC requires rebuilding connectors, detections, playbooks and audit history, often with overlapping deployments. | Standardized data and workflows, credible outsourced migration, or failure of the platform's reliability. | Outcome-dependent |
+| M3. Approved public-sector products | Authorized offerings only | Legal and regulatory position | Ability to compete for qualified federal workloads | Product-specific authorization requires assessment and ongoing compliance. | Competing authorization, change in rules, PANW decertification or equivalent procurement route. No perpetual entitlement. | Time-boxed |
+| M4. Installed-base distribution | Network, Cortex and Idira | Strategic position | Lower friction and potential lower selling cost on adjacent products | Existing policies, renewals, approved vendors and channel relationships give access to buyers and a starting point for integration across controls. | Procurement keeps controls apart, integration underdelivers or a rival's suite becomes the anchor. | Outcome-dependent |

@@ -1,0 +1,31 @@
+﻿Decimal self-test: 2 + 3 = 5
+CONSENSUS ANNUAL INPUTS
+Revenue FY26 4,499.000; FY27 7,252.000; FY28 10,558.000; adjusted EPS FY26 3.26; FY27 5.39; FY28 8.60
+REBASED COMPARISON
+|Period|Series|Revenue|Net income|EPS|
+|---|---|---:|---:|---:|
+|P1|Consensus adjusted, rebased|6,859.792|1,654.088|5.087|
+|P1|Probability-weighted model GAAP|5,065.597|589.164|1.812|
+|P1|O1 Power Platform GAAP|5,922.552|952.295|2.928|
+|P2|Consensus adjusted, rebased|10,088.295|2,648.315|8.144|
+|P2|Probability-weighted model GAAP|6,347.175|893.411|2.747|
+|P2|O1 Power Platform GAAP|8,677.860|1,631.952|5.018|
+GAP DECOMPOSITION
+|Period|Consensus minus O1 NI|Basis|Scale|Margin remainder|O1 net margin|
+|---|---:|---:|---:|---:|---:|
+|P1|701.793|494.712|150.700|56.381|16.08%|
+|P2|1,016.363|534.367|265.245|216.751|18.81%|
+Basis interest-income run rate: 22.129 x 4 = 88.516
+CURRENT BAIRD SELL-SIDE MODEL, REBASED
+|Period|Revenue|Common net income|EPS on run shares|Accepted MW|Product ASP $m/MW|O1 MW|O1 product ASP $m/MW|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|P1|6,620.301|1,142.755|3.514|1,799.630|3.539|1,450.000|3.650|
+|P2|10,499.389|2,087.668|6.420|3,023.142|2.936|2,100.000|3.610|
+MORNINGSTAR METHOD DIAGNOSTICS
+Corrected weighted value 44.3509; O1 no-moat value 87.5977; no-moat weighted 42.4721; effect -1.8788
+Five-year horizon weighted 46.8059; effect 2.4550
+O1 five-year horizon 94.0291
+O2 five-year horizon 26.2693
+O3 five-year horizon 0.0000
+O4 five-year horizon 0.0000
+O5 five-year horizon 0.0000

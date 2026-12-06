@@ -1,0 +1,3 @@
+# Baseline
+
+Netflix, Inc. common stock, $0.001 par value, ticker NFLX, Nasdaq Global Select Market. This is directly listed U.S. common stock. Statements are in U.S. dollars and no currency conversion or ADS ratio applies. Valuation date December 4, 2026, read from PowerShell in Central Standard Time (UTC−06:00). The forecast measurement dates are December 4, 2031 and December 4, 2036, using years ending on those dates. Financial anchor is the September 2026 quarter. [Netflix, September 2026 Form 10-Q, cover and Part I Item 1](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm), retrieved December 4, 2026.

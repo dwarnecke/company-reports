@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Platform", "probability": 0.40, "fair_value": 42.19},
+  {"name": "Parallel Platforms", "probability": 0.30, "fair_value": 23.18},
+  {"name": "Independent Falcon", "probability": 0.20, "fair_value": 24.55},
+  {"name": "Bundle Displacement", "probability": 0.09, "fair_value": 5.21},
+  {"name": "Forced Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

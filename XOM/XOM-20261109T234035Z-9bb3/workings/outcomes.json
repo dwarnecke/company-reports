@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated conversion",
+    "description": "No solvency, sovereign, or transition break occurs; core assets and integrated conversion both pass, with Product Solutions and newer businesses becoming material owner-cash engines.",
+    "probability": 0.24,
+    "fair_value": 160.7
+  },
+  {
+    "id": "O2",
+    "name": "Core asset growth",
+    "description": "No solvency, sovereign, or transition break occurs; core assets pass while integrated conversion fails, leaving growth led by hydrocarbons and existing integrated sites.",
+    "probability": 0.43,
+    "fair_value": 122.38
+  },
+  {
+    "id": "O3",
+    "name": "Execution dilution",
+    "description": "No solvency, sovereign, or transition break occurs, but fewer than two core engines pass because execution, cost, liability, or project delays dilute delivery.",
+    "probability": 0.23,
+    "fair_value": 76.36
+  },
+  {
+    "id": "O4",
+    "name": "Transition displacement",
+    "description": "Solvency and sovereign rupture are absent, but structural substitution or regulation strands material assets and replacement businesses restore less than half the lost owner cash.",
+    "probability": 0.065,
+    "fair_value": 34.48
+  },
+  {
+    "id": "O5",
+    "name": "Sovereign rupture",
+    "description": "Solvency remains intact, but conflict, expropriation, sanctions, or forced fiscal change causes a qualifying sovereign loss of production, earnings, rights, or capacity.",
+    "probability": 0.03,
+    "fair_value": 83.48
+  },
+  {
+    "id": "O6",
+    "name": "Solvency break",
+    "description": "A bankruptcy, qualifying distressed exchange, going-concern finding, or cancellation of the existing common equity triggers a solvency break and zero common recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

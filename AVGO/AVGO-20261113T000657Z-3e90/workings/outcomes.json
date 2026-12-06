@@ -1,0 +1,7 @@
+[
+  {"name":"Platform renewal","probability":0.30,"fair_value":393.60},
+  {"name":"Contract harvest","probability":0.36,"fair_value":177.67},
+  {"name":"Deployment deferral","probability":0.21,"fair_value":183.44},
+  {"name":"Contract impairment","probability":0.10,"fair_value":64.58},
+  {"name":"Capital workout","probability":0.03,"fair_value":0.00}
+]

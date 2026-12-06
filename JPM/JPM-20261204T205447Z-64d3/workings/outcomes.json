@@ -1,0 +1,7 @@
+[
+  {"name": "Franchise Compounding", "probability": 0.60, "fair_value": 308.92},
+  {"name": "Relationship Deepening", "probability": 0.20, "fair_value": 368.37},
+  {"name": "Deposit Disintermediation", "probability": 0.15, "fair_value": 224.90},
+  {"name": "Regulatory Retrenchment", "probability": 0.04, "fair_value": 220.00},
+  {"name": "Parent Resolution", "probability": 0.01, "fair_value": 0.00}
+]

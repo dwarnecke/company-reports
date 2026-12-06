@@ -1,0 +1,8 @@
+2026-12-04T22:13:19.902150Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T22:13:38.507562Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T22:13:45.263107Z ERROR rmcp::transport::worker: worker quit with fatal: Client error: HTTP request failed: http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp), when send initialized notification
+2026-12-04T22:21:32.049558Z ERROR codex_core::tools::router: error=Exit code: 1
+Wall time: 177.3 seconds
+Output:
+Failed to write file C:\Users\Dylan\projects\company-reports\WMT\WMT-20261204T205447Z-c56d\workings\04-report-tables.md
+

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "O1",
+    "name": "SpaceX combination",
+    "description": "Tesla and SpaceX close a fair-exchange combination before distress, and TSLA holders receive a claim on the combined entity while Tesla legacy operations continue.",
+    "probability": 0.15,
+    "fair_value": 30.04
+  },
+  {
+    "id": "O2",
+    "name": "Autonomy network",
+    "description": "Standalone Tesla scales regulated unsupervised ride service across major markets and fleet and software cash flows settle at a 12.5% to 18.0% owner-cash margin.",
+    "probability": 0.23,
+    "fair_value": 98.03
+  },
+  {
+    "id": "O3",
+    "name": "Robot labor",
+    "description": "Optimus achieves repeat external deployments and commercial manufacturing scale while autonomy does not become Tesla primary cash engine.",
+    "probability": 0.05,
+    "fair_value": 70.64
+  },
+  {
+    "id": "O4",
+    "name": "Vehicle revival",
+    "description": "Affordable vehicles, Semi and supervised FSD restore utilization and vehicle and software cash economics without transformative autonomy or robotics.",
+    "probability": 0.17,
+    "fair_value": 46.97
+  },
+  {
+    "id": "O5",
+    "name": "Energy engine",
+    "description": "Megapack, Powerwall, grid services and data-center storage become the main incremental cash engine while automotive remains mature.",
+    "probability": 0.25,
+    "fair_value": 31.81
+  },
+  {
+    "id": "O6",
+    "name": "Commodity squeeze",
+    "description": "Vehicle and software differentiation erodes, energy cannot offset pricing and capex pressure, and Tesla remains solvent while cutting investment toward maintenance.",
+    "probability": 0.12,
+    "fair_value": 10.05
+  },
+  {
+    "id": "O7",
+    "name": "Funding rupture",
+    "description": "Losses and investment consume liquidity before a durable cash engine emerges, causing default, restructuring or a coercive recapitalization with no modeled common recovery.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Platform Control Plane", "probability": 0.40, "fair_value": 41.13},
+  {"name": "Durable Specialist", "probability": 0.30, "fair_value": 24.00},
+  {"name": "Suite Displacement", "probability": 0.15, "fair_value": 8.57},
+  {"name": "Trust Fracture", "probability": 0.10, "fair_value": 6.07},
+  {"name": "Capital Reset", "probability": 0.05, "fair_value": 0.00}
+]

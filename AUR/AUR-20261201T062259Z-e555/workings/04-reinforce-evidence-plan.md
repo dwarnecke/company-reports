@@ -1,0 +1,13 @@
+# Evidence tests recorded before new source searches
+
+Valuation date and retrieval cutoff are December 1, 2026. Selection uses the original Stage 03 DCF, unchanged probabilities and the evidence bounds in `04-reinforce-assumptions.ps1`. These are judgmental ranges, not confidence intervals. For per-mile prices, costs, truck counts, utilization and engineering budgets, A / B / C inputs move on the same economic question. All other inputs stay at the Stage 03 base for each endpoint.
+
+| Finding | Assumption | Evidence that would raise the input | Evidence that would lower the input |
+|---|---|---|---|
+| N1 | DaaS realized per-mile price | Binding recurring customer payments, paid miles and minimum obligations showing strong charges across renewals or documented customer savings large enough to support them. | Comparable binding pricing at lower rates, contractual rebates, multi-sourcing or actual carrier costs and savings that leave less willingness to pay. |
+| N2 | DaaS installed truck path | Accepted, paid deployments, binding repeat orders, verified plant throughput, or named production slots across platforms. | Actual delivery or activation shortfalls, single-source manufacturing dependencies, binding orders much smaller than announced intentions, or exclusive platform awards to rivals. |
+| N3 | DaaS direct cost per paid mile | Actual invoices, replacement or repair rates, insurer pricing, dispatch workload, or quoted contract commitments that raise fully loaded delivery cost. | Verified serial hardware costs, longer measured service life, fewer interventions, or binding supplier and insurer charges below the model. |
+| N4 | DaaS paid miles per active truck | Cohort run logs, audited paid mileage, repeat round trips or contracts charging deadhead miles that demonstrate high year-round billable utilization. | Observed gaps between dispatched and paid miles, documented deadhead or downtime, weather and operating-domain constraints, or customer schedules that reduce paid miles. |
+| N5 | R&D budget before plant depreciation | Disclosed recurring expense after commercialization, identifiable new programs or dedicated engineering obligations that require a bigger footprint. | Reported scaled programs with sustainable lower engineering spend, signed cost sharing or verified cuts that leave enough staff to maintain the relevant product scope. |
+
+An aggregate from a different operating model may constrain credibility but cannot be applied as an Aurora unit rate without comparable denominators and cost scope. An absence of public terms is not evidence that terms are weak or strong.

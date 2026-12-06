@@ -1,0 +1,189 @@
+**VEEV Class A common stock, December 4, 2026 | `r = 0.0508 + 0.0462 = 0.0970` (9.70%) | `g = 3.50%` | 167.650m diluted shares | $7,454.051m excess assets | `L = 0.00%` | Schedules in USD millions and values in USD per share.** [U.S. Treasury Daily Par Yield Curve, December 3, 2026, 10-year column](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date=2026-05-15&page=24&type=daily_treasury_yield_curve) · [Damodaran, December 1, 2026 implied U.S. ERP, trailing 12 months with adjusted payout](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm)
+
+## Outcome schedules and values
+
+### Opening balance and period 1
+
+December 3 was the latest Treasury observation published at the valuation cutoff. The share count is Veeva’s latest verified quarterly diluted weighted average and serves as the valuation-date proxy. October 31 cash and investments were $7,727.203m. I estimate an additional **$12.848m** through December 4 by prorating the implied Q4 operating cash flow of $40.765m, less $6m of estimated capex, over 34 of 92 days. The operating cash flow estimate is $1,625m of full-year guidance less $1,584.235m through October on the same basis. Interim financing flows and the exact trapped cash balance were unavailable. I assume zero net interim financing and reserve the entire $86m last reported outside the U.S., plus $200m of minimum operating cash. That produces the $7,454.051m excess-asset addition. All external sources were retrieved December 4, 2026. [Veeva FY27 Q3 Exhibit 99.1, pp. 4–7](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) · [Veeva FY27 Q3 prepared remarks, pp. 6–7](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=7) · [Veeva FY26 Form 10-K, Item 7, Liquidity](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm)
+
+**Period 1 ends December 4, 2027.** It includes $599.640m of revenue from the remaining 58 days of FY27 Q4 and about $3,640m from FY28 through December 4. FY27 Q4 uses $951.153m, the $3,715.5m full-year guidance midpoint less $2,764.347m already reported. The FY28 portion uses the first nine months and 34 days of its fourth quarter, with seasonal product and services weights carried from FY27. FY28 is an independent forecast. The period-1 result of **$4,239.5m revenue and 30.9% operating margin** reflects new deployments and continued services work. The Q4 EBIT bridge starts at management’s $415m adjusted guidance and deducts $130m of SBC and $4.4m of purchased amortization, both estimated from the latest quarter. The cases diverge after period 1 as migration, commercial renewals and clinical deployments affect recognized revenue. [Veeva FY27 Q3 Exhibit 99.1, Financial Outlook and GAAP reconciliation](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) · [Veeva FY27 Q3 prepared remarks, subscription and services guidance, pp. 6–7](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=6)
+
+**Operating balance and cash flow.** October operating invested capital is $357.550m, derived from reported equity less cash and investments and net deferred taxes, plus the current tax payable excluded from operating balances and the $200m cash floor. The December opening balance is $492.623m, including seasonal trade working capital of −$352.586m. Trade balances, deferred revenue, operating leases and other non-debt operating liabilities are operating. The 401(k) and Canadian savings plan are defined contribution expenses. Financing debt is zero. Each year’s operating equity equals opening operating equity plus net income to common less owner cash flow, with distributions calculated after investment. The balance sheets reconcile annually before display rounding. Negative operating equity in A and C reflects advance billing and the distribution of available cash. [Veeva FY27 Q3 Exhibit 99.1, pp. 4–6](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) · [Veeva FY26 Form 10-K, Notes 7, 8 and 16](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm)
+
+In the schedules, **WC** includes trade working capital and minimum operating cash investment. **Other** is net investment in deferred commissions. **A / L / E** gives gross operating assets, operating liabilities and operating equity. Interest and borrowing are zero in every explicit year. Net income excludes treasury income and includes SBC. Owner cash flow is net income plus D&A less capex, WC and other investment. Cash is discounted at each period end. The year-by-year product, expense and balance-sheet account detail is in `02-model-A.md` through `02-model-D.md`.
+
+### A — Vault Standardization · $212.89 per share
+
+The post-migration commercial base keeps adding content and data. Clinical operations and quality deployments sustain double-digit growth through the middle years. Growth eases to 5.48% by P10 as the installed base gets larger. Margin rises with subscription mix and sales and engineering leverage, reaches roughly 39%, and settles at 37.83% as delivery costs and continued product spending absorb part of the savings.
+
+| P | Commercial | R&D and quality | Revenue | EBIT | Net income | D&A | Capex | WC | Other | Owner cash | A / L / E |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | 1823.1 | 2416.4 | 4239.5 | 1309.8 | 1001.4 | 48.6 | 29.7 | −55.9 | 4.8 | 1071.4 | 1742.9 / 1320.2 / 422.7 |
+| 2 | 2000.1 | 2814.9 | 4815.1 | 1571.4 | 1199.2 | 53.9 | 35.5 | −56.0 | 4.4 | 1269.3 | 1854.8 / 1502.1 / 352.6 |
+| 3 | 2198.2 | 3282.1 | 5480.3 | 1885.0 | 1437.6 | 60.1 | 42.5 | −68.0 | 5.1 | 1518.2 | 1987.7 / 1715.8 / 272.0 |
+| 4 | 2420.3 | 3830.0 | 6250.4 | 2262.0 | 1724.1 | 65.0 | 50.8 | −82.7 | 5.9 | 1815.2 | 2147.9 / 1966.9 / 180.9 |
+| 5 | 2622.4 | 4359.8 | 6982.2 | 2656.1 | 2023.6 | 61.4 | 59.3 | −88.8 | 5.6 | 2108.9 | 2311.5 / 2215.8 / 95.6 |
+| 6 | 2844.5 | 4965.0 | 7809.4 | 3000.5 | 2280.4 | 67.6 | 68.3 | −75.3 | 6.3 | 2348.6 | 2499.6 / 2472.2 / 27.4 |
+| 7 | 3045.2 | 5524.4 | 8569.6 | 3322.3 | 2524.9 | 72.8 | 77.1 | −73.5 | 5.8 | 2588.4 | 2676.0 / 2712.0 / −36.1 |
+| 8 | 3262.4 | 6148.1 | 9410.6 | 3622.8 | 2753.3 | 79.0 | 87.8 | −70.3 | 6.4 | 2808.5 | 2875.2 / 2966.4 / −91.2 |
+| 9 | 3458.9 | 6690.0 | 10148.9 | 3875.8 | 2945.6 | 84.2 | 98.1 | −63.5 | 5.6 | 2989.6 | 3056.2 / 3191.5 / −135.2 |
+| 10 | 3625.5 | 7079.1 | 10704.6 | 4049.8 | 3077.8 | 87.8 | 107.0 | −50.2 | 4.2 | 3104.5 | 3201.3 / 3363.3 / −162.0 |
+
+### B — Commercial Unbundling · $167.81 per share
+
+Lost seats and lower CRM yield reduce Commercial revenue through P4. Content and data eventually restore modest growth. R&D and Quality keeps expanding and supplies most of the later operating leverage. The margin is roughly 31% through P5, when integration and selling costs remain elevated. It recovers to about 34% as parallel support subsides and higher-margin R&D subscriptions grow. Revenue growth ends at 5.45%.
+
+| P | Commercial | R&D and quality | Revenue | EBIT | Net income | D&A | Capex | WC | Other | Owner cash | A / L / E |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | 1823.1 | 2416.4 | 4239.5 | 1309.8 | 1001.4 | 48.6 | 29.7 | −55.9 | 4.8 | 1071.4 | 1742.9 / 1320.2 / 422.7 |
+| 2 | 1793.7 | 2798.6 | 4592.3 | 1424.9 | 1087.9 | 52.0 | 33.9 | −19.6 | 2.7 | 1123.1 | 1804.6 / 1417.1 / 387.5 |
+| 3 | 1781.0 | 3244.1 | 5025.1 | 1551.6 | 1184.2 | 56.2 | 38.9 | −24.0 | 3.3 | 1222.2 | 1885.3 / 1535.8 / 349.5 |
+| 4 | 1769.7 | 3716.9 | 5486.6 | 1690.5 | 1289.8 | 58.4 | 44.6 | −25.9 | 3.5 | 1326.0 | 1976.0 / 1662.6 / 313.4 |
+| 5 | 1769.8 | 4260.9 | 6030.8 | 1865.7 | 1422.9 | 53.1 | 51.3 | −30.6 | 4.1 | 1451.2 | 2097.4 / 1812.3 / 285.1 |
+| 6 | 1817.7 | 4749.8 | 6567.5 | 2119.5 | 1610.8 | 56.8 | 57.5 | −47.2 | 4.1 | 1653.3 | 2219.6 / 1976.9 / 242.7 |
+| 7 | 1871.5 | 5296.2 | 7167.7 | 2408.8 | 1830.7 | 60.9 | 64.5 | −54.0 | 4.6 | 1876.5 | 2359.1 / 2162.3 / 196.8 |
+| 8 | 1941.1 | 5766.0 | 7707.1 | 2589.7 | 1968.2 | 64.7 | 70.6 | −41.1 | 4.1 | 1999.3 | 2487.1 / 2321.4 / 165.7 |
+| 9 | 2015.5 | 6278.2 | 8293.6 | 2786.8 | 2118.0 | 68.8 | 77.4 | −45.4 | 4.5 | 2150.3 | 2628.5 / 2495.2 / 133.3 |
+| 10 | 2081.3 | 6664.1 | 8745.3 | 2933.1 | 2229.1 | 71.7 | 83.1 | −38.7 | 3.4 | 2253.0 | 2742.1 / 2632.7 / 109.4 |
+
+### C — Paid Workflow Automation · $327.96 per share
+
+Paid execution adds $820m at P5, $2,750m at P10 and $5,920m at P20. Growth remains 11.69% at P10 and above 5.5% for several more years, so this case uses **20 explicit periods**. Early validation, support and selling consume part of the incremental revenue. Margin reaches about 38% around P10 as reuse and account penetration improve, then settles at 36.15% as later cohorts require more support and engineering and rivals narrow the pricing advantage. P20 revenue growth is 4.85%.
+
+| P | Commercial | R&D and quality | Revenue | EBIT | Net income | D&A | Capex | WC | Other | Owner cash | A / L / E |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | 1823.1 | 2416.4 | 4239.5 | 1309.8 | 1001.4 | 48.6 | 29.7 | −55.9 | 4.8 | 1071.4 | 1742.9 / 1320.2 / 422.7 |
+| 2 | 2038.7 | 2906.3 | 4944.9 | 1545.7 | 1179.7 | 55.3 | 40.2 | −53.2 | 5.4 | 1242.7 | 1887.5 / 1527.8 / 359.7 |
+| 3 | 2291.9 | 3506.6 | 5798.5 | 1833.7 | 1398.6 | 63.4 | 53.6 | −66.9 | 6.5 | 1468.8 | 2070.9 / 1781.5 / 289.5 |
+| 4 | 2605.2 | 4273.4 | 6878.6 | 2197.7 | 1675.2 | 71.5 | 71.4 | −87.0 | 8.2 | 1754.2 | 2315.4 / 2104.9 / 210.5 |
+| 5 | 2953.2 | 5143.9 | 8097.1 | 2612.7 | 1990.6 | 72.9 | 93.1 | −104.0 | 9.3 | 2065.1 | 2611.5 / 2475.5 / 136.0 |
+| 6 | 3300.3 | 6058.8 | 9359.2 | 3163.6 | 2404.3 | 85.5 | 112.3 | −77.9 | 9.6 | 2445.8 | 2924.1 / 2829.5 / 94.6 |
+| 7 | 3658.6 | 6981.9 | 10640.4 | 3755.8 | 2854.4 | 98.6 | 133.0 | −78.2 | 9.7 | 2888.5 | 3248.6 / 3188.2 / 60.5 |
+| 8 | 4053.7 | 8024.1 | 12077.8 | 4445.3 | 3378.4 | 113.5 | 157.0 | −87.3 | 10.9 | 3411.3 | 3617.6 / 3590.0 / 27.6 |
+| 9 | 4488.3 | 9198.1 | 13686.3 | 5148.8 | 3913.1 | 129.3 | 177.9 | −87.9 | 12.2 | 3940.2 | 4030.4 / 4029.9 / 0.5 |
+| 10 | 4921.5 | 10364.8 | 15286.3 | 5866.5 | 4458.5 | 145.2 | 198.7 | −84.2 | 12.2 | 4477.1 | 4446.1 / 4464.2 / −18.0 |
+| 11 | 5291.9 | 11410.0 | 16701.9 | 6379.3 | 4848.3 | 161.0 | 218.8 | −83.3 | 10.8 | 4863.0 | 4824.5 / 4857.2 / −32.7 |
+| 12 | 5677.5 | 12526.0 | 18203.5 | 6923.9 | 5262.2 | 178.0 | 240.3 | −87.9 | 11.4 | 5276.4 | 5226.7 / 5273.7 / −47.0 |
+| 13 | 6085.8 | 13734.1 | 19820.0 | 7509.6 | 5707.3 | 196.6 | 263.6 | −94.3 | 12.3 | 5722.3 | 5659.7 / 5721.7 / −62.0 |
+| 14 | 6483.1 | 14889.8 | 21372.9 | 8063.2 | 6128.1 | 215.0 | 286.4 | −89.8 | 11.8 | 6134.7 | 6082.8 / 6151.3 / −68.6 |
+| 15 | 6898.4 | 16121.5 | 23019.9 | 8649.8 | 6573.8 | 234.8 | 310.8 | −94.8 | 12.5 | 6580.2 | 6531.6 / 6606.6 / −74.9 |
+| 16 | 7326.5 | 17421.9 | 24748.4 | 9231.9 | 7016.2 | 253.9 | 334.1 | −94.1 | 13.1 | 7017.0 | 7003.2 / 7078.9 / −75.7 |
+| 17 | 7724.5 | 18586.5 | 26311.0 | 9737.4 | 7400.4 | 271.5 | 355.2 | −82.9 | 11.9 | 7387.7 | 7440.7 / 7503.7 / −63.0 |
+| 18 | 8129.3 | 19795.3 | 27924.6 | 10256.2 | 7794.7 | 289.9 | 377.0 | −84.6 | 12.3 | 7780.0 | 7893.2 / 7941.5 / −48.3 |
+| 19 | 8541.9 | 21052.8 | 29594.6 | 10789.9 | 8200.3 | 309.0 | 399.5 | −86.6 | 12.7 | 8183.7 | 8361.9 / 8393.6 / −31.7 |
+| 20 | 8928.9 | 22102.2 | 31031.0 | 11218.1 | 8525.8 | 325.8 | 418.9 | −71.7 | 10.9 | 8493.5 | 8780.2 / 8779.6 / 0.6 |
+
+### D — Record Portability · $107.74 per share
+
+Competition for re-bid workflows and the support cost of running alongside rivals reduce pricing and margin. EBIT margin bottoms at **23.3% in P7**. It recovers to 27.82% as remediation subsides, Veeva reduces selling and engineering intensity, and volume increases modestly on retained applications. R&D and Quality remains profitable in a more competitive market. Revenue growth ends at 3.45%.
+
+| P | Commercial | R&D and quality | Revenue | EBIT | Net income | D&A | Capex | WC | Other | Owner cash | A / L / E |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | 1823.1 | 2416.4 | 4239.5 | 1309.8 | 1001.4 | 48.6 | 29.7 | −55.9 | 4.8 | 1071.4 | 1742.9 / 1320.2 / 422.7 |
+| 2 | 1778.6 | 2643.0 | 4421.6 | 1322.9 | 1010.4 | 50.3 | 34.8 | 22.0 | 1.4 | 1002.5 | 1768.7 / 1338.1 / 430.6 |
+| 3 | 1746.3 | 2891.8 | 4638.2 | 1326.1 | 1012.8 | 52.2 | 40.6 | 23.3 | 1.6 | 999.5 | 1806.1 / 1362.1 / 444.0 |
+| 4 | 1662.7 | 3010.1 | 4672.8 | 1269.5 | 969.8 | 50.2 | 45.0 | 31.5 | 0.3 | 943.3 | 1808.7 / 1338.2 / 470.5 |
+| 5 | 1594.8 | 3134.1 | 4728.8 | 1226.1 | 936.9 | 40.2 | 49.7 | 31.5 | 0.4 | 895.5 | 1830.8 / 1318.9 / 511.9 |
+| 6 | 1545.3 | 3200.8 | 4746.1 | 1167.3 | 887.2 | 40.8 | 51.0 | 28.1 | 0.1 | 848.7 | 1844.9 / 1294.6 / 550.3 |
+| 7 | 1501.0 | 3269.2 | 4770.3 | 1109.9 | 843.5 | 41.5 | 52.5 | 28.3 | 0.2 | 804.1 | 1861.4 / 1271.6 / 589.7 |
+| 8 | 1514.3 | 3371.8 | 4886.1 | 1210.3 | 919.9 | 41.4 | 51.3 | 3.8 | 0.9 | 905.2 | 1897.5 / 1293.2 / 604.4 |
+| 9 | 1529.5 | 3477.7 | 5007.2 | 1315.8 | 1000.0 | 41.2 | 50.1 | 4.0 | 0.9 | 986.2 | 1933.8 / 1315.6 / 618.2 |
+| 10 | 1569.4 | 3610.3 | 5179.8 | 1440.9 | 1095.1 | 41.4 | 49.2 | 3.9 | 1.3 | 1082.0 | 1980.6 / 1349.5 / 631.2 |
+
+### E — Capital Impairment · $0.00 per share
+
+The conditional year-5 workout assumes $2,500m of liquidity remaining after loss of customers and remediation, $600m of other realizable assets and $3,300m of claims and workout costs. These are judgment inputs for the insolvency outcome. Current liquidity and the absence of financial debt make the cash burn and claims severe by construction. The projected common residual is **−$200m**, or **−$0.75 per share** on a discounted, unfloored basis. Limited liability floors recovery at zero. The remaining cash is already in the recovery calculation. [Veeva FY2026 Form 10-K, Item 1A, security and liability risks](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm) · [Veeva FY27 Q3 Exhibit 99.1, p. 4](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) · [U.S. DOJ Practice Fusion settlement, severity precedent](https://www.justice.gov/archives/opa/pr/electronic-health-records-vendor-pay-145-million-resolve-criminal-and-civil-investigations-0)
+
+### Revenue checks and terminal bridge
+
+All P5/P10 forecasts are within 25% of research’s sizes. In $bn, **A is $6.98/$10.70 versus $6.50/$10.00** from somewhat higher deployment and services attach. **B is $6.03/$8.75 versus $5.60/$8.10** from resilient R&D and Quality deployment and slightly more retained commercial data activity. **C is $8.10/$15.29 versus $7.70/$14.20** from paid workflow yield, deployment and attached services. **D is $4.73/$5.18 versus $4.60/$5.00** from residual adoption after the disruption. The market-size judgment and outcome probabilities are unchanged.
+
+Terminal revenue grows by 3.50% at the final-period operating margin and normalized tax rate. Terminal **net investment** equals `g / R × NOPAT`. This creates an explicit step-up from accounting reinvestment at the horizon. For example, A’s final-year capex less D&A plus WC and commissions is about −$27m, while its terminal economic investment is $697m. The difference represents ongoing investment in product renewal and customer acquisition beyond the observable balance-sheet lines. It is embedded in terminal owner cash. Interest and terminal borrowing are zero, so terminal net income equals terminal NOPAT.
+
+| ID | Terminal NOPAT | Terminal net investment | Terminal owner cash | Terminal value | PV explicit owner cash | PV terminal value | PV excess assets | Unfloored $/share | Floored $/share |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 3,185.56 | 696.84 | 2,488.72 | 40,140.59 | 12,332.46 | 15,904.41 | 7,454.05 | 212.89 | 212.89 |
+| B | 2,307.14 | 538.33 | 1,768.81 | 28,529.17 | 9,375.58 | 11,303.76 | 7,454.05 | 167.81 | 167.81 |
+| C | 8,824.17 | 1,715.81 | 7,108.36 | 114,650.91 | 29,530.00 | 17,998.86 | 7,454.05 | 327.96 | 327.96 |
+| D | 1,133.38 | 408.95 | 724.43 | 11,684.37 | 5,978.39 | 4,629.55 | 7,454.05 | 107.74 | 107.74 |
+| E | — | — | — | — | −125.88 residual | — | Included in workout | −0.75 | 0.00 |
+
+## Material assumptions
+
+Amounts and rates in this section are model judgments unless identified as reported or derived. The product allocations are required because Veeva reports Commercial and R&D and Quality totals without contract-level prices or seats. The model multiplies each subscription pool by its paid-volume change and net yield change, models service project volume and billing rates separately, and adds paid execution in C. Costs are built by function. The annual files preserve the period-by-period detail.
+
+| Assumption | Cases | Model input and tested evidence range | Basis |
+|---|---|---|---|
+| CRM seats and net yield | A–D | FY27 subscription base $850m. Initial post-P1 seat changes A +4.5%, B −8.5%, C +5.2%, D −8.0%. Net yield +1.8%, −1.2%, +1.7%, −1.2%, respectively. Tested mature seat levels 0.70–1.20×. | The forced migration resets buyer choice. A/C retain more and B/D take seat losses before legacy ends. Actual seat counts, discounts and geography mix are unavailable. [Veeva FY27 Q3 remarks, Commercial](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=4) · [Salesforce October 2026 Life Sciences Cloud update](https://www.salesforce.com/blog/life-sciences-cloud-fall-2026-newsletter/?bc=OTH) |
+| Commercial content and data | A–D | FY27 modeled pools $294m and $270m. Volume grows faster in A/C, and separated content renewals constrain B/D. Tested 0.77–1.25× mature usage. | Crossix, OpenData and content can sell alongside CRM. A large account standardizing data can drive uptake even when core seats mature. [Veeva FY27 Q3 remarks, Commercial](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=4) · [Veeva Servier OpenData announcement](https://ir.veeva.com/news/news-details/2026/Servier-Adopts-Veeva-OpenData-Globally-to-Scale-AI/default.aspx) |
+| Development and quality deployments | A–D | FY27 modeled subscription pools $570m clinical operations, $230m clinical data, $360m regulatory and safety, and $523m quality. Initial post-P1 volume rates span 8.7–19.0% across products and cases, then fade by workflow. Tested 0.78–1.22× mature deployments. | Reported R&D and Quality subscriptions total $1,683m in guidance. Product splits reflect the quality run rate and clinical and regulatory product breadth. CRO standardization can accelerate rollout. Competitive alternatives limit attach. [Veeva FY27 Q3 remarks, pp. 3–6](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=3) |
+| Services volume, price and delivery | A–D | FY27 $618.5m midpoint. FY28 project volumes +11.0% Commercial and +14.5% R&D and Quality, with +2.4% rate. Later project volumes move with deployments, dampened by case. Direct delivery starts at 72.4% of sales and ends at 76.0%, 76.9%, 76.9% and 79.8%. Tested −6 to +7 points of cost. | Latest service growth and the high delivery labor share justify an expansion during migrations and implementation. Expense figures exclude the separately modeled SBC and D&A. [Veeva FY27 Q3 Exhibit 99.1, pp. 5 and 8](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) |
+| Agent work and direct delivery | C | $0.82bn P5, $2.75bn P10 and $5.92bn P20, with 32% allocated to Commercial. Direct cost 29% of paid work revenue. Tested 0.60–1.45× paid revenue and 20–43% delivery cost. | Veeva reports early production. Inference, quality checks and human review remain required. There is no disclosed paid-work volume or cost series. [Veeva *The Path to Agentic Clinical Operations*, Falcon and Agent Oversight sections](https://www.veeva.com/resources/agentic-clinical-operations-shifting-effort-from-execution-to-oversight/) |
+| Core subscription delivery | A–D | Commercial/R&D and Quality costs start at 11.5%/10.2% of their subscription revenue. End pairs A 10.8%/10.5%, B 13.7%/10.8%, C 11.8%/11.2%, D 15.3%/14.8%. Tested −2.4 to +3.6 points. | TTM reported subscription cost was 13.5% including SBC and amortization. The forecast moves with AWS, data rights, customer support, legacy CRM fees, and price and usage pressure. [Veeva FY26 Form 10-K, Item 7 Cost of Revenues](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm) |
+| Engineering | A–D | P1 $762m, about 18.0% of revenue. End 16.4%, 17.2%, 16.4% and 18.0%. Tested −3.2 to +3.5 points. | FY26 R&D of $767m less $205m of R&D SBC implies 17.6% before other adjustments. Reuse supports leverage. Regulated validation, broader applications and compatibility sustain the cost base. [Veeva FY26 Form 10-K, Item 7 and stock compensation table](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm) |
+| Sales and administration | A–D | Sales starts at 10.4% of all revenue and ends at 10.0%, 11.2%, 9.7% and 10.8%. G&A starts at 4.6% and ends at 4.1%, 4.6%, 4.1% and 4.4%. Sales tested −2.2 to +2.4 points. | Nine-month FY27 adjusted sales and G&A were 10.1% and 4.5% of sales. Dedicated teams delay early leverage in A and C by 0.3, 0.2 and 0.1 points in P2–4. B and D already carry rising selling intensity in those years. [Veeva FY27 Q3 Exhibit 99.1, p. 9](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) · [Veeva FY27 Q3 remarks, Development Cloud](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=4) |
+| SBC | A–D | Starts at 14.0%, ending at 11.1%, 11.6%, 11.1% and 11.7%. Tested −2.7 to +1.8 points against the later expense ratios. | TTM SBC was $503m, or 14.0%. The model allows revenue leverage while preserving equity pay as an expense. [Veeva July 2026 Form 10-Q, Note 10](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000036/veev-20260731.htm) · [Veeva FY27 Q3 Exhibit 99.1, stock compensation reconciliation](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) |
+| Tax | A–D | 24.0% normalized rate, with $6m transitional state benefit in P1 and $5m annually in P2–5. Tested 21–27%. | Federal statutory rate is 21%. Gross book rates were 23.9%, 22.3% and 10.6% in FY26–24. Cash tax divided by reported pretax income was 19.3%, 35.0% and 22.9%. Of $82m disclosed California credits and $13m state losses at FY26 year-end, the model assumes $25m and about $1m of cash-tax benefit, respectively. Jurisdictional utilization is uncertain. [Veeva FY26 Form 10-K, cash flow supplement and Note 7](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm) |
+| Capital and liquidity | A–D | Capex starts at 0.70% and ends at 1.00%, 0.95%, 1.35% and 0.95% of sales. Ordinary D&A starts at 0.84%, with purchased amortization running off. Deferred commissions at 0.76% of sales. Trade WC starts at −10.3% and ends at −13.2%, −11.5%, −11.2% and −6.0%. Tested capex −0.3/+0.8 points, D&A ±0.2 points, trade WC −7/+10 points. Cash floor tested at $125–350m and post-October cash adjustment at −$100m to +$75m. | Historical TTM capex proxy $21m and total D&A $42m. Hosted delivery limits physical investment. Case C needs more software tooling. Advance billing creates float, which weaker bargaining power erodes in D. Separate net commission investment follows amortization already included in sales expense. [Veeva FY26 Form 10-K, Notes 1, 3 and 8](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm) · [Veeva FY27 Q3 Exhibit 99.1, balance sheet and cash flows](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm) |
+| Terminal growth and return | A–D | `g = 3.50%`, tested 2.50–4.20%. `R = 16%, 15%, 18%, 9.70%` by case. For A–C, the tested common return anchor is 12–23%, with B one point lower and C two points higher. | A roughly 2% long-term inflation anchor leaves room for modest real workflow growth. R is below historical capital-return benchmarks even in the cases with durable protection. [CBO *Budget and Economic Outlook 2026–2036*, Table 2-1](https://www.cbo.gov/system/files/2026-02/61882-Outlook-2026.pdf#page=35) · [Federal Reserve September 2026 projections, Table 1](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm) |
+|Workout claims and recovery | E | Year-5 liquidity $2,500m, other recovery $600m, claims $3,300m, tested at $3,000–4,700m. | Conditional judgment for a loss of trust severe enough to force a workout. Recovery depends on enforceable priority claims and available capital. |
+
+## Research on the five largest assumptions
+
+**N1. Development and quality deployments.** Veeva’s November summit account reports IQVIA rolling out four applications to 30,000 staff, and describes Biogen standardizing clinical processes. Medpace separately reported Q3 awards up 10.6% and backlog up 5.6%, which supports a growing pool of work. ICON’s filing shows why that growth can accrue to multiple vendors. It operates Veeva for document management alongside Medidata for clinical systems, Oracle for safety and its own trial tools. The new evidence supports the deployment path and the possibility of slower suite attach. Staff counts and CRO awards do not establish paid module counts or Veeva’s price. I kept the deployment assumptions. [Veeva November 23 summit account, Biogen and IQVIA section](https://www.veeva.com/blog/simplify-standardize-and-connect-the-path-to-industry-ai-and-faster-rd/) · [Medpace Q3 2026 Exhibit 99.1, pp. 1–2](https://www.sec.gov/Archives/edgar/data/1668397/000166839726000034/medp-20261021exx991.htm) · [ICON FY2025 Form 20-F, Item 4.B, Technology](https://www.sec.gov/Archives/edgar/data/1060955/000162828026038487/iclr-20251231.htm)
+
+**N2. Engineering intensity.** ServiceNow’s FY25 R&D excluding SBC was about 16.3% of revenue. Procore reported roughly 20% on its non-GAAP basis. Tyler spent much less as a percentage of revenue, but its 73% annual increase reflected staff redeployed from legacy maintenance to SaaS, new products and AI. This supports both reuse-driven savings and the risk that new applications absorb them. Veeva’s own staffing, regulated product mix and 17.6% FY26 R&D baseline carry more weight for its economics. I kept the case-specific long-run ratios. [ServiceNow FY2025 Form 10-K, Item 7, R&D and SBC](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm) · [Procore FY2025 Form 10-K, Item 7, R&D reconciliation](https://www.sec.gov/Archives/edgar/data/1611052/000162828026011055/pcor-20251231.htm) · [Tyler FY2025 Form 10-K, Item 7, Research and Development](https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm)
+
+**N3. Subscription delivery.** The filed Salesforce contract supports continued services and payments during the wind-down while relieving the original billing commitment. Its fee economics are redacted. Autodesk illustrates the higher margin possible with a mature software mix. ServiceNow’s subscription gross margin fell from 82% to 80%, with regulated-market support, cloud and data-center costs contributing to the increase. The observations support both savings from retiring legacy architecture and persistent costs to serve regulated customers. I kept the forecast rates because the size of Veeva’s supplier savings and marginal data costs remains unavailable. [Salesforce OEM agreement, Sections 1.5 and 10.5](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-fy2610xkxexhibit109.htm) · [Autodesk FY2026 Form 10-K, Items 7–8](https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm) · [ServiceNow FY2025 Form 10-K, Item 7, Cost of Revenues](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm)
+
+**N4. Selling intensity.** Veeva plans separate Development and Quality sales teams with slightly expanded coverage. ServiceNow expanded sales headcount and commissions while reducing sales spending from 35% to 33% of revenue, showing how both higher spending and operating leverage can coexist. I raised the P2–4 selling ratios by 0.3, 0.2 and 0.1 percentage points in A and C. B and D already assume rising selling intensity. The rerun moved A from $213.00 to **$212.89** and C from $328.08 to **$327.96**, reducing weighted value from $209.62 to **$209.54**. The size and timing of the expense increment remain judgments. [Veeva FY27 Q3 remarks, Development Cloud](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=4) · [ServiceNow FY2025 Form 10-K, Item 7, Sales and Marketing](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm)
+
+**N5. SBC.** Veeva July’s unrecognized option and RSU expense was $312m over two years and $581m over 2.7 years, respectively, before future grants. That supports a material near-term cost. Autodesk’s approximately 11% of sales gives a mature comparison. ServiceNow’s approximately 15% and Procore’s approximately 19% before removing its transition award show that a larger or specialist software business can sustain higher equity compensation. The evidence bounds the fade and leaves future Veeva grant economics unresolved. I kept SBC at roughly 11–12% in the mature cases. [Veeva July 2026 Form 10-Q, Note 10](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000036/veev-20260731.htm) · [Autodesk FY2026 Form 10-K, Item 7 operating income bridge](https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm) · [ServiceNow FY2025 Form 10-K, Item 7, SBC](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm) · [Procore FY2025 Form 10-K, Item 7 SBC reconciliation and Note 13](https://www.sec.gov/Archives/edgar/data/1611052/000162828026011055/pcor-20251231.htm)
+
+I specified the range and the evidence that would raise or lower each input before the focused research, then reran each endpoint independently. I corrected the PowerShell decimal inputs for paid AI delivery, commercial AI allocation, service pricing and commissions before calculating the benchmark run and final results. The final run checks the balance sheet, investment bridge and discounted cash flows. `02-model-dcf.ps1`, `02-model-inputs.ps1`, `02-model-benchmarks.ps1` and `02-model-screen.csv` retain the reproducible calculations.
+
+## Persistence
+
+For comparison with **`r = 9.70%`**, FY26 Veeva normalized NOPAT of $719.717m divided by $868.042m of average cash-adjusted book capital gives **82.91%**. Capitalizing three years of R&D on a simple straight-line basis gives **37.49%**, using $836.192m adjusted NOPAT and $2,230.529m adjusted average capital. Autodesk’s FY26 $1,578m GAAP EBIT, taxed at a common 24% and divided by $2,855m of estimated average cash-adjusted capital including debt, gives **42.01%**. These are historical returns on capital already in use. The terminal assumptions use materially lower returns on new capital as adoption matures. [Veeva FY2026 Form 10-K, financial statements](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm) · [Veeva FY2025 Form 10-K, income statement for prior R&D](https://www.sec.gov/Archives/edgar/data/1393052/000139305225000022/veev-20250131.htm) · [Autodesk FY2026 Form 10-K, income statements and balance sheets](https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm)
+
+| ID | Last period and its operating margin | What the margin rests on | Moat beyond it | Return on new capital `R` and NOPAT reinvested | Benchmark or peer for `R` |
+|---|---|---|---|---|---|
+| A | P10 · 37.83% | Consolidated engineering 16.4%, selling 10.0%, SBC 11.1%, and operating leverage from a larger subscription base. | Validated records and retained commercial integration | **16.00% · 21.88%** | Veeva R&D-adjusted historical 37.49% and Autodesk 42.01%. Fade to a much lower marginal return. |
+| B | P10 · 33.54% | Development and quality renewals support margin. Competition leaves higher selling and delivery intensity than A. | Validated records in R&D and Quality. Commercial integration erodes. | **15.00% · 23.33%** | Same benchmarks, with a smaller share of activity protected. |
+| C | P20 · 36.15% | Scaled paid workflows, with direct execution costs, continued engineering and competitive support costs. | Validated records and conditional switching costs in deployed agents | **18.00% · 19.44%** | Same benchmarks. Higher return than A depends on recurring, validated paid deployments. |
+| D | P10 · 27.82% | Core applications retain subscription economics, but lower switching costs and compatibility work reduce achievable profit. | None sufficient to carry terminal returns above the hurdle | **9.70% · 36.08%** | — |
+
+## Evidence
+
+Endpoint values are weighted dollars per share from the final script, shown in the same order as the tested range.
+
+| ID | Assumption and outcomes | Figure and range | Weighted value at each end | What would raise or lower it | Evidence, cited | Figure after and why |
+|---|---|---|---:|---|---|---|
+| N1 | R&D and Quality deployments, A–D | 1.00× underlying case path, tested 0.78–1.22× | **$189.61 / $229.48** | Broad live module rollouts raise it. Mixed vendor deployments and slower conversion lower it. | [Veeva summit customer evidence](https://www.veeva.com/blog/simplify-standardize-and-connect-the-path-to-industry-ai-and-faster-rd/) · [Medpace Q3 Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1668397/000166839726000034/medp-20261021exx991.htm) · [ICON FY2025 Form 20-F, Technology](https://www.sec.gov/Archives/edgar/data/1060955/000162828026038487/iclr-20251231.htm) | Kept. Buyer activity and Veeva’s paid deployment count remain distinct. |
+| N2 | Engineering, A–D | End ratios 16.4%, 17.2%, 16.4%, 18.0%, tested −3.2/+3.5 points | **$221.22 / $196.77** | Persistent validation and new products raise it. Code reuse and consolidating legacy products lower it. | [ServiceNow FY2025 Form 10-K, R&D](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm) · [Procore FY2025 Form 10-K, Item 7](https://www.sec.gov/Archives/edgar/data/1611052/000162828026011055/pcor-20251231.htm) · [Tyler FY2025 Form 10-K, R&D](https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm) | Kept. Comparables bracket costs and leave Veeva-specific staffing needs unresolved. |
+| N3 | Subscription delivery, A–D | Case- and product-specific ratios, tested −2.4/+3.6 points of core subscription revenue | **$216.68 / $198.84** | Regulated support and data costs raise it. Legacy platform savings and efficient cloud usage lower it. | [Salesforce OEM agreement, Sections 1.5 and 10.5](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-fy2610xkxexhibit109.htm) · [ServiceNow FY2025 Form 10-K, Cost of Revenues](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm) | Kept. The wind-down is observable, while the unit economics are redacted. |
+| N4 | Selling expense, A–D | End ratios 10.0%, 11.2%, 9.7%, 10.8%, tested −2.2/+2.4 points | **$217.57 / $200.79** | Separate sales teams and tougher procurement raise it. Cross-sell into accounts with shared coverage lowers it. | [Veeva FY27 Q3 remarks, Development Cloud](https://s206.q4cdn.com/200001835/files/doc_earnings/2027/q3/transcript/Veeva-Q3-27-Earnings-Prepared-Remarks.pdf#page=4) · [ServiceNow FY2025 Form 10-K, Sales and Marketing](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm) | Raised A/C P2–4 by 0.3, 0.2 and 0.1 points. Kept the end ratios. |
+| N5 | SBC, A–D | 14.0% initially, 11.1–11.7% at the horizon, tested −2.7/+1.8 points | **$219.39 / $202.98** | Large replacement grants and competition for staff raise it. Revenue leverage and lower grant intensity reduce it. | [Veeva July Form 10-Q, Note 10](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000036/veev-20260731.htm) · [Autodesk FY2026 Form 10-K, operating income bridge](https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm) · [ServiceNow FY2025 Form 10-K, SBC](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm) | Kept. The grant backlog supports near-term expense, and mature peers span the forecast range. |
+
+## Sensitivities
+
+Each column changes one assumption. The last column freezes operating margin, gross capex, D&A and working-capital ratios after P5 in A, B and D and after P10 in C. It retains the terminal `g / R` investment rule.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at pre-fade year |
+|---|---:|---:|---:|---:|
+| A | $245.96 | $188.93 | $212.89 | $213.08 |
+| B | $191.38 | $150.71 | $167.81 | $160.46 |
+| C | $393.25 | $281.16 | $327.96 | $337.21 |
+| D | $115.43 | $101.52 | $107.74 | $106.48 |
+| E | $0.00 | $0.00 | $0.00 | $0.00 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Vault Standardization | 0.55 | $212.89 |
+| B | Commercial Unbundling | 0.20 | $167.81 |
+| C | Paid Workflow Automation | 0.15 | $327.96 |
+| D | Record Portability | 0.09 | $107.74 |
+| E | Capital Impairment | 0.01 | $0.00 |
+| **Weighted** | | **1.00** | **$209.54** |

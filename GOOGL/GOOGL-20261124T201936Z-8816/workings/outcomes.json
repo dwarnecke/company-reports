@@ -1,0 +1,9 @@
+[
+  {"name":"Embedded AI","probability":0.35,"fair_value":226.05},
+  {"name":"Agent Displacement","probability":0.20,"fair_value":76.64},
+  {"name":"Compute Platform","probability":0.15,"fair_value":203.53},
+  {"name":"Capacity Trap","probability":0.15,"fair_value":154.81},
+  {"name":"Court Unbundling","probability":0.08,"fair_value":107.24},
+  {"name":"Autonomy Network","probability":0.05,"fair_value":190.50},
+  {"name":"Structural Split","probability":0.02,"fair_value":196.11}
+]

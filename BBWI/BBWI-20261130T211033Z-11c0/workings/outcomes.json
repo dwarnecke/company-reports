@@ -1,0 +1,7 @@
+[
+  {"name": "Owned Retail Renewal", "probability": 0.35, "fair_value": 51.83},
+  {"name": "Partner Channel Pivot", "probability": 0.15, "fair_value": 43.68},
+  {"name": "Store Demand Erosion", "probability": 0.45, "fair_value": 22.59},
+  {"name": "Supply Moat Loss", "probability": 0.04, "fair_value": 15.71},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

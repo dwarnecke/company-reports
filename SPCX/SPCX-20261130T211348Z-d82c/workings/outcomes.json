@@ -1,0 +1,9 @@
+[
+  {"name": "Connectivity Cash Engine", "probability": 0.35, "fair_value": 17.25},
+  {"name": "Terrestrial Compute Platform", "probability": 0.30, "fair_value": 30.81},
+  {"name": "Software Workflow Platform", "probability": 0.05, "fair_value": 24.88},
+  {"name": "Orbital Compute Network", "probability": 0.03, "fair_value": 35.62},
+  {"name": "Connectivity Advantage Erodes", "probability": 0.15, "fair_value": 2.57},
+  {"name": "Tesla Combination", "probability": 0.10, "fair_value": 16.87},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

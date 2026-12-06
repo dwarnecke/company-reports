@@ -1,0 +1,8 @@
+[
+  {"name": "Platform standard", "probability": 0.35, "fair_value": 260.07},
+  {"name": "Workload bifurcation", "probability": 0.30, "fair_value": 112.60},
+  {"name": "Open-stack displacement", "probability": 0.15, "fair_value": 49.16},
+  {"name": "Capital-cycle reset", "probability": 0.10, "fair_value": 32.52},
+  {"name": "Regulatory fragmentation", "probability": 0.09, "fair_value": 80.87},
+  {"name": "Commitment restructuring", "probability": 0.01, "fair_value": 0.00}
+]

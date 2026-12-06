@@ -1,0 +1,10 @@
+[
+  {"name": "Industrial Franchise", "probability": 0.30, "fair_value": 27.56},
+  {"name": "Hardware Convergence", "probability": 0.20, "fair_value": 9.18},
+  {"name": "Urban Autonomy", "probability": 0.15, "fair_value": 46.31},
+  {"name": "Storage Leadership", "probability": 0.10, "fair_value": 31.89},
+  {"name": "Industrial Robotics", "probability": 0.04, "fair_value": 57.43},
+  {"name": "SpaceX Combination", "probability": 0.15, "fair_value": 54.15},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Connectivity Convergence", "probability": 0.05, "fair_value": 43.10}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Durable Partnerships", "probability": 0.35, "fair_value": 159.04},
+  {"name": "Competitive Repricing", "probability": 0.50, "fair_value": 69.05},
+  {"name": "HBF Adoption", "probability": 0.10, "fair_value": 73.05},
+  {"name": "Wafer Disruption", "probability": 0.04, "fair_value": 39.82},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

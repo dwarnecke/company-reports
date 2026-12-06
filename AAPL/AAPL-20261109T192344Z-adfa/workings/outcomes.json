@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Ecosystem renewal",
+    "description": "AI, paid server capacity, new device forms, and complements materially renew the ecosystem while installed devices, paid accounts, and owner-cash margins grow.",
+    "probability": 0.23,
+    "fair_value": 185.65
+  },
+  {
+    "id": "O2",
+    "name": "Durable incumbency",
+    "description": "Existing device, brand, switching, and developer advantages persist without transformative renewal, with ordinary replacement and moderate Services growth.",
+    "probability": 0.45,
+    "fair_value": 130.53
+  },
+  {
+    "id": "O3",
+    "name": "Regulated platform",
+    "description": "Binding search, payment, distribution, and interoperability changes reduce Apple platform control and Services economics while hardware remains premium.",
+    "probability": 0.16,
+    "fair_value": 85.69
+  },
+  {
+    "id": "O4",
+    "name": "Compute squeeze",
+    "description": "The installed base remains intact, but persistent memory, inference, R&D, data-center, and infrastructure costs compress margins and owner cash.",
+    "probability": 0.09,
+    "fair_value": 80.78
+  },
+  {
+    "id": "O5",
+    "name": "Interface loss",
+    "description": "Rival agents, platforms, local exclusion, or sustained product failure capture the user and developer interface and drive lasting contraction.",
+    "probability": 0.065,
+    "fair_value": 32.88
+  },
+  {
+    "id": "O6",
+    "name": "Solvency failure",
+    "description": "Default, court-supervised restructuring, liquidation, or effective equity extinguishment produces no common recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

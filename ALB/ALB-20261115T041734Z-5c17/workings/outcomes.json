@@ -1,0 +1,7 @@
+[
+  {"name": "Disciplined brownfields", "probability": 0.47, "fair_value": 100.54},
+  {"name": "Resource squeeze", "probability": 0.24, "fair_value": 274.73},
+  {"name": "Supply saturation", "probability": 0.21, "fair_value": 24.70},
+  {"name": "License erosion", "probability": 0.07, "fair_value": 37.36},
+  {"name": "Funding break", "probability": 0.01, "fair_value": 0.00}
+]

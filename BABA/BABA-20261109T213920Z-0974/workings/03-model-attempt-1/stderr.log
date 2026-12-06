@@ -1,0 +1,2 @@
+2026-11-09T22:30:05.980247Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BABA\BABA-20261109T213920Z-0974\workings\03-model-dcf.ps1:
+    $terminalNoBorrowInterest=$openingDebt*$interestRates[-1]

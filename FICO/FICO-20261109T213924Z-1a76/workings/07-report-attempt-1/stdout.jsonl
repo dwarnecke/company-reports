@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"01a1c240-6c8e-7e10-8e5e-af9d20fa8a92"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll verify only the latest completed regular-session close, as requested. The report itself will otherwise use the supplied evidence and final reviewed outcome table without adding research or changing any valuation input."}}
+{"type":"item.started","item":{"id":"item_1","type":"web_search","id":"exec-3428fc4c-f063-46d5-8e3a-7dd4b375cade","query":"","action":{"type":"other"}}}
+{"type":"item.completed","item":{"id":"item_1","type":"web_search","id":"exec-3428fc4c-f063-46d5-8e3a-7dd4b375cade","query":"FICO stock November 9 2026 closing price regular session","action":{"type":"search","query":"FICO stock November 9 2026 closing price regular session"}}}

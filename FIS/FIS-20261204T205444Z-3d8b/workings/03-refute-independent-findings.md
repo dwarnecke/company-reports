@@ -1,0 +1,11 @@
+# Independent challenge, December 4, 2026
+
+Reviewed the Q3 2026 Form 10-Q, Q3 earnings deck and guidance, FY2025 10-K, Treasury and Damodaran inputs, UK CMA decision, and primary comparable disclosures before retrieving outside forecasts. The independent recomputation reads the prior drivers and source-based opening balances, with separate forecast, funding, balance and discount loops.
+
+- F1. Q3 10-Q Note 5 reports $93 million of accrued interest in accrued liabilities. Move that claim from working capital to economic debt and adjust opening invested capital. No change to the filed debt line or balance-sheet total.
+- F2. Q3 10-Q Notes 3 and 8 disclose an acquisition-date estimate of $110 million and September 30 carrying fair value of $125 million, respectively. Use $125 million for the modeled financing equivalent.
+- F3. Q3 10-Q Note 8 separately identifies $51 million of cross-currency net investment hedge assets and $326 million of liabilities, plus a $16 million March cash-flow hedge asset. Add a $259 million net financing claim to the old package, keeping the underlying debt counted once and maintaining the interest convention.
+- F4. FIS appointed Alexandra Brooks interim CFO effective November 5. Correct the prior management description. No operating assumption moves on the leadership disclosure alone.
+- The published risk-free input and ERP produce 9.70%. The full scope of current derivative assets and ordinary post-September cash movements remain unverified. The residual investments have no readily determinable market value. The earliest CFO change predates the valuation; no replacement operating filing since the valuation was found.
+- Portfolio review and continuing Worldpay guarantees are observable. No disclosed sale of Capital Markets, draw against Worldpay letters of credit or crystallized liability supports a new outcome. Keep the existing mutually exclusive rules and probabilities.
+- Expiring contracts support a near-term renewal bridge. Core and issuer cutover risks and deeply embedded workflows support longer-lived conditional retention. Renewals remain negotiable. Former-customer and peer evidence supports both retention and loss paths and does not establish different central probabilities. Return premiums are retained under the successful or remaining material franchises, independent of each scenario's margin.

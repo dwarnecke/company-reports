@@ -1,0 +1,6 @@
+[
+  {"name": "Music Retention", "probability": 0.50, "fair_value": 15.38},
+  {"name": "Audio Integration", "probability": 0.15, "fair_value": 17.65},
+  {"name": "Competitive Erosion", "probability": 0.30, "fair_value": 9.70},
+  {"name": "Forced Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

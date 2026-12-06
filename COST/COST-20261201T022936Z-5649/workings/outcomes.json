@@ -1,0 +1,8 @@
+[
+  {"name": "Warehouse Compounding", "probability": 0.60, "fair_value": 316.04},
+  {"name": "International Replication", "probability": 0.20, "fair_value": 322.09},
+  {"name": "Retail Media", "probability": 0.05, "fair_value": 326.10},
+  {"name": "Membership Erosion", "probability": 0.10, "fair_value": 236.90},
+  {"name": "Cost Parity", "probability": 0.04, "fair_value": 192.53},
+  {"name": "Financial Distress", "probability": 0.01, "fair_value": 0.00}
+]

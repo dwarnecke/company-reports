@@ -1,0 +1,11 @@
+[
+  {"name": "Portfolio Renewal", "probability": 0.30, "fair_value": 127.81},
+  {"name": "Indication Expansion", "probability": 0.20, "fair_value": 148.49},
+  {"name": "Replacement Failure", "probability": 0.10, "fair_value": 105.92},
+  {"name": "Payer Reset", "probability": 0.10, "fair_value": 105.09},
+  {"name": "Workflow Displacement", "probability": 0.10, "fair_value": 121.02},
+  {"name": "Talc Breakdown", "probability": 0.09, "fair_value": 115.17},
+  {"name": "Orthopaedics Retained", "probability": 0.05, "fair_value": 127.94},
+  {"name": "Parent Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Accelerated Copy Entry", "probability": 0.05, "fair_value": 114.81}
+]

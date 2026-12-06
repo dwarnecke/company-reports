@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated renewal", "probability": 0.25, "fair_value": 133.38},
+  {"name": "Infrastructure pivot", "probability": 0.45, "fair_value": 94.96},
+  {"name": "Ecosystem squeeze", "probability": 0.25, "fair_value": 48.41},
+  {"name": "Strategic sale", "probability": 0.04, "fair_value": 94.96},
+  {"name": "Distress restructuring", "probability": 0.01, "fair_value": 0.00}
+]

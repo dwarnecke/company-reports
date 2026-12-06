@@ -1,0 +1,7 @@
+[
+  {"name": "Platform Holds", "probability": 0.55, "fair_value": 367.10},
+  {"name": "Sweep Reset", "probability": 0.20, "fair_value": 299.24},
+  {"name": "Advisor Portability", "probability": 0.15, "fair_value": 159.42},
+  {"name": "Practice Ownership", "probability": 0.08, "fair_value": 388.61},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

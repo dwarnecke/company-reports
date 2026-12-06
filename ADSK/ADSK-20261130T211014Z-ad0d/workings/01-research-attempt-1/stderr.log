@@ -1,0 +1,4 @@
+2026-11-30T21:19:47.445189Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:19:47.893557Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:20:59.355422Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-11-30T21:24:14.600264Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

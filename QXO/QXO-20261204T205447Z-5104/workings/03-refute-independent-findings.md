@@ -1,0 +1,8 @@
+﻿# Independent challenge before outside research
+
+As of December 4, 2026. QXO 10-Q cover and Notes 2, 3, 7–11; FY25 filings of Beacon, TopBuild and IBP; Treasury and Damodaran. The baseline is reproducible with independent operating and capital rolls and an algebraic option-claim calculation. The corrected tail holds contractual Series A and C coupons flat, rolls debt from opening principal with L times investment, and allows the inherited interest tax pool to be used subject to the existing tax ceiling. Series B actual quarterly dates change period 2 from 45% to 50% of a full year's payments. No outside estimate or price enters any correction.
+
+The four causes remain distinct. Density and purchasing benefits exist for the largest activities and justify testing A and B with the existing terminal excess return. The scale is material and replication is feasible only at local density. Comparable aggregate returns are ceilings, and the 11.5% estimate is a judgment. C prices and positive operating earnings remain as modeled, but C carries no return premium. Shortfalls and financing exposure remain material under the specified owner funding and capital policy. The ABL does not constitute committed A financing.
+
+Revenue endpoints are within tolerance. FY25 like-perimeter revenue and Q3 seasonality make the period-one bridge plausible, and the $4bn goal is adjusted EBITDA under a different trajectory. Significant risk remains around the combined company's working capital, retained margins, and repeated deals, but public comparable numbers do not isolate exact gains. No new corporate release or primary filing after the valuation date could be established at the same-day research cutoff. No probabilities moved.
+

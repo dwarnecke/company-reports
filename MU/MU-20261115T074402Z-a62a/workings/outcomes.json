@@ -1,0 +1,6 @@
+[
+  {"name": "Contracted scarcity", "probability": 0.30, "fair_value": 1632.88},
+  {"name": "Orderly normalization", "probability": 0.45, "fair_value": 952.01},
+  {"name": "Contract unwind", "probability": 0.17, "fair_value": 439.26},
+  {"name": "Micron displacement", "probability": 0.08, "fair_value": 190.50}
+]

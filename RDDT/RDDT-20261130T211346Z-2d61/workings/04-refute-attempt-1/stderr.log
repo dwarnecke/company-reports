@@ -1,0 +1,2 @@
+2026-11-30T22:03:16.908421Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\RDDT\RDDT-20261130T211346Z-2d61\workings\04-refute-audit.ps1:
+$septUnissuedRSUs = 3564764

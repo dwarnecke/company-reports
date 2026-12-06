@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Installed-base unlock",
+    "description": "Specific supplier remedies become productive in P2-P3, output recouples to orders, aftermarket and defense demand convert, and the 2030 target architecture is achieved.",
+    "probability": 0.3,
+    "fair_value": 210.53
+  },
+  {
+    "id": "O2",
+    "name": "Costly capacity",
+    "description": "Supply improves, but allocation constraints, redundancy, vertical integration, stand-alone costs, working capital and capex prevent full target conversion.",
+    "probability": 0.53,
+    "fair_value": 143.15
+  },
+  {
+    "id": "O3",
+    "name": "Franchise erosion",
+    "description": "Repeated delivery or quality failure causes penalties, dual-sourcing, design-outs or customer termination across material programs, while installed-base cash delays but does not prevent impairment.",
+    "probability": 0.15,
+    "fair_value": 42.78
+  },
+  {
+    "id": "O4",
+    "name": "Restructuring",
+    "description": "Operating or contingent-liability stress combines with leverage and refinancing needs to cause default, coercive exchange, rescue recapitalization, bankruptcy or insolvency-driven liquidation.",
+    "probability": 0.02,
+    "fair_value": 0.4
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"name": "Control Layer", "probability": 0.22, "fair_value": 124.53},
+  {"name": "Workflow Compounder", "probability": 0.51, "fair_value": 93.86},
+  {"name": "Suite Compression", "probability": 0.19, "fair_value": 43.59},
+  {"name": "Acquisition Overreach", "probability": 0.08, "fair_value": 55.50}
+]

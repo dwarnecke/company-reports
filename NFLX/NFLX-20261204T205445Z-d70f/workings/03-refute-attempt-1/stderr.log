@@ -1,0 +1,2 @@
+2026-12-04T21:57:53.355453Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 22, Update hunk does not contain any lines
+2026-12-04T22:09:30.329282Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown

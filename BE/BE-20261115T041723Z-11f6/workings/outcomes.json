@@ -1,0 +1,7 @@
+[
+  {"name": "Power Platform", "probability": 0.28, "fair_value": 52.95},
+  {"name": "AI Bridge", "probability": 0.42, "fair_value": 23.21},
+  {"name": "Project Retrenchment", "probability": 0.20, "fair_value": 6.88},
+  {"name": "Supply Breakdown", "probability": 0.08, "fair_value": 0.00},
+  {"name": "Capital Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

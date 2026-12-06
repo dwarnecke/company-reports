@@ -1,0 +1,8 @@
+[
+  {"name":"Open Standard","probability":0.20,"fair_value":521.74},
+  {"name":"Design-In Harvest","probability":0.45,"fair_value":318.53},
+  {"name":"Silicon Displacement","probability":0.15,"fair_value":125.05},
+  {"name":"Software Escape","probability":0.10,"fair_value":247.08},
+  {"name":"Financing Unwind","probability":0.07,"fair_value":144.39},
+  {"name":"Restructuring","probability":0.03,"fair_value":0.00}
+]

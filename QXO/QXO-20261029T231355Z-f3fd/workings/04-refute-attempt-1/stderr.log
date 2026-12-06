@@ -1,0 +1,4 @@
+2026-10-29T23:46:04.993401Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\QXO-20261029T231355Z-f3fd\refute_model.ps1:
+        # acquisition amortization.
+        $nopat11 = ($ebit11 + $amort11) * ([decimal]1 - $taxRate)
+        if ($terminalMode -eq 'NOPAT') {

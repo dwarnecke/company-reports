@@ -1,0 +1,14 @@
+﻿Consensus residual Q4 2028: revenue 466.50000, net income 9.23750
+FY27 sum of four quarters: revenue 1328.50000, net income -87.31200
+P1: revenue 1312.947826, NI -70.998543, EPS -0.102659; gap 67.749080, scale 31.505090, basis plus margin 36.243991; A sales gap -385.710197; E standalone sales 1275.360214, NI -168.498514
+P2: revenue 1738.110870, NI 46.613734, EPS 0.067401; gap 146.300011, scale 32.393366, basis plus margin 113.906645; A sales gap -836.689330; E standalone sales 1565.000000, NI -175.881404
+Published probability 1.000000000, published weighted sum 4.64370000, rounded 4.64
+[
+  {"name": "Integrated Expansion", "probability": 0.45, "fair_value": 4.43},
+  {"name": "Launch Led", "probability": 0.10, "fair_value": 3.33},
+  {"name": "Network Led", "probability": 0.25, "fair_value": 4.67},
+  {"name": "Systems Pivot", "probability": 0.07, "fair_value": 3.59},
+  {"name": "Independent Expansion", "probability": 0.07, "fair_value": 7.37},
+  {"name": "Independent Manufacturer", "probability": 0.05, "fair_value": 7.65},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

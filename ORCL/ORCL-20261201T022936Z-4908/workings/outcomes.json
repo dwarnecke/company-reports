@@ -1,0 +1,7 @@
+[
+  {"name": "Enterprise Platform", "probability": 0.30, "fair_value": 215.47},
+  {"name": "Contracted Compute", "probability": 0.35, "fair_value": 79.53},
+  {"name": "Capacity Reset", "probability": 0.20, "fair_value": 2.66},
+  {"name": "Software Displacement", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Credit Event", "probability": 0.05, "fair_value": 0.00}
+]

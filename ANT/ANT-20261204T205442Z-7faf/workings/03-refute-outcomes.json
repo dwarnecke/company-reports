@@ -1,0 +1,8 @@
+[
+  {"name": "Workflow Ownership", "probability": 0.30, "fair_value": 39.41},
+  {"name": "Channel Leadership", "probability": 0.30, "fair_value": 14.56},
+  {"name": "Portable Intelligence", "probability": 0.20, "fair_value": 8.91},
+  {"name": "Frontier Restrictions", "probability": 0.10, "fair_value": 9.82},
+  {"name": "Capacity Shortfall", "probability": 0.05, "fair_value": 8.35},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

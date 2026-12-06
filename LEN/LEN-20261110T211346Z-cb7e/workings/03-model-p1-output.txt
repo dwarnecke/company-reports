@@ -1,0 +1,12 @@
+﻿P1 TIMING
+days remaining in FY2026 Q4=20; fraction=21.9780%; guided remaining home revenue=$1,854.4m; guided remaining deliveries=4.945k
+RUN RATES
+Revenue=$32,184.5; D&A=$143.6; capex=$-32.1; gross=15.80%; exact tax rate=26.2458%
+GUIDANCE MIDPOINTS
+Q4 home sales revenue=$8,437.5; gross=15.75%; FS operating earnings=$92.5
+OUTCOME COMPARISONS
+ID | Revenue | vs run rate | Gross | vs guidance | Capex | D&A | vs D&A run rate | Tax rate
+O1 | 31,625.3 | -1.74% | 16.50% | 4.76% | 158.1 | 126.5 | -11.91% | 25.00%
+O2 | 30,589.1 | -4.96% | 15.80% | 0.32% | 152.9 | 122.4 | -14.77% | 25.00%
+O3 | 26,721.2 | -16.97% | 14.50% | -7.94% | 106.9 | 106.9 | -25.56% | 25.00%
+O4 | 27,478.0 | -14.62% | 14.00% | -11.11% | 164.9 | 109.9 | -23.47% | 25.00%

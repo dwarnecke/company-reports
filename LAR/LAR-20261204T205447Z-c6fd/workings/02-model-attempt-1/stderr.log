@@ -1,0 +1,2 @@
+2026-12-04T21:40:05.827106Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: The directory is not empty. (os error 145)
+2026-12-04T21:40:22.782547Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: The directory is not empty. (os error 145)

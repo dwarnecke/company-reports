@@ -1,0 +1,7 @@
+[
+  {"name": "Standard renewal", "probability": 0.26, "fair_value": 1230.40},
+  {"name": "Dual standard", "probability": 0.47, "fair_value": 796.63},
+  {"name": "Software counterweight", "probability": 0.16, "fair_value": 538.29},
+  {"name": "Bureau displacement", "probability": 0.10, "fair_value": 91.99},
+  {"name": "Capital restructuring", "probability": 0.01, "fair_value": 0.00}
+]

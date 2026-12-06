@@ -1,0 +1,6 @@
+[
+  {"name": "Engagement Flywheel", "probability": 0.20, "fair_value": 68.12},
+  {"name": "Store Resilience", "probability": 0.40, "fair_value": 53.57},
+  {"name": "Margin Repair", "probability": 0.30, "fair_value": 42.58},
+  {"name": "Format Retrenchment", "probability": 0.10, "fair_value": 26.95}
+]

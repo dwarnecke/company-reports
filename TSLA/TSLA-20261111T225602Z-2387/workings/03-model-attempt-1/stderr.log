@@ -1,0 +1,2 @@
+2026-11-11T23:46:03.579911Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\TSLA\TSLA-20261111T225602Z-2387\workings\03-model-dcf.ps1:
+        [decimal]$interestRate = if ($i -lt 2) { [decimal]0.045 } else { [decimal]0.05 }

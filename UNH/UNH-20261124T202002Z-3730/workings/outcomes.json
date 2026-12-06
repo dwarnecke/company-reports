@@ -1,0 +1,6 @@
+[
+  {"name": "Integrated Recovery", "probability": 0.4, "fair_value": 491.62},
+  {"name": "Regulated Utility", "probability": 0.35, "fair_value": 296.99},
+  {"name": "Execution Relapse", "probability": 0.2, "fair_value": 182.38},
+  {"name": "Structural Separation", "probability": 0.05, "fair_value": 259.89}
+]

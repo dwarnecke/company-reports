@@ -1,0 +1,6 @@
+[
+  {"name": "Institutional Platform", "probability": 0.25, "fair_value": 102.69},
+  {"name": "Retail Recovery", "probability": 0.45, "fair_value": 87.07},
+  {"name": "Shelf Erosion", "probability": 0.25, "fair_value": 49.60},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

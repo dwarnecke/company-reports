@@ -1,0 +1,7 @@
+[
+  {"name": "Platform Flywheel", "probability": 0.25, "fair_value": 300.95},
+  {"name": "Managed Migration", "probability": 0.35, "fair_value": 158.00},
+  {"name": "Cloud Offset", "probability": 0.17, "fair_value": 125.14},
+  {"name": "Search Subsidy", "probability": 0.15, "fair_value": 86.42},
+  {"name": "Dual Erosion", "probability": 0.08, "fair_value": 27.51}
+]

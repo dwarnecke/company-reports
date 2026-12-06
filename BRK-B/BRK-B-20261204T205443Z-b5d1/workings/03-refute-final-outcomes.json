@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Selective Compounding", "probability": 0.55, "fair_value": 367.49},
+  {"name": "Acquisition Program", "probability": 0.20, "fair_value": 368.46},
+  {"name": "Auto Franchise Erosion", "probability": 0.15, "fair_value": 342.62},
+  {"name": "Utility Cash Impairment", "probability": 0.07, "fair_value": 356.29},
+  {"name": "Utility Restructuring", "probability": 0.02, "fair_value": 361.84},
+  {"name": "Parent Financial Failure", "probability": 0.01, "fair_value": 0.00}
+]

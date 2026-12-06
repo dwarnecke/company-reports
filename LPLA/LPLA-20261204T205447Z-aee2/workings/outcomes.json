@@ -1,0 +1,8 @@
+[
+  {"name": "Platform Compounding", "probability": 0.60, "fair_value": 400.41},
+  {"name": "Consolidation Flywheel", "probability": 0.15, "fair_value": 475.60},
+  {"name": "Adviser Disintermediation", "probability": 0.15, "fair_value": 267.17},
+  {"name": "Sweep Reset", "probability": 0.07, "fair_value": 235.84},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Dual Moat Loss", "probability": 0.01, "fair_value": 142.48}
+]

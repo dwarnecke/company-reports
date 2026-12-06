@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Agentic Platform",
+    "description": "Paid organic AI and data consumption and premium upgrades become a durable second engine while external AI interfaces call Salesforce's governed data and workflows.",
+    "probability": 0.28,
+    "fair_value": 353.48
+  },
+  {
+    "id": "O2",
+    "name": "Installed Compounder",
+    "description": "Switching costs preserve the core while AI improves retention and cross-selling without becoming a dominant new engine.",
+    "probability": 0.44,
+    "fair_value": 196.25
+  },
+  {
+    "id": "O3",
+    "name": "Acquisition Treadmill",
+    "description": "Acquired data, content, service and engagement products supply much of reported growth while organic growth remains modest.",
+    "probability": 0.16,
+    "fair_value": 156.29
+  },
+  {
+    "id": "O4",
+    "name": "Workflow Displacement",
+    "description": "AI-native and productivity-suite interfaces compress seats and move orchestration away from Salesforce faster than consumption replaces it.",
+    "probability": 0.11,
+    "fair_value": 72.11
+  },
+  {
+    "id": "O5",
+    "name": "Solvency Break",
+    "description": "Debt service and acquisition or integration stress culminate in default, restructuring, bankruptcy or liquidation, leaving common equity as a recovery claim.",
+    "probability": 0.01,
+    "fair_value": 8.18
+  }
+]

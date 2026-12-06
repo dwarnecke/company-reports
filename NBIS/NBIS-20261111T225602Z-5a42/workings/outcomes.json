@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Breakout",
+    "description": "Nebius develops material independent software, inference and asset-light economics alongside successful capacity execution.",
+    "probability": 0.25,
+    "fair_value": 427.81
+  },
+  {
+    "id": "O2",
+    "name": "Contracted Scale",
+    "description": "Nebius executes its contracted buildout but remains a capital-intensive AI infrastructure provider without a separate platform profit engine.",
+    "probability": 0.4,
+    "fair_value": 76.28
+  },
+  {
+    "id": "O3",
+    "name": "Buildout Shortfall",
+    "description": "Demand remains available but power, construction, commissioning or customer acceptance delays impair delivery without a formal restructuring.",
+    "probability": 0.17,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Demand Reset",
+    "description": "Capacity is largely delivered but utilization, pricing or renewals weaken as competing supply and substitutes expand.",
+    "probability": 0.13,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Capital Restructuring",
+    "description": "A liquidity or refinancing failure causes a distressed exchange, restructuring, default or liquidation before stable self-funding.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  }
+]

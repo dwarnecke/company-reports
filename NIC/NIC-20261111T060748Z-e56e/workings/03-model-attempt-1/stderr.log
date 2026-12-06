@@ -1,0 +1,2 @@
+2026-11-11T06:49:36.720534Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NIC\NIC-20261111T060748Z-e56e\workings\03-model-dcf.ps1:
+      -Efficiency '0.600,0.640,0.680,0.700,0.680,0.650,0.620,0.600,0.590,0.580' `

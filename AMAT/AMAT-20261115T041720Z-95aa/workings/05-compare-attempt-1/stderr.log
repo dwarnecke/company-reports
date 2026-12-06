@@ -1,0 +1,4 @@
+2026-11-15T05:30:20.047698Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AMAT\AMAT-20261115T041720Z-95aa\workings\05-compare-amat.ps1:
+# latter, use 14/91 of an average FY2028 quarter. No FY2029 consensus is freely
+# available, so period 2 uses the neutral-stub convention: the outgoing and
+# incoming 14-day stubs have the same FY2028 average run rate and cancel.

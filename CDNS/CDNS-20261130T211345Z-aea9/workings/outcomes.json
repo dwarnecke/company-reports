@@ -1,0 +1,7 @@
+[
+  {"name": "Qualified Workflows", "probability": 0.55, "fair_value": 131.84},
+  {"name": "Integrated Systems", "probability": 0.20, "fair_value": 185.29},
+  {"name": "Workflow Displacement", "probability": 0.15, "fair_value": 53.62},
+  {"name": "China Access Loss", "probability": 0.09, "fair_value": 105.73},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

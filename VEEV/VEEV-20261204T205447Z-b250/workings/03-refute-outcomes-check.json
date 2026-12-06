@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Vault Standardization", "probability": 0.55, "fair_value": 212.79},
+  {"name": "Commercial Unbundling", "probability": 0.20, "fair_value": 167.71},
+  {"name": "Paid Workflow Automation", "probability": 0.15, "fair_value": 327.87},
+  {"name": "Record Portability", "probability": 0.09, "fair_value": 107.64},
+  {"name": "Capital Impairment", "probability": 0.01, "fair_value": 0.00}
+]

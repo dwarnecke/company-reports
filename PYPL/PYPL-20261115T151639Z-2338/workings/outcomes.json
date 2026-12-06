@@ -1,0 +1,7 @@
+[
+  {"name": "Checkout Recovery", "probability": 0.15, "fair_value": 131.15},
+  {"name": "Finance Flywheel", "probability": 0.20, "fair_value": 121.78},
+  {"name": "Managed Rebalance", "probability": 0.45, "fair_value": 93.99},
+  {"name": "Margin Erosion", "probability": 0.19, "fair_value": 52.99},
+  {"name": "Funding Failure", "probability": 0.01, "fair_value": 1.90}
+]

@@ -1,0 +1,2 @@
+2026-11-30T22:09:28.152135Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\JNJ\JNJ-20261130T210929Z-9a0f\workings\04-refute-rebuild.ps1:
+$outr = $null

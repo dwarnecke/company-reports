@@ -1,0 +1,5 @@
+2026-10-29T23:35:26.994846Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\OPEN-20261029T231355Z-ef2f\model_calc.ps1:
+    "|End date|Op cash|Inventory|Other CA|AP|Asset debt|Parent debt|NWC|PP&E|Invested capital|Owner funding|Distribution|"
+    "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"
+2026-10-29T23:38:23.727022Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\OPEN-20261029T231355Z-ef2f\model.md:
+Holding P5 margins, capex, D&A, inventory days, advance rate and reinvestment ratios through P10 gives **$2.41**, showing that most upside depends on preventing the required no-moat fade.

@@ -1,0 +1,11 @@
+# Evidence tests before external research
+
+Recorded December 1, 2026 after the one-at-a-time screen and before opening new external sources. The outcomes and their probabilities are fixed. Each test can support a higher input, a lower input, or the existing input.
+
+| Input | What would raise it | What would lower it |
+|---|---|---|
+| N1. P5 and P10 revenue-active DaaS trucks, A and B | Binding carrier orders with real delivery obligations, an independently confirmed series line and throughput, or repeat conversion from delivered to active trucks across platforms | Small firm order sizes, discretionary purchase commitments, line or service bottlenecks, or many credentialed or built trucks yielding few paying active trucks |
+| N2. Net DaaS fee per billed mile, A and B | Disclosed net fees or minimum-mile terms, measurable avoided driver or team expense after kit, insurance and handoff costs, or enforceable separation of autonomy fees from purchased freight | Comparable fee or discounts lower than modeled, multi-sourcing, separate surcharges needed to recover costs, or measured customer savings too small to support the fee |
+| N3. Variable DaaS cash cost per billed mile, A and B | Supplier fees, hardware replacements, human support, claims, connectivity or other recurring cost that uses more of the unit cost budget than modeled | Demonstrated component savings, long warranty or equipment life, low human support per active truck, or a disclosed contract whose recurring support cost fits a smaller budget |
+| N4. Billable miles per DaaS truck, A and B | Full-year carrier logs, paid rather than test miles, reliable two-shift or team-replacement service, or enforceable equipment minimums | Unbilled empty miles, short route calendars, weather or terminal downtime, or annualized runs materially below actual full-year exposure after adjusting scope |
+| N5. Cash R&D, A through C | Large recurring integration or validation budgets, continuing multi-platform or regional engineering, or sourced cash expense at real deployment scale | Verified reuse across platforms, documented lower cash engineering intensity, or a repeatable operating setup that allows costs to fall without removing necessary validation |

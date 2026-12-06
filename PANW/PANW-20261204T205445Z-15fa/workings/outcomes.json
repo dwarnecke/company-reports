@@ -1,0 +1,8 @@
+[
+  {"name": "Independent Platform", "probability": 0.45, "fair_value": 98.85},
+  {"name": "Segmented Procurement", "probability": 0.25, "fair_value": 59.36},
+  {"name": "Suite Displacement", "probability": 0.20, "fair_value": 21.35},
+  {"name": "Trust Rupture", "probability": 0.04, "fair_value": 16.89},
+  {"name": "Compute Breakout", "probability": 0.05, "fair_value": 74.62},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

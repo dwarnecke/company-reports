@@ -1,0 +1,3 @@
+2026-11-15T16:07:13.876733Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\VEEV\VEEV-20261115T151639Z-d383\workings\04-refute-audit.ps1:
+"Decimal test=$(F $Known 1); r=$(F $R 4); probability=$(F $Probability 10)"
+"TTM revenue=$(F $RevenueTtm); NI=$(F $NetIncomeTtm); D&A=$(F $DnaTtm); capex=$(F $CapexTtm); WC investment=$(F $WcInvestmentTtm); deferred-cost investment=$(F $DeferredCostInvestmentTtm); acquisition=$(F $AcquisitionInvestmentTtm)"

@@ -1,0 +1,7 @@
+[
+  {"name": "Incumbent Renewal", "probability": 0.55, "fair_value": 74.14},
+  {"name": "Integrated Distribution", "probability": 0.20, "fair_value": 92.82},
+  {"name": "Modular Displacement", "probability": 0.15, "fair_value": 47.33},
+  {"name": "Issuer Departures", "probability": 0.08, "fair_value": 51.76},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

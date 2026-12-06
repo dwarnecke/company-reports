@@ -1,0 +1,7 @@
+[
+  {"name": "Platform compounding", "probability": 0.32, "fair_value": 63.94},
+  {"name": "Contract harvest", "probability": 0.38, "fair_value": 4.08},
+  {"name": "Renewal squeeze", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Delivery breach", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Capital restructuring", "probability": 0.05, "fair_value": 0.00}
+]

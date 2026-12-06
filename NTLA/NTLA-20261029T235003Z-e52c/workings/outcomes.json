@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Dual Franchise",
+    "description": "Lonvo launches and remains viable while an ATTR or other non-HAE product also launches and passes the P9 and P10 viability tests.",
+    "probability": 0.27,
+    "fair_value": 20.93
+  },
+  {
+    "id": "O2",
+    "name": "HAE Franchise",
+    "description": "Lonvo launches and remains viable, but no other program passes the P9 and P10 viability tests.",
+    "probability": 0.32,
+    "fair_value": 5.45
+  },
+  {
+    "id": "O3",
+    "name": "Other Franchise",
+    "description": "Lonvo does not become viable, but an ATTR or other non-HAE program launches and passes the P9 and P10 viability tests.",
+    "probability": 0.08,
+    "fair_value": 5.96
+  },
+  {
+    "id": "O4",
+    "name": "Strategic Transfer",
+    "description": "A clean stock change of control closes in P2 following the initial lonvo launch path, with a contingent regulatory receipt in P4.",
+    "probability": 0.12,
+    "fair_value": 9.48
+  },
+  {
+    "id": "O5",
+    "name": "Subscale Survival",
+    "description": "No product becomes viable and no transfer or creditor event occurs, leaving owners to fund a contracting residual collaboration business.",
+    "probability": 0.12,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O6",
+    "name": "Creditor Resolution",
+    "description": "No product launches and continued burn under the secured covenant structure produces a creditor resolution in P2 with zero common recovery.",
+    "probability": 0.09,
+    "fair_value": 0.0
+  }
+]

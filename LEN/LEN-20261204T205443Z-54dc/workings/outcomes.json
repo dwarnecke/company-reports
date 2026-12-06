@@ -1,0 +1,6 @@
+[
+  {"name": "Lot Access Holds", "probability": 0.55, "fair_value": 150.09},
+  {"name": "Lot Advantage Erodes", "probability": 0.30, "fair_value": 83.49},
+  {"name": "Acquisition-Led Expansion", "probability": 0.10, "fair_value": 177.20},
+  {"name": "Liquidity-Driven Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

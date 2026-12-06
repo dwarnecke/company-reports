@@ -1,0 +1,10 @@
+1 | Rebased consensus | 667.98 | 360.22 | 14.89
+1 | Going-concern weighted contribution | 630.63 | 322.44 | 13.33
+1 | Conditional going-concern weighted average | 637.00 | 325.69 | 13.47
+1 | Platform Standard | 689.06 | 360.19 | 14.89
+1 | net income gap 0.03 | revenue gap -21.08 | scale -11.02 | basis plus margin 11.05
+2 | Rebased consensus | 913.67 | 490.57 | 20.28
+2 | Going-concern weighted contribution | 616.41 | 297.48 | 12.30
+2 | Conditional going-concern weighted average | 622.64 | 300.48 | 12.42
+2 | Platform Standard | 716.78 | 366.51 | 15.15
+2 | net income gap 124.06 | revenue gap 196.88 | scale 100.67 | basis plus margin 23.39

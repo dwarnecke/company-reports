@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Compounding",
+    "description": "A common operating stack delivers sustained pricing, procurement and service gains, deleverages the balance sheet and supports self-funded acquisitions before returns fade to the hurdle.",
+    "probability": 0.25,
+    "fair_value": 13.0
+  },
+  {
+    "id": "O2",
+    "name": "Conventional Operation",
+    "description": "QXO remains solvent as a conventionally performing portfolio with partial integration, modest tuck-ins and TopBuild as the principal cash generator.",
+    "probability": 0.45,
+    "fair_value": 6.98
+  },
+  {
+    "id": "O3",
+    "name": "Integration Retrenchment",
+    "description": "An integration rollback or reorganization produces sustained weak owner-cash margins, but QXO remains solvent and eventually stabilizes.",
+    "probability": 0.23,
+    "fair_value": 1.88
+  },
+  {
+    "id": "O4",
+    "name": "Capital Restructuring",
+    "description": "Operating weakness culminates in a default, distressed exchange, bankruptcy or equivalent restructuring with no recovery for common equity.",
+    "probability": 0.07,
+    "fair_value": 0.0
+  }
+]

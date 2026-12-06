@@ -1,0 +1,4 @@
+2026-10-28T03:14:33.473348Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\BE-20261028T021547Z-6c32\review-calcs.ps1:
+    Write-Output ($id + " stage_pv=" + $stagePV + " p10_NI=" + $p10.NetIncome + " p10_NOPAT=" + $p10.Nopat + " terminal_reinv=" + $terminalReinv + " terminal_ocf=" + $terminalOCF)
+    Write-Output ($id + " terminal_value=" + $terminalValue + " terminal_pv=" + $terminalPV + " excess_assets=" + $reviewExcessAssets + " enterprise_to_common_before_claims=" + $preClaims)
+    Write-Output ($id + " claim=" + $claim + " shares=" + $shares + " value=" + $value + " refute_value=" + $priorRefute + " difference=" + ($value - $priorRefute))

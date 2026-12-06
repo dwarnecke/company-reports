@@ -1,0 +1,8 @@
+[
+  {"name":"AI Reinforcement","probability":0.35,"fair_value":698.03},
+  {"name":"Capacity Glut","probability":0.30,"fair_value":342.32},
+  {"name":"Regulated Utility","probability":0.20,"fair_value":285.12},
+  {"name":"Platform Displacement","probability":0.10,"fair_value":100.80},
+  {"name":"Capital Reset","probability":0.04,"fair_value":346.77},
+  {"name":"Funding Failure","probability":0.01,"fair_value":0.00}
+]

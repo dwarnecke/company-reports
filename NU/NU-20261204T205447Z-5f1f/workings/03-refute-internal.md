@@ -1,0 +1,8 @@
+# Internal challenge, before outside analyst research
+
+- Close-to-calendar P1 allocation must preserve the group December card, loan and deposit balances. Use the sums of the geographic weights and the December 31 collateral-linked funding balance for the calendar portion.
+- PowerShell must enclose the Blend command before adding the stress buffer to the deferred-tax asset percentage. The original syntax passed the increment as extra function arguments and left it out of P2 and P3.
+- The held-ratio sensitivity must recalculate float on the frozen working-capital book. Solve revenue and working capital together before freezing the margin and other ratios. Base forecasts are unaffected by this sensitivity-only correction.
+- Drop the 200bp excess return on new terminal capital in R and B. The cited Itaú statistic is annualized whole-book recurring ROE. BCB implementation of open-finance credit portability and payment initiation, along with a scaled rival's lower funding baseline, leave no benchmarked Nu marginal excess return beyond 2036. Existing explicit franchise advantages and margins are retained.
+- Keep the global-banking outcome distinct by requiring material recurring economics outside the core. Align its resolution milestone with the P12 threshold reached in the product-led model. The original P10 deadline is not a separate economic cause and does not determine the group revenue figures.
+- Retain all five probabilities, the available Dec 3 official Treasury observation plus the Dec 1 ERP, forecast share convention and operating-finance policy. Latest available issuer documents supply no quantitative event after the valuation date.

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Engagement Flywheel",
+    "description": "Pricing stabilizes traffic and attributable engagement and supply-chain gains sustain high-return store growth.",
+    "probability": 0.2,
+    "fair_value": 105.11
+  },
+  {
+    "id": "O2",
+    "name": "Price Repair",
+    "description": "Pricing repairs traffic without a new customer moat, leaving store openings as the main growth driver at lower owner-cash margins.",
+    "probability": 0.5,
+    "fair_value": 62.25
+  },
+  {
+    "id": "O3",
+    "name": "Expansion Retrenchment",
+    "description": "Traffic weakness spreads to store cohorts, forcing curtailed openings, closures or impairments while the company remains solvent.",
+    "probability": 0.28,
+    "fair_value": 21.33
+  },
+  {
+    "id": "O4",
+    "name": "Financing Failure",
+    "description": "Persistent negative owner cash or a severe shock exhausts ordinary financing and leads to coercive restructuring, bankruptcy or liquidation.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

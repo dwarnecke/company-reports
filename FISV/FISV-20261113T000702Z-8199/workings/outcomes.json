@@ -1,0 +1,7 @@
+[
+  {"name": "Converged renewal", "probability": 0.38, "fair_value": 139.57},
+  {"name": "Core-led recovery", "probability": 0.17, "fair_value": 102.07},
+  {"name": "Commerce-led recovery", "probability": 0.22, "fair_value": 99.88},
+  {"name": "Dual erosion", "probability": 0.21, "fair_value": 42.43},
+  {"name": "Balance-sheet break", "probability": 0.02, "fair_value": 0.00}
+]

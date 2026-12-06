@@ -1,0 +1,8 @@
+[
+  {"name": "Dealer Continuity", "probability": 0.40, "fair_value": 307.14},
+  {"name": "Precision Platform", "probability": 0.20, "fair_value": 324.01},
+  {"name": "Aftermarket Competition", "probability": 0.20, "fair_value": 233.80},
+  {"name": "Roadbuilding Integration", "probability": 0.10, "fair_value": 327.10},
+  {"name": "Finance Partnership", "probability": 0.09, "fair_value": 300.66},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

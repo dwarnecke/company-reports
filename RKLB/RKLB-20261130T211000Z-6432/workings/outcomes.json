@@ -1,0 +1,9 @@
+[
+  {"name": "Integrated Platform", "probability": 0.30, "fair_value": 5.20},
+  {"name": "Network Anchor", "probability": 0.35, "fair_value": 3.05},
+  {"name": "Network Buffer", "probability": 0.10, "fair_value": 1.28},
+  {"name": "Independent Scale", "probability": 0.10, "fair_value": 7.28},
+  {"name": "Specialist Incumbent", "probability": 0.10, "fair_value": 6.90},
+  {"name": "Supplier Retreat", "probability": 0.04, "fair_value": 5.59},
+  {"name": "Distressed Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

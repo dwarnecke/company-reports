@@ -1,0 +1,8 @@
+[
+  {"name": "Portfolio separation", "probability": 0.15, "fair_value": 62.80},
+  {"name": "Platform acceleration", "probability": 0.17, "fair_value": 76.22},
+  {"name": "Recurring normalization", "probability": 0.38, "fair_value": 60.89},
+  {"name": "Captive stagnation", "probability": 0.20, "fair_value": 43.42},
+  {"name": "Core displacement", "probability": 0.08, "fair_value": 24.59},
+  {"name": "Funding failure", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Broad Oncology", "probability": 0.25, "fair_value": 6.47},
+  {"name": "Melanoma Franchise", "probability": 0.45, "fair_value": 3.61},
+  {"name": "Contracted Vaccines", "probability": 0.20, "fair_value": 10.57},
+  {"name": "Licensed Vaccines", "probability": 0.07, "fair_value": 5.42},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

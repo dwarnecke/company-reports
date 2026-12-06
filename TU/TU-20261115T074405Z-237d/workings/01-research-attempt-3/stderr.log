@@ -1,0 +1,2 @@
+2026-11-15T08:55:20.960048Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\TU\TU-20261115T074405Z-237d\workings\01-research-telus-baseline.ps1:
+$cash = [decimal]1308

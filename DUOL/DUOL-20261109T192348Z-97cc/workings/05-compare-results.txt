@@ -1,0 +1,49 @@
+CONSENSUS_REBASE
+FY2027 quarterly revenue sum=1396.500000; annual=1393.000000; difference=3.500000
+FY2027 quarterly net income sum=171.220000; annual=176.000000; difference=-4.780000
+P1 revenue=1376.827814; net_income=169.956897; eps=3.347041
+P2 revenue=1579.711625; net_income=225.055940; eps=4.432132
+MODEL_COMPARISON
+P1 weighted revenue=1362.580445; net_income=141.456141; eps=2.785762
+P1 O2 revenue=1386.107000; net_income=145.914192; eps=2.873556
+P2 weighted revenue=1513.368520; net_income=175.123056; eps=3.448780
+P2 O2 revenue=1566.301000; net_income=194.161192; eps=3.823707
+GAPS_CONSENSUS_MINUS_O2
+P1 gap=24.042705; basis=32.525000; scale=-0.976811; margin=-7.505483; check=24.042705
+P2 gap=30.894748; basis=32.525000; scale=1.662403; margin=-3.292655; check=30.894748
+BRIDGE_WEIGHTED
+Base 9.27%, 10-year Gordon: value=118.066968; sequential_effect=0.000000
+Rate 10.0%: value=107.418291; sequential_effect=-10.648678
+Five-year explicit, Gordon at P5: value=93.990618; sequential_effect=-13.427672
+26x P5 owner-cash terminal: value=126.558197; sequential_effect=32.567578
+Outside net cash 1050: value=121.048142; sequential_effect=-5.510055
+Outside effective shares 48.175: value=127.589289; sequential_effect=6.541148
+BRIDGE_OUTCOMES
+O1 base=168.296493; rate=151.363836; horizon=127.575443; multiple=173.980859; assets=168.443116; shares=177.545372
+O2 base=136.769482; rate=123.862960; horizon=108.864559; multiple=149.373362; assets=143.835618; shares=151.608145
+O3 base=85.642438; rate=79.347946; horizon=74.286072; multiple=101.050426; assets=95.512682; shares=100.673956
+O4 base=34.848215; rate=33.927863; horizon=26.475151; multiple=20.144313; assets=14.606569; shares=15.395873
+O5 base=39.889030; rate=38.329553; horizon=32.678683; multiple=30.271161; assets=24.733417; shares=26.069951
+O6 base=0; rate=0; horizon=0; multiple=0; assets=0; shares=0
+SHARE_COUNT_ONLY
+47.000m weighted=127.558196; effect=9.491228
+48.175m weighted=124.447021; effect=6.380052
+O1 effect47=13.529104; effect48.175=9.094334; combinedOutsideMethod=9.248879
+O2 effect47=10.994695; effect48.175=7.390691; combinedOutsideMethod=14.838663
+O3 effect47=6.884668; effect48.175=4.627909; combinedOutsideMethod=15.031518
+O4 effect47=2.801396; effect48.175=1.883113; combinedOutsideMethod=-19.452342
+O5 effect47=3.206620; effect48.175=2.155506; combinedOutsideMethod=-13.819079
+combinedOutsideMethodWeighted=9.522321
+MCH_GORDON_CROSSCHECK
+Common g 2.5%, assets 1331.197, shares 50.778260=91.088451; effect_from_horizon=-2.902168
+Outside assets 1050=85.578396; effect=-5.510055
+Outside effective shares 48.175=90.202844; effect=4.624449; combined=-27.864124
+INVESTMENT_LOG_BRIDGE
+Common g4%=103.459054; effect_from_horizon=9.468436
+Assets1275=102.357874; effect=-1.101180
+Shares48.3=107.609829; effect=5.251955; combined=-10.457139
+O1 combined=-21.313720
+O2 combined=-12.235658
+O3 combined=0.613610
+O4 combined=-9.133975
+O5 combined=-5.028627

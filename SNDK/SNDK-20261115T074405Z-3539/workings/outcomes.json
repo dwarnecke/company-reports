@@ -1,0 +1,7 @@
+[
+  {"name": "HBF Platform", "probability": 0.10, "fair_value": 2113.45},
+  {"name": "Contracted Reset", "probability": 0.40, "fair_value": 1784.02},
+  {"name": "Capacity Rebalance", "probability": 0.35, "fair_value": 695.04},
+  {"name": "Contract Unwind", "probability": 0.10, "fair_value": 202.53},
+  {"name": "Execution Fracture", "probability": 0.05, "fair_value": 332.67}
+]

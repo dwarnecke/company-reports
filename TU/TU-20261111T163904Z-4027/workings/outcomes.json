@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated renewal",
+    "description": "TELUS retains Health and Digital while core telecom, savings and contracted AI infrastructure restore growth and deleverage the balance sheet.",
+    "probability": 0.24,
+    "fair_value": 22.65
+  },
+  {
+    "id": "O2",
+    "name": "Focused core",
+    "description": "TELUS sells a controlling or material interest in Health or Digital, applies proceeds to debt and focuses investment on core telecom.",
+    "probability": 0.29,
+    "fair_value": 18.0
+  },
+  {
+    "id": "O3",
+    "name": "Managed stagnation",
+    "description": "Core telecom remains viable but savings, deleveraging and platform recovery remain incomplete, producing prolonged low growth.",
+    "probability": 0.28,
+    "fair_value": 13.93
+  },
+  {
+    "id": "O4",
+    "name": "Competitive erosion",
+    "description": "Persistent competition, wholesale access and substitution erode core economics without a formal restructuring.",
+    "probability": 0.16,
+    "fair_value": 3.29
+  },
+  {
+    "id": "O5",
+    "name": "Financing break",
+    "description": "Funding access fails and TELUS enters default, distressed exchange, court protection or a materially dilutive rescue.",
+    "probability": 0.03,
+    "fair_value": 0.0
+  }
+]

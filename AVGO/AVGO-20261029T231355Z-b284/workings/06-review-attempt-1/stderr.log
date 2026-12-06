@@ -1,0 +1,2 @@
+2026-10-29T23:55:10.564198Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\AVGO-20261029T231355Z-b284\review_check.ps1:
+$splitWeighted=$interestWeighted+[decimal]0.07*([decimal]$recomputed['O7'].PerShare-[decimal]$recomputed['O3'].PerShare)

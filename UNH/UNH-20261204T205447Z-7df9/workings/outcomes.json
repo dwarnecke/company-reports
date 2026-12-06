@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Repair", "probability": 0.55, "fair_value": 392.78},
+  {"name": "Medicare Rebase", "probability": 0.20, "fair_value": 257.82},
+  {"name": "Enforced Unbundling", "probability": 0.15, "fair_value": 295.76},
+  {"name": "Capitation Adoption", "probability": 0.08, "fair_value": 465.14},
+  {"name": "Holding Distress", "probability": 0.02, "fair_value": 0.00}
+]

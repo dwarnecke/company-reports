@@ -1,0 +1,6 @@
+2026-12-04T20:54:50.811380Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:54:50.826246Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:56:54.393777Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:59:25.836811Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:04:00.862135Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:35.892710Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

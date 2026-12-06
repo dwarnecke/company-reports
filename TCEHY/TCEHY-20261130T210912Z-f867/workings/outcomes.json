@@ -1,0 +1,7 @@
+[
+  {"name": "Core Adaptation", "probability": 0.55, "fair_value": 67.35},
+  {"name": "Workflow Platform", "probability": 0.20, "fair_value": 75.46},
+  {"name": "Compute Rationing", "probability": 0.15, "fair_value": 58.55},
+  {"name": "Distribution Bypass", "probability": 0.09, "fair_value": 43.17},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

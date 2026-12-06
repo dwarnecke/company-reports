@@ -1,0 +1,7 @@
+2026-11-15T05:34:32.947393Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BE\BE-20261115T041723Z-11f6\workings\04-refute-audit.ps1:
+        $rows += [pscustomobject]@{
+            Period=$t; EndDate=$periodDates[$t-1]; Revenue=$revenue; EBITDA=$ebitda; EBIT=$ebit; Interest=$interest; Tax=$tax;
+            NetIncome=$netIncome; DA=$da; Capex=$capex; WCInvestment=$wcInvestment; OtherReinvestment=$otherReinvestment;
+            NetInvestment=$netInvestment; NetBorrowing=$netBorrowing; OwnerCash=$ownerCash; Debt=$debt; IC=$ic;
+            NOL=$nolTotal; PreNOL=$preNol; PostNOL=$postNol; DiscountFactor=$discountFactor; PV=$pv
+        }

@@ -1,0 +1,199 @@
+# QNT weigh — Quantinuum Inc.
+
+**Valuation date:** November 24, 2026, read from the shell.  
+**Convention:** **(S)** = sourced historical fact or disclosed target; **(D)** = derived; **(J)** = judgment. Probabilities are judgments, not model outputs. No revenue, margin, reinvestment, financing, terminal-growth or valuation figures are set in this stage.
+
+## Conclusion
+
+Five mutually exclusive outcomes best capture Quantinuum’s possible operating futures:
+
+- **Platform leader:** commercially useful quantum computing arrives and Quantinuum’s QCCD/full-stack approach captures meaningful economics.
+- **Sovereign specialist:** broad utility remains delayed or narrow, but Quantinuum remains technically relevant and survives through government, national-laboratory and specialist scientific demand.
+- **Software survivor:** QCCD hardware loses, but hardware-agnostic software, workflows and cybersecurity products become an independent business.
+- **Modality displaced:** quantum computing advances, but rival architectures or hyperscalers capture the economics; Quantinuum survives only as a rationalized specialist.
+- **Capital failure:** technical or commercial failures exhaust the company’s ability to finance a viable program, leading to restructuring or liquidation.
+
+The highest probability is assigned to **Sovereign specialist, 0.35 (J)**. It requires continuation of demand already visible in government work, RIKEN, research contracts and remaining performance obligations, but does not require either broad economic quantum advantage or decisive QCCD leadership.
+
+**Platform leader receives 0.20 (J)** because the technical evidence is credible, but success requires several dependent events: scaled error correction, integrated Sol and Apollo delivery, repeatable customer advantage, manufacturable system economics and durable customer captivity.
+
+**Software survivor receives 0.10 (J)**. The company expressly designed parts of its software stack for other hardware and acknowledges that a hardware failure could force a software pivot. However, it does not disclose standalone software revenue, retention or contribution margin.
+
+**Modality displaced receives 0.20 (J)** because superconducting and neutral-atom systems have published below-threshold error-correction results, IBM targets a fault-tolerant system in the same period as Apollo, and hyperscalers control important customer interfaces. This outcome assumes Quantinuum retains enough IP, services or research work to remain a going concern.
+
+**Capital failure receives 0.15 (J)**. Current cash makes near-term failure unlikely, but Quantinuum says it will require substantial additional capital, has no demonstrated commercial-scale manufacturing process and could fail if prolonged development does not produce economically useful demand.
+
+The probabilities total **1.00 (D)**. The calculation is recorded in `02-weigh-probabilities.ps1` and begins with a known decimal-arithmetic check.
+
+## What the competing views emphasize
+
+Analyst questions on the third-quarter call concentrated on the matters that actually separate the outcomes: error-correction overhead; Sol-to-Apollo subsystem integration; which customers drive demand; hyperscaler economics; and whether Nexus organizations convert into on-premises or larger commercial relationships. Management responded that Sol’s transport control had been tested on returned hardware, customer engagements were becoming longer and larger, and Nexus was “sticky,” but did not disclose customer retention, production-workload economics or channel revenue sharing. [S4]
+
+Management’s central thesis is that high physical and logical fidelity, all-to-all connectivity and coordinated hardware/software development give Quantinuum a multiyear lead that commercial agreements will reinforce. Its strongest evidence is successive Helios error-correction results, Sol subsystem work, growing Nexus activity and multigenerational customer agreements. Management’s own forward-looking statement warns that the experimental results may not scale, integrate or replicate in commercial use. [S4, S5]
+
+Secondary analyst coverage identified the same optimistic thesis—technical quality and a path to fault tolerance—while revisions to valuation opinions were driven largely by sector multiples. Those reports were treated only as leads. Their price targets, consensus estimates, stock-price comparisons and reported valuation multiples received no weight in defining outcomes or probabilities. The summaries were AI-assisted and are not substitutes for the underlying research. [S17]
+
+Public investor discussion similarly highlighted cash burn, dilution and whether the IPO-related accounting loss obscures the underlying economics. The primary filing confirms that much of the reported loss was equity compensation, but also shows substantial operating cash consumption, capital expenditure and a stated future need for capital. The proposition that the loss is merely an accounting one-off is therefore rejected. [S1]
+
+## Evidence bearing on the research-stage open questions
+
+### Commercial quantum advantage
+
+There is not yet evidence of repeatable customer economic advantage.
+
+Quantinuum reports strong experimental performance and longer customer commitments, but says many customer engagements remain pilots, proofs of concept or research collaborations that may never become recurring production deployments. It also cautions that technical milestones may not translate into sustainable demand or profitability. [S1, Risk Factors “If we fail to attract new customers…” and “We are in our growth stage…”]
+
+DARPA advanced Quantinuum and ten other architectures to QBI Stage B. That establishes that the concept was sufficiently compelling for detailed plan review, not that utility has been demonstrated. DARPA explicitly says multiple, one or no participants may ultimately demonstrate an industrially useful path. [S6]
+
+GAO says the direct economic advantage of quantum computing remains unclear and describes DARPA’s test as whether computational value exceeds cost by 2033. NIST says current systems are used mainly for scientific exploration and as test beds. These independent government assessments conflict with any claim that application-level commercial utility has already been settled. [S7, S8]
+
+### Roadmap and technical scaling
+
+The technical evidence is stronger than the commercial evidence.
+
+Quantinuum reported an experimental logical-fidelity result on Helios and exponential suppression as code distance increased. A Sandia scientist who was not part of the study described it as meaningful risk reduction, but the company cautioned that the result may not scale, integrate or reproduce commercially. [S5]
+
+Management says Sol remains scheduled for the second half of 2027 and that returned trap hardware validated the transport-control design at Sol scale. Cryogenic, optical, manufacturing and full-system integration work nevertheless remains. Apollo is still a planned 2029 system rather than a delivered product. [S4, pp. 3 and 11–14]
+
+Competition is technically credible:
+
+- Google’s Willow work demonstrated error suppression improving as a superconducting surface code increased in size. [S13]
+- A peer-reviewed neutral-atom experiment used reconfigurable arrays and repeated error correction to demonstrate below-threshold operation. [S14]
+- IBM targets its Starling fault-tolerant system for 2029 and reports progress in couplers, modular cryogenics, decoding and control electronics, while acknowledging further reliability and integration work. [S12]
+- DARPA’s Stage B cohort spans trapped ions, superconducting, neutral atoms, photonics and several silicon approaches. [S6]
+
+These are not directly comparable application benchmarks, but they show that Quantinuum’s modality has not already won.
+
+### Contract conversion and customer captivity
+
+Enforceable remaining performance obligations were **$149.4 million (S)** at September 30, 2026. Management’s recognition schedule can change with execution and contract modifications, and RPO does not establish cash collection or contract margin. [S1, Note 13]
+
+The company reported **215 Nexus organizations and tenfold growth in submitted jobs (S)** through August 2026. Those figures show engagement, but neither paying-customer count, renewal rate, net revenue retention nor usage revenue was disclosed. Management called Nexus highly sticky because applications bind to programming languages and libraries; that claim remains unverified by cohort data. [S4, pp. 4 and 17; S11]
+
+The RIKEN relationship supplies stronger evidence of continued specialist demand: an installed system was upgraded, the work is supported by Japan’s NEDO program, and the parties plan additional hybrid quantum/HPC research and a possible Japanese fault-tolerant system. The announced industrial services and data-center connection remain plans, not demonstrated commercial demand. [S10]
+
+### System economics, manufacturing and financing
+
+Quantinuum has not disclosed build cost, installation cost, yield, uptime, support burden, systems-per-year capacity or contribution margin for a representative system. The filing says the company has not fully validated a high-volume manufacturing process and may fail if it cannot overcome manufacturing hurdles. [S1, Risk Factors “Our trapped-ion quantum computing approach…”]
+
+At September 30, 2026, cash was **$1.936 billion (S)**. Nine-month operating cash outflow was **$229.9 million (S)** and capital expenditure was **$64.7 million (S)**. The balance sheet therefore provides a substantial development buffer, but the company says it will require additional capital and that unavailable financing could force it to delay, limit or reduce development. [S1, balance sheet, cash-flow statement and Liquidity and Capital Resources]
+
+The CHIPS award offers up to **$100 million (S)** for eligible project costs, subject to milestones, compliance obligations and possible clawback; nothing had been drawn at September 30. It supports development but is not unrestricted liquidity or an exclusive commercial advantage. [S1, Note 11 and MD&A “U.S. Government Transaction”]
+
+IonQ provides only a qualified capital-intensity comparable because its financial statements now include an acquired foundry business. Nevertheless, its filing also describes continuing large losses and a strategy of verticalizing manufacturing, reinforcing that scale-up capital and manufacturing control are industry-wide issues rather than unique Quantinuum advantages. [S15]
+
+### Moat boundary
+
+The outcome split preserves the research-stage moat assessment:
+
+- **Platform leader** assumes the existing DRS license, QCCD patents/know-how and Nexus workflow captivity become economically relevant and remain so beyond period 10.
+- **Sovereign specialist** assumes those barriers preserve technical relevance but do not overcome concentrated buyer power or establish a structural long-run moat.
+- **Software survivor** assumes the research-stage software/workflow captivity moat holds even though the hardware moats fail.
+- **Modality displaced** assumes both hardware relevance and software captivity fail; the company has no moat beyond period 10.
+- **Capital failure** assumes the barriers have no going-concern value, though patents, software or equipment may retain liquidation value.
+
+No new moat is introduced. AERO’s six-year supply exclusivity is useful during development but expires too early to support a period-10 moat. Cash, spending, technical quality and market growth are not treated as moats.
+
+## Probability limitations
+
+The probabilities are scenario judgments rather than frequencies estimated from a comparable-company dataset. No listed pure-play quantum company has completed the transition Quantinuum is attempting.
+
+The largest missing evidence is:
+
+- independently reproduced customer cost, speed or accuracy advantage;
+- retention, paid usage and expansion by customer cohort;
+- standalone software and cybersecurity revenue;
+- representative system contribution margin and uptime;
+- manufacturing capacity, yield and cost;
+- comparable application-level benchmarks across modalities;
+- the outcome of DARPA’s independent Stage B/C reviews;
+- financing requirements through integrated Apollo delivery.
+
+The evidence also has an asymmetry: management publishes detailed technical progress but limited commercial unit economics. Conversely, independent government sources are appropriately cautious but cannot establish that Quantinuum will fail. The probabilities retain both upside and downside rather than treating either set of evidence as dispositive.
+
+## Source record
+
+All sources were retrieved **November 24, 2026**.
+
+- **S1 — SEC, [Quantinuum Inc. Form 10-Q for the quarter ended September 30, 2026](https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm), filed November 9, 2026:** financial statements; Notes 2, 9, 11, 13 and 16–18; MD&A pp. 34–44; Risk Factors pp. 49–108, particularly “We are in our growth stage,” “Quantum computing may never achieve commercially relevant quantum advantage,” competition, manufacturing, cloud-provider and financing risks.
+- **S2 — SEC, [Quantinuum final IPO prospectus, Form 424B4](https://www.sec.gov/Archives/edgar/data/2110105/000162828026041003/quantinuum-424b4.htm), filed June 5, 2026:** Risk Factors pp. 34–85; Business pp. 150–173, including software architecture and Quantum Origin; audited Note 14, F-29–F-30.
+- **S3 — SEC Exhibit 99.1, [Quantinuum Reports Third Quarter 2026 Results](https://www.sec.gov/Archives/edgar/data/2110105/000162828026071000/q32026earningspressrelease.htm), November 5, 2026:** operating highlights and financial appendices.
+- **S4 — Quantinuum/FactSet, [Q3 2026 Earnings Call corrected transcript](https://quantinuum.gcs-web.com/static-files/a15ce86a-3077-4bc1-acf4-604b5d2aad88), November 5, 2026:** pp. 3–7 management presentation and pp. 9–17 analyst questions on roadmap, commercial demand, cloud economics and Nexus.
+- **S5 — Quantinuum, [Quantinuum Breaks Error-Correction World Record by 10x](https://www.quantinuum.com/press-releases/quantinuum-breaks-error-correction-world-record-by-10x-validating-its-leading-path-to-fault-tolerant-quantum-computing-by-2029), October 19, 2026:** reported experiment and “Forward-Looking Statements.”
+- **S6 — DARPA, [Quantum Benchmarking Initiative: Stage B Selection](https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/stage-b-selection), November 6, 2025:** Stage B purpose, selection standard, architecture list and qualification that multiple, one or no participants may succeed.
+- **S7 — U.S. GAO, [GAO-26-107759, Quantum Computing: Updating the National Strategy Could Promote U.S. Leadership](https://files.gao.gov/reports/GAO-26-107759/index.html), March 18, 2026:** Background; “Goals, Subordinate Objectives, and Performance Measures,” including direct economic advantage and DARPA’s 2033 utility-scale test.
+- **S8 — NIST, [Quantum Computing Explained](https://www.nist.gov/quantum-information-science/quantum-computing-explained), updated May 28, 2026:** “Qubit Contenders” and “Where are we headed?”
+- **S9 — QED-C, [2026 Market Forecast: Quantum Computing](https://quantumconsortium.org/publication/2026-market-forecast-quantum-computing/), April 2026:** market summary, application mix, government dependence and quantum-winter survey. These are consortium estimates and survey responses, not audited market facts.
+- **S10 — Quantinuum and RIKEN, [Expand Partnership to Accelerate the Commercialization of Quantum-AI Hybrid Supercomputing in Japan](https://quantinuum.gcs-web.com/node/7511/pdf), November 10, 2026:** pp. 1–2, installed-system upgrade, NEDO support, research projects and planned collaboration.
+- **S11 — Quantinuum, [Nexus Roadmap for the Fault-Tolerant Quantum Era](https://quantinuum.gcs-web.com/node/7416/pdf), November 5, 2026:** pp. 1–2, activity measures, roadmap, example uses and Oracle integration.
+- **S12 — IBM, [Tracking progress on the path to IBM Quantum Starling](https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling), November 11, 2026:** introduction, coupler progress and “Modular cryogenics and wiring.”
+- **S13 — Google Research, [Making quantum error correction work](https://research.google/blog/making-quantum-error-correction-work/), December 9, 2024:** “Error-corrected qubits that get better as they get bigger,” linked to the Nature result.
+- **S14 — Nature, [A fault-tolerant neutral-atom architecture for universal quantum computation](https://www.nature.com/articles/s41586-025-09848-5), volume 649, 2026:** abstract and “Below-threshold performance.”
+- **S15 — SEC, [IonQ Form 10-Q for the quarter ended September 30, 2026](https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm):** SkyWater acquisition note, segment information and MD&A overview of commercialization, manufacturing and continuing losses.
+- **S16 — Quantinuum, [Quantum Origin product page](https://www.quantinuum.com/products-solutions/quantum-origin):** “Partner with us today” and “How Quantum Origin works,” including disclosed Honeywell, Fornetix, Thales, Keyfactor and Senetas relationships. This is vendor evidence, not customer-revenue evidence.
+- **S17 — Investing.com, [BTIG initiates Quantinuum coverage](https://ca.investing.com/news/stock-market-news/btig-initiates-quantinuum-stock-coverage-with-buy-rating-on-quantum-edge-93CH-4951966), November 12, 2026, and [BofA cuts Quantinuum target on sector multiple compression](https://ph.investing.com/news/stock-market-news/bofa-cuts-quantinuum-stock-price-target-on-sector-multiple-compression-93CH-2685510), November 9, 2026:** secondary, AI-assisted analyst summaries used only to identify issues for primary-source verification.
+- **S18 — Local calculation record, `02-weigh-probabilities.ps1`:** decimal arithmetic check and probability sum.
+
+## Outcomes
+
+| ID | Name (two or three words) | Operating path | Probability | Rationale (evidence for and against) | Resolved by (the event or date that will settle it) |
+|---|---|---|---:|---|---|
+| O1 | **Platform leader** | Sol and Apollo deliver commercially useful, fault-tolerant workloads; enterprise and government pilots become recurring production use; cloud, on-premises systems and Nexus reinforce one another; QCCD/IP and workflow captivity protect economics. | **0.20 (J)** | **For:** strong experimental fidelity and error correction; Sol transport progress; enforceable RPO; growing Nexus activity; multigenerational agreements; DARPA Stage B. **Against:** no disclosed customer ROI or system economics; Apollo remains an integrated roadmap; experimental results may not scale; IBM, Google and neutral-atom competitors have credible technical paths. [S1, S4–S7, S11–S14] | Sol delivery and customer acceptance in the **second half of 2027 (S management target)**, followed by independently reproducible application advantage, recurring production renewals and Apollo commercial deployment around **2029 (S management target)**. |
+| O2 | **Sovereign specialist** | Broad advantage remains narrow or delayed, but Quantinuum remains a respected provider of premium systems, access, research and hybrid computing to governments, national laboratories, universities and selected chemistry/materials customers. Revenue stays procurement-led, concentrated and non-linear. | **0.35 (J)** | **For:** this extends observable RIKEN/NEDO, government and research demand without requiring broad adoption; NIST expects systems to remain concentrated in computing centers, laboratories and universities; contracted demand provides visibility. **Against:** procurement can be subsidized, slow and concentrated; RPO has uncertain timing and margin; QED-C identifies government dependence as a structural vulnerability. [S1, S7–S10] | Conversion and renewal of current RPO and sovereign agreements through **2027–2030 (J resolution window)**; additional system deployments and research contracts without independently demonstrated broad commercial ROI would confirm this path. |
+| O3 | **Software survivor** | QCCD hardware loses relative relevance, but Nexus, TKET, InQuanto, Quantum Origin and reusable workflow/IP products operate across third-party hardware or security infrastructure. Hardware spending is reduced and the company becomes software/application-led. | **0.10 (J)** | **For:** the prospectus says the software stack is designed for multiple hardware platforms; TKET supports other hardware; Quantum Origin has named OEM/infrastructure partners; the 10-Q expressly identifies a software pivot if trapped-ion hardware loses. **Against:** standalone software revenue, paid users, retention and margins are undisclosed; Nexus activity is primarily linked to Quantinuum hardware; open-source and hyperscaler tools may prevent captivity. [S1, S2, S11, S16] | QCCD relative underperformance coupled with separately disclosed recurring software/security revenue, third-party-hardware usage and retention by approximately **2029–2030 (J)**. Failure to establish those independent economics sends the company to O4 or O5. |
+| O4 | **Modality displaced** | Quantum computing develops, but superconducting, neutral-atom, photonic, other trapped-ion or hyperscaler-controlled platforms win on useful performance, cost or distribution. Quantinuum rationalizes hardware and survives as a smaller research, licensing, support or strategic-partner business without durable excess returns. | **0.20 (J)** | **For:** viable competing error-correction results exist; IBM targets the same fault-tolerance period; hyperscalers have greater resources and control customer interfaces; Quantinuum acknowledges its architecture could become commercially inferior. **Against:** Quantinuum’s current fidelity and integrated stack may remain differentiated, and architecture leadership is not yet settled. [S1, S6, S12–S15] | Comparable application-level benchmarks, customer procurement choices and delivered competitor fault-tolerant systems during **2027–2030 (J)**; sustained loss of Quantinuum renewals or unfavorable platform/channel positioning would confirm displacement. |
+| O5 | **Capital failure** | Roadmap, integration, manufacturing or customer-conversion failures leave no financeable operating path. Development is materially curtailed, followed by restructuring, strategic asset disposal or liquidation. | **0.15 (J)** | **For:** no commercial-scale manufacturing process or broad advantage has been established; the company expects further losses and says substantial additional capital will be required; prolonged delays could exhaust capital. **Against:** substantial current cash, no funded debt, enforceable RPO, government support and saleable technical assets reduce near-term failure risk. [S1, S6–S8, S15] | Material Sol/Apollo failure or abandonment, cancellations and non-renewals, inability to obtain required financing, a going-concern warning, restructuring filing or liquidation decision. |
+
+## Assumptions
+
+| ID | Driver (revenue, costs, reinvestment, financing, moat beyond period 10) | What the outcome assumes | Evidence and comparables, cited |
+|---|---|---|---|
+| O1 | Revenue | Pilots and research engagements convert into recurring production workloads; cloud, on-premises hardware, support and applications expand together rather than remaining dependent on isolated system deliveries. | RPO and longer multigenerational commitments support conversion, but the filing warns that pilots may not recur. Nexus activity is engagement evidence, not revenue evidence. [S1, S4, S11] |
+| O1 | Costs | Scaled systems preserve fidelity while build, deployment, uptime and support economics improve sufficiently for useful workloads to earn positive contribution economics. | No representative system margin is disclosed. Quantinuum identifies manufacturability and cost as critical; IBM’s modular-integration work and IonQ’s manufacturing investment show the industry-wide burden. [S1, S12, S15] |
+| O1 | Reinvestment | Quantinuum sustains intensive hardware, error-correction, manufacturing, software and application investment through Apollo and later generations without losing execution focus. | R&D is the company’s largest continuing investment; Sol, Apollo and Nexus require coordinated subsystem and software progress. [S1, S4, S11] |
+| O1 | Financing | Existing liquidity and eligible government support bridge key development milestones; additional capital, if needed, remains available without forcing a damaging program reduction. | Current cash is substantial, but management says additional capital will be needed and may be dilutive or unavailable. CHIPS funding is restricted and conditional. [S1] |
+| O1 | Moat beyond period 10 | The research-stage DRS license and QCCD patents/know-how remain relevant, while Nexus workflow continuity becomes demonstrated customer captivity. AERO exclusivity is not assumed to last beyond period 10. | This uses existing research moats, not a new moat. It holds only if QCCD remains competitive and customers renew because accumulated workflows and IP are costly to move. [S1, S2, S11] |
+| O2 | Revenue | Government, sovereign, laboratory and specialist scientific procurement continues even without broad enterprise quantum advantage; revenue remains lumpy and concentrated around systems, access and research milestones. | Government demand, RIKEN/NEDO and RPO support the path. NIST expects centralized laboratory/computing-center use, while QED-C identifies government dependence as a vulnerability. [S1, S8–S10] |
+| O2 | Costs | Bespoke deployment, technical support and continuing research keep the fixed-cost base high; selected contracts can be economically useful without producing platform-scale operating leverage. | The filing identifies personnel, depreciation, infrastructure and support as cost-of-revenue components and does not disclose contract margins. [S1, MD&A “Costs and Expenses”] |
+| O2 | Reinvestment | Investment is prioritized around contracted sovereign systems, scientific use cases, reliability and incremental roadmap progress rather than a rapid mass-market build-out. | The RIKEN work and CHIPS program are project- and milestone-led; NIST and GAO describe continued research infrastructure as a central industry setting. [S1, S7, S8, S10] |
+| O2 | Financing | Procurement receipts, grants, strategic collaborations and later external capital keep the specialist program funded; shareholders may absorb dilution because the business is not yet self-financing. | Government support is material but conditional. The company expects to use equity, debt or collaborations until significant commercial revenue is available. [S1] |
+| O2 | Moat beyond period 10 | DRS/IP and engineering know-how preserve technical credibility, but no structural period-10 moat is assumed because sovereign buyers retain bargaining power and rival modalities remain available. | The barriers come from the research list, but their durability remains outcome-dependent. Concentrated customers and subsidized rivals argue against durable excess economics. [S1, S2, S6] |
+| O3 | Revenue | Paid software, orchestration, chemistry/application tools and cybersecurity products become independent of Quantinuum QPU adoption and obtain recurring customers through third-party hardware and OEM channels. | The prospectus describes hardware-agnostic tooling and Quantum Origin deployment through OEM and infrastructure partners. No standalone revenue is disclosed. [S2, S16] |
+| O3 | Costs | Hardware and bespoke manufacturing expenditure is reduced; the smaller company supports software engineering, security certification, integrations and customer success. The pivot is not assumed to be costless. | The 10-Q says an architecture failure could force a software pivot that may not succeed. Existing full-stack interdependencies make separation difficult. [S1, Risk Factors pp. 56–57] |
+| O3 | Reinvestment | Capital is redirected to interoperability, reusable libraries, third-party back ends, security products and migration of existing customer workflows. | TKET is available for other hardware, and the software stack was designed for multiple platforms; Nexus’s current roadmap remains closely linked to Quantinuum generations. [S2, S11] |
+| O3 | Financing | Current liquidity and possibly a strategic partner finance the transition; the eventual software business requires less hardware capital but must absorb restructuring and customer-transition costs. | Current cash creates optionality, but the company warns that changing technology approach requires capital it may not obtain. [S1] |
+| O3 | Moat beyond period 10 | The research-stage “stable software interfaces and reusable workflows” moat becomes real: customers retain Quantinuum tools because migration would sacrifice domain IP, integrations or validated processes. Hardware moats fail. | This is explicitly the research moat holding under a hardware-loss future. Evidence is presently limited to architecture design, usage and partner examples; retention is undisclosed. [S2, S4, S11, S16] |
+| O4 | Revenue | Own-QPU contracts and associated software usage erode as customers choose rival systems or hyperscaler stacks; residual research, licensing, service and support revenue stabilizes a smaller going concern. | Quantinuum acknowledges that competing architectures and cloud providers could make its offerings obsolete or exclude it from customers. [S1, Risk Factors pp. 56 and 60–62] |
+| O4 | Costs | Management closes or scales back uneconomic programs, impairs obsolete assets and reduces the fixed hardware organization enough to avoid immediate insolvency, but no attractive operating margin is assumed. | Rapid obsolescence can require impairment and additional capex; full-stack interdependencies make retrenchment expensive. [S1] |
+| O4 | Reinvestment | Spending is limited to maintaining valuable IP, contractual obligations and selected partner programs; leadership-scale hardware development is abandoned or shared with a strategic partner. | IBM, Google, neutral-atom developers and other DARPA participants provide credible alternative paths. [S6, S12–S14] |
+| O4 | Financing | Strategic capital, asset sales, licensing or highly dilutive financing permits continued operation; financing terms reflect weak competitive position. | The company identifies collaborations and external capital as possible funding sources and warns that financing can be dilutive or unavailable. [S1] |
+| O4 | Moat beyond period 10 | No moat is assumed. QCCD intellectual property loses commercial relevance and software portability prevents meaningful customer captivity. | The research moats are explicitly outcome-dependent; alternative architectures and hyperscaler bargaining power are the end conditions identified in research. [S1, S2] |
+| O5 | Revenue | Existing pilots, RPO or research arrangements fail to convert sufficiently, contracts are cancelled or not renewed, and no production demand capable of supporting the organization emerges. | The filing says pilot revenue may be non-recurring, contracts can be modified and technical milestones may not create sustainable demand. [S1] |
+| O5 | Costs | Technical delays, integration failures, supplier dependence and system-support obligations keep cash costs high until operations are curtailed; restructuring and wind-down costs replace going-concern expenses. | Quantinuum lists transport, photonics, cryogenics, modularity, manufacturing, uptime and supplier risks. [S1, Risk Factors pp. 56–60] |
+| O5 | Reinvestment | Development spending either consumes available resources without reaching a financeable milestone or is cut below the level needed to keep the roadmap competitive. | Management says development requires continued heavy investment and that insufficient financing may force a substantial reduction. [S1] |
+| O5 | Financing | Additional equity, debt, government or strategic capital is unavailable on acceptable terms; restructuring, asset disposal or liquidation follows. | Quantinuum explicitly says substantial additional capital will be required and cannot be assured. Current cash and the CHIPS award delay rather than eliminate this risk. [S1] |
+| O5 | Moat beyond period 10 | No going-concern moat exists. IP, software, licenses and equipment may have recovery value, but barriers do not support an operating franchise. | DRS and other licenses can be terminable or difficult to transfer; patents and know-how have value only if commercially relevant and enforceable. [S1, S2] |
+
+## Possibilities
+
+| Possibility | Evidence, cited | Result (drives ID, conditions ID, or rejected) and why |
+|---|---|---|
+| Quantinuum achieves broad, recognized economic quantum advantage before rivals | Helios error correction, Sol subsystem work, DARPA Stage B, Nexus use and multigenerational agreements support plausibility; GAO and NIST say utility remains unsettled. [S4–S8, S11] | **Drives O1.** It is the distinct cause of platform leadership, not merely a more optimistic version of specialist demand. |
+| Quantum utility remains narrow, but national programs continue buying systems and research | Government is already a material customer; RIKEN/NEDO supports an installed system and continuing work; government funds industry research despite unclear direct economic advantage. [S1, S7, S10] | **Drives O2.** Procurement-led survival is distinct from broad market success. |
+| Hardware-agnostic software and Quantum Origin succeed despite QCCD losing | The prospectus describes cross-hardware tools; Quantum Origin names OEM/infrastructure relationships; the filing acknowledges a possible software pivot. Standalone economics are undisclosed. [S1, S2, S16] | **Drives O3.** This is the research-stage software-captivity moat holding while hardware moats fail. |
+| A rival modality reaches useful fault tolerance first or at materially better cost | Google and neutral-atom work demonstrate competing below-threshold results; IBM targets a fault-tolerant system in the Apollo period; DARPA is assessing many architectures. [S6, S12–S14] | **Drives O4** if Quantinuum remains a rationalized going concern; **conditions O5** if no viable remnant can be financed. |
+| Hyperscalers control the customer interface and capture platform economics | Quantinuum says public-cloud partners compete with it, control billing and usage information, and can favor their own offerings. [S1, Risk Factors pp. 60–61] | **Conditions O1, O3 and O4.** Distribution terms affect which of the hardware or software moats can capture value, but hyperscaler involvement is not itself an operating outcome. |
+| Sol or Apollo misses its roadmap because subsystem integration or manufacturing fails | Sol transport testing is encouraging, but optics, cryogenics, integration and commercial manufacturing remain; the company cautions that the roadmap may be delayed or abandoned. [S1, S4, S5] | **Conditions O2 or O4** if the company retrenches successfully; **drives O5** if failure destroys customer support and financing. |
+| Current RPO converts on management’s schedule | RPO is enforceable but timing depends on management estimates and contract modifications; margin is undisclosed. [S1, Note 13] | **Conditions O1 and O2.** Conversion is evidence of demand, not a separate cause or outcome. |
+| Nexus activity proves customer captivity | Organizations and submitted jobs are growing, and management says workflows are sticky; paying users, retention and expansion are not disclosed. [S4, S11] | **Conditions O1 or drives O3** if captivity survives independent of QCCD. Failure of captivity conditions O2 or O4. |
+| Quantum Origin benefits from post-quantum-security urgency | Quantum Origin has named integration partners, while GAO documents the need for migration to post-quantum cryptography. Quantum Origin supplies entropy rather than replacing the whole migration stack, and no revenue is disclosed. [S16; GAO-27-108740 cited in the research stage] | **Conditions O3.** Security demand alone does not yet justify a separate outcome. |
+| Government support becomes an enduring competitive advantage | DARPA selection, CHIPS funding and sovereign partnerships provide capital, validation and customers, but programs are non-exclusive, milestone-dependent and restrictive. [S1, S6, S7, S10] | **Conditions O1 and O2; rejected as a standalone moat or outcome.** Subsidized competitors can receive similar support. |
+| CHIPS funding eliminates financing risk | The award is restricted, conditional and subject to withholding or clawback; no funds had been drawn at September 30. [S1] | **Rejected.** It reduces eligible project cost but does not eliminate financing or commercial risk. |
+| A recession or capital-market closure causes the downside | Quantinuum identifies macroeconomic weakness and capital-market volatility as risks to customer budgets and financing. [S1, Risk Factors pp. 54–55] | **Conditions O2, O4 and O5.** A broad shock is not an outcome; it changes the ability of each operating path to finance itself. |
+| A “quantum winter” reduces industry investment | QED-C reports government dependence and industry concern about an investment contraction, while respondents remain optimistic about their own firms. [S9] | **Conditions O2 and O5.** It is a market condition, not a company-specific outcome. |
+| Classical AI, HPC or other algorithms erase expected quantum advantages | Quantinuum acknowledges that classical and AI advances could reduce its addressable market; GAO says present experimental advantages may concern academic problems. [S1, S7] | **Conditions O2** if specialist research demand remains and **O5** if it destroys financeable demand. It is not a separate company outcome. |
+| DRS license loss or narrowing | The licensed technology is important, field-exclusive and perpetual unless terminated, but its scope, enforceability and continued relevance are uncertain. [S1, S2] | **Conditions O4 or O5.** License failure has the same operating consequences as architecture displacement or program failure and therefore is not split into another outcome. |
+| AERO exclusivity expires | The six-year exclusivity is time-boxed and does not extend beyond the valuation framework’s period 10. [S1, S2] | **Conditions O1, O2 and O4; rejected as a separate outcome.** Later manufacturing economics and alternative supply determine the consequence. |
+| Quantinuum is acquired by a hyperscaler, industrial company or competitor | The company has strategic relationships and valuable technical assets, but no verified sale process or bid was identified. | **Conditions O1, O3, O4 or O5; rejected as a separate outcome.** Acquisition is an ownership transaction that can occur under several operating causes, not an independent operating path. |
+| IPO stock compensation means the underlying business is already economically sound | Much of the GAAP loss was IPO-related equity compensation, but operating cash use, capex and future capital needs remain substantial. [S1] | **Rejected.** Accounting normalization does not establish unit economics, profitability or a separate future. |
+| Analyst targets, consensus estimates or current stock price imply outcome probabilities | Secondary coverage relies heavily on claimed technology leadership and sector valuation multiples. [S17] | **Rejected.** They are valuation opinions, not evidence of operating causes, and the stage rules expressly bar them from deciding outcomes or odds. |

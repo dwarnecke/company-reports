@@ -1,0 +1,7 @@
+[
+  {"name":"Foundry Breakout","probability":0.25,"fair_value":37.67},
+  {"name":"Internal IDM","probability":0.40,"fair_value":17.93},
+  {"name":"Fabless Pivot","probability":0.20,"fair_value":24.65},
+  {"name":"Franchise Erosion","probability":0.10,"fair_value":4.46},
+  {"name":"Financial Restructuring","probability":0.05,"fair_value":0.00}
+]

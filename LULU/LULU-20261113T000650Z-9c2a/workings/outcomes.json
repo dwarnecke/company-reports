@@ -1,0 +1,6 @@
+[
+  {"name": "Product Renewal", "probability": 0.24, "fair_value": 196.93},
+  {"name": "Global Rebalance", "probability": 0.36, "fair_value": 130.12},
+  {"name": "Managed Contraction", "probability": 0.28, "fair_value": 79.55},
+  {"name": "Brand Unwind", "probability": 0.12, "fair_value": 22.23}
+]

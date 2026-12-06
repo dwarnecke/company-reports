@@ -1,0 +1,100 @@
+REVIEW RECOMPUTATION
+Rate=0.0939 StubDays=42 ProbabilityTotal=1.00
+OpeningNetInvestment=-107.12876712328767123287671233 OpeningNetBorrowing=-74.403874315910379595220997467
+@{ID=O1; Prior=22.650522372; Recomputed=22.651133246; Effect=0.000610874; Rounded=22.65}
+@{ID=O2; Prior=17.994709517; Recomputed=17.995276468; Effect=0.000566951; Rounded=18.00}
+@{ID=O3; Prior=13.926156476; Recomputed=13.926707912; Effect=0.000551437; Rounded=13.93}
+@{ID=O4; Prior=3.287643927; Recomputed=3.288178125; Effect=0.000534198; Rounded=3.29}
+@{ID=O5; Prior=0.000000000; Recomputed=0.000000000; Effect=0.000000000; Rounded=0.00}
+@{ID=Weighted; Prior=15.079937971; Recomputed=15.080488870; Effect=0.000550899; Rounded=15.08}
+TERMINAL CHECKS
+@{ID=O1; Investment=1351.654894; OwnerCash=3356.456044; TerminalValue=52526.698654; TerminalPV=21409.369744; ExplicitPV=14782.163848; PerShare=22.651133246}
+@{ID=O2; Investment=1062.575580; OwnerCash=2666.430109; TerminalValue=38700.001579; TerminalPV=15773.742956; ExplicitPV=12884.614369; PerShare=17.995276468}
+@{ID=O3; Investment=856.746448; OwnerCash=2054.536546; TerminalValue=27801.577073; TerminalPV=11331.651489; ExplicitPV=10743.761914; PerShare=13.926707912}
+@{ID=O4; Investment=0.000000; OwnerCash=373.046574; TerminalValue=3972.806963; TerminalPV=1619.277346; ExplicitPV=3242.994860; PerShare=3.288178125}
+CHANGED SCHEDULE LINES
+OUTCOME O1
+@{P=1; End=2027-11-11; Interest=1514.223; NetIncome=955.832; NetBorrowing=-521.995; OwnerCash=1185.420; Debt=30763.601; InvestedCapital=44294.288; PV=1083.664}
+@{P=2; End=2028-11-11; Interest=1507.416; NetIncome=1301.579; NetBorrowing=-488.927; OwnerCash=1516.622; Debt=30274.674; InvestedCapital=43590.317; PV=1267.425}
+@{P=3; End=2029-11-11; Interest=1498.596; NetIncome=1723.999; NetBorrowing=-412.442; OwnerCash=1905.402; Debt=29862.232; InvestedCapital=42996.472; PV=1455.639}
+@{P=4; End=2030-11-11; Interest=1493.112; NetIncome=2250.446; NetBorrowing=-332.918; OwnerCash=2396.872; Debt=29529.314; InvestedCapital=42517.127; PV=1673.919}
+@{P=5; End=2031-11-11; Interest=1476.466; NetIncome=2529.721; NetBorrowing=-217.645; OwnerCash=2625.447; Debt=29311.669; InvestedCapital=42203.756; PV=1676.159}
+@{P=6; End=2032-11-11; Interest=1465.583; NetIncome=2815.900; NetBorrowing=-63.920; OwnerCash=2844.014; Debt=29247.749; InvestedCapital=42111.722; PV=1659.839}
+@{P=7; End=2033-11-11; Interest=1462.387; NetIncome=3099.791; NetBorrowing=114.895; OwnerCash=3049.258; Debt=29362.643; InvestedCapital=42277.150; PV=1626.862}
+@{P=8; End=2034-11-11; Interest=1468.132; NetIncome=3322.727; NetBorrowing=286.333; OwnerCash=3196.790; Debt=29648.976; InvestedCapital=42689.420; PV=1559.169}
+@{P=9; End=2035-11-11; Interest=1482.449; NetIncome=3582.546; NetBorrowing=811.646; OwnerCash=3225.562; Debt=30460.622; InvestedCapital=43858.050; PV=1438.159}
+@{P=10; End=2036-11-11; Interest=1523.031; NetIncome=3656.563; NetBorrowing=831.428; OwnerCash=3290.878; Debt=31292.050; InvestedCapital=45055.163; PV=1341.330}
+OUTCOME O2
+@{P=1; End=2027-11-11; Interest=1514.223; NetIncome=886.299; NetBorrowing=-595.445; OwnerCash=1148.192; Debt=30690.151; InvestedCapital=44188.533; PV=1049.631}
+@{P=2; End=2028-11-11; Interest=1503.817; NetIncome=1180.758; NetBorrowing=-558.744; OwnerCash=1426.509; Debt=30131.407; InvestedCapital=43384.038; PV=1192.118}
+@{P=3; End=2029-11-11; Interest=1491.505; NetIncome=1545.995; NetBorrowing=-3494.945; OwnerCash=1763.685; Debt=26636.462; InvestedCapital=39671.402; PV=1347.374}
+@{P=4; End=2030-11-11; Interest=1318.505; NetIncome=2196.808; NetBorrowing=-89.248; OwnerCash=2236.062; Debt=26547.214; InvestedCapital=39542.900; PV=1561.613}
+@{P=5; End=2031-11-11; Interest=1314.087; NetIncome=2354.374; NetBorrowing=18.157; OwnerCash=2346.388; Debt=26565.371; InvestedCapital=39569.043; PV=1498.000}
+@{P=6; End=2032-11-11; Interest=1314.986; NetIncome=2519.686; NetBorrowing=116.974; OwnerCash=2468.238; Debt=26682.345; InvestedCapital=39737.466; PV=1440.526}
+@{P=7; End=2033-11-11; Interest=1320.776; NetIncome=2596.460; NetBorrowing=231.935; OwnerCash=2494.449; Debt=26914.280; InvestedCapital=40071.412; PV=1330.857}
+@{P=8; End=2034-11-11; Interest=1332.257; NetIncome=2707.602; NetBorrowing=338.256; OwnerCash=2558.828; Debt=27252.536; InvestedCapital=40558.442; PV=1248.016}
+@{P=9; End=2035-11-11; Interest=1349.001; NetIncome=2872.478; NetBorrowing=669.251; OwnerCash=2578.123; Debt=27921.787; InvestedCapital=41522.048; PV=1149.490}
+@{P=10; End=2036-11-11; Interest=1382.128; NetIncome=2917.460; NetBorrowing=681.314; OwnerCash=2617.799; Debt=28603.101; InvestedCapital=42503.023; PV=1066.989}
+OUTCOME O3
+@{P=1; End=2027-11-11; Interest=1514.223; NetIncome=1070.129; NetBorrowing=-730.361; OwnerCash=1391.363; Debt=30555.235; InvestedCapital=43994.277; PV=1271.928}
+@{P=2; End=2028-11-11; Interest=1497.207; NetIncome=1192.034; NetBorrowing=-633.588; OwnerCash=1470.704; Debt=29921.647; InvestedCapital=43082.019; PV=1229.051}
+@{P=3; End=2029-11-11; Interest=1496.082; NetIncome=1325.607; NetBorrowing=-510.309; OwnerCash=1550.055; Debt=29411.338; InvestedCapital=42347.262; PV=1184.170}
+@{P=4; End=2030-11-11; Interest=1499.978; NetIncome=1486.348; NetBorrowing=-386.889; OwnerCash=1656.513; Debt=29024.449; InvestedCapital=41790.209; PV=1156.869}
+@{P=5; End=2031-11-11; Interest=1509.271; NetIncome=1629.037; NetBorrowing=-262.407; OwnerCash=1744.451; Debt=28762.042; InvestedCapital=41412.388; PV=1113.706}
+@{P=6; End=2032-11-11; Interest=1495.626; NetIncome=1776.723; NetBorrowing=-136.029; OwnerCash=1836.552; Debt=28626.013; InvestedCapital=41216.530; PV=1071.859}
+@{P=7; End=2033-11-11; Interest=1488.553; NetIncome=1902.265; NetBorrowing=-7.230; OwnerCash=1905.445; Debt=28618.784; InvestedCapital=41206.120; PV=1016.607}
+@{P=8; End=2034-11-11; Interest=1488.177; NetIncome=2023.259; NetBorrowing=138.777; OwnerCash=1962.221; Debt=28757.560; InvestedCapital=41405.935; PV=957.033}
+@{P=9; End=2035-11-11; Interest=1495.393; NetIncome=2253.697; NetBorrowing=494.447; OwnerCash=2036.226; Debt=29252.007; InvestedCapital=42117.853; PV=907.878}
+@{P=10; End=2036-11-11; Interest=1521.104; NetIncome=2267.569; NetBorrowing=499.691; OwnerCash=2047.791; Debt=29751.698; InvestedCapital=42837.322; PV=834.660}
+OUTCOME O4
+@{P=1; End=2027-11-11; Interest=1564.280; NetIncome=479.136; NetBorrowing=-1006.817; OwnerCash=921.962; Debt=30278.779; InvestedCapital=43596.228; PV=842.821}
+@{P=2; End=2028-11-11; Interest=1589.636; NetIncome=317.889; NetBorrowing=-1004.926; OwnerCash=759.883; Debt=29273.853; InvestedCapital=42149.307; PV=635.026}
+@{P=3; End=2029-11-11; Interest=1610.062; NetIncome=154.678; NetBorrowing=-1000.482; OwnerCash=594.718; Debt=28273.370; InvestedCapital=40708.785; PV=454.337}
+@{P=4; End=2030-11-11; Interest=1625.719; NetIncome=4.184; NetBorrowing=-947.439; OwnerCash=420.894; Debt=27325.931; InvestedCapital=39344.636; PV=293.942}
+@{P=5; End=2031-11-11; Interest=1639.556; NetIncome=-83.807; NetBorrowing=-874.335; OwnerCash=300.749; Debt=26451.597; InvestedCapital=38085.745; PV=192.007}
+@{P=6; End=2032-11-11; Interest=1653.225; NetIncome=-74.844; NetBorrowing=-796.085; OwnerCash=275.297; Debt=25655.512; InvestedCapital=36939.519; PV=160.670}
+@{P=7; End=2033-11-11; Interest=1667.608; NetIncome=7.149; NetBorrowing=-689.163; OwnerCash=310.262; Debt=24966.349; InvestedCapital=35947.243; PV=165.533}
+@{P=8; End=2034-11-11; Interest=1622.813; NetIncome=157.544; NetBorrowing=-461.690; OwnerCash=360.608; Debt=24504.659; InvestedCapital=35282.489; PV=175.879}
+@{P=9; End=2035-11-11; Interest=1592.803; NetIncome=382.918; NetBorrowing=0.000; OwnerCash=382.918; Debt=24504.659; InvestedCapital=35282.489; PV=170.729}
+@{P=10; End=2036-11-11; Interest=1592.803; NetIncome=373.047; NetBorrowing=0.000; OwnerCash=373.047; Debt=24504.659; InvestedCapital=35282.489; PV=152.050}
+OUTCOME O5
+@{P=1; End=2027-11-11; Interest=1720.708; NetIncome=-172.317; NetBorrowing=-1179.659; OwnerCash=346.530; Debt=30105.938; InvestedCapital=43347.366; PV=316.784}
+@{P=2; End=2028-11-11; Interest=2257.945; NetIncome=-1770.528; NetBorrowing=-1367.959; OwnerCash=-1168.862; Debt=28737.979; InvestedCapital=41377.741; PV=-976.805}
+VALIDATED JSON
+[
+    {
+        "id":  "O1",
+        "name":  "Integrated renewal",
+        "description":  "TELUS retains Health and Digital while core telecom, savings and contracted AI infrastructure restore growth and deleverage the balance sheet.",
+        "probability":  0.24,
+        "fair_value":  22.65
+    },
+    {
+        "id":  "O2",
+        "name":  "Focused core",
+        "description":  "TELUS sells a controlling or material interest in Health or Digital, applies proceeds to debt and focuses investment on core telecom.",
+        "probability":  0.29,
+        "fair_value":  18.00
+    },
+    {
+        "id":  "O3",
+        "name":  "Managed stagnation",
+        "description":  "Core telecom remains viable but savings, deleveraging and platform recovery remain incomplete, producing prolonged low growth.",
+        "probability":  0.28,
+        "fair_value":  13.93
+    },
+    {
+        "id":  "O4",
+        "name":  "Competitive erosion",
+        "description":  "Persistent competition, wholesale access and substitution erode core economics without a formal restructuring.",
+        "probability":  0.16,
+        "fair_value":  3.29
+    },
+    {
+        "id":  "O5",
+        "name":  "Financing break",
+        "description":  "Funding access fails and TELUS enters default, distressed exchange, court protection or a materially dilutive rescue.",
+        "probability":  0.03,
+        "fair_value":  0
+    }
+]

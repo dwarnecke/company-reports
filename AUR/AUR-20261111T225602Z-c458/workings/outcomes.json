@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "DaaS Flywheel",
+    "description": "Aurora converts carrier commitments into binding DaaS demand, industrializes reliable hardware at scale, and sustains high utilization while fading to sub-hurdle terminal returns.",
+    "probability": 0.28,
+    "fair_value": 1.71
+  },
+  {
+    "id": "O2",
+    "name": "Shared Platform",
+    "description": "Driverless trucking scales across multiple competing stacks, leaving Aurora viable but with limited distribution control, pricing power, and owner-cash margins.",
+    "probability": 0.24,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O3",
+    "name": "Corridor Niche",
+    "description": "Aurora remains viable on selected high-utilization corridors, but endpoint, support, insurance, or route economics prevent broad DaaS replication.",
+    "probability": 0.28,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Safety Reset",
+    "description": "A severe safety, cyber, recall, insurance, or enforcement event causes a multiyear deployment suspension and destroys common-equity value.",
+    "probability": 0.1,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Funding Failure",
+    "description": "Ordinary delays and cash burn exhaust workable financing before self-funding, leading to a distressed sale, restructuring, or liquidation.",
+    "probability": 0.1,
+    "fair_value": 0.0
+  }
+]

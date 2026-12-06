@@ -1,0 +1,7 @@
+[
+  {"name": "Selective Renewal", "probability": 0.45, "fair_value": 31.38},
+  {"name": "Integrated Awards", "probability": 0.20, "fair_value": 53.14},
+  {"name": "Network Erosion", "probability": 0.20, "fair_value": 4.27},
+  {"name": "JV Reset", "probability": 0.10, "fair_value": 19.61},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

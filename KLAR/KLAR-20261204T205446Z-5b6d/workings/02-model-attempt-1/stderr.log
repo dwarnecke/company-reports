@@ -1,0 +1,6 @@
+2026-12-04T21:34:43.759773Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:44.597987Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:45.553742Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:40:21.160630Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261204T205446Z-5b6d\workings\02-model-dcf.ps1:
+        $grossTax = [Math]::Max($minimumTax * ($rev / [decimal]4120), $pretax * $p.CashTaxRate * [decimal]$c.TaxFactor)
+        $shield = if ($pretax -gt 0) { [Math]::Min($remainingTaxShield, $grossTax * [decimal]0.35) } else { [decimal]0 }

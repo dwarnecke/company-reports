@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Converged Recovery",
+    "description": "Spectrum pricing and product migration, mobile and video bundling, Cox integration and completed network upgrades restore organic fixed-customer stability and lift owner cash.",
+    "probability": 0.18,
+    "fair_value": 686.08
+  },
+  {
+    "id": "O2",
+    "name": "Managed Harvest",
+    "description": "Fixed access declines mildly, but mobile, commercial services, cost removal and lower post-build capital spending preserve solvency and owner cash.",
+    "probability": 0.37,
+    "fair_value": 487.45
+  },
+  {
+    "id": "O3",
+    "name": "Access Displacement",
+    "description": "Fiber, fixed-wireless, satellite and mobile substitution drive persistent fixed-customer and fixed-revenue declines while defensive reinvestment prevents harvesting.",
+    "probability": 0.27,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O4",
+    "name": "Integration Breakdown",
+    "description": "Cox billing, provisioning, service, control or workforce conversion fails in P1\u2013P3, causing integration-specific losses and delayed synergies without restructuring.",
+    "probability": 0.13,
+    "fair_value": 196.36
+  },
+  {
+    "id": "O5",
+    "name": "Capital Restructuring",
+    "description": "Operating cash, liquidity and refinancing cannot cover claims and necessary reinvestment, causing creditor impairment or a control transfer with no common recovery.",
+    "probability": 0.05,
+    "fair_value": 0.0
+  }
+]

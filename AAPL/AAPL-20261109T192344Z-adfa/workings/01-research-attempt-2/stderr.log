@@ -1,0 +1,2 @@
+2026-11-09T19:49:08.536862Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AAPL\AAPL-20261109T192344Z-adfa\workings\01-research-aapl-baseline.ps1:
+        DilutedShares = [decimal]15242.853

@@ -1,0 +1,7 @@
+[
+  {"name": "Platform Capture", "probability": 0.40, "fair_value": 485.00},
+  {"name": "Competitive Compute", "probability": 0.35, "fair_value": 330.80},
+  {"name": "Contract Reset", "probability": 0.15, "fair_value": 287.04},
+  {"name": "Workflow Unbundling", "probability": 0.09, "fair_value": 229.48},
+  {"name": "Distressed Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

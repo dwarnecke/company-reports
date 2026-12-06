@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Learning platform",
+    "description": "Non-language subjects become a durable material second engine while the core language business compounds and owner-cash margins expand.",
+    "probability": 0.15,
+    "fair_value": 215.58
+  },
+  {
+    "id": "O2",
+    "name": "Language compounder",
+    "description": "The language franchise compounds through retained demand and compatible monetization while non-language subjects remain supplementary.",
+    "probability": 0.46,
+    "fair_value": 148.26
+  },
+  {
+    "id": "O3",
+    "name": "Reach ceiling",
+    "description": "Audience reach persists, but saturation or free-first economics cap conversion, growth, and owner-cash margins.",
+    "probability": 0.27,
+    "fair_value": 53.5
+  },
+  {
+    "id": "O4",
+    "name": "Franchise erosion",
+    "description": "AI substitution, competition, or product and brand damage erode core-language engagement and monetization without creditor failure.",
+    "probability": 0.11,
+    "fair_value": 23.51
+  },
+  {
+    "id": "O5",
+    "name": "Wind-down",
+    "description": "A catastrophic operating and funding failure leads to creditor-led liquidation in period 2 and zero common value.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Adaptive through-cycle operation",
+    "description": "Pulte adjusts price, pace, starts, options and land spending through a cyclical market without triggering a qualifying land, claims or financing break.",
+    "probability": 0.49,
+    "fair_value": 93.01
+  },
+  {
+    "id": "O2",
+    "name": "Active-adult share capture",
+    "description": "Del Webb and Explore community rollout converts controlled land and aging-buyer demand into sustained active-adult mix and share gains.",
+    "probability": 0.2,
+    "fair_value": 114.69
+  },
+  {
+    "id": "O3",
+    "name": "High-cost land reset",
+    "description": "Affordability and resale competition make owned and optioned land uneconomic, forcing incentives, impairments, abandonment and lower reinvestment.",
+    "probability": 0.24,
+    "fair_value": 70.26
+  },
+  {
+    "id": "O4",
+    "name": "Construction-claims disruption",
+    "description": "Long-tail construction or site defects create material adverse reserve development and remediation costs while the company remains solvent.",
+    "probability": 0.05,
+    "fair_value": 86.07
+  },
+  {
+    "id": "O5",
+    "name": "Capital restructuring",
+    "description": "A housing, credit, claims or operating shock prevents ordinary refinancing or payment and impairs the existing common claim.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

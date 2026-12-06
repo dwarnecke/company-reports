@@ -1,0 +1,7 @@
+[
+  {"name": "Scaled Subscription", "probability": 0.50, "fair_value": 62.79},
+  {"name": "Distribution Platform", "probability": 0.25, "fair_value": 83.54},
+  {"name": "Scale Erosion", "probability": 0.20, "fair_value": 23.66},
+  {"name": "Regulatory Fragmentation", "probability": 0.04, "fair_value": 28.87},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

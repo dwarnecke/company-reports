@@ -1,0 +1,1 @@
+2026-10-29T23:13:56.318654Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while write system skill file: The system cannot find the path specified. (os error 3)

@@ -1,0 +1,8 @@
+{"type":"thread.started","thread_id":"01a242d6-8307-7671-8264-39cb3829a779"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 2/2 (workspace routing discovery failed)"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Falling back from WebSockets to HTTPS transport. workspace routing discovery failed"}}
+{"type":"error","message":"Reconnecting... 1/2 (workspace routing discovery failed)"}
+{"type":"error","message":"Reconnecting... 2/2 (workspace routing discovery failed)"}
+{"type":"error","message":"Error running remote compact task: workspace routing discovery failed"}
+{"type":"turn.failed","error":{"message":"Error running remote compact task: workspace routing discovery failed"}}

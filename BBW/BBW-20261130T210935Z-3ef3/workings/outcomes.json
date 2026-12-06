@@ -1,0 +1,7 @@
+[
+  {"name": "Workshop Core", "probability": 0.50, "fair_value": 48.10},
+  {"name": "Partner Expansion", "probability": 0.20, "fair_value": 49.73},
+  {"name": "Workshop Erosion", "probability": 0.25, "fair_value": 11.86},
+  {"name": "Wholesale Pivot", "probability": 0.03, "fair_value": 14.80},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

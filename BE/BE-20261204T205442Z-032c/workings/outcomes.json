@@ -1,0 +1,6 @@
+[
+  {"name": "Preferred Prime Power", "probability": 0.20, "fair_value": 103.54},
+  {"name": "Bridge Power Buildout", "probability": 0.50, "fair_value": 29.77},
+  {"name": "Project Funding Reset", "probability": 0.25, "fair_value": 9.23},
+  {"name": "Balance Sheet Break", "probability": 0.05, "fair_value": 0.00}
+]

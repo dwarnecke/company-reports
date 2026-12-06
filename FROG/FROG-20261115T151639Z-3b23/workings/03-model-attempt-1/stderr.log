@@ -1,0 +1,21 @@
+2026-11-15T15:55:05.703166Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FROG\FROG-20261115T151639Z-3b23\workings\03-model-dcf.ps1:
+$outcomes = @(
+    $baseEquityFloored = [decimal]0
+    $lowRateEquityFloored = [decimal]0
+    $highRateEquityFloored = [decimal]0
+    $preFadeEquityFloored = [decimal]0
+    if ($basePv.EquityUnfloored -gt [decimal]0) { $baseEquityFloored = [decimal]$basePv.EquityUnfloored }
+    if ($lowRatePv.EquityUnfloored -gt [decimal]0) { $lowRateEquityFloored = [decimal]$lowRatePv.EquityUnfloored }
+    if ($highRatePv.EquityUnfloored -gt [decimal]0) { $highRateEquityFloored = [decimal]$highRatePv.EquityUnfloored }
+    if ($pfPv.EquityUnfloored -gt [decimal]0) { $preFadeEquityFloored = [decimal]$pfPv.EquityUnfloored }
+
+    $baseEquityFloored = [decimal]0
+    $lowRateEquityFloored = [decimal]0
+    $highRateEquityFloored = [decimal]0
+    $preFadeEquityFloored = [decimal]0
+    if ($basePv.EquityUnfloored -gt [decimal]0) { $baseEquityFloored = [decimal]$basePv.EquityUnfloored }
+    if ($lowRatePv.EquityUnfloored -gt [decimal]0) { $lowRateEquityFloored = [decimal]$lowRatePv.EquityUnfloored }
+    if ($highRatePv.EquityUnfloored -gt [decimal]0) { $highRateEquityFloored = [decimal]$highRatePv.EquityUnfloored }
+    if ($pfPv.EquityUnfloored -gt [decimal]0) { $preFadeEquityFloored = [decimal]$pfPv.EquityUnfloored }
+
+    [pscustomobject]@{

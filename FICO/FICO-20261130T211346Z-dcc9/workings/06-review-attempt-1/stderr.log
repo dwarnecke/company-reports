@@ -1,0 +1,4 @@
+2026-11-30T22:37:25.030086Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FICO\FICO-20261130T211346Z-dcc9\workings\06-review-valuation.ps1:
+    $rowR1 = '| R1 | {0} | {1} {2} {1} | ${3} {2} ${4} |' -f $id,$p,$arrow,$v0,$v1
+    $rowR2 = '| R2 | {0} | {1} {2} {1} | ${3} {2} ${4} |' -f $id,$p,$arrow,$v1,$v2
+    $rowR3 = '| R3 | {0}, no-new-borrowing sensitivity | {1} {2} {1} | ${3} {2} ${4} |' -f $id,$p,$arrow,$vNoNewOld,$vNoNew

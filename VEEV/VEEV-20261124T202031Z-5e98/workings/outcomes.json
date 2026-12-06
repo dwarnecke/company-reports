@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Standard", "probability": 0.25, "fair_value": 201.02},
+  {"name": "Durable Specialist", "probability": 0.50, "fair_value": 157.22},
+  {"name": "Commercial Fracture", "probability": 0.15, "fair_value": 113.52},
+  {"name": "Horizontal Breakout", "probability": 0.05, "fair_value": 167.86},
+  {"name": "Suite Commoditized", "probability": 0.05, "fair_value": 57.57}
+]

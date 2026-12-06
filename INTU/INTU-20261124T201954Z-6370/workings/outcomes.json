@@ -1,0 +1,7 @@
+[
+  {"name": "Agentic control", "probability": 0.30, "fair_value": 489.68},
+  {"name": "Workflow incumbent", "probability": 0.40, "fair_value": 363.23},
+  {"name": "Open unbundling", "probability": 0.25, "fair_value": 177.26},
+  {"name": "Trust rupture", "probability": 0.04, "fair_value": 81.12},
+  {"name": "Distress reset", "probability": 0.01, "fair_value": 0.00}
+]

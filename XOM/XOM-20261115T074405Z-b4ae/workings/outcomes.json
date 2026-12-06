@@ -1,0 +1,7 @@
+[
+  {"name": "Core delivery", "probability": 0.44, "fair_value": 146.17},
+  {"name": "Technology breakout", "probability": 0.12, "fair_value": 238.76},
+  {"name": "Mature harvest", "probability": 0.27, "fair_value": 98.57},
+  {"name": "Execution drag", "probability": 0.13, "fair_value": 57.16},
+  {"name": "Demand reset", "probability": 0.04, "fair_value": 30.84}
+]

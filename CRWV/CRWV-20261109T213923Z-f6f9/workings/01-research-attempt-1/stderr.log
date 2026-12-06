@@ -1,0 +1,2 @@
+2026-11-09T21:52:49.566487Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CRWV\CRWV-20261109T213923Z-f6f9\workings\01-research-baseline.ps1:
+$ttmSbc = Ttm $sbcFy25 $sbc6m26 $sbc6m25

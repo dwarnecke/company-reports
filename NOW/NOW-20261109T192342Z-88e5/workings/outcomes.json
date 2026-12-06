@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "AI Orchestrator",
+    "description": "ServiceNow becomes the governed execution layer for enterprise AI while consumption revenue and embedded workflows expand owner cash.",
+    "probability": 0.29,
+    "fair_value": 129.13
+  },
+  {
+    "id": "O2",
+    "name": "Workflow Compounder",
+    "description": "The installed workflow franchise compounds through switching costs and multi-product adoption without a transformative AI revenue inflection.",
+    "probability": 0.4,
+    "fair_value": 81.57
+  },
+  {
+    "id": "O3",
+    "name": "Acquisition Overreach",
+    "description": "The core franchise remains sticky, but acquired security, identity and employee-experience assets under-earn their purchase prices and suppress owner cash.",
+    "probability": 0.17,
+    "fair_value": 46.82
+  },
+  {
+    "id": "O4",
+    "name": "Platform Displacement",
+    "description": "Competitive suites, AI substitution or a trust rupture overcome switching costs and cause sustained migration and weak owner cash.",
+    "probability": 0.13,
+    "fair_value": 12.32
+  },
+  {
+    "id": "O5",
+    "name": "Capital Distress",
+    "description": "Operating deterioration and a liability or refinancing shock cause default, restructuring or liquidation with zero representative recovery for current common equity.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

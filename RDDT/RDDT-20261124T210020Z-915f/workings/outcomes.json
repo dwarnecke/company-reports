@@ -1,0 +1,9 @@
+[
+  {"name": "Direct Community", "probability": 0.35, "fair_value": 172.84},
+  {"name": "Hybrid Open Utility", "probability": 0.25, "fair_value": 111.53},
+  {"name": "Paid Data Gateway", "probability": 0.15, "fair_value": 179.09},
+  {"name": "AI Extraction", "probability": 0.15, "fair_value": 56.99},
+  {"name": "Community Fracture", "probability": 0.05, "fair_value": 27.59},
+  {"name": "Regulatory Enclosure", "probability": 0.04, "fair_value": 46.44},
+  {"name": "Financial Failure", "probability": 0.01, "fair_value": 0.00}
+]

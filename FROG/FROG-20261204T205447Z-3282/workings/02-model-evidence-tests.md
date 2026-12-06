@@ -1,0 +1,16 @@
+﻿# Evidence to seek before reopening the five highest-impact inputs
+
+These were selected by the one-at-a-time ranks around the original forecast, using operating ranges attached to the earlier filing and customer evidence. All ranges are judgments. Each test changes one parameter in 02-model-dcf.ps1.
+
+| Rank | Input | Prior level and range | Evidence that would raise the input | Evidence that would lower the input |
+|---|---|---|---|---|
+| 1 | A early hosted volume growth per effective organization | 11.0%; 6.8–15.5% | Sustained increases in releases, stored artifacts and paid transfers in production, confirmed in larger recurring contracts after stripping out price and migrations | Caching/reuse, ephemeral build output, migration-driven mix, lower transfer charges or poor conversion of developer activity into hosted production usage |
+| 2 | Mature economic SBC in A/B/C | 9.0/11.5/11.0% of sales; B anchor 8.0–16.5% | Mature enterprise software peers still require more than mid-teens SBC, or payroll and hiring evidence suggests multi-year dilution at similar rates | Mature peers with comparable security and engineering intensity sustain single-digit economic equity compensation, or JFrog supports growth with slower SBC growth |
+| 3 | Mature cash selling expense in A/B/C | 17.0/19.5/18.5%; B anchor 16.5–24.5% | New control products require direct specialist sales, marketplace fees rise, or gross selling costs persist in mature enterprise comparables | Transparent channel pricing or practitioner-led conversion reduces customer acquisition and expansion expense, corroborated in mature comparables |
+| 4 | Long-run cash hosting cost as percent of cloud revenue | A/B/C 13.2/15.5/20.7%; B anchor 12.0–20.5% | Provider minimums, compute-heavy controls, more expensive regions, or falling realized service prices | Contracted hosting discounts and storage/transfer price declines, strong utilization, and peer cloud costs that support lower ratios |
+| 5 | FY2027 hosted revenue in A/B/C | $525m; $476m–$564m | Recent quarterly paid baseline acceleration, signed cloud commitments and credible late-year conversions supported by earlier filings | Overages fail to recur, migrations slip, lower quarterly trends or commitments mostly start after 2027 |
+
+Secondary checks are terminal incremental return for the governance path, Treasury source/date, statutory and cash tax basis, and paid unit costs or contracts. Branch definitions and probabilities are held fixed pending cause-level evidence.
+The expanded screen includes retention, acquisition, support, engineering and cost of capital inputs. Gross cloud logo retention has the fourth-largest original weighted value spread ($6.98) and replaces FY2027 hosted revenue in the required five. FY2027 hosted is still checked using quarterly results.
+
+For retention the B starting anchor is 96.6% and the provisional range is 94.3–98.0%, with one level change preserving branch-specific discounts and improvements. Quantified gross renewals using the same base and stable retention following price/contract changes would raise it. Signed migration exits, cohort contraction masked by dollar expansion, and smaller-customer churn as cloud grows would lower it. Cohort disclosures using dollar retention or renewal spend require an explicit translation before changing logo retention.

@@ -1,0 +1,6 @@
+[
+  {"name": "Integrated Scale", "probability": 0.60, "fair_value": 56.72},
+  {"name": "Retail Retrenchment", "probability": 0.20, "fair_value": 34.35},
+  {"name": "Wholesale Displacement", "probability": 0.15, "fair_value": 25.30},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

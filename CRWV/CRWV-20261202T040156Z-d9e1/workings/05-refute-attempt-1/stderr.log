@@ -1,0 +1,2 @@
+2026-12-02T05:10:00.478974Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CRWV\CRWV-20261202T040156Z-d9e1\workings\05-refute-dcf.ps1:
+$scenarios = [ordered]@{Opening=$original; R1=$correctShares; R2=$correctCapex; R3=$correctReturn;

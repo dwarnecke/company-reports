@@ -1,0 +1,9 @@
+[
+  {"name": "Ecosystem Compounds", "probability": 0.40, "fair_value": 142.10},
+  {"name": "Apple Interface Expands", "probability": 0.20, "fair_value": 170.00},
+  {"name": "Distribution Opens", "probability": 0.15, "fair_value": 119.09},
+  {"name": "Search Payments End", "probability": 0.08, "fair_value": 124.52},
+  {"name": "Interface Shifts Away", "probability": 0.10, "fair_value": 66.20},
+  {"name": "China Ecosystem Fractures", "probability": 0.05, "fair_value": 115.78},
+  {"name": "Foundry Supply Severed", "probability": 0.02, "fair_value": 102.72}
+]

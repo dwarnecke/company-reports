@@ -1,0 +1,22 @@
+﻿[
+    {
+        "name":  "Checkout Franchise",
+        "probability":  0.5,
+        "fair_value":  36.90
+    },
+    {
+        "name":  "Everyday Network",
+        "probability":  0.25,
+        "fair_value":  49.24
+    },
+    {
+        "name":  "Gatekeeper Squeeze",
+        "probability":  0.2,
+        "fair_value":  3.26
+    },
+    {
+        "name":  "Funding Restructuring",
+        "probability":  0.05,
+        "fair_value":  0
+    }
+]

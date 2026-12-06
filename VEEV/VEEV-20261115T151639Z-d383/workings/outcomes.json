@@ -1,0 +1,6 @@
+[
+  {"name": "Agentic platform", "probability": 0.25, "fair_value": 242.60},
+  {"name": "Core compounding", "probability": 0.50, "fair_value": 184.16},
+  {"name": "CRM displacement", "probability": 0.20, "fair_value": 122.96},
+  {"name": "Trust fracture", "probability": 0.05, "fair_value": 82.20}
+]

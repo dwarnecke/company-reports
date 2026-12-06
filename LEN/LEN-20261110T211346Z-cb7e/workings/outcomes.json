@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Scale Flywheel",
+    "description": "Scale savings, lower incentives, normalized land fees, and disciplined working capital produce at least a 5% owner-cash margin without net borrowing while deliveries remain at least 80,000 homes.",
+    "probability": 0.25,
+    "fair_value": 144.06
+  },
+  {
+    "id": "O2",
+    "name": "Land-Light Continuity",
+    "description": "The land-light model continues without a qualifying architecture or demand break, but incentives, fees, and working-capital needs keep economics below the scale outcome.",
+    "probability": 0.47,
+    "fair_value": 75.01
+  },
+  {
+    "id": "O3",
+    "name": "Demand Reset",
+    "description": "A demand-driven production reset pushes deliveries and orders below 65,000 with sub-14% gross margin or elevated impairments before a gradual operating recovery.",
+    "probability": 0.2,
+    "fair_value": 58.08
+  },
+  {
+    "id": "O4",
+    "name": "Architecture Reset",
+    "description": "The land-bank architecture requires at least $3 billion of incremental balance-sheet funding, sustained owned-site exposure, or another qualifying structural intervention before operations recover.",
+    "probability": 0.06,
+    "fair_value": 40.11
+  },
+  {
+    "id": "O5",
+    "name": "Financial Failure",
+    "description": "A qualifying default, restructuring, bankruptcy, or liquidation absorbs the path and leaves common equity with no recovery after a modeled owner contribution.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

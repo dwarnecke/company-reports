@@ -1,0 +1,7 @@
+[
+  {"name": "Clinical Expansion", "probability": 0.30, "fair_value": 109.36},
+  {"name": "Portfolio Rotation", "probability": 0.50, "fair_value": 82.35},
+  {"name": "Channel Repricing", "probability": 0.15, "fair_value": 57.71},
+  {"name": "Safety Restriction", "probability": 0.04, "fair_value": 69.67},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

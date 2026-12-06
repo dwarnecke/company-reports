@@ -1,0 +1,8 @@
+[
+  {"name": "Hybrid Coexistence", "probability": 0.33, "fair_value": 35.34},
+  {"name": "Core Retrenchment", "probability": 0.27, "fair_value": 26.50},
+  {"name": "Exchange Breakout", "probability": 0.22, "fair_value": 59.61},
+  {"name": "Competitive Squeeze", "probability": 0.09, "fair_value": 7.70},
+  {"name": "Regulatory Collision", "probability": 0.08, "fair_value": 0.00},
+  {"name": "Capital Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

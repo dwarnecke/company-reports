@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Capital Reset",
+    "description": "A financing or liquidity break causes restructuring, default, or another capital reset before the operating plan can create value for common shareholders.",
+    "probability": 0.08,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O2",
+    "name": "Integration Erosion",
+    "description": "Absent a capital reset, two consecutive periods of company-specific integration damage or material relative underperformance with sub-9% adjusted EBITDA margin produce persistently weak owner cash and halt growth M&A.",
+    "probability": 0.18,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O3",
+    "name": "Acquisition Expansion",
+    "description": "Absent a capital reset or integration erosion, post-valuation acquisitions add at least $5 billion of revenue, $500 million of annualized adjusted EBITDA, or one deal of at least 20% of immediately preceding revenue or assets.",
+    "probability": 0.24,
+    "fair_value": 10.69
+  },
+  {
+    "id": "O4",
+    "name": "Platform Breakthrough",
+    "description": "Absent the first three outcomes, the current perimeter reaches at least $3.5 billion of adjusted EBITDA by period 4, clears the owner-cash and organic-outgrowth tests, and sustains cash conversion.",
+    "probability": 0.18,
+    "fair_value": 15.17
+  },
+  {
+    "id": "O5",
+    "name": "Durable Distribution",
+    "description": "QXO remains a going concern without the capital-reset, integration-erosion, material-acquisition, or platform-breakthrough conditions, while achieving moderate distribution improvement and smaller tuck-ins.",
+    "probability": 0.32,
+    "fair_value": 9.14
+  }
+]

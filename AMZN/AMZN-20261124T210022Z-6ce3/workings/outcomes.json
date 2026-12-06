@@ -1,0 +1,6 @@
+[
+  {"name": "Integrated compounding", "probability": 0.5, "fair_value": 209.58},
+  {"name": "Cloud overbuild", "probability": 0.25, "fair_value": 121.10},
+  {"name": "Commerce fragmentation", "probability": 0.15, "fair_value": 167.62},
+  {"name": "Mandated unbundling", "probability": 0.1, "fair_value": 96.24}
+]

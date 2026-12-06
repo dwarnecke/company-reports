@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Health Flywheel",
+    "description": "Affordability restores core transactions while loyalty, private label and omnichannel deepen engagement, strong rollout continues, and average P6\u2013P10 owner-cash margin reaches at least 4%.",
+    "probability": 0.14,
+    "fair_value": 72.24
+  },
+  {
+    "id": "O2",
+    "name": "Value Repair",
+    "description": "Broader price and assortment changes restore core transactions and new stores remain productive, but part of the gross-margin concession is permanent and the path fails O1's stronger engagement tests.",
+    "probability": 0.39,
+    "fair_value": 53.09
+  },
+  {
+    "id": "O3",
+    "name": "Expansion Mask",
+    "description": "Core traffic remains unrepaired, but continuing rollout and cohort maturation keep revenue growing through period 5 and owner cash positive through periods 2\u201310.",
+    "probability": 0.31,
+    "fair_value": 38.21
+  },
+  {
+    "id": "O4",
+    "name": "Solvent Impairment",
+    "description": "Every remaining solvent path falls here, including cash-consuming repair, unrepaired demand without continuing profitable rollout, or a solvent wind-down.",
+    "probability": 0.15,
+    "fair_value": 16.39
+  },
+  {
+    "id": "O5",
+    "name": "Capital Failure",
+    "description": "Default, creditor- or court-supervised restructuring, a distressed exchange, or liquidation interrupts the going concern.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

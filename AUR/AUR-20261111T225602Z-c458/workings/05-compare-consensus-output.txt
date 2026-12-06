@@ -1,0 +1,34 @@
+DECIMAL TEST: 11.25
+Q4 2028 RESIDUAL: revenue=383.600; net income=-200.900; EBIT=-154.100
+
+CONSENSUS REBASE
+P1: revenue=119.728370; net income=-1,034.000000; EBIT=-1,042.076087; EPS=-0.467567
+P2: revenue=633.391304; net income=-811.650000; EBIT=-837.458696; EPS=-0.367022
+
+MODEL PERIODS
+P1 weighted: revenue=110.146750; net income=-905.353300; EPS=-0.409394
+P1 O1: revenue=174.237500; net income=-951.288125; EPS=-0.430165
+P1 O3: revenue=66.337500; net income=-863.267500; EPS=-0.390363
+P2 weighted: revenue=431.744500; net income=-740.602000; EPS=-0.334895
+P2 O1: revenue=943.750000; net income=-744.062500; EPS=-0.336459
+P2 O3: revenue=193.000000; net income=-680.000000; EPS=-0.307491
+
+GAP DECOMPOSITION: consensus NI less outcome NI = basis + scale + margin
+P1O1: gap=-82.711875; basis=8.076087; scale=297.604640; margin=-388.392602; outcome net margin=-545.9721%; check=0.00000000000000000000000000
+P1O3: gap=-170.732500; basis=8.076087; scale=-694.789561; margin=515.980974; outcome net margin=-1,301.3265%; check=0.00000000000000000000000000
+P2O1: gap=-67.587500; basis=25.808696; scale=244.690084; margin=-338.086280; outcome net margin=-78.8411%; check=0.00000000000000000000000000
+P2O3: gap=-131.650000; basis=25.808696; scale=-1,551.637756; margin=1,394.179061; outcome net margin=-352.3316%; check=0.0000000000000000000000000
+
+OUTSIDE METHOD DIAGNOSTICS
+Corrected weighted=0.47855874
+Morningstar rate only: rate=12.50%; value=0.38196982; effect=-0.09658892
+Fundamentalytics rate only: rate=11.90%; value=0.39829435; effect=-0.08026440
+O1 rate effects: Morningstar=-0.34496044; Fundamentalytics=-0.28665856
+O2 rate effects: Morningstar=0.00000000; Fundamentalytics=0.00000000
+O3 rate effects: Morningstar=0.00000000; Fundamentalytics=0.00000000
+O4 rate effects: Morningstar=0.00000000; Fundamentalytics=0.00000000
+O5 rate effects: Morningstar=0.00000000; Fundamentalytics=0.00000000
+Kerrisdale sub-$1bn ceiling rebased to current shares: per share <0.45219244; effect vs weighted <-0.02636630
+Morningstar June $12 difference=11.52144126; reported post-Q3 $15 difference=14.52144126
+Simply Wall St Aug-2025 $8.10 difference=7.62144126
+Probability total=1.00

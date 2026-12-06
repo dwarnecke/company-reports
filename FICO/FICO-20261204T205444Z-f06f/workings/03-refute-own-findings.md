@@ -1,0 +1,15 @@
+# Independent challenge, before external analyst research
+
+The valuation date remains December 4, 2026. Primary inputs are Treasury's December 3 daily par yield 5.08%, Damodaran December 1 ERP 4.62%, FY2026 FICO 10-K and the company's Q4 releases. I independently assembled opening cash, book capital, debt, shares, both segments, income, FCFE, discount factors and the terminal cash flow using the prior driver vectors. The first pass reproduced all five published values before corrections.
+
+## Applied
+
+- F1. Interest timing. Opening bank borrowings are $700m at 5.873% and $1185m at 5.761%, and FICO's notes mature on June 15, 2028 ($900m, 4%), May 15, 2033 ($1500m, 6%) and September 15, 2034 ($1000m, 6.25%). The old annual schedule used an approximate bank opening rate and a full year of the old coupon when a note was refinanced during the year. Use the filed weighted opening rate and split the interest rate at the exact maturity within P2, P7 and P8. 10-K Item 7 and Note 7, https://www.sec.gov/Archives/edgar/data/814547/000081454726000042/fico-20260930.htm.
+- F2. Rival Standard retains enough captive installed Software for incremental reinvestment in protected accounts. The outcome definition retains M4/M5, Software is nearly 63% of P10 revenue, its installed Platform cohorts still make a material contribution to growth, and actual net retention is strong. Conservatively weight only 20% of marginal redeployment at the 22.95% normalized sector return, with 80% at 9.70%, leaving 12.35% R. Same operating forecasts, probabilities and financing. FICO Form 10-K Items 1 and 7 and Q4 KPIs, https://www.sec.gov/Archives/edgar/data/814547/000081454726000037/exhibit991erq42026.htm. Damodaran industry ROIC, System & Application Software, https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roc.html.
+
+## Kept
+
+- Outcomes are disjoint by priority: funding failure, then cross-sector Software breakout, then the three mortgage end states. Breakout with a different mortgage path sits within D's distribution. First-year guidance remains withheld. The 2027-28 Classic sunset affects all cases and mortgage premium in A depends on paid 10T and workflow continuity. No probability change is supported by current rival penetration, dual scoring and pricing data. FHFA November 24 roadmap, https://www.fhfa.gov/news/news-release/u.s.-federal-housing-approves-fico-10t-and-publishes-timeline-for-safe-and-sound-implementation.
+- The 378.4461% book share is arithmetic and the lender cap is an underwriting judgment. SBC is expensed, distressed sponsors fund the C shortfall, latest filed shares plus modeled dilution are held fixed. Current excess cash, lender commitments and proprietary royalties are incompletely observable. The terminal investment jump is implied by the specified incremental return, not a capitalization of book returns. Above-rate R is supported only by the identified renewal, data and multi-party scoring barriers. No independently supported cost or growth replacement.
+
+All sources retrieved on December 4, 2026. This file records the independent verdict before looking up company estimates or analyst targets.

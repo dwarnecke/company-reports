@@ -1,0 +1,7 @@
+[
+  {"name": "Platform compounding", "probability": 0.25, "fair_value": 209.02},
+  {"name": "Installed-base conversion", "probability": 0.49, "fair_value": 168.50},
+  {"name": "Supplier trap", "probability": 0.20, "fair_value": 108.13},
+  {"name": "Franchise erosion", "probability": 0.05, "fair_value": 25.92},
+  {"name": "Debt restructuring", "probability": 0.01, "fair_value": 0.00}
+]

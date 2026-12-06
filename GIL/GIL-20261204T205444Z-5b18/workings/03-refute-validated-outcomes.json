@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Basics", "probability": 0.45, "fair_value": 45.83},
+  {"name": "Retail Share Gains", "probability": 0.20, "fair_value": 57.16},
+  {"name": "Cost Parity", "probability": 0.15, "fair_value": 19.14},
+  {"name": "Distributor Reset", "probability": 0.15, "fair_value": 34.42},
+  {"name": "Distressed Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

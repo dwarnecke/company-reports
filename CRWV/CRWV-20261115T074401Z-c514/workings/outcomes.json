@@ -1,0 +1,7 @@
+[
+  {"name": "Scarcity Flywheel", "probability": 0.27, "fair_value": 299.84},
+  {"name": "Contracted Buildout", "probability": 0.38, "fair_value": 102.94},
+  {"name": "Delivery Impairment", "probability": 0.12, "fair_value": 0.00},
+  {"name": "Demand Reset", "probability": 0.14, "fair_value": 0.00},
+  {"name": "Capital Restructuring", "probability": 0.09, "fair_value": 0.00}
+]

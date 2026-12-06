@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "AI Flywheel",
+    "description": "AI and cloud capacity form a profitable utilization loop while commerce remains healthy and supplies distribution.",
+    "probability": 0.3,
+    "fair_value": 268.58
+  },
+  {
+    "id": "O2",
+    "name": "Commerce Harvest",
+    "description": "The China commerce network endures, quick-commerce spending normalizes, cloud remains profitable but not transformative, and capex falls.",
+    "probability": 0.34,
+    "fair_value": 168.19
+  },
+  {
+    "id": "O3",
+    "name": "Capital Trap",
+    "description": "Commerce remains intact, but AI, cloud, and quick-commerce investment produces revenue without adequate owner-cash returns.",
+    "probability": 0.2,
+    "fair_value": 101.59
+  },
+  {
+    "id": "O4",
+    "name": "Network Erosion",
+    "description": "Sustained consumer and merchant weakness erodes the China commerce network while cloud and international operations only partly offset the loss.",
+    "probability": 0.11,
+    "fair_value": 59.54
+  },
+  {
+    "id": "O5",
+    "name": "Claim Rupture",
+    "description": "Alibaba continues operating, but ADS and Hong Kong common holders lose enforceable or distributable economic access.",
+    "probability": 0.04,
+    "fair_value": 4.44
+  },
+  {
+    "id": "O6",
+    "name": "Creditor Restructuring",
+    "description": "A default, coercive exchange, reorganization, or liquidation transfers value and control toward creditors.",
+    "probability": 0.01,
+    "fair_value": 0.0
+  }
+]

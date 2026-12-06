@@ -1,0 +1,7 @@
+[
+  {"name": "Embedded AI Platform", "probability": 0.25, "fair_value": 94.74},
+  {"name": "Contracted Capacity Provider", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Customer Insourcing", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Deployment Bottlenecks", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

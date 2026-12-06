@@ -1,0 +1,10 @@
+# Operating method
+
+| Segment | How to build revenue | Costs to build the margin from | What drives capital | Accounting that changes what counts as operating |
+|---|---|---|---|---|
+| Americas | OEM nameplate assemblies × award participation × booked content per vehicle. Separate complete-seat and component content, model pickup/SUV mix and launches. | Steel/mechanisms, foam, trim, variable labor, freight, concessions and commodity recoveries. Track fixed JIT overhead and separate launch costs. | Launch equipment and local plant capacity, maintenance capex and reimbursable launch assets, inventory, OEM credit terms. | Strip equity income from consolidated operations and treat separately. Separate tariff refunds/pass-through and factoring timing. |
+| EMEA | Same platform method with replacement wins/losses, European volume and premium/compact mix. | Labor and energy, low plant load, pricing pressure, restructuring cash and execution benefits. | Redeployment/closure cash, manufacturing and launch tooling, working-capital recovery. | Goodwill impairment separately, recurring restructuring economics in cash costs. |
+| Asia | Consolidated vehicles × supplier win share × content, split China legacy/local brands and Asia ex-China. | Model price concessions, launch costs, material and overhead cost reductions and OEM mix. | JV-funded and consolidated plants distinguished, tooling paid before recovery, equity capital contributions. | Equity-accounted JV sales are outside group revenue. Model equity interests separately or as distributable cash, with no duplicate equity value. |
+| Corporate | Eliminate intersegment sales. | Headquarters costs and SBC. | Shared systems and cash needs. | Match minority-interest deductions with the cash flow perimeter and keep operating leases consistent. |
+
+[Adient FY2026 Form 10-K, Items 1 and 7 and Notes 1, 2, 5, 9 and 18](https://www.sec.gov/Archives/edgar/data/1670541/000167054126000122/adnt-20260930.htm) and [Lear FY2025 Form 10-K, Items 1 and 7 and segment note](https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm), retrieved 2026-12-04.

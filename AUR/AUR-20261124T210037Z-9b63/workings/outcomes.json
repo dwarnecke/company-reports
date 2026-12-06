@@ -1,0 +1,7 @@
+[
+  {"name":"Scaled moat","probability":0.25,"fair_value":8.09},
+  {"name":"Open competition","probability":0.35,"fair_value":0.86},
+  {"name":"Industrial reset","probability":0.20,"fair_value":0.00},
+  {"name":"Safety reversal","probability":0.10,"fair_value":0.00},
+  {"name":"Funding failure","probability":0.10,"fair_value":0.00}
+]

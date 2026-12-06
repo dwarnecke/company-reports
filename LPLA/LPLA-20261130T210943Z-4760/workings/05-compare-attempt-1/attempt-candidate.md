@@ -1,0 +1,118 @@
+# LPLA comparison
+
+**The probability-weighted value remains $316.75 per diluted share as of November 30, 2026.** The filing checks retain refute’s dividend and debt-coupon corrections. The outside work raises two material operating questions: whether revenue can compound faster for longer, and whether LPL can preserve cash contribution through a change in sweep pricing or product mix. The primary evidence supports testing those questions within the existing outcomes and weights.
+
+The calculations use the corrected refute schedules and keep the outside figures in the comparison and bridge calculations. [05-compare-diagnostics.ps1](/C:/Users/Dylan/projects/company-reports/LPLA/LPLA-20261130T210943Z-4760/workings/05-compare-diagnostics.ps1)
+
+## Sources and alignment
+
+All sources were retrieved November 30, 2026. I ranked them by their ability to establish a company fact or, where applicable, explain their own forecast method.
+
+| Quality rank | Source | Date, horizon and basis |
+|---|---|---|
+| 1 · Primary filings and company disclosures | LPL’s 10-K, 10-Q, November prospectus and 8-K, October monthly activity and Q3 call | Establish trailing GAAP results, dated share counts, contractual debt, the announced dividend, and management’s operational statements. The November revolver paydown is an as-adjusted estimate from the prospectus. [FY2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm), [September 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm), [November Form 424B5, p. S-24](https://investor.lpl.com/static-files/a6d7227c-1350-41b6-a9c8-97a3c0efe330#page=26), [November 18 Form 8-K](https://www.sec.gov/Archives/edgar/data/1397911/000119312526467125/d195145d8k.htm) |
+| 2 · Direct analyst research | Morningstar, November *Equity Best Ideas*, and Levin Capital Strategies, November 3 initiation | Morningstar publishes a $543 fair value, ten-year operating growth forecasts and a general three-stage DCF methodology. The public LPLA material gives no company-specific discount rate, precise fade or diluted count. Levin’s provisional $370 uses 14× calendar FY2027 earnings and its own 25%/50%/25% scenarios. Its note precedes the November financing. [Morningstar, November *Equity Best Ideas*, p. 16](https://arc2.morningstar.com.au/Document/Preview/291869#page=16), [Morningstar, *Equity Research Methodology*, pp. 3–4](https://s25.q4cdn.com/634000362/files/doc_downloads/1/Morningstar-Equity-Research-Methodology-2023-06-14.pdf#page=3), [Levin Capital Strategies, November 3 LPLA initiation](https://research.levincap.com/lpla) |
+| 2b · Sell-side research via secondary reporting | Truist revision reported by Investing.com | Post-offering fiscal 2026–2028 interest and adjusted EPS estimates. The public summary omits the full expense reconciliation, share schedule and target construction. [Investing.com, Truist LPL revision, forecast paragraphs](https://ca.investing.com/news/stock-market-news/truist-cuts-lpl-financial-stock-price-target-on-revised-estimates-93CH-4978352) |
+| 3 · Consensus aggregators | MarketScreener projected income statement and Stock Analysis’s S&P Global feed | MarketScreener’s December fiscal-year net income and historical EPS presentation are GAAP-like. Its estimate definitions and contributor-level adjustments are undisclosed. Stock Analysis’s November 26 data explicitly labels forecast EPS as adjusted. [MarketScreener, Projected Income Statement and Items per Share](https://www.marketscreener.com/quote/stock/LPL-FINANCIAL-HOLDINGS-IN-12230347/finances/), [Stock Analysis, LPLA forecast and data notes](https://stockanalysis.com/stocks/lpla/forecast/) |
+| 4 · Automated valuation and summaries | Simply Wall St LPLA valuation, health and overview pages | November 27 snapshot. The automated $462.79 valuation uses excess returns and a displayed 8.77% equity discount rate. Its help page documents the formula. Stable EPS, equity and the reported terminal output are visible, with incomplete timing and reconciliation data. Headline summaries, community narratives and AI write-ups rank below the underlying estimates and disclosures. [Simply Wall St, LPLA valuation](https://simplywall.st/stocks/us/diversified-financials/nasdaq-lpla/lpl-financial-holdings/valuation), [Simply Wall St, excess-return methodology](https://support.simplywall.st/hc/en-us/articles/4751563581071-Understanding-the-Valuation-section-in-the-company-report) |
+
+## Discrepancies tested
+
+**Reported financials and capital structure.** The filed trailing revenue is **$20,401.557 million**, and net income is **$1,392.945 million**, calculated as FY2025 plus 9M2026 less 9M2025. Simply Wall St’s $20.0 billion sales screen is unsuitable as a GAAP baseline. Its health screen also shows approximately $7.6 billion of debt and $2.84 billion of cash. The September filing shows **$7,802.917 million** of carrying debt and separately identifies **$1,059.019 million** of cash and equivalents, **$1,694.088 million** of segregated cash and **$149.970 million** of restricted cash. Refute’s November face debt remains **$8,253.4 million** on the issuer’s as-adjusted basis, and excess equity assets remain **$89.398 million** after the November 30 dividend and operating reserve. The SEC cover gives **77.868413 million** point-in-time basic shares, and the quarter’s dilutive equivalents add **0.310 million**. MarketScreener’s **77.866 million** share row sits on a different basis from the run’s fixed **78.178413 million** diluted denominator. [Simply Wall St, LPLA overview and health](https://simplywall.st/stocks/us/diversified-financials/nasdaq-lpla/lpl-financial-holdings/health), [LPL FY2025 Form 10-K, consolidated income statement](https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm), [LPL September 2026 Form 10-Q, cover, financial condition and Notes 9, 13 and 17](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm), [LPL November Form 424B5, p. S-24](https://investor.lpl.com/static-files/a6d7227c-1350-41b6-a9c8-97a3c0efe330#page=26)
+
+**Higher growth and margin.** Morningstar forecasts ten-year CAGRs of **10.0% for revenue**, **10.8% for operating profit** and **9.6% for client assets**, and expects a return to 2024 operating margin levels. A compounds revenue at **5.44%** from the model’s November starting proxy to period 10, ending at a **12.37% EBIT margin**. On the run’s GAAP-style basis, FY2024 EBIT margin was roughly **13.5%**, and the trailing September 2026 margin was **11.25%**. October’s **3.3% annualized organic net new assets** is one month of flows, a different measure from Morningstar’s multi-year asset CAGR after appreciation and acquisition flows. LPL’s scale and adviser relationships support the A and D mechanisms. The filings do not establish the sustained net production, fee realization and acquisition reinvestment needed to adopt Morningstar’s decade-long growth path or increase those weights. [Morningstar, November *Equity Best Ideas*, p. 16](https://arc2.morningstar.com.au/Document/Preview/291869#page=16), [LPL FY2025 Form 10-K, consolidated income statement and MD&A](https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm), [LPL, October Monthly Activity, p. 1](https://investor.lpl.com/node/36601/pdf#page=1)
+
+**Cash monetization and portability.** Morningstar identifies a credible alternative to current sweep monetization as a potential catalyst. Levin estimates a **$2.50 EPS** impact from a 50 bp reduction in sweep yield. Using October’s filed company balances, a uniform 50 bp cut on the **$37.3 billion** insured cash account pool costs **$1.77 per diluted share** after the model’s tax rate. Applying it to the full **$52.9 billion** bank-sweep balance costs **$2.50**. The larger illustration applies the same shock to the deposit cash account, whose filed fee mechanism differs. Management has disclosed a pricing review and existing cash alternatives. It has yet to disclose terms for a separate monetization model. The weigh possibilities already capture a successful offset in A, a lasting contribution loss in B, and broader loss of platform attachment in C. The primary evidence supports retaining those outcomes and weights. [Morningstar, November *Equity Best Ideas*, p. 16](https://arc2.morningstar.com.au/Document/Preview/291869#page=16), [Levin, LPLA initiation, Main Risks](https://research.levincap.com/lpla), [LPL, October Monthly Activity, p. 1](https://investor.lpl.com/node/36601/pdf#page=1), [LPL, September 2026 Form 10-Q, Item 3 Interest Rate Risk](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm), [LPL, October 27 earnings call, cash discussion, pp. 9 and 13](https://investor.lpl.com/static-files/40190de2-0799-4030-b669-daa23a3b1a5e#page=9)
+
+**Financing.** The Truist summary’s fiscal interest expense estimates of **$425 million, $435 million and $479 million** become **$437.9 million** and **$475.3 million** on the run’s dates, using filed 9M2026 interest to calculate the December 2026 stub and spreading subsequent fiscal-year estimates by month. Corrected A charges **$439.4 million** and **$477.9 million**. Truist forecasts expense, while R2 carries dated cash coupons with the stated refinancing convention. The direct evidence behind R2 is the maturity schedule and completed issuance. The article supplies no verified additional borrowing, actual revolver payment or new coupon to apply. [Investing.com, Truist LPL revision, interest forecast](https://ca.investing.com/news/stock-market-news/truist-cuts-lpl-financial-stock-price-target-on-revised-estimates-93CH-4978352), [LPL September 2026 Form 10-Q, income statement and Note 9](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm), [LPL November 18 Form 8-K, Items 1.01 and 2.03](https://www.sec.gov/Archives/edgar/data/1397911/000119312526467125/d195145d8k.htm)
+
+## Consensus basis and gap
+
+I used one MarketScreener annual and quarterly snapshot. Fiscal 2026–2028 annual revenue was **$20,830 million, $23,476 million and $26,145 million**, and net income was **$1,448 million, $1,955 million and $2,242 million**. I shifted each annual total to November by adding one third of the prior December quarter and subtracting one third of the current December quarter. The published Q4 2026 and Q4 2027 inputs were revenue of **$5,450 million and $6,196 million** and net income of **$361.5 million and $515.0 million**. FY2028 Q4 was reconstructed as annual less displayed Q1–Q3, giving **$6,963 million revenue and $671 million net income**. This assumes even monthly allocation within each Q4. Annual and quarterly panels can differ. The FY2026 annual totals less filed nine-month actuals imply a Q4 of $5,360.913 million revenue and $355.774 million net income, illustrating that limitation. EPS below divides rebased net income by the run’s diluted shares. The weighted model includes the original 2% restructuring probability with zero contribution from its undeveloped operating forecast. [MarketScreener, annual and quarterly Projected Income Statement and Items per Share](https://www.marketscreener.com/quote/stock/LPL-FINANCIAL-HOLDINGS-IN-12230347/finances/), [LPL September 2026 Form 10-Q, income statement and Note 13](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm)
+
+The comparison shows **$116.39 million** and **$271.63 million** more net income than A in periods 1 and 2. Revenue scale accounts for **$43.45 million** and **$134.26 million**, using A’s corrected net margins of **7.88%** and **7.93%**. The combined basis and margin remainder is **$72.94 million** and **$137.37 million**. The model’s identifiable basis items include a **$4.11 million after-tax annual excess-cash income exclusion** and a **$50 million period-1 conversion cash outflow charged outside normalized net income**. Consensus discloses neither its investment-income line nor the recognition and tax treatment of that conversion cost, so those model amounts cannot be assigned as a consensus adjustment. The fixed share denominator affects EPS and contributes **zero** to the net-income gap. The vendor also publishes FY2027 EBIT and interest that leave **$197.1 million** unreconciled to displayed pretax income. That makes a separate basis and margin attribution unsupported. LPL’s own Q3 release demonstrates the importance of the accounting distinction, with **$4.52 GAAP EPS and $5.97 adjusted EPS** for the same quarter. [MarketScreener, annual Projected Income Statement](https://www.marketscreener.com/quote/stock/LPL-FINANCIAL-HOLDINGS-IN-12230347/finances/), [LPL, Q3 earnings release, earnings and adjusted EPS reconciliation](https://www.sec.gov/Archives/edgar/data/1397911/000162828026067590/a2026q3earningsrelease.htm), [Refute schedules and valuation basis](</C:/Users/Dylan/projects/company-reports/LPLA/LPLA-20261130T210943Z-4760/04-refute.md>)
+
+## Method bridges
+
+Each bridge starts at **$316.75** and keeps the run’s outcome weights, valuation date and share denominator. Effects are incremental within each method.
+
+- **Morningstar.** Its published methodology separates explicit forecasts, a fade in returns on new investment, and continuing value at the cost of capital. Moving years 11–20 of the run’s existing perpetuity into an explicit schedule leaves value invariant. A ten-year fade in `R` over that additional stage, with `R = r` from year 21, isolates the effect of eventual competitive convergence. I keep the run’s cash flows, growth, funding and discount rate. The fade length is a diagnostic choice within Morningstar’s published wide-moat range. The public LPLA material supplies neither the analyst’s detailed fade parameters nor its security-specific cost of equity. [Morningstar, *Equity Research Methodology*, Stages I–III and Discount Rates](https://s25.q4cdn.com/634000362/files/doc_downloads/1/Morningstar-Equity-Research-Methodology-2023-06-14.pdf#page=3), [Morningstar, November *Equity Best Ideas*, p. 16](https://arc2.morningstar.com.au/Document/Preview/291869#page=16)
+- **Simply Wall St.** A clean-surplus residual-income recast preserves the corrected cash flows and value. I then insert its **8.77%** rate and, separately, use its stable-book terminal formula at the run’s period-10 endpoint. The last step measures the effect of tying terminal retention to book equity growth. The vendor’s displayed **$92.13** stable book value times **8.77%** gives an equity charge of **$8.08 per share** under its documented formula. Subtracting it from displayed stable EPS of **$29.42** gives **$21.34** in excess earnings, while the issuer page displays **$8.74** and **$20.68**. The remaining difference to its published valuation cannot be attributed from the disclosed rows. [Simply Wall St, LPLA Excess Returns Model](https://simplywall.st/stocks/us/diversified-financials/nasdaq-lpla/lpl-financial-holdings/valuation), [Simply Wall St, excess-return calculation](https://support.simplywall.st/hc/en-us/articles/4751563581071-Understanding-the-Valuation-section-in-the-company-report)
+- **Levin.** I apply the published **14×** convention to the run’s weighted normalized period-1 earnings per share, then move the earnings window to December FY2027. The calendar step removes the estimated December 2026 stub, extends the remaining 2027 earnings by one month, and retains the modeled annual tax credit. The provisional note’s earnings adjustments, diluted count and scenario definitions are insufficient to substitute its 25%/50%/25% weights into the run’s cases. [Levin Capital Strategies, November 3 LPLA initiation, Value Basis](https://research.levincap.com/lpla)
+
+## Findings
+
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| C1 | Outside discrepancy | Simply Wall St’s automated sales screen shows $20.0 billion trailing revenue, while the primary filing bridge gives $20.402 billion. [Simply Wall St overview](https://simplywall.st/stocks/us/diversified-financials/nasdaq-lpla/lpl-financial-holdings), [LPL September 2026 Form 10-Q, income statement](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm) | Rejected | — |
+| C2 | Outside discrepancy | Simply Wall St’s automated debt and cash screen uses different amounts from the filed borrowing balance, the November maturity bridge and the cash available to equity. [Simply Wall St health](https://simplywall.st/stocks/us/diversified-financials/nasdaq-lpla/lpl-financial-holdings/health), [LPL November Form 424B5, p. S-24](https://investor.lpl.com/static-files/a6d7227c-1350-41b6-a9c8-97a3c0efe330#page=26) | Rejected | — |
+| C3 | Outside discrepancy | MarketScreener’s aggregator share row is on a different basis from the SEC-derived diluted share count held constant in this run. [MarketScreener, Items per Share](https://www.marketscreener.com/quote/stock/LPL-FINANCIAL-HOLDINGS-IN-12230347/finances/), [LPL Q3 10-Q, cover and Note 13](https://www.sec.gov/Archives/edgar/data/1397911/000162828026068226/lpla-20260930.htm) | Rejected | — |
+| C4 | Outside discrepancy | The MarketScreener aggregator’s higher rebased income and the separate S&P adjusted-EPS feed leave undisclosed basis and margin differences that cannot be resolved from issuer guidance. [MarketScreener, Projected Income Statement](https://www.marketscreener.com/quote/stock/LPL-FINANCIAL-HOLDINGS-IN-12230347/finances/), [Stock Analysis, S&P forecast basis](https://stockanalysis.com/stocks/lpla/forecast/) | Rejected | — |
+| C5 | Outside discrepancy | Morningstar’s direct analyst forecast of faster decade-long growth and margin recovery requires persistence in flows and monetization beyond what the primary evidence establishes. [Morningstar November *Equity Best Ideas*, p. 16](https://arc2.morningstar.com.au/Document/Preview/291869#page=16), [LPL October Monthly Activity, p. 1](https://investor.lpl.com/node/36601/pdf#page=1) | Rejected | — |
+| C6 | Outside discrepancy | Morningstar’s direct analyst thesis on alternative cash monetization and Levin’s direct buy-side sweep sensitivity are covered by the existing pricing and portability paths given current company disclosures. [Morningstar November *Equity Best Ideas*, p. 16](https://arc2.morningstar.com.au/Document/Preview/291869#page=16), [Levin initiation](https://research.levincap.com/lpla), [LPL Q3 call, p. 9](https://investor.lpl.com/static-files/40190de2-0799-4030-b669-daa23a3b1a5e#page=9) | Rejected | — |
+| C7 | Outside discrepancy | The secondary summary of Truist’s sell-side interest forecasts supplies no contractual change to refute’s maturity-and-coupon schedule. [Investing.com, Truist coverage](https://ca.investing.com/news/stock-market-news/truist-cuts-lpl-financial-stock-price-target-on-revised-estimates-93CH-4978352), [LPL November 18 Form 8-K, Items 1.01 and 2.03](https://www.sec.gov/Archives/edgar/data/1397911/000119312526467125/d195145d8k.htm) | Rejected | — |
+| C8 | Outside discrepancy | Simply Wall St’s automated valuation uses an 8.77% discount rate and a stable equity charge that cannot be reproduced from its displayed inputs and method. [Simply Wall St, LPLA valuation](https://simplywall.st/stocks/us/diversified-financials/nasdaq-lpla/lpl-financial-holdings/valuation), [Simply Wall St, excess-return formula](https://support.simplywall.st/hc/en-us/articles/4751563581071-Understanding-the-Valuation-section-in-the-company-report) | Rejected | — |
+| C9 | Outside discrepancy | Levin’s direct buy-side $370 proposal capitalizes its own FY2027 earnings and scenario mix, so its multiple is a method diagnostic and supplies no primary grounds to revise LPL’s cash-flow drivers. [Levin initiation, Value Basis](https://research.levincap.com/lpla) | Rejected | — |
+
+## Consensus
+
+Revenue and net income are USD millions. EPS uses 78.178413 million diluted shares.
+
+| Period | Series | Revenue | Net income | EPS |
+|---|---|---:|---:|---:|
+| 1 · November 2027 | Rebased consensus | 23,227.33 | 1,903.83 | $24.35 |
+| 1 · November 2027 | Probability-weighted model | 22,123.33 | 1,685.65 | $21.56 |
+| 1 · November 2027 | A · Platform Holds | 22,676.13 | 1,787.45 | $22.86 |
+| 2 · November 2028 | Rebased consensus | 25,889.33 | 2,190.00 | $28.01 |
+| 2 · November 2028 | Probability-weighted model | 23,428.59 | 1,723.05 | $22.04 |
+| 2 · November 2028 | A · Platform Holds | 24,196.00 | 1,918.37 | $24.54 |
+
+## Gaps
+
+Rebased consensus less A, in USD millions. Scale plus the combined basis-and-margin remainder equals the income gap.
+
+| Period | Net income gap | Basis | Scale | Margin |
+|---|---:|---|---:|---|
+| 1 · November 2027 | +116.39 | Not computable separately | +43.45 | Not computable separately. Basis plus margin is +72.94. |
+| 2 · November 2028 | +271.63 | Not computable separately | +134.26 | Not computable separately. Basis plus margin is +137.37. |
+
+## Bridge
+
+| Outside method | Convention changed, one at a time | Per-share effect | Not recomputable (name it) |
+|---|---|---:|---|
+| Morningstar, $543 published DCF | Make years 11–20 explicit at the run’s original terminal economics. | $0.00 → $316.75 | Company-specific explicit cutoff and Stage II length. |
+| Morningstar, continued | Fade `R` during years 11–20 and use `R = r` from year 21. | −$6.10 → $310.65 | Published fair value’s LPLA-specific discount rate, interim reinvestment, terminal growth and diluted share count. |
+| Simply Wall St, $462.79 published excess returns | Recast identical owner cash flows as clean-surplus residual income. | $0.00 → $316.75 | Timing of the provider’s stable forecast. |
+| Simply Wall St, continued | Substitute its 8.77% equity rate. | +$33.84 → $350.60 | Company-specific forecast share denominator and rate observation dates. |
+| Simply Wall St, continued | Apply the stable-book terminal formula at the run’s explicit endpoint. | +$9.49 → $360.08 | Provider’s unreconciled equity charge, terminal growth, timing and stable-book inputs. |
+| Levin Capital Strategies, $370 provisional earnings multiple | Replace DCF with 14× weighted model earnings on the run’s period-1 dates. | −$14.89 → $301.86 | Levin’s exact earnings adjustments, dilution and scenario correspondence. |
+| Levin Capital Strategies, continued | Calendarize the model earnings to FY2027 using the modeled December stub. | +$1.23 → $303.09 | Levin’s separate 25%/50%/25% scenario forecast and full earnings bridge. |
+
+## Sensitivities
+
+Carried forward from refute. The comparison changed no outcome.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| A | $443.80 | $312.83 | $303.71 | $369.50 |
+| B | $359.75 | $255.87 | $248.20 | $289.87 |
+| C | $182.39 | $141.67 | $128.98 | $165.06 |
+| D | $473.57 | $328.68 | $311.42 | $378.19 |
+| E | $0.00 | $0.00 | $0.00 | $0.00 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Platform Holds | 0.55 | $367.10 |
+| B | Sweep Reset | 0.20 | $299.24 |
+| C | Advisor Portability | 0.15 | $159.42 |
+| D | Practice Ownership | 0.08 | $388.61 |
+| E | Financial Restructuring | 0.02 | $0.00 |
+| **Total** | **Probability-weighted value** | **1.00** | **$316.75** |
+
+## Change log
+
+| Finding | ID | Probability before → after | Value before → after |
+|---|---|---|---|
+| No adopted outside discrepancies | — | — | — |

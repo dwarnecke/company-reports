@@ -1,0 +1,1 @@
+2026-10-30T01:56:00.100949Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\BA-20261029T235003Z-cc79\compare_calc_output.txt: invalid utf-8 sequence of 1 bytes from index 0

@@ -1,0 +1,7 @@
+[
+  {"name": "Vertical Expansion", "probability": 0.45, "fair_value": 82.25},
+  {"name": "Global Cross-Sell", "probability": 0.25, "fair_value": 134.76},
+  {"name": "Routing Unbundles", "probability": 0.15, "fair_value": 17.62},
+  {"name": "Refund Bypass", "probability": 0.07, "fair_value": 55.51},
+  {"name": "Creditor Restructuring", "probability": 0.08, "fair_value": 0.00}
+]

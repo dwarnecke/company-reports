@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Weixin compounds", "probability": 0.50, "fair_value": 97.41},
+  {"name": "AI utility scales", "probability": 0.20, "fair_value": 112.70},
+  {"name": "Commerce migrates", "probability": 0.15, "fair_value": 66.08},
+  {"name": "Foreign assets severed", "probability": 0.10, "fair_value": 85.26},
+  {"name": "Domestic rights curtailed", "probability": 0.04, "fair_value": 33.70},
+  {"name": "Financial restructuring", "probability": 0.01, "fair_value": 0.00}
+]

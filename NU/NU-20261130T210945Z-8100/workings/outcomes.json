@@ -1,0 +1,8 @@
+[
+  {"name": "Brazil Deepening", "probability": 0.40, "fair_value": 17.15},
+  {"name": "Regional Replication", "probability": 0.25, "fair_value": 18.79},
+  {"name": "Cross-Border Scale", "probability": 0.05, "fair_value": 19.62},
+  {"name": "Competitive Convergence", "probability": 0.20, "fair_value": 9.07},
+  {"name": "Capital Retrenchment", "probability": 0.08, "fair_value": 4.87},
+  {"name": "Distressed Resolution", "probability": 0.02, "fair_value": 0.00}
+]

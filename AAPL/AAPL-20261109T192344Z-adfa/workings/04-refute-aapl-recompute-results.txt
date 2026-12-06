@@ -1,0 +1,22 @@
+KNOWN_TEST 100+25-10=115
+BASELINE revenue=478,834.000 ni=132,175.000 da=13,423.000 capex=9,041.000 wc_inv=14,858.000 net_borrow=-18,307.000 owner_cash=103,392.000
+RATE treasury=0.04860000 erp=0.04410000 r=0.09270000 probability_sum=1.000000000000
+RECOMPUTE O1 model=185.24228818 independent=185.24228818 difference=0.000000000001 prefade_model=182.66646793 prefade_independent=182.66646793 asset_error=0.000000000000 financing_error=0.000000000000 terminal_roc=55.172334%
+RECOMPUTE O2 model=129.62303072 independent=129.62303072 difference=0.000000000000 prefade_model=134.43489358 prefade_independent=134.43489358 asset_error=0.000000000000 financing_error=0.000000000000 terminal_roc=42.288905%
+RECOMPUTE O3 model=85.06155402 independent=85.06155402 difference=0.000000000000 prefade_model=92.70464843 prefade_independent=92.70464843 asset_error=0.000000000000 financing_error=0.000000000000 terminal_roc=29.022022%
+RECOMPUTE O4 model=80.20765698 independent=80.20765698 difference=0.000000000000 prefade_model=88.19197164 prefade_independent=88.19197164 asset_error=0.000000000000 financing_error=0.000000000000 terminal_roc=23.898510%
+RECOMPUTE O5 model=32.60256018 independent=32.60256018 difference=0.000000000000 prefade_model=41.26124356 prefade_independent=41.26124356 asset_error=0.000000000000 financing_error=0.000000000000 terminal_roc=9.190984%
+WEIGHTED model=123.88380000 independent=123.88379429 difference=-0.000005711976
+PARTITION O1 assigned=O1 terminal_flags_O5=0 O3=0 O4=0 O1=1
+PARTITION O2 assigned=O2 terminal_flags_O5=0 O3=0 O4=0 O1=0
+PARTITION O3 assigned=O3 terminal_flags_O5=0 O3=1 O4=0 O1=0
+PARTITION O4 assigned=O4 terminal_flags_O5=0 O3=0 O4=1 O1=0
+PARTITION O5 assigned=O5 terminal_flags_O5=1 O3=0 O4=0 O1=0
+PARTITION O6 assigned=O6 (absorbing default/restructuring test)
+R1_INPUT q1fy26=18,379.000 q2fy26=18,896.000 q3fy26=19,075.000 q4fy26=19,189.000 guide_mid=20,600.000 yoy_factor=1.12084444 period1_opex=85,816.420
+FINDING_EFFECT O1 modeled_opex=93,635.190 R1=0.40704632 corrected=185.64933450 p1_ni_before=119,963.451 p1_ni_after=126,453.030 p1_ocf_before=119,819.329 p1_ocf_after=126,308.908 wc_sensitivity=-0.04661896 roc_sensitivity=-2.20493530
+FINDING_EFFECT O2 modeled_opex=103,197.670 R1=0.90487045 corrected=130.52790117 p1_ni_before=106,508.515 p1_ni_after=120,934.953 p1_ocf_before=106,569.921 p1_ocf_after=120,996.358 wc_sensitivity=-0.04300657 roc_sensitivity=-1.12562441
+FINDING_EFFECT O3 modeled_opex=97,794.590 R1=0.62358529 corrected=85.68513931 p1_ni_before=112,102.409 p1_ni_after=122,044.290 p1_ocf_before=111,989.865 p1_ocf_after=121,931.746 wc_sensitivity=-0.03562126 roc_sensitivity=-0.45822330
+FINDING_EFFECT O4 modeled_opex=96,853.616 R1=0.57459806 corrected=80.78225504 p1_ni_before=108,025.680 p1_ni_after=117,186.553 p1_ocf_before=107,464.800 p1_ocf_after=116,625.673 wc_sensitivity=-0.03870264 roc_sensitivity=-0.30995980
+FINDING_EFFECT O5 modeled_opex=91,207.390 R1=0.28065467 corrected=32.88321485 p1_ni_before=110,263.707 p1_ni_after=114,738.212 p1_ocf_before=110,212.466 p1_ocf_after=114,686.971 wc_sensitivity=-0.03177619 roc_sensitivity=0.00000000
+FINDING_WEIGHTED R1=0.67054238 corrected=124.55433667 wc_sensitivity=-0.04132341 roc_sensitivity=-1.11487821

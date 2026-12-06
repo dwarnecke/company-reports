@@ -1,0 +1,7 @@
+2026-11-24T21:27:58.602692Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SNDK\SNDK-20261124T202021Z-e405\workings\06-review-recompute.ps1:
+    [decimal]$discountFactor = D '1'
+    [decimal]$presentValue = D '0'
+    [decimal]$period10Revenue = D '0'
+    [decimal]$period10Margin = D '0'
+2026-11-24T21:28:45.522967Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SNDK\SNDK-20261124T202021Z-e405\workings\06-review-recompute.ps1:
+if ((Compare-Object $requiredChangeKeys $recordedChangeKeys).Count -ne 0) { throw 'Applied finding/change-log coverage failed.' }

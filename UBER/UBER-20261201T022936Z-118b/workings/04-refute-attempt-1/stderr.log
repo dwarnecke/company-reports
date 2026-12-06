@@ -1,0 +1,6 @@
+2026-12-01T03:27:36.464124Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\UBER\UBER-20261201T022936Z-118b\workings\04-refute-dcf.ps1:
+param(
+    [decimal]$TenderedShares = -1d,
+    [decimal]$IssuedTargetShares = -1d,
+    [decimal]$TargetOwnership = 0.8713d,
+    [decimal]$Refund = 0d

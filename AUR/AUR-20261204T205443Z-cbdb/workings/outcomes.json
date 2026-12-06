@@ -1,0 +1,6 @@
+[
+  { "name": "Integrated Platform", "probability": 0.20, "fair_value": 4.45 },
+  { "name": "Competitive Licensing", "probability": 0.40, "fair_value": 0.00 },
+  { "name": "Regional Carrier", "probability": 0.20, "fair_value": 0.00 },
+  { "name": "Distressed Exit", "probability": 0.20, "fair_value": 0.00 }
+]

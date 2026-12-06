@@ -1,0 +1,6 @@
+[
+  {"name": "Relevance renewal", "probability": 0.30, "fair_value": 47.26},
+  {"name": "Managed maturity", "probability": 0.40, "fair_value": 23.94},
+  {"name": "Promotion spiral", "probability": 0.25, "fair_value": 6.22},
+  {"name": "Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

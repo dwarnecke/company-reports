@@ -1,0 +1,7 @@
+[
+  {"name": "Asset-led refocus", "probability": 0.36, "fair_value": 22.24},
+  {"name": "Cost-led repair", "probability": 0.32, "fair_value": 22.81},
+  {"name": "AI infrastructure scale", "probability": 0.11, "fair_value": 24.47},
+  {"name": "Competitive erosion", "probability": 0.18, "fair_value": 12.91},
+  {"name": "Funding restructuring", "probability": 0.03, "fair_value": 0.00}
+]

@@ -1,0 +1,2 @@
+2026-11-09T22:14:31.779698Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FICO\FICO-20261109T213924Z-1a76\workings\03-model-dcf.ps1:
+    for($i=0;$i-lt2;$i++){

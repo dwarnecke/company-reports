@@ -1,0 +1,15 @@
+﻿Basic common roll-forward: 3,117.708m
+Common-equivalent dilution: 3,176.699m to 3,182.946m, midpoint 3,179.823m
+Financing-only pro forma borrowings: $135,337m; cash and securities: approximately $56,977m
+Annual added cash coupon: $776.750m; weighted-average coupon: 7.77%
+Trailing EBIT / interest 4.52x; EBITDA / interest 6.65x; EBIT / interest including full new coupons 3.92x
+Repurchase prices FY26/FY25/FY24: $233, $154, $113
+FY24 to FY26 growth in GAAP EBIT / cumulative FY25 and FY26 cash capex: 6.8%
+2019 indicative server revenue per shipment (assuming 9.3% volume decline): -2.5%
+FY2018 GAAP operating margin: 33.68%
+FY2019 GAAP operating margin: 34.26%
+FY2020 GAAP operating margin: 35.57%
+FY2022 GAAP operating margin: 25.74%
+FY2023 GAAP operating margin: 26.21%
+FY2024 GAAP operating margin: 28.99%
+FY18-19 simple mean: 33.97%; FY22-23 simple mean: 25.98%

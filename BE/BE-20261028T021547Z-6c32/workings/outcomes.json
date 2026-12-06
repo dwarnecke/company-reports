@@ -1,0 +1,30 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform Scale",
+    "description": "Named anchor deployments are substantially delivered, multiple independent end users repeat materially, and scale converts into sustained owner cash generation.",
+    "probability": 0.32,
+    "fair_value": 61.87
+  },
+  {
+    "id": "O2",
+    "name": "Bridge Niche",
+    "description": "Visible contracts ramp, but Bloom remains a valuable bridge and location-specific supplier whose scarcity premium narrows while it stays solvent.",
+    "probability": 0.47,
+    "fair_value": 6.77
+  },
+  {
+    "id": "O3",
+    "name": "Quality Reset",
+    "description": "A material technical, supply, permitting, funding, or customer rupture produces two negative owner-cash periods before Bloom repairs or shrinks without a creditor reset.",
+    "probability": 0.17,
+    "fair_value": 1.6
+  },
+  {
+    "id": "O4",
+    "name": "Creditor Reset",
+    "description": "Liquidity failure before period 10 causes bankruptcy, default, or a coercive exchange with zero recovery for common equity.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  }
+]

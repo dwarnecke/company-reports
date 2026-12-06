@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "name": "Integrated Scale",
+    "description": "Opendoor scales home resale and integrated services, clears the scale gates by period 5, and sustains positive owner cash thereafter.",
+    "probability": 0.25,
+    "fair_value": 1.29
+  },
+  {
+    "id": "O2",
+    "name": "Durable Niche",
+    "description": "Opendoor remains a smaller iBuyer niche with modest volume and margins that never generate positive equity value under the modeled capital needs.",
+    "probability": 0.34,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O3",
+    "name": "Services Retreat",
+    "description": "Opendoor winds down principal home inventory and becomes a capital-light services business by the later forecast periods.",
+    "probability": 0.13,
+    "fair_value": 0.12
+  },
+  {
+    "id": "O4",
+    "name": "Inventory Reset",
+    "description": "An adverse inventory cohort forces rapid clearance, valuation losses, and a multi-year rebuilding path.",
+    "probability": 0.22,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O5",
+    "name": "Capital Restructuring",
+    "description": "Operating losses and funding pressure trigger a formal capital restructuring in which common equity receives no recovery.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O6",
+    "name": "Orderly Liquidation",
+    "description": "The company ceases operations and liquidates assets, with secured and other claims exhausting common equity recovery.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

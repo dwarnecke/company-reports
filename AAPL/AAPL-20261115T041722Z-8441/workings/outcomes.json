@@ -1,0 +1,7 @@
+[
+  {"name": "Agentic expansion", "probability": 0.2, "fair_value": 229.62},
+  {"name": "Ecosystem renewal", "probability": 0.42, "fair_value": 165.83},
+  {"name": "Supplier capture", "probability": 0.13, "fair_value": 122.10},
+  {"name": "Platform dilution", "probability": 0.17, "fair_value": 84.45},
+  {"name": "Franchise fracture", "probability": 0.08, "fair_value": 47.67}
+]

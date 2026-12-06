@@ -1,0 +1,9 @@
+﻿# Independent audit locked before opening outside research
+
+Valuation date December 4, 2026. Rebuilt the operating cases from filed input rows and the frozen driver assumptions in 03-refute-dcf.ps1. The maximum difference versus the original 60 annual rows, tested independently across sales, income, investment, owner cash flow, debt and operating capital, was $1.2e-26 billion. Original weighted value $170.57.
+
+F1 includes the declared December dividend as a financing-like payable to November 24 record-date holders, at 385,060,421 basic shares times $0.10, estimated $38.506m. Reduce net excess assets to $1.286347bn. All five going-concern equity values fall about $0.10 per share. Weighted value $170.47. [November 13 dividend 8-K exhibit](https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/exhibit991vrt-q42026divide.htm)
+
+F2 sets Integrated Deployment's incremental return to r. Hardware qualification and current field footprint support conditional selling economics. Buyer portability, rival participation and a single publicly identified project do not establish a large post-P20 barrier. Rebuilt P17–P20 cash flow and terminal financing. A falls to $272.15. Weighted $168.81. [NVIDIA 800 VDC ecosystem](https://developer.nvidia.com/blog/?p=100571) · [Vertiv Polar project](https://investors.vertiv.com/news/news-details/2026/Vertiv-Targets-Up-to-30-More-Cumulative-AI-Token-Output-in-First-12-Months-Using-NVIDIA-DSX-Polar-Deploys-Approach-at-Norway-Site/default.aspx)
+
+Probabilities and business paths are retained; no primary finding supports an outcome split, merger or probability change. Before outside research, the refitted rounded per-share values are A $272.15, B $153.80, C $101.21, D $73.74, E $76.51, F $0.00. No expectations, targets or stock prices entered calculations.

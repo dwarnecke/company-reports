@@ -1,0 +1,41 @@
+# Outcomes
+
+Apply E first if funding failure occurs, then D if there is a structural program reset, then C if Humana establishes an independently profitable repeatable care platform, then B if Humana loses the local operating advantage, with A otherwise. The 2028 Stars recovery is already observed for the relevant ratings year. A–D keep an operating franchise and assume ordinarily renewable government contracts and access to financing appropriate to each path. D breaks continuity of existing private-plan economics. E breaks funding availability. Probabilities are judgments made independently of valuation.
+
+| ID | Name | Operating path | Probability | Rationale | Resolved by |
+|---|---|---|---:|---|---|
+| A | Disciplined Repair | Bids and 2028 Stars rebuild spread while established local operations support retention. CenterWell expands along its existing footprint and sells more externally, with ordinary returns on much of the incremental build. | 0.50 | 2025 resizing and 2026 group repricing, scale savings and Stars recovery are observable. New-cohort losses, limited evidence on cost offsets and past target misses leave substantial uncertainty. | 2028–30 bid margins, renewal and risk-adjusted results; no durable evidence of C or B. |
+| B | Franchise Erosion | MA remains viable nationally, but Humana's local care and scale fail to protect its spread. Contracts and customers migrate and service assets are pruned. | 0.25 | 2025 individual MA loss, 2026 claims deterioration despite scale and earnings deterioration at CenterWell. Restored Stars and 2026 retention gains argue against permanence. | 2028–30 post-Stars retained-cohort costs and continued loss of profitable membership relative to peers. |
+| C | Care Flywheel | A repeatable multi-payer primary care and pharmacy network lowers risk-adjusted costs and increases both external earnings and plan retention. | 0.15 | External business and existing clinics are substantial. Owned/partner expansion and patient engagement give a path. Current margins, regional cost problems and competitor replicability argue against it. | By 2030–31 multiple mature markets show durable external contribution and comparable cohort savings after capital and partner costs. |
+| D | Payment Reset | Broad implementation of permanent lower private-plan rents forces benefit cuts and migration to Original Medicare. Humana retrenches federally and retains viable pockets and services. | 0.08 | MedPAC finds an addressable gap and CMS is testing alternatives. 2027 funding, gradual reform and popularity support continuity. | A binding multi-year benchmark/risk/quality payment change plus broad exits and lower MA penetration. |
+| E | Capital Restructuring | Claim and audit or enforcement losses impair remittances and financing is unavailable. Parent needs a coercive exchange, bankruptcy or liquidation. | 0.02 | Regulated asset ring-fencing and Bright Health show the mechanism. Investment-grade ratings, tender, unused revolver and existing statutory surplus make it remote. | A distressed exchange, payment default, receivership affecting parent solvency or formal filing before the horizon. |
+
+| ID | Driver | What the outcome assumes | Evidence and comparables |
+|---|---|---|---|
+| A | Revenue, costs | Favor price discipline and market-like share, 2027 footprint contraction followed by repair. Existing cohorts cost less than new cohorts and successful bids fund benefit design; retain usual reserve and seasonal variability. | Humana 10-Q pp. 44–47 and November remarks pp. 2–6; CMS 2027 Stars; UnitedHealth 3Q26. |
+| A | Reinvestment, financing, moat | Fund reserve growth and renewal capex, selective clinics and HPS commitments; ordinary refinancing and capped regulated remittances. M1 and localized M3 through period 10, local M2 beyond it where laws bind. | Humana 10-Q capital and risk; HPS 8-K; CVS and UnitedHealth. |
+| B | Revenue, costs | Share shrinks despite viable industry. Recurring cost of services and new-member loss ratios prevent competitive bids; brief Stars uplift passes through. Reshape unprofitable counties and care footprints. | 2025–26 Humana 10-K/10-Q; Alignment 3Q26; UnitedHealth member retreat. |
+| B | Reinvestment, financing, moat | Protect statutory surplus and fund runoff, limit new clinics, impair or sell selected assets, prioritize debt over repurchases. M1/M3 fail to protect excess earnings as counties reprice; constrained local M2 remains. | Humana Oct/Nov 8-Ks; Bright/Neue 2023 10-K for more extreme fragmentation. |
+| C | Revenue, costs | Dense insurer and third-party volume supports both clinic throughput and favorable plan bids. Show measured savings net of capitation risk, provider pay, customer mix and access. | Humana 3Q26 remarks and 10-Q; Alignment enrollment and cost volatility; UHG Optum. |
+| C | Reinvestment, financing, moat | Raise risk capital and clinic/dispensing investment against realized cohorts. Reinvest with partners while charging acquired growth, HPS protections and possible buy-ins. M1/M3 generalize by period 5 and persist through period 10; M2 local. | Humana HPS 8-K, MaxHealth allocation, 3Q26 CenterWell segment. |
+| D | Revenue, costs | Private enrollment and funded price levels undershoot current-law baselines. Lower government-funded incremental benefits, risk pay and rebates. Rebid around viable local plans, with less leverage on shrinking volumes. | MedPAC March 2026; CMS ADVaNCE MA proposal; Federal Reserve/Humana Medicare+Choice precedent. |
+| D | Reinvestment, financing, moat | Risk capital and retained income first, deploy less to MA growth, selectively sell assets and refinance with tighter liquidity. M1/M3 only in remaining pockets and no group-level excess protected by them. M2 residual. | Humana 10-Q Note 13 and liquidity; CMS late-1990s study; Bright/Neue 10-K on exits. |
+| E | Revenue, costs, capital, financing and moat | Contract runoff or sale, reserve claims and creditors paid by priority, no going-concern P5/P10 forecast for current equity. Limited parent cash and constrained subsidiary dividends dominate. | Humana 10-Q Notes 12–13 and MD&A; tender results; Bright/Neue 10-K. |
+
+| ID | P5 revenue | P10 revenue | P10 market | P10 share | USD calculation inputs |
+|---|---:|---:|---|---|---|
+| A | ~$175bn | ~$240bn | 81m Medicare beneficiaries including Original Medicare, 46m MA | 11.1% total, 19.6% MA | 7.4m / 9.0m members × $20k / $23k annually, plus $27bn / $33bn |
+| B | ~$145bn | ~$180bn | 81m Medicare, 46m MA | 8.0% total, 14.1% MA | 6.0m / 6.5m × $20k / $23k, plus $25bn / $30bn |
+| C | ~$200bn | ~$295bn | 81m Medicare, 46m MA | 13.3% total, 23.5% MA | 8.4m / 10.8m × $20k / $23k, plus $34bn / $47bn |
+| D | ~$120bn | ~$130bn | 81m Medicare, 37m MA under reform | 6.2% total, 13.5% MA | 5.3m / 5.0m × $18k / $20k, plus $25bn / $31bn |
+| E | — | — | — | — | Recovery waterfall. |
+
+| Possibility | Evidence | Result |
+|---|---|---|
+| 2028 bonus | CMS October 2026 and Humana October 8-K. | Conditions A–D, known timing, independent of the old appeal. |
+| Another ordinary underwriting downturn | 2023 to 2026 relative pricing/claims swing. | Conditions A–D. Place next claims/repricing lag in 2029–30 as a modeling convention, comparable recent peak-to-trough pressure. D also has the separate structural reset. |
+| CenterWell external business becomes self-supporting | 10-Q and HPS 8-K, revenue traction with margin costs. | Drives C only if expansion produces fully costed sustained return; ordinary growth appears in A. |
+| CMS changes the market structure | V28, MedPAC, proposed Diamond Ratings pilot. | Routine measures condition A–C; permanent broad payment reset drives D. |
+| Medicaid awards, TRICARE and Part D | State procurements, FY25 10-K, Q3 remarks and CMS. | Conditions A–D; model probabilities and contract timing within paths given scale and federal concentration. |
+| Audit, distribution and civil claims | 10-Q Note 13, DOJ Massachusetts and Fifth Circuit appeal. | Ordinary loss or recovery conditions A–D. Funding failure drives E. |
+| Merger, wholesale replacement or spin | DOJ Aetna/Humana precedent; HPS structure and current Gentiva sale. | No company-wide merger or immediate spin assumed. Asset sales fit financing in A–D or E. |

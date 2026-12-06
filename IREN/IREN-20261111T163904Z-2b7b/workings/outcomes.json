@@ -1,0 +1,30 @@
+[
+  {
+    "id": "S1",
+    "name": "Repeatable scale",
+    "description": "At least 1.0 GW of accepted AI capacity is reached by P5, supported by diversified post-valuation contracts and retained capacity through P10.",
+    "probability": 0.3,
+    "fair_value": 68.98
+  },
+  {
+    "id": "S2",
+    "name": "Finite buildout",
+    "description": "Current and selected additional cohorts operate without a qualifying reset, but the scale or retention tests for repeatable expansion are not met.",
+    "probability": 0.43,
+    "fair_value": 12.47
+  },
+  {
+    "id": "S3",
+    "name": "Contract reset",
+    "description": "A material customer, delivery, supplier, power, technology or asset reset remains economically unreplaced while IREN stays solvent.",
+    "probability": 0.2,
+    "fair_value": 0.0
+  },
+  {
+    "id": "S4",
+    "name": "Creditor control",
+    "description": "An uncured default, insolvency or creditor-led recapitalization transfers control or most economics away from existing ordinary shareholders.",
+    "probability": 0.07,
+    "fair_value": 0.0
+  }
+]

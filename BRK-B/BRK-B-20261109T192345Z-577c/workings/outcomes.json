@@ -1,0 +1,65 @@
+[
+  {
+    "id": "O0",
+    "name": "Group fracture",
+    "description": "A compound insurance, market, utility, or liquidity shock impairs Berkshire common claims and forces formal intervention.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  },
+  {
+    "id": "O1",
+    "name": "Insurance contraction",
+    "description": "Repeated inadequate pricing, reserve losses, capital restrictions, or contract losses cause structural insurance withdrawal and shrinking float.",
+    "probability": 0.065,
+    "fair_value": 241.15
+  },
+  {
+    "id": "O2",
+    "name": "Utility retrenchment",
+    "description": "Wildfire, regulatory, legal, or credit pressure causes another core utility disposal, ring-fencing, restructuring, or sustained investment retreat.",
+    "probability": 0.075,
+    "fair_value": 286.85
+  },
+  {
+    "id": "O3",
+    "name": "Acquisition overreach",
+    "description": "Transformative controlled acquisitions consume liquidity but produce persistent negative owner cash or major impairments and disposition losses.",
+    "probability": 0.06,
+    "fair_value": 276.21
+  },
+  {
+    "id": "O4",
+    "name": "Acquisition expansion",
+    "description": "Cash-funded transformative acquisitions materially expand Berkshire's operating mix and generate a meaningful positive share of owner cash.",
+    "probability": 0.11,
+    "fair_value": 395.04
+  },
+  {
+    "id": "O5",
+    "name": "Share retirement",
+    "description": "Repurchases become the principal transformative capital outlet and materially retire Class B-equivalent shares.",
+    "probability": 0.11,
+    "fair_value": 376.9
+  },
+  {
+    "id": "O6",
+    "name": "Operating modernization",
+    "description": "Measured process and technology improvements restore profitable GEICO growth and materially narrow BNSF's efficiency gap.",
+    "probability": 0.12,
+    "fair_value": 418.89
+  },
+  {
+    "id": "O7",
+    "name": "Liquidity reserve",
+    "description": "A scarcity of acceptable investments leaves most excess liquidity in Treasury bills through both the P5 and P10 tests.",
+    "probability": 0.18,
+    "fair_value": 349.91
+  },
+  {
+    "id": "O8",
+    "name": "Decentralized continuity",
+    "description": "Existing moats and decentralized operations continue without any higher-priority fracture, contraction, retrenchment, transformative deployment, or verified modernization condition.",
+    "probability": 0.275,
+    "fair_value": 387.81
+  }
+]

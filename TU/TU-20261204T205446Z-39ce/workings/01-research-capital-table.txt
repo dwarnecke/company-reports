@@ -1,0 +1,31 @@
+﻿Long-term debt including current maturities: 20,873.15 USD
+Lease liabilities included above: 2,269.25 USD
+Junior subordinated notes included above: 5,183.95 USD
+Short-term borrowings: 1,104.49 USD
+Current maturities of long-term debt: 2,700.95 USD
+Cash and temporary investments, net: 916.67 USD
+Revolver available net of commercial paper backstop: 735.16 USD
+Receivables facility available: 476.56 USD
+Company-defined net debt: 18,207.94 USD
+Trailing net interest cost: 1,060.34 USD
+TTM pre-impairment EBIT: 1,642.02 USD
+FY25 pre-impairment EBIT: 2,006.44 USD
+FY24 pre-impairment EBIT: 1,965.09 USD
+Q3 mobile phone monthly ARPU: 40.10 USD
+RBS gross deal price: 508.09 USD
+Proposed cash consideration per share: 4.45 USD
+2025 buyback cost: 28.03 USD
+Maturity 2026 remainder at September 30: 955.2 USD million
+Maturity 2027: 1,745.7 USD million
+Maturity 2028: 1,697.4 USD million
+Maturity 2029: 1,258.0 USD million
+Maturity 2030: 1,355.4 USD million
+Maturity 2031 to 2035: 4,871.4 USD million
+Maturity After 2035: 8,507.9 USD million
+Gross debt including leases: 21,977.6 USD million
+Liquidity total: 2,128.4 USD million
+Estimated point-in-time diluted shares: 1615 million
+All awards and options at full count: 1618 million
+FY25 buyback, approximate USD per share: 14.02
+FY25 operating return before impairment on year-end invested capital: 4.63%
+TTM EBIT coverage, reported and before impairment: -0.39x / 1.55x

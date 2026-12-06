@@ -1,0 +1,8 @@
+2026-12-04T22:08:26.150017Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T22:09:39.753799Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:40.833747Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:42.967154Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:45.211980Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:48.952787Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:35:04.324843Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261204T205446Z-5b6d\workings\03-refute-consensus.ps1:
+$fourthQuarterSales = @{2026=[decimal]1096; 2027=[decimal]1337; 2028=([decimal]5499 - 1240 - 1303 - 1316)}

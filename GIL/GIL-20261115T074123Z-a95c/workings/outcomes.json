@@ -1,0 +1,8 @@
+[
+  {"name":"Platform conversion","probability":0.22,"fair_value":61.41},
+  {"name":"Cost-led plateau","probability":0.39,"fair_value":41.77},
+  {"name":"Channel contraction","probability":0.18,"fair_value":23.82},
+  {"name":"Integration fracture","probability":0.11,"fair_value":17.77},
+  {"name":"Control remediation","probability":0.07,"fair_value":8.42},
+  {"name":"Creditor restructuring","probability":0.03,"fair_value":0.00}
+]

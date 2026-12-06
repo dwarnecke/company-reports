@@ -1,0 +1,1 @@
+2026-11-09T20:51:20.866760Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\projects\company-reports\AAPL\AAPL-20261109T192344Z-adfa\workings\06-review-aapl-final-check-results.txt: invalid utf-8 sequence of 1 bytes from index 0

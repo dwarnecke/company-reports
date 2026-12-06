@@ -1,0 +1,8 @@
+[
+  {"name": "Integrated Platform", "probability": 0.50, "fair_value": 392.74},
+  {"name": "Custom Silicon", "probability": 0.20, "fair_value": 239.94},
+  {"name": "Portable Workloads", "probability": 0.10, "fair_value": 141.53},
+  {"name": "Project Credit Losses", "probability": 0.10, "fair_value": 139.05},
+  {"name": "Restricted Market Access", "probability": 0.09, "fair_value": 152.48},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

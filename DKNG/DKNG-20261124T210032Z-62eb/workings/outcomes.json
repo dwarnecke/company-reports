@@ -1,0 +1,7 @@
+[
+  {"name":"Core compounding","probability":0.35,"fair_value":28.82},
+  {"name":"Exchange breakout","probability":0.20,"fair_value":37.14},
+  {"name":"Promotional treadmill","probability":0.20,"fair_value":9.08},
+  {"name":"Regulatory reset","probability":0.20,"fair_value":18.18},
+  {"name":"Balance-sheet restructuring","probability":0.05,"fair_value":0.00}
+]

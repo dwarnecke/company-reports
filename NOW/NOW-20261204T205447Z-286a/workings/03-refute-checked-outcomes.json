@@ -1,0 +1,27 @@
+﻿[
+    {
+        "name":  "Embedded Workflows",
+        "probability":  0.5,
+        "fair_value":  84.37
+    },
+    {
+        "name":  "Governance Standard",
+        "probability":  0.25,
+        "fair_value":  171.22
+    },
+    {
+        "name":  "Workflow Displacement",
+        "probability":  0.2,
+        "fair_value":  25.42
+    },
+    {
+        "name":  "Procurement Restriction",
+        "probability":  0.04,
+        "fair_value":  70.30
+    },
+    {
+        "name":  "Balance Sheet Failure",
+        "probability":  0.01,
+        "fair_value":  0
+    }
+]

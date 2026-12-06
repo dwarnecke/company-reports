@@ -1,0 +1,9 @@
+{"type":"thread.started","thread_id":"01a1c240-49ee-7061-9242-d099f0a184f0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll use the final reviewed outcome table unchanged and look up only ADBE’s latest completed regular-session close, as the report requires. The corrected model did not recompute the ±100 bp outcome sensitivities after R1–R4, so I’ll disclose those cells as unavailable rather than mix stale model-stage sensitivities with final values."}}
+{"type":"item.started","item":{"id":"item_1","type":"web_search","id":"exec-c70e1a7c-0a08-483e-a567-dbae5cb384c2","query":"","action":{"type":"other"}}}
+{"type":"item.completed","item":{"id":"item_1","type":"web_search","id":"exec-c70e1a7c-0a08-483e-a567-dbae5cb384c2","query":"","action":{"type":"other"}}}
+{"type":"item.started","item":{"id":"item_2","type":"web_search","id":"exec-d82e2155-c853-491a-ac38-851535932954","query":"","action":{"type":"other"}}}
+{"type":"item.completed","item":{"id":"item_2","type":"web_search","id":"exec-d82e2155-c853-491a-ac38-851535932954","query":"ADBE historical stock price November 9 2026 close Adobe ...","action":{"type":"search","queries":["ADBE historical stock price November 9 2026 close Adobe","Adobe ADBE Nov 9 2026 closing price"]}}}
+{"type":"item.started","item":{"id":"item_3","type":"web_search","id":"exec-caee444e-48c5-411d-8d6b-e3f618acce7f","query":"","action":{"type":"other"}}}
+{"type":"item.completed","item":{"id":"item_3","type":"web_search","id":"exec-caee444e-48c5-411d-8d6b-e3f618acce7f","query":"","action":{"type":"other"}}}

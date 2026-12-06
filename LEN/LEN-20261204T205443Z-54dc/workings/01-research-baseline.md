@@ -1,0 +1,3 @@
+# Baseline
+
+Lennar Corporation, NYSE Class A common stock, ticker LEN, $0.10 par value. LEN.B is the separately listed Class B common stock. The shell returned December 4, 2026, and decimal 0.1 + 0.2 returned 0.3. The financial statements are in USD. Valuation dates for periods 5 and 10 are December 4, 2031 and December 4, 2036. Fiscal 2026 ended November 30 but results are scheduled for December 16. The latest observable TTM ends August 31, 2026. Sources retrieved December 4, 2026. [Lennar Q3 FY2026 Form 10-Q, cover](https://www.sec.gov/Archives/edgar/data/920760/000162828026064557/len-20260831.htm) and [Lennar December 2 earnings announcement, first paragraph](https://investors.lennar.com/press-releases/2026/12-02-2026-213019513).

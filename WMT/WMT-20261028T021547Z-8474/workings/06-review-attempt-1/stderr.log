@@ -1,0 +1,7 @@
+2026-10-28T03:07:06.165766Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\AppData\Local\Temp\claude\C--Users-Dylan-projects-agent-targets\88a136bc-2e9e-444b-bb74-7be4b69f0a1c\scratchpad\head\runs\WMT-20261028T021547Z-8474\model_calc.ps1:
+    if($o.Id -ne 'O5'){
+        $termOwner=$rows[9].Owner + $rows[9].DA - $rows[9].Capex - ($terminalReinv*$rows[9].CommonNI)
+        $tv=$termOwner/($rate-$g)
+        $sum=$sum+($tv/$factor)
+    }
+    $sum=$sum+$excessAssets

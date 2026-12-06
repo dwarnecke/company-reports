@@ -1,0 +1,7 @@
+[
+  {"name": "Mix-led compounding", "probability": 0.20, "fair_value": 113.05},
+  {"name": "Price discipline", "probability": 0.48, "fair_value": 91.65},
+  {"name": "Volume-first reset", "probability": 0.18, "fair_value": 78.48},
+  {"name": "Land-cycle retrenchment", "probability": 0.13, "fair_value": 48.74},
+  {"name": "Financing break", "probability": 0.01, "fair_value": 4.84}
+]

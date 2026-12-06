@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Financial distress",
+    "description": "A funding and credit shock forces severe contraction and a common-equity impairment event by period 3.",
+    "probability": 0.02,
+    "fair_value": 27.42
+  },
+  {
+    "id": "O2",
+    "name": "Credit fracture",
+    "description": "A deep credit-cycle fracture causes multi-year loan contraction and losses before the commerce and fintech platform gradually recovers.",
+    "probability": 0.14,
+    "fair_value": 996.48
+  },
+  {
+    "id": "O3",
+    "name": "Ecosystem erosion",
+    "description": "Competition and weaker ecosystem engagement erode monetization and margins while the business remains solvent.",
+    "probability": 0.17,
+    "fair_value": 664.34
+  },
+  {
+    "id": "O4",
+    "name": "Adaptive platform",
+    "description": "The platform adapts, preserves engagement and funding access, and converts scale into a gradual margin recovery.",
+    "probability": 0.43,
+    "fair_value": 2760.62
+  },
+  {
+    "id": "O5",
+    "name": "Flywheel compounding",
+    "description": "Reinforcing commerce, payments, credit and advertising flywheels sustain strong growth, improving unit economics and durable margins.",
+    "probability": 0.24,
+    "fair_value": 5666.13
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "AI Flywheel", "probability": 0.24, "fair_value": 288.95},
+  {"name": "Disciplined Core", "probability": 0.31, "fair_value": 173.01},
+  {"name": "Investment Treadmill", "probability": 0.25, "fair_value": 124.71},
+  {"name": "Cloud Overbuild", "probability": 0.12, "fair_value": 79.29},
+  {"name": "Commerce Erosion", "probability": 0.08, "fair_value": 61.15}
+]

@@ -1,0 +1,3 @@
+2026-11-09T21:52:24.598423Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BA\BA-20261109T213919Z-8894\workings\01-research-history.ps1:
+"Boeing share of Boeing+Airbus disclosed year-end backlog units: {0:N3}%" -f ([decimal]100*$boeingBacklog/($boeingBacklog+$airbusBacklog))
+"2025 BGS adjusted operating income: $bgsOperating2025 - $digitalGain2025 = $bgsAdjustedOperating2025; margin={0:N3}%" -f ([decimal]100*$bgsAdjustedOperating2025/$bgsRevenue2025)

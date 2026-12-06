@@ -1,0 +1,7 @@
+[
+  {"name":"Platform Orchestrator","probability":0.30,"fair_value":151.85},
+  {"name":"Hybrid Marketplace","probability":0.35,"fair_value":109.74},
+  {"name":"Regulated Network","probability":0.15,"fair_value":51.38},
+  {"name":"Autonomy Bypass","probability":0.15,"fair_value":36.47},
+  {"name":"Acquisition Repair","probability":0.05,"fair_value":47.27}
+]

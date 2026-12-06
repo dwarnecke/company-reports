@@ -1,0 +1,37 @@
+[
+  {
+    "id": "E1",
+    "name": "Ecosystem breakout",
+    "description": "At least two emerging product families become repeat, material revenue businesses and use Fiserv's installed distribution and integration to establish retained demand.",
+    "probability": 0.08,
+    "fair_value": 178.29
+  },
+  {
+    "id": "E2",
+    "name": "Integrated renewal",
+    "description": "Core service repair, named client wins, Clover monetization and platform modernization restore broad-based growth without emerging products becoming a separate material business.",
+    "probability": 0.27,
+    "fair_value": 130.93
+  },
+  {
+    "id": "E3",
+    "name": "Processing utility",
+    "description": "Switching costs, networks and scale retain the installed base, but service repair, cross-selling and new products achieve only partial success.",
+    "probability": 0.47,
+    "fair_value": 82.63
+  },
+  {
+    "id": "E4",
+    "name": "Client erosion",
+    "description": "Service failures, legacy-platform exits, pricing conflict, alliance losses or competitor substitution progressively overcome part of customer captivity without causing a financing restructuring.",
+    "probability": 0.16,
+    "fair_value": 7.22
+  },
+  {
+    "id": "E5",
+    "name": "Financial restructuring",
+    "description": "Operating deterioration or an external shock causes default, covenant-driven distress, a distressed exchange, court restructuring or an equivalent permanent financing failure.",
+    "probability": 0.02,
+    "fair_value": 0.0
+  }
+]

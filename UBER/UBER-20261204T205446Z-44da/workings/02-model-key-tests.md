@@ -1,0 +1,23 @@
+﻿# Assumption tests recorded before the key-assumption searches
+
+The cash-flow engine ranks one-at-a-time differences in probability-weighted value from the supplied endpoints. Record the following directional tests before opening new sources for the highest-ranked inputs.
+
+| Assumption | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|
+| Terminal nominal sales growth | Durable growth in the population, real consumption and price level of geographically relevant mature markets near or above the assumed pace. | Mature-market volumes or prices growing persistently below nominal GDP, weaker labor force growth, or structural customer self-supply. |
+| Mobility recognized contribution spread | Durable fare realization after driver guarantees and net insurance, demonstrably lower claims or payout costs, or contracted low incremental AV distribution cost after fleet expense. | Compensation rules, insurance loss experience, or equivalent low-priced competing supply that compresses residual contribution in comparable markets. |
+| Delivery operating spread | Better measured contribution despite lower user fees or merchant prices, paid advertising with repeat budgets, more efficient fulfillment under binding courier rules. | Merchant direct bypass, capped fees, price cuts, slower route density gains, labor pricing and grocery fulfillment costs. |
+| Mobility rides | More completed paid rides or per-vehicle productivity with established repeat usage at competitively priced fares. | Higher fleet commitments with limited live capacity, long approval lead times, fewer actual commercial rides or user substitution away from Uber. |
+| Delivery orders | Multi-year measured growth in paid orders without a matching subsidy increase and credible grocery or pickup attachment. | Flat mature-market transactions or evidence that price reductions, inflation or consolidation explain the apparent volume gains. |
+| Corporate costs | Reported recurring savings in central platform costs net of automation investment, low incremental shared spend and Verifiable headcount productivity. | Costs migrating from segments into corporate, higher recurring cloud and engineering costs, or central cost growth close to revenue growth. |
+| Normal taxes | Documented long-lived usable credits and NOLs with sufficient local income and low marginal taxes after their use. | Minimum taxes, unavailability of deductions, regional mix or rising local cash tax. |
+| AV owned share and partnership capital | Supplier-owned production capacity, non-recourse finance at scale, commitments shifting deployment to the fleet owner. | Uber-funded equity, purchase guarantees, stranded assets and weak third-party credit capacity. |
+| Target margin and volume | Retained-region disclosure shows efficient density, paid delivery uptake, and earnings after normal payroll and promotion. | Disposal skew, wage floors, market-share losses or heavy performance-related credits and integration costs. |
+| Long-run return on new capital | Real operating returns through multiple years of mature marketplace growth with incremental software and fleet assets included. | Subsidized pricing or capital intensity that reduces post-investment returns to the hurdle. |
+| Insurance collateral | Contractual reductions in collateral at the same claims coverage or lower reserves derived from claims history. | Requirement to post more collateral or adverse reserve development. |
+| Trade capital | Faster customer collection and defensible payment float as units scale. | Merchant payout acceleration or first-party inventory and fleet receivables. |
+| Core capex | Verified off-balance-sheet capacity with recoverable deposits and a high proportion of scalable software. | Recurring gross property and software additions, fleet ownership or deposits actually financing operating assets. |
+| Portfolio and failed deal recoveries | Observable market transactions on the holdings, contractual rights to sale proceeds and lighter tax. | Encumbrances, illiquid minority discounts, failed deal repricing and tax leakage. |
+| Deal or refinancing availability | Committed terms usable at close, manageable maturity and refinancings near modeled coupons. | Restrictions, expensive bridge duration or a larger target debt burden. |
+| Minimum operating cash | Frequent settlement supported by latitude under credit and cash pooling contracts. | Collateral and large daily settlement needs, fragmented geographic pools, or regulatory restrictions. |
+| VAT recovery | Appellate decision, settlement or collection consistent with refund. | Final adverse ruling or repeat cash payments with limited recovery. |

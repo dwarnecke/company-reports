@@ -1,0 +1,5 @@
+2026-11-11T23:16:34.861002Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\SPCX\SPCX-20261111T225602Z-e1a5\workings\01-research-baseline.ps1:
+Write-Output "Reported owner cash flow (not normalized): $(Show-Millions $ownerCashFlow)"
+Write-Output ""
+
+# Five-year history is not available: the registration statement contains all three filed audited years.

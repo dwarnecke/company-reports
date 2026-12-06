@@ -1,0 +1,9 @@
+﻿## Cycles
+
+| Downturn | Industry revenue proxy, peak to trough | Prices and volumes | Capacity use, inventories and capex | Albemarle operating margin, peak and trough and cycle average | Years to recover |
+|---|---|---|---|---|---|
+| 2018–2020 | $8.60bn to $3.51bn, −59%. | USGS annual contract carbonate $17,000/t to $8,000/t. Mine output 95 to 82.5 kt Li. Consumption still rose. | Global mine utilization proxy 66% in 2019 to 52% in 2020. Excess inventories and expanded Australian capacity. Wodgina idled and Altura entered receivership. ALB group capex $700m in 2018 then $852m and $850m. | 27.0% at pre-downturn year and 16.2% at trough. Annual average 20.6%. FY2018 includes a $210.4m sale gain. | Commodity price rebounded above prior level by late 2021, about one year from trough. ALB operating margin recovered in 2022. |
+| 2022–2025 | $49.50bn to $13.89bn, −72%. | USGS annual real carbonate $63,700/t to $9,000/t. Mine output 146 to 290 kt Li. Demand 142 to 263 kt Li. | Mine supply less consumption widened from about 4 to 27 kt Li, an inventory pressure proxy. Destocking and capacity curtailments. ALB capex $1.262bn in 2022, peaked at $2.155bn in 2023, fell to $590m in 2025, down 73% from company capex peak. | 33.7% at price peak, −7.1% at price trough. Worst reported margin −33.0% in FY2024. Annual average −0.9%. | Recovery began in late 2025 and early 2026. Previous price peak and company margin had yet to recover by Dec 4. |
+
+Industry proxies multiply primary mine output by carbonate benchmarks after a 5.323 Li-to-LCE conversion. They do not measure actual producer revenue. First-cycle benchmarks are annual U.S. contracts in nominal dollars. Second-cycle benchmarks are the USGS real annual series. USGS Minerals Yearbooks and MCS, IEA Global Critical Minerals Outlook 2026 and ALB FY2020, FY2022 and FY2025 Forms 10-K.
+

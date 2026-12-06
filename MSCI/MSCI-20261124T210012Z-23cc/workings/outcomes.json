@@ -1,0 +1,7 @@
+[
+  {"name": "Durable core", "probability": 0.55, "fair_value": 421.33},
+  {"name": "Data platform", "probability": 0.20, "fair_value": 477.62},
+  {"name": "Moat erosion", "probability": 0.20, "fair_value": 200.47},
+  {"name": "Trust fracture", "probability": 0.04, "fair_value": 99.97},
+  {"name": "Financial restructuring", "probability": 0.01, "fair_value": 0.00}
+]

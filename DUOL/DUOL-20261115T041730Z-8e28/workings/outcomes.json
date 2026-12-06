@@ -1,0 +1,6 @@
+[
+  {"name":"Platform expansion","probability":0.25,"fair_value":155.34},
+  {"name":"Language flywheel","probability":0.50,"fair_value":107.87},
+  {"name":"Free-user ceiling","probability":0.20,"fair_value":54.51},
+  {"name":"AI displacement","probability":0.05,"fair_value":20.15}
+]

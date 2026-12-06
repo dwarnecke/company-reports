@@ -1,0 +1,2 @@
+2026-11-24T20:43:05.042922Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-11-24T20:49:41.621659Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read C:\Users\Dylan\projects\company-reports\WMT\WMT-20261124T201952Z-165d\workings\03-model-output.txt: invalid utf-8 sequence of 1 bytes from index 0

@@ -1,0 +1,7 @@
+# Moats
+
+| Item | Segment (or whole company) | Bucket | Benefit | Barrier | End condition | Durability class |
+|---|---|---|---|---|---|---|
+| European bank funding franchise | Whole company | Legal and regulatory position | Deposit financing and faster recycling support short loans and merchant settlement | Supervised Swedish bank licence, insured deposit infrastructure and operating deposit relationships take time to reproduce | Loss of licence or effective access to cross-border funding, severe deposit flight, or durable cost parity for competitors. Deposit marketplaces, bank partnerships and Block's bank increase competition. | Structural |
+| Installed checkout distribution | Payments and commerce | Strategic position | Lower merchant acquisition and integration friction and access to repeat shoppers | Existing PSP defaults, settlement, refunds and operational workflows require commercial replacement at scale | Gatekeepers reroute placement, merchants standardize multi-provider access, or competitors outbid renewals, as the Walmart relationship shows against Affirm. | Outcome-dependent |
+| Repeat borrower history | Payments and commerce | Scarce resources and know-how | Enables calibrated approvals and lower losses, if its data remain useful | Rivals cannot immediately recreate Klarna-specific repayment and return history on repeat users | Portable bureau and open-banking data erase the incremental underwriting edge, or growth shifts toward new users. No controlled comparison proves the magnitude. | Outcome-dependent |

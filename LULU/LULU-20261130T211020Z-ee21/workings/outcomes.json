@@ -1,0 +1,6 @@
+[
+  {"name": "Core demand recovers", "probability": 0.35, "fair_value": 169.87},
+  {"name": "International demand compounds", "probability": 0.20, "fair_value": 126.01},
+  {"name": "Premium position erodes", "probability": 0.40, "fair_value": 80.48},
+  {"name": "Forced financial restructuring", "probability": 0.05, "fair_value": 0.00}
+]

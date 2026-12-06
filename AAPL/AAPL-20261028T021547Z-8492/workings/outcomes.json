@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Platform renewal",
+    "description": "AI, foldable, health, or another new engine drives upgrades and paid Services, producing 6%-9% revenue growth through P5 before fading to 4%-6%.",
+    "probability": 0.3,
+    "fair_value": 207.59
+  },
+  {
+    "id": "O2",
+    "name": "Ecosystem harvest",
+    "description": "Mature replacement demand and Services deepen without a scaled new engine, with revenue ranging from a 1% decline to 5% growth and owner-cash margins of 21%-27%.",
+    "probability": 0.44,
+    "fair_value": 137.12
+  },
+  {
+    "id": "O3",
+    "name": "Platform unbundling",
+    "description": "Hardware demand remains broadly stable while alternative commerce, search, and AI channels reduce platform economics, leaving revenue growth of 0%-3% and owner-cash margins of 19%-23%.",
+    "probability": 0.18,
+    "fair_value": 101.19
+  },
+  {
+    "id": "O4",
+    "name": "Franchise erosion",
+    "description": "Rival agents or interfaces weaken device demand, developer support, brand, and switching, causing 3%-8% revenue declines during impairment and owner-cash margins of 5%-17%.",
+    "probability": 0.078,
+    "fair_value": 48.27
+  },
+  {
+    "id": "O5",
+    "name": "Financial failure",
+    "description": "Default, restructuring, or liquidation makes owner cash unavailable and values common equity through recovery rather than a going-concern DCF.",
+    "probability": 0.002,
+    "fair_value": 0.0
+  }
+]

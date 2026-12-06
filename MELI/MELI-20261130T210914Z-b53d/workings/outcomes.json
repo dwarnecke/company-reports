@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Scale", "probability": 0.55, "fair_value": 2533.63},
+  {"name": "Credit Retrenchment", "probability": 0.15, "fair_value": 2188.93},
+  {"name": "Marketplace Erosion", "probability": 0.15, "fair_value": 140.21},
+  {"name": "Primary Banking", "probability": 0.10, "fair_value": 3149.38},
+  {"name": "Funding Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

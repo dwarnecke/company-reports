@@ -1,0 +1,37 @@
+[
+  {
+    "id": "A",
+    "name": "AI workflow leader",
+    "description": "Free and agent-distributed creation and document use converts into paid AI and enterprise workflows, so both operating engines grow.",
+    "probability": 0.25,
+    "fair_value": 512.03
+  },
+  {
+    "id": "B",
+    "name": "Professional utility",
+    "description": "Adobe remains the paid professional and document utility while AI is mainly bundled or modestly upsold.",
+    "probability": 0.45,
+    "fair_value": 360.46
+  },
+  {
+    "id": "C",
+    "name": "Enterprise rebalance",
+    "description": "Creator pricing or seats erode, but enterprise CX, document, data and governance workflows offset the loss.",
+    "probability": 0.18,
+    "fair_value": 299.09
+  },
+  {
+    "id": "D",
+    "name": "Ecosystem displacement",
+    "description": "Free, AI-native and agentic alternatives displace Adobe workflows, causing seat, price, retention and owner-cash erosion.",
+    "probability": 0.115,
+    "fair_value": 106.96
+  },
+  {
+    "id": "E",
+    "name": "Financial failure",
+    "description": "Default, restructuring or liquidation interrupts operations and leaves common equity with no recovery.",
+    "probability": 0.005,
+    "fair_value": 0.0
+  }
+]

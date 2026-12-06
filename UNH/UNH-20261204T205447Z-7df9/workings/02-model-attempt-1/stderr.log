@@ -1,0 +1,5 @@
+2026-12-04T21:45:28.282684Z ERROR codex_core::tools::router: error=failed to parse function arguments: missing field `cell_id` at line 1 column 39
+2026-12-04T21:47:28.382447Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\UNH\UNH-20261204T205447Z-7df9\workings\02-model-dcf.ps1:
+            $insight = $insight * $calendarSlice + $postDateShare * [decimal]$Fiscal26Quarter4.Insight
+            $rx = $rx * $calendarSlice + $postDateShare * [decimal]$Fiscal26Quarter4.Rx
+            $revenue = $rawRevenue * $calendarSlice + $postDateShare * $q4Revenue

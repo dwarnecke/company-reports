@@ -1,0 +1,6 @@
+[
+  {"name": "Service Recovery", "probability": 0.35, "fair_value": 118.22},
+  {"name": "Durable Plateau", "probability": 0.40, "fair_value": 82.56},
+  {"name": "Franchise Erosion", "probability": 0.20, "fair_value": 39.94},
+  {"name": "Debt Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

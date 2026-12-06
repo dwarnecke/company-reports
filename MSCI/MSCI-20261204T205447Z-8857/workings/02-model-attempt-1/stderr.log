@@ -1,0 +1,6 @@
+2026-12-04T21:34:44.854775Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:34:45.568670Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T21:36:34.975795Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MSCI\MSCI-20261204T205447Z-8857\workings\02-model-dcf.ps1:
+$taxAsset = [decimal]12
+2026-12-04T21:42:44.639192Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MSCI\MSCI-20261204T205447Z-8857\workings\02-model-dcf.ps1:
+param([ValidateSet('Full','Rank','Summary','Objects')][string]$Mode = 'Full')

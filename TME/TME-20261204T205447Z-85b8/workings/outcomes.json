@@ -1,0 +1,7 @@
+[
+  {"name": "Subscription Maturation", "probability": 0.50, "fair_value": 16.52},
+  {"name": "Artist Commerce", "probability": 0.20, "fair_value": 19.35},
+  {"name": "Discovery Migration", "probability": 0.25, "fair_value": 8.82},
+  {"name": "Contractual Control Loss", "probability": 0.04, "fair_value": 0.49},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

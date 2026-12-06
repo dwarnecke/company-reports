@@ -1,0 +1,7 @@
+[
+  {"name": "Core Cloud Migration", "probability": 0.65, "fair_value": 192.49},
+  {"name": "Suite Standardization", "probability": 0.20, "fair_value": 237.09},
+  {"name": "Independent Maintenance", "probability": 0.10, "fair_value": 120.13},
+  {"name": "ERP Displacement", "probability": 0.04, "fair_value": 69.84},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

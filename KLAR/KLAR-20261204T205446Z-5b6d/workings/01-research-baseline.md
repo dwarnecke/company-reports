@@ -1,0 +1,5 @@
+# Baseline
+
+Value Klarna Group plc ordinary shares, NYSE KLAR, in USD per ordinary share. The shell valuation date is December 4, 2026. Periods 5 and 10 end December 4, 2031 and December 4, 2036. The London-incorporated parent uses IFRS as issued by the IASB and reports its consolidated statements in U.S. dollars. The listed security is the ordinary share itself. See Klarna Group plc FY2025 Form 20-F cover and Notes 1–2 and November 17, 2026 Form 6-K interim financial statements Note 1, retrieved December 4, 2026. [Annual filing](https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm) · [Interim filing](https://www.sec.gov/Archives/edgar/data/2003292/000162828026074554/exhibitno991klarnagroupp.htm)
+
+USD disclosures are used as filed. For direct conversion of older SEK filings use SEK 10.40274 per USD, and for EUR-only commitments use the same-day cross via SEK 11.236 per EUR. [Sveriges Riksbank Statistics, Currency Rates, December 4, 2026](https://www.riksbank.se/en-gb/statistics)

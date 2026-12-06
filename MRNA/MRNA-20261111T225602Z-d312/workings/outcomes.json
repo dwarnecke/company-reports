@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O1",
+    "name": "Therapeutic engine",
+    "description": "Intismeran becomes a material therapeutic earnings engine, broader therapeutics add scale, and vaccines fund the transition.",
+    "probability": 0.3,
+    "fair_value": 21.69
+  },
+  {
+    "id": "O2",
+    "name": "Vaccine network",
+    "description": "A diversified seasonal vaccine franchise becomes the earnings engine while therapeutics remain economically secondary.",
+    "probability": 0.28,
+    "fair_value": 13.47
+  },
+  {
+    "id": "O3",
+    "name": "Contracted core",
+    "description": "Government COVID contracts and cost reductions sustain a narrow self-funded core without material new franchises.",
+    "probability": 0.24,
+    "fair_value": 8.47
+  },
+  {
+    "id": "O4",
+    "name": "Partnered retrenchment",
+    "description": "Commercial and pipeline shortfalls require partnering, asset sales, or recapitalization that transfers material economics from common owners.",
+    "probability": 0.14,
+    "fair_value": 6.83
+  },
+  {
+    "id": "O5",
+    "name": "Creditor resolution",
+    "description": "Persistent losses and failed recapitalization lead to default, restructuring, or liquidation with no common recovery.",
+    "probability": 0.04,
+    "fair_value": 0.0
+  }
+]

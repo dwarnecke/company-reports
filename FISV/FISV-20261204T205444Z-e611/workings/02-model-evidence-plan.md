@@ -1,0 +1,20 @@
+# Fiserv model evidence plan
+
+These tests are specified before the targeted source searches. Rank by the difference between the probability-weighted floored equity values when changing only one input. Test the first five with evidence on both sides.
+
+| Input | What would raise the input | What would lower the input |
+|---|---|---|
+| Stable nominal growth | Mature payment counts and real end-market consumption remain strong, and total purchase demand is sustained across cash and digital methods. | Mature purchases slow toward population growth, payment-price deflation offsets growth, or substitution shrinks monetizable traffic. |
+| Merchant effective yield | Comparable payment contracts and platform disclosures show sustained take rate after network and hardware charges, with realized paid software attachment. | Unit prices, merchant or partner contracts and routing disclosures show recurring repricing, wholesale mix or low-price alternatives. |
+| Merchant direct unit cost | Rising scheme or processing costs, larger rev shares, higher residuals or weakening transaction density. | Documented reductions in network costs, variable processing expense or partner compensation per equivalent unit. |
+| Core account retention | Banks disclose live, on-time migrations onto a Fiserv core, incumbent extensions or earlier integration with verified usage. | Banks leave for competing platforms at scale, migrations fail, or effective tenure falls as credible substitutes improve. |
+| Clover locations and attachment | Competitive merchants adopt additional live locations and pay for more modules after installation; renewed partner agreements increase distribution. | Hardware shipments lag active installs, merchant turnover rises, rival bundles win locations or paid modules migrate to free tiers. |
+| Legacy merchant and noncore Financial activity | Enterprise processing mandates ramp and recurring card and bill-pay volumes increase on live client platforms. | Large partner renewals divert volume, issuer portfolios transfer, or competing routes grow faster than Fiserv can serve. |
+| Sustainable economic capex | Equipment lease commitments, financed software or run-rate modernization remain material after the current program; close peers fund similar infrastructure at comparable levels. | Verified aggregate commitments decline or recurring cash and financed asset replacement after a completed upgrade is demonstrably lower. |
+| Durable incremental return | Independent payment or core peers compound revenue with modest incremental productive capital and sustained economics. | Competitive cohorts erode pricing, or mature adjusted returns after replacement costs stay near the discount rate. |
+| Recurring cash tax | Durable jurisdictional changes, expired credits or taxable-profit mix growth raise recurring payments. | Realized low-tax mix, credits used at limited acquisition cost or durable NOL utilization without a tax-rate offset. |
+| Service savings | Signed provider exits, platform shut-downs, restructuring cash outflow and before/after expense bases substantiate recurring run-rate reductions. | Savings remain gross, service costs rise, customer contracts require overlap or wage and vendor inflation absorbs reductions. |
+| Depreciation and acquired amortization | Shorter disclosed useful lives, rapid device or software replacement, or more purchased assets. | Longer disclosed economic service lives, shifted mix to durable software or reduced acquisition amortization. |
+| Other reinvestment | Recurring portfolio purchases and distribution buyouts prove necessary to sustain customer share. | Measurable organic retention and growth with few purchases and routine disposals. |
+| Working capital and credit losses | Slower settlement or collections, greater advance retention and higher loss rates. | Faster collections, retained asset sales and effective funding associated with issued advances. |
+| Refinancing rate | Observable larger new-issue spread or a funding downgrade. | Firmer unsecured credit terms or a durable shift to cheaper funded currencies. |

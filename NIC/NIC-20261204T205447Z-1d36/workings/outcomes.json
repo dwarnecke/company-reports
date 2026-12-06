@@ -1,0 +1,6 @@
+[
+  {"name": "Regional Compounder", "probability": 0.55, "fair_value": 148.77},
+  {"name": "Repeat Acquirer", "probability": 0.25, "fair_value": 140.54},
+  {"name": "Franchise Erosion", "probability": 0.15, "fair_value": 75.98},
+  {"name": "Forced Resolution", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Merchant Foundry", "probability": 0.25, "fair_value": 36.65},
+  {"name": "Selective Integration", "probability": 0.45, "fair_value": 25.11},
+  {"name": "Outsourced Roadmap", "probability": 0.20, "fair_value": 24.63},
+  {"name": "Franchise Erosion", "probability": 0.08, "fair_value": 5.97},
+  {"name": "Financial Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

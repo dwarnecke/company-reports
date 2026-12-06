@@ -1,0 +1,3 @@
+2026-11-09T20:15:20.773605Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AAPL\AAPL-20261109T192344Z-adfa\workings\03-model-aapl-render.ps1:
+    "## $($o.Id) â€” $($o.Name)"
+2026-11-09T20:15:47.903841Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid patch: multiple operations target C:\Users\Dylan\projects\company-reports\AAPL\AAPL-20261109T192344Z-adfa\workings\03-model-aapl-render.ps1

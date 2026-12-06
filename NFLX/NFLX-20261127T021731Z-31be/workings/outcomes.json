@@ -1,0 +1,7 @@
+[
+  {"name": "Core Compounds", "probability": 0.45, "fair_value": 73.47},
+  {"name": "Ad Flywheel", "probability": 0.15, "fair_value": 94.22},
+  {"name": "Attention Ceiling", "probability": 0.25, "fair_value": 46.70},
+  {"name": "Moat Erosion", "probability": 0.10, "fair_value": 27.96},
+  {"name": "Funding Break", "probability": 0.05, "fair_value": 0.00}
+]

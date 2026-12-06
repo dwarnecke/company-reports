@@ -1,0 +1,7 @@
+[
+  {"name": "Direct Habit", "probability": 0.50, "fair_value": 107.83},
+  {"name": "Local Networks", "probability": 0.20, "fair_value": 250.36},
+  {"name": "Community Erosion", "probability": 0.25, "fair_value": 38.04},
+  {"name": "Paid Syndication", "probability": 0.04, "fair_value": 105.77},
+  {"name": "Financial Failure", "probability": 0.01, "fair_value": 0.00}
+]

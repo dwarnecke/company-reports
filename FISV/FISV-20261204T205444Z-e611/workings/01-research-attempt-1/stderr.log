@@ -1,0 +1,11 @@
+2026-12-04T20:54:50.110039Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:54:50.126200Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T20:55:05.390895Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:55:20.184178Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when Client(HttpRequest(HttpRequest("http/request failed: error sending request for url (https://chatgpt.com/backend-api/ps/mcp)")))
+2026-12-04T20:56:54.958741Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T20:59:25.134463Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:04:00.156091Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:08:35.187175Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T21:19:33.687484Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FISV\FISV-20261204T205444Z-e611\workings\01-research-financials.ps1:
+        $data['Owned facility impairment'][$column] - $data['Disposition gains in operating income'][$column]
+}

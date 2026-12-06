@@ -1,0 +1,1 @@
+2026-11-30T21:53:49.400311Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 57, Update hunk does not contain any lines

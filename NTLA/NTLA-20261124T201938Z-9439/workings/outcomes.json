@@ -1,0 +1,7 @@
+[
+  {"name": "Dual franchise", "probability": 0.20, "fair_value": 50.72},
+  {"name": "HAE franchise", "probability": 0.35, "fair_value": 9.07},
+  {"name": "Unprotected niche", "probability": 0.20, "fair_value": 0.00},
+  {"name": "ATTR pivot", "probability": 0.15, "fair_value": 24.66},
+  {"name": "Restructuring exit", "probability": 0.10, "fair_value": 0.00}
+]

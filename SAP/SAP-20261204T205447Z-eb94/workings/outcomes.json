@@ -1,0 +1,7 @@
+[
+  {"name":"Cloud Continuity","probability":0.55,"fair_value":208.58},
+  {"name":"Workflow Platform","probability":0.20,"fair_value":212.18},
+  {"name":"Core Unbundling","probability":0.15,"fair_value":89.26},
+  {"name":"Maintenance Bypass","probability":0.09,"fair_value":139.66},
+  {"name":"Financial Restructuring","probability":0.01,"fair_value":0.00}
+]

@@ -1,0 +1,10 @@
+# Independent challenge before analyst research
+
+- F1. Quantinuum September 10-Q Note 11 and the November 5 earnings call classify the Commerce funding as equity. Keep modeled subscriptions once in equity cash flow because the shares are already included, remove them from net income and taxable results, and rerun tax. Weighted effect +0.0015327103 dollars per share.
+- F2. HMRC CTM04830 and CTM05190 provide a group deductions allowance of up to GBP5m, plus half of excess profits. The model applied a flat 50% restriction. Use about USD6.6m, converted from the latest weekly Fed observation available to this review (Nov. 27: 1.3103 dollars per pound, or $6.5515m before rounding), subject to group allocation. Weighted effect +0.0024864272 dollars per share.
+- F3. Remaining modeled UK and US carryforwards can have finite value under HMRC trading loss guidance and the IRS Form 1120 line 29a rules. Keep normalized terminal tax and add only discountable benefits before the assumed pools are used. Do not add the separate Up-C exchange basis benefits subject to the TRA. Weighted effect +0.0348261980 dollars per share.
+- F4. Period-one sales growth used a calendar-year denominator for a Dec. 4 year. Reconstruct the comparable prior period from the filed nine-month FY25/26 amounts and the Q4 stubs. The revised denominator is $31.563217m. This presentation correction has no valuation effect.
+- The rates, probability total, starting liquidity, diluted shares, downside recovery formula, revenue sizes, model fade check, and terminal investment formula reproduced. All reconstructed balance sheets passed the 1e-9 million dollar tolerance. The license, installed base and architecture support the existing outcome distinctions, with no terminal R premium or reason to reallocate the probabilities from available primary evidence.
+- Model PV baseline reconstructed to $2.8088017391 per share. The independent corrections produce $2.8476470746 per share and the printed-cent values recompute to $2.8499 before rounding.
+
+Source retrieval date December 4, 2026. Forecast date December 4, 2026. Evidence and working are printed in the refute deliverable.

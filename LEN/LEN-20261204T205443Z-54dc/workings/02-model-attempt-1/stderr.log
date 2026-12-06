@@ -1,0 +1,6 @@
+2026-12-04T22:05:05.240881Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LEN\LEN-20261204T205443Z-54dc\workings\02-model-dcf.ps1:
+        [decimal]$august.PayablesOther +
+2026-12-04T22:09:05.976033Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+2026-12-04T22:09:15.685471Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:09:38.609593Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:13:40.991141Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out

@@ -1,0 +1,6 @@
+﻿[
+  {"name":"Bundle Recovery","probability":0.25,"fair_value":724.05},
+  {"name":"Footprint Stabilization","probability":0.50,"fair_value":392.54},
+  {"name":"Access Displacement","probability":0.20,"fair_value":0.00},
+  {"name":"Balance-Sheet Restructuring","probability":0.05,"fair_value":0.00}
+]

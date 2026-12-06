@@ -1,0 +1,4 @@
+2026-12-04T22:09:30.312107Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-04T22:10:30.878065Z ERROR codex_models_manager::manager: failed to refresh available models: Connection failed: error sending request
+2026-12-04T22:14:41.816927Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AAPL\AAPL-20261204T205442Z-779f\workings\03-refute-verify-and-coupons.ps1:
+$ErrorActionPreference='Stop'

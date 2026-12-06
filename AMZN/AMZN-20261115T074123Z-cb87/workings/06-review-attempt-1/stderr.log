@@ -1,0 +1,2 @@
+2026-11-15T09:14:18.563617Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AMZN\AMZN-20261115T074123Z-cb87\workings\06-review-recompute.ps1:
+function Calculate-Outcome([object]$outcome,[bool]$calendarTiming,[bool]$fixTerminalWc,[bool]$fixO3Return) {

@@ -1,0 +1,128 @@
+# 05 Compare · Tesla, Inc. (TSLA)
+
+The probability-weighted value is **$41.44 per share** as of November 30, 2026. Primary evidence adds three conditions to the existing outcomes: the planned TeraFab first phase, customer-owned Cybercabs, and wider national recognition of supervised FSD in Europe. It establishes neither incremental cash flows nor a reason to move the outcome weights. The consensus and valuation bridges below are diagnostics. All external sources were retrieved November 30, 2026.
+
+## Outside evidence and decisions
+
+**Source quality, highest first.** SEC filings, signed government agreements, regulator releases and Tesla’s own earnings call establish facts. Morningstar’s authored research, ARK’s published model and Macfarlane Crusade’s short report are direct analyst views with different methods and incentives. Trefis and Aardvark provide proprietary research with less public model detail. MarketScreener and Tenet provide aggregate forecasts with different contributing panels and earnings bases. Media reports and target listings provide leads. Their value is limited when the underlying research or calculation is unavailable.
+
+- **TeraFab spending · adopted as a condition in M.** Aardvark’s October 21 recap highlights the budget and affiliate funding split. The Texas Governor identifies a SpaceX-led first phase representing more than **$16.8 billion** of planned capital investment and a **$30 million** grant extended to SpaceX. The signed Anderson-Shiro incentive agreement lists a December 2026 through December 2028 construction period. Tesla management said most orders for its initial research-fab equipment had been placed and the Tesla–SpaceX funding split remained unsettled. The first phase is therefore an explicit use of M’s existing terrestrial capital envelope. The headline budget covers the project, and the sources leave overlap with forecast capex, the timing of grant receipts and Tesla’s separate obligations unquantified. This supports an execution and funding condition in M and a research-fab spending condition in the relevant standalone paths. It gives no established chip-cost savings or incremental cash-flow amount. [Aardvark Labs, Tesla Q3 2026 Earnings Recap, TeraFab Q&A](https://research.aardvarklabs.co/research/tsla/earnings/2026-q3/tsla-2026-q3-recap), [Texas Governor, August 6 Grimes County announcement](https://gov.texas.gov/news/post/governor-abbott-announces-spacex-expansion-in-grimes-county), [Texas Comptroller, JETI J0035 signed agreement, Exhibit A](https://assets.comptroller.texas.gov/open-data/jeti/J0035/J0035-terafabai-anderson-shiro-agmt.pdf), [Tesla Q3 Q&A, equipment orders and entity allocation](https://ir.tesla.com/webcast-2026-10-21), [Verbatim Q&A transcript, TeraFab exchange](https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/)
+- **Customer-owned network · adopted as a condition in A.** ARK’s October model highlights third-party fleet participation and projects roughly **8 million cumulative Robotaxi deployments by 2031**. The run’s A case models about **480,000 active owned vehicles at FY2031 end**. Those measures cover different fleets. On Tesla’s Q3 call, management discussed external Cybercab deliveries and potential admission of customer Model Ys to the network. That supports a customer-owned branch within profitable driverless operation. It can substitute vehicle sale proceeds and a platform fee for fleet capex and Tesla’s full ride revenue. An observable take rate, owner participation, regulatory permission and costs are needed to quantify it. ARK’s scale and Optimus service monetization also depend on adoption, pricing and unit economics that Tesla has yet to establish. Repeat industrial deployments remain R’s test. The option leaves the modeled owned-fleet middle case and weights in place. [ARK Invest, October 2026, *Expected Share Price for Tesla in 2031*, Robotaxi and Optimus sections](https://www.ark-invest.com/articles/valuation-models/arks-expected-share-price-for-tesla-2031), [Tesla Q3 Q&A, customer purchase and fleet participation](https://ir.tesla.com/webcast-2026-10-21), [Verbatim Q&A transcript, Cybercab ownership and customer Model Y exchange](https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/)
+- **Supervised FSD · updated as a condition across the going concerns.** Morningstar’s October revision attributes part of its fair-value increase to higher FSD adoption. RDW’s November 16 release identifies ten other EU countries that adopted the Dutch type approval and says the EU-wide procedure continues. Tesla’s CFO reported more than **1.7 million paid FSD customers**, about half on subscriptions, and clarified that delivery attachment includes a free trial. The evidence establishes broader supervised availability and the need to distinguish subscriptions, paid-up users and trials. The modeled Q4 run rate of 0.95 million paid-equivalents at $83 monthly is a revenue driver that allows for mix and deferred recognition. Research supports wider supervised availability as a demand condition. It leaves future paid retention, licensing and unsupervised operation within the existing outcome uncertainties. [Morningstar, October 30 Tesla research, Fair Value Estimate](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [RDW, November 16 release, EU approval](https://www.rdw.nl/en/news/2026/tesla-driver-assistance-system-receives-update), [Tesla Q3 Q&A, CFO prepared remarks and FSD retention exchange](https://ir.tesla.com/webcast-2026-10-21), [Verbatim Q&A transcript, paid customers and free trials](https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/)
+- **Debt, cash and shares.** Morningstar quotes **$2 million of recourse principal**. Tesla’s September debt table places the **$5.966 billion China Working Capital Facility** under nonrecourse debt for legal reporting. The run includes it in economic financing because it is general working-capital financing. It offsets the **$3.299 billion** of vehicle and energy asset-linked carrying balances against their operating assets. The resulting financed opening debt is **$6.224 billion**, including finance leases. The filed **$45.447 billion** cash and investments includes amounts the model reserves or excludes. Refute’s **$37.177 billion** standalone excess assets and the spectrum-adjusted M bridge govern the valuation. Tesla’s filed legal count of **3.952757946 billion** and Q3 weighted diluted count of **3.541 billion** are different measures. The run retains the Research diluted estimate of **3.543585269 billion**, and Refute’s exact October SpaceX count remains in the ownership calculation. [Morningstar, October 30 Tesla research, Financial Strength](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [Tesla Q3 2026 Form 10-Q, cover, balance sheet, EPS and Note 8 debt table](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm), [Refute](C:/Users/Dylan/projects/company-reports/TSLA/TSLA-20261130T211006Z-0771/04-refute.md)
+- **Operating margins, barriers and downside.** Morningstar’s standalone narrow-moat case attributes protection to manufacturing costs, brand and proprietary software. Filed factory economics, competitive volumes and charging access support the run’s conditional manufacturing advantage in C and erosion in P. Reported paid FSD use establishes a business, while retention and competing products still determine its pricing power. Trefis projects $34.15 billion of energy sales for FY2033. The run’s period 7 energy sales are $27.5 billion in C and $44.2 billion in E. The distinction turns on recurring service retention, for which the filings give backlog and service terms but limited renewal economics. Macfarlane Crusade’s March short report uses a projected $7–8 billion 2026 cash deficit. Tesla subsequently reported $14.897 billion operating cash flow and $13.014 billion cash capex through September, a **$1.883 billion** cash surplus on that definition, and signed $30 billion of facilities subject to conditions. Its spending concern belongs in the modeled owner cash shortfalls and D risk. The full-year cash result and a financing failure remain separate questions. [Morningstar, October 30 Tesla research, Economic Moat](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [Trefis, Tesla valuation, Energy division forecast](https://www.trefis.com/data/valuation/TSLA), [Macfarlane Crusade Fund, March 2026 Tesla Short Report, §7 Capital Expenditure](https://research.crusade.fund/research/tesla-short-report.pdf#page=23), [Tesla Q3 Form 10-Q, cash flows and Items 1–2](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm), [Tesla September 29 Form 8-K, Item 1.01](https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm)
+- **Merger odds.** A November 30 media report attributes **80%–90% odds by end-2027** to Dan Ives. The filed special committees establish an active process. Signed consideration, closing approvals and award treatment are still the resolution evidence. A supply or technology partnership remains within the standalone outcomes under Weigh’s existing assignment. Refute’s recognition of the EchoStar seller claim, GPU principal timing and current SpaceX share count remains part of M. The outside odds give no basis to move the 0.30 weight. [New York Post, November 30, reported Ives note](https://nypost.com/2026/11/30/business/elon-musks-spacex-tesla-near-blockbuster-merger-as-wall-street-analyst-says-500-a-share-price-could-seal-deal/), [Tesla Q3 Form 10-Q, Part II Item 5](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm), [SpaceX Q3 Form 10-Q, Combination Evaluation](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)
+
+## Consensus alignment
+
+I used MarketScreener’s November 30 retrieval because its public projected income statements provide net income as well as sales. Figures below are sourced vendor aggregates in USD billions, originally displayed in USD millions. The vendor’s individual estimate timestamps and contributors’ accounting adjustments are unavailable. Its historical rows use reported GAAP net income. Its forecast rows are treated as a **reported-format consensus proxy**.
+
+| Published period | Sales | Net income | EBIT | EBT | Interest expense |
+|---|---:|---:|---:|---:|---:|
+| Q4 2026 | 29.097 | 0.9849 | 1.178 | 1.291 | 0.0885 |
+| FY2027 | 122.306 | 5.062 | 5.641 | 6.073 | 0.3674 |
+| FY2028 | 145.064 | 7.672 | 8.791 | 10.579 | 0.3606 |
+
+The source is MarketScreener’s *Projected Income Statement*, annual and quarterly December-fiscal panels. Tenet’s November 27 snapshot identifies its EPS as Street basis and reports FY2027/FY2028 net income of $8.2/$12.1 billion. Its implied 4.07/4.21 billion shares combine separately aggregated net income and EPS. Those estimates help explain why combining different vendors’ rows would obscure the gap. [MarketScreener, Tesla Financial Data Forecasts, annual and quarterly projected income statement](https://www.marketscreener.com/quote/stock/TESLA-INC-6344549/finances/), [Tenet, November 27 snapshot, Full Consensus and methodology](https://tenetinvesting.com/stock/TSLA/analyst)
+
+P1 ends November 30, 2027. It uses one third of Q4 2026 plus eleven twelfths of FY2027. P2 ends November 30, 2028. It uses one twelfth of FY2027 plus eleven twelfths of FY2028. These are prorated estimates using the same calendar convention as the run. EPS divides rebased net income by 3.543585269 billion. The economic model series multiply M’s sales and common income by the corrected **29.2872%** legacy Tesla claim. The gross series retain consolidation totals, with EPS calculated on the attributable numerator. The 0.02 distress weight carries no modeled operating forecast and contributes zero to these probability-weighted aggregates.
+
+The gap is consensus less M on the legacy economic basis. **Scale** multiplies the sales gap by M’s common net margin. The **identifiable basis** proxy takes forecast EBT less EBIT plus interest expense. The resulting net other pre-tax amounts are **$0.800 billion** in P1 and **$2.036 billion** in P2. Applying M’s normalized 25% tax converts them to **$0.600 billion** and **$1.527 billion**. The normalized model excludes investment income and remeasurements. The public panel cannot disaggregate its residual below-EBIT items, SBC adjustments, taxes or contributor mix. The last column therefore shows the exact residual after identifiable basis, with the pure margin effect marked not computable. [MarketScreener, projected income statement rows](https://www.marketscreener.com/quote/stock/TESLA-INC-6344549/finances/), [Compare calculation ledger](C:/Users/Dylan/projects/company-reports/TSLA/TSLA-20261130T211006Z-0771/workings/05-compare-ledger.txt)
+
+## Valuation-method bridges
+
+Each bridge begins from **$41.440749** and changes one convention per row. Conditioning on standalone Tesla divides the existing standalone outcomes’ weighted values by their combined 0.70 probability. The FCFF step removes forecast borrowing and financing interest, recomputes tax and subtracts opening financing debt. It preserves operating asset-linked debt treatment and initially holds the run’s 9.34% rate. All bridges retain the run’s share denominator. [PowerShell diagnostics](C:/Users/Dylan/projects/company-reports/TSLA/TSLA-20261130T211006Z-0771/workings/05-compare-diagnostics.ps1)
+
+- **Morningstar** published a **$475 present fair value** in its October Tesla report and describes a standalone view in its merger note. Its methodology uses an explicit forecast, a post-explicit fade, and a perpetuity in which marginal return equals WACC. The diagnostic applies the latter convention at the run’s period 10 boundary. The public Tesla excerpts leave the company-specific WACC, exact fade, forecast shares and individual cash-flow lines unavailable. [Morningstar, Tesla Fair Value Estimate, October 30](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [Morningstar, Tesla merger valuation note, standalone convention](https://global.morningstar.com/en-nd/stocks/tesla-valuation-is-key-consideration-merger-talks-with-spacex), [Morningstar Equity Research Methodology, pp. 3–5](https://www.morningstar.com/content/dam/marketing/shared/research/methodology/705988Morningstar_Equity_Research_Methodology.pdf)
+- **Trefis** displays a **$245.97** estimate and explains its enterprise cash-flow and equity bridge on the public page. Its indexed model header shows **9.00% WACC**, **3.00% effective terminal growth** and a 2027 start. I used those two rates in isolated diagnostic steps. The logged-out model body leaves the detailed headers and forecasts unpopulated, so those steps rely on the publisher’s indexed figures. The exact terminal horizon, return on new capital and share bridge remain unavailable. [Trefis, Tesla valuation, Model Type, Terminal Value and What the Terms Mean](https://www.trefis.com/data/valuation/TSLA)
+- **ARK** reports an expected **$4,400 end-2031 share price**, a future endpoint generated by its standalone Monte Carlo model. The bridge sets the run’s explicit window to its period 5 endpoint in November 2031 and recomputes the remaining value from period 5 economics. This isolates horizon at a common present-value date. The full step to ARK’s future price would require its simulation, business mix and exit-value formation. Its published cash-flow yield is an outcome of that model. [ARK Invest, October 2026, 2031 expected share price and simulation exhibit](https://www.ark-invest.com/articles/valuation-models/arks-expected-share-price-for-tesla-2031), [ARK GitHub, 2031 model extract and README](https://github.com/ARKInvest/ARK-Invest-Tesla-Valuation-Model)
+- **Macfarlane Crusade** presents a March standalone sum of the parts based on business-specific operating-income multiples and separate option values. Standalone scope is computable. A replacement with its method would require business-level EBIT after allocation of Tesla’s common R&D and overhead, and a separable option value for each growth business. The run has consolidated cost lines and mutually exclusive outcomes. Aggregated broker targets also lack sufficient disclosed cash-flow method or company-specific conventions for a numerical bridge. [Macfarlane Crusade Fund, Tesla Short Report, §9 Valuation Framework](https://research.crusade.fund/research/tesla-short-report.pdf#page=28), [Google Finance, Tesla, broker target listing](https://www.google.com/finance/quote/TSLA:NASDAQ?hl=en)
+
+## Findings
+
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| C1 | Outside discrepancy | Aardvark’s proprietary research identifies TeraFab as a material funding prospect, and signed primary records establish the SpaceX-led first phase and its construction window. [Aardvark recap, TeraFab Q&A](https://research.aardvarklabs.co/research/tsla/earnings/2026-q3/tsla-2026-q3-recap), [Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-spacex-expansion-in-grimes-county), [JETI signed Exhibit A](https://assets.comptroller.texas.gov/open-data/jeti/J0035/J0035-terafabai-anderson-shiro-agmt.pdf) | Confirmed | $0.00 |
+| C2 | Outside discrepancy | ARK’s direct buy-side model underlines customer-owned fleet participation, and Tesla’s Q&A validates it as a conditional operating branch in A. [ARK Robotaxi section](https://www.ark-invest.com/articles/valuation-models/arks-expected-share-price-for-tesla-2031), [Tesla Q3 Q&A](https://ir.tesla.com/webcast-2026-10-21) | Confirmed | $0.00 |
+| C3 | Outside discrepancy | Morningstar’s authored research highlights wider supervised FSD access, and RDW’s later primary update establishes the national recognition already obtained. [Morningstar Fair Value Estimate](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [RDW, November 16, EU approval](https://www.rdw.nl/en/news/2026/tesla-driver-assistance-system-receives-update) | Confirmed | $0.00 |
+| C4 | Outside discrepancy | Morningstar’s direct research quotes legal recourse debt, while the filed China working-capital borrowing belongs in the run’s economic financing balance. [Morningstar Financial Strength](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [Tesla Q3 Form 10-Q, Note 8](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | Rejected | — |
+| C5 | Outside discrepancy | ARK’s direct buy-side forecasts for cumulative fleet scale and Optimus service economics lack enough observed paid utilization, external orders and cost evidence to change the middle cases or odds. [ARK operating assumptions](https://www.ark-invest.com/articles/valuation-models/arks-expected-share-price-for-tesla-2031), [Tesla Q3 Update, pp. 6 and 9](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf) | Rejected | — |
+| C6 | Outside discrepancy | Morningstar’s authored company-wide narrow-moat judgment and Trefis’s proprietary storage forecast leave the filed evidence for C, P and E’s distinct competitive and renewal conditions intact. [Morningstar Economic Moat](https://www.morningstar.com.au/stocks/after-earnings-we-raise-our-tesla-stock-fair-value-estimate-are-shares-buy), [Trefis Energy division](https://www.trefis.com/data/valuation/TSLA), [Tesla Q3 Form 10-Q, Item 2 and Note 14](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | Rejected | — |
+| C7 | Outside discrepancy | Macfarlane Crusade’s direct short-side cash deficit thesis gives no stronger evidence of financing failure than Tesla’s subsequently filed cash flows and facilities. [March Short Report, capital expenditure](https://research.crusade.fund/research/tesla-short-report.pdf#page=23), [Tesla September 29 Form 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm) | Rejected | — |
+| C8 | Outside discrepancy | The media-reported Ives merger odds have no supporting signed agreement or approval that changes M’s weight. [November 30 report](https://nypost.com/2026/11/30/business/elon-musks-spacex-tesla-near-blockbuster-merger-as-wall-street-analyst-says-500-a-share-price-could-seal-deal/), [Tesla Q3 Form 10-Q, Part II Item 5](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | Rejected | — |
+| C9 | Outside discrepancy | MarketScreener and Tenet’s secondary aggregate earnings and implied share counts have insufficient basis detail to supersede filed share evidence or the model’s normalized operating drivers. [MarketScreener estimates](https://www.marketscreener.com/quote/stock/TESLA-INC-6344549/finances/), [Tenet Full Consensus](https://tenetinvesting.com/stock/TSLA/analyst), [Tesla Q3 Form 10-Q, cover and EPS](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | Rejected | — |
+
+## Consensus
+
+Revenue and net income are USD billions. EPS is USD per current diluted TSLA share.
+
+| Period | Series | Revenue | Net income | EPS |
+|---|---|---:|---:|---:|
+| P1 | MarketScreener, rebased standalone consensus | 121.813 | 4.968 | 1.402 |
+| P1 | Probability-weighted model, economic share | 92.382 | 1.113 | 0.314 |
+| P1 | Probability-weighted model, gross consolidation | 132.946 | 3.662 | 0.314 attributable |
+| P1 | M, legacy Tesla economic share | 56.002 | 3.519 | 0.993 |
+| P1 | M, gross consolidation | 191.215 | 12.015 | 0.993 attributable |
+| P2 | MarketScreener, rebased standalone consensus | 143.168 | 7.455 | 2.104 |
+| P2 | Probability-weighted model, economic share | 101.028 | 3.103 | 0.876 |
+| P2 | Probability-weighted model, gross consolidation | 148.422 | 6.939 | 0.876 attributable |
+| P2 | M, legacy Tesla economic share | 65.430 | 5.296 | 1.495 |
+| P2 | M, gross consolidation | 223.409 | 18.083 | 1.495 attributable |
+
+## Gaps
+
+| Period | Net income gap | Basis | Scale | Margin |
+|---|---:|---|---:|---|
+| P1 | +$1.450B | +$0.600B identifiable after tax. Full basis not computable. | +$4.135B | −$3.285B residual. Pure margin not computable. |
+| P2 | +$2.158B | +$1.527B identifiable after tax. Full basis not computable. | +$6.292B | −$5.661B residual. Pure margin not computable. |
+
+## Bridge
+
+| Outside method | Convention changed, one at a time | Per-share effect | Not recomputable |
+|---|---|---:|---|
+| Morningstar | Condition on standalone Tesla, $41.441 → $41.162 | −$0.279 | |
+| Morningstar | Convert owner cash to FCFF at held rate, $41.162 → $38.151 | −$3.010 | Its Tesla-specific WACC and forecast equity bridge |
+| Morningstar | Set perpetuity marginal return to discount rate at P10, $38.151 → $37.639 | −$0.513 | Tesla-specific explicit horizon, Stage II fade and share count |
+| Trefis | Condition on standalone Tesla, $41.441 → $41.162 | −$0.279 | |
+| Trefis | Convert owner cash to FCFF, $41.162 → $38.151 | −$3.010 | Detailed segment cash flows and cash/debt adjustments |
+| Trefis | Use 9.00% indexed WACC, $38.151 → $40.370 | +$2.218 | |
+| Trefis | Use 3.00% indexed terminal growth, $40.370 → $40.435 | +$0.065 | Full horizon, marginal return and forecast shares |
+| ARK | Condition on standalone Tesla, $41.441 → $41.162 | −$0.279 | |
+| ARK | End explicit forecast in P5, $41.162 → $30.745 | −$10.417 | Monte Carlo weights, capital and share paths, and end-2031 exit-price calculation on the run’s drivers |
+| Macfarlane Crusade | Condition on standalone Tesla, $41.441 → $41.162 | −$0.279 | Segment EBIT allocation, individual option values and their aggregation |
+
+## Sensitivities
+
+These are the outcome sensitivities after incorporating the documented conditions. They use the Refute calculations.
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| M | $50.23 | $36.22 | $38.38 | $44.26 |
+| A | $53.80 | $40.12 | $43.19 | $26.41 |
+| R | $46.79 | $36.05 | $38.75 | $35.32 |
+| E | $68.75 | $50.12 | $55.63 | $56.51 |
+| C | $49.85 | $37.44 | $41.02 | $43.94 |
+| P | $13.34 | $11.73 | $12.11 | $12.70 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| M | SpaceX Combination | 0.30 | $42.09 |
+| A | Autonomy Network | 0.20 | $46.08 |
+| R | Industrial Robotics | 0.08 | $40.74 |
+| E | Integrated Storage | 0.15 | $57.94 |
+| C | Scaled Manufacturer | 0.15 | $42.69 |
+| P | Competitive Erosion | 0.10 | $12.43 |
+| D | Financial Distress | 0.02 | $0.00 |
+| **Total** | **Probability-weighted value** | **1.00** | **$41.44** |
+
+## Change log
+
+The adopted findings refine operating conditions within the existing outcome definitions.
+
+| Finding | ID | Probability before → after | Value before → after |
+|---|---|---|---|
+| C1 | M · TeraFab first-phase capital condition | 0.30 → 0.30 | $42.09 → $42.09 |
+| C2 | A · customer-owned network branch | 0.20 → 0.20 | $46.08 → $46.08 |
+| C3 | M, A, R, E, C, P · supervised FSD availability | 0.30/0.20/0.08/0.15/0.15/0.10 → same | $42.09/$46.08/$40.74/$57.94/$42.69/$12.43 → same |

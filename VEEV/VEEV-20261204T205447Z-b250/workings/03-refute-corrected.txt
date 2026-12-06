@@ -1,0 +1,29 @@
+﻿A P1 rev/EBIT/NI/owner=4239.4799/1309.7689/1001.4244/1071.3855 P2 rev/NI/SBC=4815.0712/1199.2316/651.2384 P5/P10 rev=6982.1668/10704.6224 Last growth=5.48% last EBIT margin=37.83% last incremental EBIT=31.32% last capex/D&A=107.05/87.78 min owner CF=1071.39 max BS residual=0.00000000000000000000000028
+A Terminal R=16.00% NOPAT=3185.5575 investment=696.8407 owner=2488.7168 TV=40140.5933 PV term=15904.4081 PV forecast=12332.4629
+A Raw 212.794047 value 212.79 sens 245.86/188.84/212.79/212.98
+B P1 rev/EBIT/NI/owner=4239.4799/1309.7689/1001.4244/1071.3855 P2 rev/NI/SBC=4592.3464/1087.9286/629.1515 P5/P10 rev=6030.7734/8745.3222 Last growth=5.45% last EBIT margin=33.54% last incremental EBIT=32.37% last capex/D&A=83.08/71.71 min owner CF=1071.39 max BS residual=0.00000000000000000000000018
+B Terminal R=15.00% NOPAT=2307.1414 investment=538.3330 owner=1768.8084 TV=28529.1682 PV term=11303.7576 PV forecast=9375.5757
+B Raw 167.714788 value 167.71 sens 191.29/150.62/167.71/160.37
+C P1 rev/EBIT/NI/owner=4239.4799/1309.7689/1001.4244/1071.3855 P2 rev/NI/SBC=4944.9417/1179.7222/672.5121 P5/P10 rev=8097.0680/15286.2746 Last growth=4.85% last EBIT margin=36.15% last incremental EBIT=29.81% last capex/D&A=418.92/325.83 min owner CF=1071.39 max BS residual=0.00000000000000000000000062
+C Terminal R=18.00% NOPAT=8824.1664 investment=1715.8101 owner=7108.3563 TV=114650.9078 PV term=17998.8578 PV forecast=29529.9985
+C Raw 327.867028 value 327.87 sens 393.15/281.06/327.87/337.12
+D P1 rev/EBIT/NI/owner=4239.4799/1309.7689/1001.4244/1071.3855 P2 rev/NI/SBC=4421.6057/1010.4331/604.6546 P5/P10 rev=4728.8387/5179.7590 Last growth=3.45% last EBIT margin=27.82% last incremental EBIT=72.49% last capex/D&A=49.21/41.44 min owner CF=804.10 max BS residual=0.00000000000000000000000018
+D Terminal R=9.70% NOPAT=1133.3836 investment=408.9528 owner=724.4307 TV=11684.3667 PV term=4629.5513 PV forecast=5978.3939
+D Raw 107.640896 value 107.64 sens 115.33/101.43/107.64/106.38
+E Raw -0.750919 value 0.00 sens 0.00/0.00/0.00/0.00
+Weighted modeled contribution P1 Revenue 4197.08510, survival conditional 4239.47990
+Weighted modeled contribution P1 NI 991.41013, survival conditional 1001.42438
+Weighted modeled contribution P1 SBC 587.59191, survival conditional 593.52719
+Weighted modeled contribution P1 DA 48.12551, survival conditional 48.61163
+Weighted modeled contribution P2 Revenue 4706.44421, survival conditional 4753.98405
+Weighted modeled contribution P2 NI 1145.06044, survival conditional 1156.62670
+Weighted modeled contribution P2 SBC 639.30712, survival conditional 645.76477
+Weighted modeled contribution P2 DA 52.88202, survival conditional 53.41618
+Excess=7438.050935 Shares=167.650000 r=9.70% L=0.00% Weighted printed=209.44 Unrounded weighted=209.447418
+[
+  {"name": "Vault Standardization", "probability": 0.55, "fair_value": 212.79},
+  {"name": "Commercial Unbundling", "probability": 0.20, "fair_value": 167.71},
+  {"name": "Paid Workflow Automation", "probability": 0.15, "fair_value": 327.87},
+  {"name": "Record Portability", "probability": 0.09, "fair_value": 107.64},
+  {"name": "Capital Impairment", "probability": 0.01, "fair_value": 0.00}
+]

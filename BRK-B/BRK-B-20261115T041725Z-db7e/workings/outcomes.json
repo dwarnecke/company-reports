@@ -1,0 +1,6 @@
+[
+  {"name": "Deployment engine", "probability": 0.25, "fair_value": 455.10},
+  {"name": "Disciplined continuity", "probability": 0.5, "fair_value": 395.99},
+  {"name": "Capital drag", "probability": 0.18, "fair_value": 328.43},
+  {"name": "Liability fracture", "probability": 0.07, "fair_value": 270.95}
+]

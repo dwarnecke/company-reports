@@ -1,0 +1,13 @@
+# Capital
+
+| Item | Finding |
+|---|---|
+| Shares | 185,203,126 actual November 2 plus 27,999 options and 1,606,456 performance-contingent treasury RSUs equals 186,837,581 gross fully diluted shares. Q3 IFRS weighted average 185,223,000 excluded around 1.6m unearned RSUs. November 9 NCIB up to 9,260,156 shares. Post-November 2 actual count unverified. |
+| Quarter-end debt | September 27 principal $3,980.8m including $390.6m commercial paper. After cross-currency adjustment and continuing/disposal group leases, $4,395.3m reported total debt and $4,135.4m net debt. On continuing perimeter before October repayment, $4,036.0m lease-inclusive net debt. |
+| Maturity and credit | $390.6m within one year, $1,647.5m in years 1–3, $1,201.2m in years 4–5, $741.5m beyond five years. $249.9m continued cash. $1.6bn gross undrawn revolver before $390.6m supported CP or other encumbrances, equivalent to $1.209bn before other encumbrances. |
+| Australian proceeds | October 26 cash closing at about $490m enterprise value as filed (A$700m); net proceeds repaid term facility borrowings. Exact net proceeds, allocation and December end state unavailable. |
+| Coverage and covenants | TTM EBIT $626.976m / borrowing interest $191.414m = 3.28x. Bank-defined net debt/EBITDA 2.9x, company published 2.7x includes pro forma Hanes/discontinued EBITDA and tariff effects. September covenant compliance sourced; thresholds unavailable in reviewed public filing. |
+| Ratings | Filed 2025 Moody's Baa3, S&P BBB-, DBRS BBB and Fitch BBB, all stable. S&P published A-3 short-term assignment with BBB- Stable unchanged in June 2026. |
+| Capital use | Sourced FY23/24/25 adjusted RONA 16.2%/17.9%/15.4%. FY23/24/25 NCIB costs per canceled share $31.31/$42.94/$49.57 derived from total disclosed costs. FY23/24/25 year-end shares 169.986m/152.411m/185.152m. Hanes added 36.090m shares in December 2025. |
+
+[Gildan Q3 2026 MD&A §§8.1–8.5](https://www.sec.gov/Archives/edgar/data/1061894/000106189426000027/exhibit991q32026mda.htm), [Q3 2026 interim notes 7, 9, 12](https://www.sec.gov/Archives/edgar/data/1061894/000106189426000027/exhibit992q32026fs.htm), [FY25 Form 40-F notes 5, 15, 16 and 27](https://www.sec.gov/Archives/edgar/data/1061894/000106189426000006/gil-20251228_d2.htm), [FY24 Form 40-F notes 13 and 24](https://www.sec.gov/Archives/edgar/data/1061894/000106189425000007/gil-20241229.htm), [FY25 AIF, Credit Ratings](https://www.sec.gov/Archives/edgar/data/1061894/000106189426000006/exhibit993-annualinformati.htm), [FY25 MD&A adjusted RONA](https://www.sec.gov/Archives/edgar/data/1061894/000106189426000006/exhibit991-mdax2025.htm).

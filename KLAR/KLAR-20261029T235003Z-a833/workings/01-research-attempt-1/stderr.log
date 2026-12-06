@@ -1,0 +1,3 @@
+2026-10-29T23:57:30.959322Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: A socket operation was attempted to an unreachable network. (os error 10051), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-29T23:57:31.339067Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: A socket operation was attempted to an unreachable network. (os error 10051), url: wss://chatgpt.com/backend-api/codex/responses
+2026-10-29T23:57:32.110599Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: IO error: A socket operation was attempted to an unreachable network. (os error 10051), url: wss://chatgpt.com/backend-api/codex/responses

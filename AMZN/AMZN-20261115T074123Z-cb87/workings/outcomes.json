@@ -1,0 +1,7 @@
+[
+  {"name": "AI platform scale", "probability": 0.30, "fair_value": 348.26},
+  {"name": "Capacity digestion", "probability": 0.35, "fair_value": 243.05},
+  {"name": "Cloud commoditization", "probability": 0.15, "fair_value": 135.73},
+  {"name": "Regulatory unbundling", "probability": 0.12, "fair_value": 124.57},
+  {"name": "Counterparty rupture", "probability": 0.08, "fair_value": 96.14}
+]

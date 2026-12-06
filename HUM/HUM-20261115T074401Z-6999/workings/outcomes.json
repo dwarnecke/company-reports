@@ -1,0 +1,7 @@
+[
+  {"name": "Care flywheel", "probability": 0.18, "fair_value": 555.20},
+  {"name": "Bid recovery", "probability": 0.44, "fair_value": 367.78},
+  {"name": "Profitable retreat", "probability": 0.22, "fair_value": 276.41},
+  {"name": "Claims outrun bids", "probability": 0.13, "fair_value": 139.56},
+  {"name": "Capital intervention", "probability": 0.03, "fair_value": 0.00}
+]

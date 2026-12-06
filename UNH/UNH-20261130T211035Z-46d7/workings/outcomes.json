@@ -1,0 +1,9 @@
+[
+  {"name": "Underwriting Repair", "probability": 0.40, "fair_value": 352.68},
+  {"name": "Care Delivery Gains", "probability": 0.20, "fair_value": 428.67},
+  {"name": "Public Payer Reset", "probability": 0.25, "fair_value": 186.52},
+  {"name": "Pharmacy Unbundling", "probability": 0.06, "fair_value": 299.18},
+  {"name": "Claims Network Erosion", "probability": 0.03, "fair_value": 319.87},
+  {"name": "Capital Distress", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Provider Separation", "probability": 0.05, "fair_value": 330.08}
+]

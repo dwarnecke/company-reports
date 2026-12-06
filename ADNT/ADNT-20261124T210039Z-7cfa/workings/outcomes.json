@@ -1,0 +1,5 @@
+[
+  {"name": "Program renewal", "probability": 0.6, "fair_value": 38.90},
+  {"name": "Buyer squeeze", "probability": 0.35, "fair_value": 0.00},
+  {"name": "Financial restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Integration compounds", "probability": 0.28, "fair_value": 119.80},
+  {"name": "Accretion normalizes", "probability": 0.46, "fair_value": 91.06},
+  {"name": "Franchise leakage", "probability": 0.15, "fair_value": 73.67},
+  {"name": "Credit retrenchment", "probability": 0.10, "fair_value": 60.76},
+  {"name": "Capital intervention", "probability": 0.01, "fair_value": 0.36}
+]

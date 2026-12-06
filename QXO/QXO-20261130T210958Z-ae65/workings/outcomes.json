@@ -1,0 +1,6 @@
+[
+  {"name": "Integrated Platform", "probability": 0.30, "fair_value": 9.33},
+  {"name": "Local Operators", "probability": 0.45, "fair_value": 4.84},
+  {"name": "Local Share Loss", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

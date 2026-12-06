@@ -1,0 +1,6 @@
+[
+  {"name": "Reliable Ramp", "probability": 0.50, "fair_value": 91.81},
+  {"name": "Factory Constraint", "probability": 0.30, "fair_value": 25.61},
+  {"name": "Competitive Displacement", "probability": 0.15, "fair_value": 16.99},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

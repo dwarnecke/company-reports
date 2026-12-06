@@ -1,0 +1,12 @@
+# Independent challenge before outside forecasts
+
+Valuation date December 4, 2026. Only filings, government material, research-stage sources and product disclosures were consulted for these decisions. Analyst scenarios and consensus were excluded.
+
+- Apply F1. Micron FY2026 Form 10-K Note 7 reports $11.424bn construction, $6.120bn equipment not placed in service and $0.420bn land. The modeled depreciation driver treated $15bn as the September uncommissioned pool and applied a productive-asset rate to a cash-funded PP&E measure. Derive the accounting productive base independently, leave the $8.618bn capex payable netted in operating invested capital, and keep the commissioning and depreciation rates.
+- Apply F2. Note 18 identifies $9.03bn Singapore qualified domestic minimum top-up tax and $9.82bn total noncurrent income taxes payable. IRAS §10 supplies a payment deadline 16 or 19 months after year end, both within P2. Assign $9.03bn to P2 and leave the residual $0.79bn in P3. Remove the estimated $2bn stub payment of that noncurrent liability.
+- Apply F3. Netlist later disclosed $40.2m acquisition-date fair value against the $1m purchase already reflected in the stub. Apply the model's 50% illiquidity convention to the newly acquired stock. Netlist confirms the $30m quarterly license and its five-year duration.
+- Retain the share denominator provisionally. Reconcile September issued shares and treasury shares, October outstanding in both the 10-K and proxy, and gross awards, against the inconsistent November voting count. No filing reviewed identified the issuance or treasury release needed to make that count usable.
+- Retain r, probabilities and outcome boundaries. Test all terminal flows with the stated rule and a separate engine. P5/P10 changes do not reach the +/-25% trigger. No dated primary evidence supports introducing an independent demand-collapse regime or imputing a durable contract floor to the entire book.
+- Retain the moat-gated return convention. A, C and E receive only incumbent manufacturing and process credits. B alone credits multi-generation co-design. D uses r. Contracts in the current agreement cohort end before the terminal horizon.
+
+Source locations: Micron FY2026 Form 10-K Notes 7, 8, 16, 18, and 19; Micron FY2026 proxy Stock Ownership and record-date voting section; Netlist FY2026 September Form 10-Q Note 10; IRAS e-Tax guide section 10 and table on PDF p. 25.

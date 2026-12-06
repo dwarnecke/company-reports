@@ -1,0 +1,14 @@
+# SPCX independent challenge before outside research
+
+Valuation and retrieval date December 4, 2026. The independent PowerShell build used only the previous model's stated input arrays, then validated its completed values against the original output. It reproduced all eight values within $0.00000001 per share, rebuilt each annual operating balance, and tested terminal reinvestment directly. Treasury's published December 3 nominal 10-year observation is 5.08% and Damodaran's December 1 adjusted payout premium is 4.62%. The rate remains 9.70%.
+
+| Finding | Disposition | Evidence and adjustment |
+|---|---|---|
+| F1 EchoStar settlement | Confirmed | SpaceX September 10-Q, MD&A Spectrum Transaction, and EchoStar September 10-Q, Note 1 SpaceX Transactions. Use 261.8m shares as the closing ownership transfer, take $11.1bn out of cash investment and leverage-scaled borrowing, and book the equity contribution. The prospective cash payment and carry remain in cash flow. |
+| F2 Terminal return in A and G | Confirmed | SpaceX prospectus, Connectivity economics and orbital compute, plus FCC DA 26-1273. At maturity the protected Space and Connectivity businesses account for 23% of gross capex in A and 10% in G. No demonstrated barrier protects most of their incremental capital. Use 9.70%, retaining the margin paths. Retain 11.70% in B. |
+| F3 Combined pre-fade ratios | Confirmed | P5 combined ratios and the original E/F sensitivity formulas. Different revenue mixes broke group ratio holding. Freeze the combined ratios while running distinct funding and taxes. Base effect zero. |
+| F4 Outcomes and probabilities | Rejected | The existing contract renewal, network competition, related-company combination, orbital commercialization and distress branches capture the supported mechanisms. Anthropic cancellation terms, Amazon's 120 launch contract, the FCC grant and the disclosed potential Tesla combination are included. No source supports replacing the probability judgments. |
+| F5 Period 1 or sizing errors | Rejected | SpaceX Q3 webcast transcript, pp. 7–8, and all seven reconstructed schedules. The compared fiscal Q1 estimates are in guidance. No P5 or P10 revenue crosses the 25% threshold. |
+| F6 Owner flow and balances | Rejected | Each original and corrected owner-flow identity, operating balance, and terminal investment formula passed. H is a separate deficiency-based common recovery. Possible cash, tax, borrowing, acquisition-award attribution and financing-rate alternatives are judgments where benefits, amount or schedule are unspecified. |
+
+The independent weighted values were 7.50227305 before changes, 7.97597725 after F1 and 7.86628465 after F2. Using the final values displayed to cents produces 7.8638. No outside valuation or consensus informed these corrections.

@@ -1,0 +1,2 @@
+2026-11-09T20:32:10.694287Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LULU\LULU-20261109T192343Z-e9c5\workings\04-refute-recompute.ps1:
+        [int]$renewal=if($amer2 -and $s.Product[$i] -and $gm2 -and ($x.OwnerCash/$x.Revenue) -ge (D '0.10')){1}else{0}

@@ -1,0 +1,7 @@
+[
+  {"name": "Benchmark Compounding", "probability": 0.65, "fair_value": 431.33},
+  {"name": "Portfolio Standard", "probability": 0.15, "fair_value": 593.87},
+  {"name": "Benchmark Substitution", "probability": 0.10, "fair_value": 256.40},
+  {"name": "Workflow Unbundling", "probability": 0.08, "fair_value": 352.90},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

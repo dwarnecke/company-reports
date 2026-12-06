@@ -1,0 +1,29 @@
+SMOKE_TEST=2.5
+RATE: 0.0486 + 0.0441 = 0.0927
+OPERATING_INTEREST: TTM interest 47.664 x non-excess share 0.102118108 x after-tax share 0.76 = 3.699191686
+OPERATING_INTEREST_VALUE: constant perpetuity 3.699191686 / 0.0927 = 39.904980431
+TTM: revenue=1182.296; NI=145.737; DA=16.526; capex=40.265; current_WC_cash=75.904; noncurrent_WC_cash=2.204; total_WC_investment=-78.108; owner_cash=195.100; excess_adjusted=162.575
+MISSED_ONE_OFF: Q3 performance bonus=11.400; after-tax normalization at 24%=8.664; DCF_effect=0 because modeled schedules did not use normalized TTM owner cash mechanically
+WC_HISTORY 2021: current_cash=25.410; noncurrent_cash=0.365; corrected_investment=-25.775; ratio=-0.102783
+WC_HISTORY 2022: current_cash=35.546; noncurrent_cash=-1.006; corrected_investment=-34.540; ratio=-0.093479
+WC_HISTORY 2023: current_cash=35.162; noncurrent_cash=-0.264; corrected_investment=-34.898; ratio=-0.065708
+WC_HISTORY 2024: current_cash=70.758; noncurrent_cash=5.163; corrected_investment=-75.921; ratio=-0.101495
+WC_HISTORY 2025: current_cash=52.997; noncurrent_cash=-4.031; corrected_investment=-48.966; ratio=-0.047192
+O1: reported=167.51; independent_model=167.510640391; corrected=168.296507816; signed_effect=0.785867425; P1_revenue=1417.518; P1_op_margin=0.140000; P1_capex=53.866; P1_DA=19.845; P10_revenue=3103.996; P10_OCF=695.494; DF10=2.426662790; explicit_PV=2476.471; terminal_OCF=714.844; terminal_value=11401.023; terminal_PV=4698.231; terminal_RONIC=0.588524; P5_hold=136.190702299; max_IC_roll_error=0.000000000000
+O2: reported=135.98; independent_model=135.983600682; corrected=136.769468107; signed_effect=0.785867425; P1_revenue=1386.107; P1_op_margin=0.135000; P1_capex=49.900; P1_DA=19.405; P10_revenue=2813.509; P10_OCF=526.949; DF10=2.426662790; explicit_PV=2014.428; terminal_OCF=541.567; terminal_value=8637.429; terminal_PV=3559.386; terminal_RONIC=0.553065; P5_hold=117.221977204; max_IC_roll_error=0.000000000000
+O3: reported=84.86; independent_model=84.856572146; corrected=85.642439571; signed_effect=0.785867425; P1_revenue=1333.754; P1_op_margin=0.125000; P1_capex=45.348; P1_DA=18.673; P10_revenue=2052.087; P10_OCF=274.063; DF10=2.426662790; explicit_PV=1218.937; terminal_OCF=288.934; terminal_value=4267.856; terminal_PV=1758.735; terminal_RONIC=0.259667; P5_hold=77.704369915; max_IC_roll_error=0.000000000000
+O4: reported=34.06; independent_model=34.062368838; corrected=34.848236263; signed_effect=0.785867425; P1_revenue=1312.813; P1_op_margin=0.135000; P1_capex=45.948; P1_DA=18.379; P10_revenue=1263.805; P10_OCF=31.755; DF10=2.426662790; explicit_PV=101.280; terminal_OCF=56.028; terminal_value=721.085; terminal_PV=297.151; terminal_RONIC=0.083804; P5_hold=28.564631479; max_IC_roll_error=0.000000000000
+O5: reported=39.10; independent_model=39.103163969; corrected=39.889031394; signed_effect=0.785867425; P1_revenue=1281.402; P1_op_margin=0.120000; P1_capex=46.130; P1_DA=17.940; P10_revenue=1146.981; P10_OCF=82.520; DF10=2.426662790; explicit_PV=197.105; terminal_OCF=80.674; terminal_value=1109.684; terminal_PV=457.288; terminal_RONIC=0.147190; P5_hold=34.615798431; max_IC_roll_error=0.000000000000
+O6: reported=0.00; independent_model=0.000000000; corrected=0.000000000
+WEIGHTED: model=117.285030454; corrected=118.066968542; effect=0.781938088; probability_sum=1.000000000
+O1 PARTITION: impairment_pass_period=0; platform_pass_period=6; O2_P1_5=1; O2_P6_10=1
+O2 PARTITION: impairment_pass_period=0; platform_pass_period=0; O2_P1_5=1; O2_P6_10=1
+O3 PARTITION: impairment_pass_period=0; platform_pass_period=0; O2_P1_5=0; O2_P6_10=0
+O4 PARTITION: impairment_pass_period=3; platform_pass_period=0; O2_P1_5=0; O2_P6_10=0
+O5 PARTITION: impairment_pass_period=3; platform_pass_period=0; O2_P1_5=0; O2_P6_10=0
+O4_VARIABLE_GAP: core-language usage was required by the partition rule but was not forecast; aggregate engagement was substituted.
+O1 P1_DEVIATION: revenue_vs_runrate=0.146833; opmargin_vs_runrate=0.129647; capex_vs_runrate=-0.045205; DA_vs_runrate=0.159185
+O2 P1_DEVIATION: revenue_vs_runrate=0.121420; opmargin_vs_runrate=0.089303; capex_vs_runrate=-0.115502; DA_vs_runrate=0.133498
+O3 P1_DEVIATION: revenue_vs_runrate=0.079065; opmargin_vs_runrate=0.008614; capex_vs_runrate=-0.196192; DA_vs_runrate=0.090687
+O4 P1_DEVIATION: revenue_vs_runrate=0.062123; opmargin_vs_runrate=0.089303; capex_vs_runrate=-0.185542; DA_vs_runrate=0.073562
+O5 P1_DEVIATION: revenue_vs_runrate=0.036709; opmargin_vs_runrate=-0.031731; capex_vs_runrate=-0.182316; DA_vs_runrate=0.047875

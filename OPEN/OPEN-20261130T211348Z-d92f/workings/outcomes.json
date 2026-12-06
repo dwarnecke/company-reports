@@ -1,0 +1,7 @@
+[
+  {"name": "Disciplined Resale", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Underwriting Advantage", "probability": 0.15, "fair_value": 3.08},
+  {"name": "Fee Pivot", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Solvent Runoff", "probability": 0.05, "fair_value": 0.20}
+]

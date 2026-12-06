@@ -1,0 +1,7 @@
+[
+  {"name": "CASGEVY Franchise", "probability": 0.40, "fair_value": 6.91},
+  {"name": "Two Franchises", "probability": 0.20, "fair_value": 7.94},
+  {"name": "Pipeline Replacement", "probability": 0.10, "fair_value": 4.25},
+  {"name": "Commercial Displacement", "probability": 0.25, "fair_value": 1.01},
+  {"name": "Distressed Recapitalization", "probability": 0.05, "fair_value": 0.00}
+]

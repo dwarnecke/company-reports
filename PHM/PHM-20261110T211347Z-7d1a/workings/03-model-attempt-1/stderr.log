@@ -1,0 +1,2 @@
+2026-11-10T21:58:58.284598Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\PHM\PHM-20261110T211347Z-7d1a\workings\03-model-dcf.ps1:
+$FY2026GuideClosings = [decimal]'27250'

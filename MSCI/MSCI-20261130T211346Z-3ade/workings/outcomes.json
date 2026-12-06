@@ -1,0 +1,7 @@
+[
+  {"name": "Benchmark Continuity", "probability": 0.60, "fair_value": 395.34},
+  {"name": "Total Portfolio Adoption", "probability": 0.20, "fair_value": 471.18},
+  {"name": "Benchmark Mandate Migration", "probability": 0.10, "fair_value": 218.07},
+  {"name": "Workflow Displacement", "probability": 0.08, "fair_value": 318.88},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

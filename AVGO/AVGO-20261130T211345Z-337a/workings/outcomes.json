@@ -1,0 +1,8 @@
+[
+  {"name": "Renewed Designs", "probability": 0.50, "fair_value": 436.12},
+  {"name": "Ethernet Expansion", "probability": 0.15, "fair_value": 611.85},
+  {"name": "Design Displacement", "probability": 0.15, "fair_value": 252.48},
+  {"name": "VMware Migration", "probability": 0.10, "fair_value": 373.25},
+  {"name": "Lease Losses", "probability": 0.08, "fair_value": 349.93},
+  {"name": "Capital Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

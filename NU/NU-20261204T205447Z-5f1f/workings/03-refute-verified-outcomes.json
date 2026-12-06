@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Regional franchises", "probability": 0.50, "fair_value": 23.17},
+  {"name": "Brazil centered", "probability": 0.25, "fair_value": 19.86},
+  {"name": "Franchise convergence", "probability": 0.15, "fair_value": 9.02},
+  {"name": "Global expansion", "probability": 0.07, "fair_value": 25.82},
+  {"name": "Forced resolution", "probability": 0.03, "fair_value": 0.00}
+]

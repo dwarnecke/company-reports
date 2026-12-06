@@ -1,0 +1,7 @@
+# Method
+
+| Segment or stream | Revenue build | Margin costs | Capital drivers | Operating accounting |
+|---|---|---|---|---|
+| Advertising | U.S. and rest of world, direct and referral cohorts. Daily uniques × engagement × monetizable load × fill × effective yield. | Hosting and delivery per served unit, ad measurement and sales commissions, account and brand spending. | Receivables and operating accruals, software and staff, ordinary hardware. Cloud minimums constrain flexibility. | Gross when principal. Recognize delivery per click, impression, view or contractual service. Avoid including other revenue again after using filed total ARPU. |
+| Other | Signed licensing minimums, renewals and usage, Premium members and paid features. | Data delivery, rights and partner expense, infrastructure, transaction fees. | Small direct fixed capital. Rights and trust systems are operating costs unless capitalized. | Recognize licensing as access or data is delivered under terms. Deposit and billed receivable timing are distinct from revenue. |
+| Shared | Consolidate the streams. | R&D, moderation and safety, sales and G&A including recurring SBC. | Model capex, D&A and seasonal working capital independently. Use expensed development as reinvestment only if restating it consistently. | Remove treasury yield from EBIT-based valuation. Treat operating leases as operating and exclude lease liabilities from financial debt on that basis. |

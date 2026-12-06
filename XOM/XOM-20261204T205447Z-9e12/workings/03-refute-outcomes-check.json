@@ -1,0 +1,32 @@
+﻿[
+    {
+        "name":  "Portfolio Rotation",
+        "probability":  0.5,
+        "fair_value":  93.18
+    },
+    {
+        "name":  "Replacement Shortfall",
+        "probability":  0.15,
+        "fair_value":  136.21
+    },
+    {
+        "name":  "Fuel Substitution",
+        "probability":  0.15,
+        "fair_value":  41.19
+    },
+    {
+        "name":  "Guyana Reset",
+        "probability":  0.09,
+        "fair_value":  81.44
+    },
+    {
+        "name":  "Shale Exhaustion",
+        "probability":  0.1,
+        "fair_value":  77.91
+    },
+    {
+        "name":  "Parent Restructuring",
+        "probability":  0.01,
+        "fair_value":  0
+    }
+]

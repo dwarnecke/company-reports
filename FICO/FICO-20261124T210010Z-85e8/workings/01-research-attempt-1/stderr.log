@@ -1,0 +1,2 @@
+2026-11-24T21:08:42.182363Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FICO\FICO-20261124T210010Z-85e8\workings\01-research-baseline.ps1:
+$fy2025Restructuring = [decimal]10.922

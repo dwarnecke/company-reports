@@ -1,0 +1,2 @@
+2026-11-25T03:58:56.774762Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CRWV\CRWV-20261125T035123Z-60d6\workings\01-research-baseline.ps1:
+Write-Output "TTM capex/revenue: {0:N2}%" -f $ttmCapitalExpendituresPctRevenue)

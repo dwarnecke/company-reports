@@ -1,0 +1,14 @@
+[
+  {"name": "Protected HAE Cardiac", "probability": 0.10, "fair_value": 52.72},
+  {"name": "Exposed HAE Cardiac", "probability": 0.15, "fair_value": 38.40},
+  {"name": "Protected HAE Neuropathy", "probability": 0.05, "fair_value": 14.18},
+  {"name": "Exposed HAE Neuropathy", "probability": 0.10, "fair_value": 9.21},
+  {"name": "Protected HAE Franchise", "probability": 0.15, "fair_value": 6.58},
+  {"name": "Exposed HAE Franchise", "probability": 0.25, "fair_value": 3.18},
+  {"name": "Protected Cardiac Franchise", "probability": 0.01, "fair_value": 32.29},
+  {"name": "Exposed Cardiac Franchise", "probability": 0.04, "fair_value": 22.03},
+  {"name": "Protected Neuropathy Franchise", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Exposed Neuropathy Franchise", "probability": 0.04, "fair_value": 0.00},
+  {"name": "Funded Pipeline Pivot", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Creditor Resolution", "probability": 0.05, "fair_value": 0.00}
+]
