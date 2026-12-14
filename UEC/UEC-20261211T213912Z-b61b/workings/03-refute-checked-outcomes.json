@@ -1,0 +1,9 @@
+[
+  {"name": "Staged ISR", "probability": 0.40, "fair_value": 0.74},
+  {"name": "Hub Economics Fail", "probability": 0.20, "fair_value": 0.56},
+  {"name": "Sweetwater Opens", "probability": 0.15, "fair_value": 1.51},
+  {"name": "Conversion Commissioned", "probability": 0.10, "fair_value": 0.87},
+  {"name": "Roughrider Produces", "probability": 0.07, "fair_value": 0.53},
+  {"name": "Balance Sheet Break", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Alto Paraná Partnered", "probability": 0.05, "fair_value": 0.71}
+]

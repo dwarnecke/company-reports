@@ -1,0 +1,7 @@
+[
+  {"name": "Durable Franchise", "probability": 0.50, "fair_value": 213.82},
+  {"name": "Global Adoption", "probability": 0.20, "fair_value": 305.97},
+  {"name": "Preference Erosion", "probability": 0.20, "fair_value": 38.07},
+  {"name": "Repeat Reorders", "probability": 0.09, "fair_value": 231.66},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

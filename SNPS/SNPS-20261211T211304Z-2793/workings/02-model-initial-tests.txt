@@ -1,0 +1,72 @@
+
+Test Assumption           Low  High LowValue HighValue  Move
+---- ----------           ---  ---- -------- ---------  ----
+T06  NetPrice          -0.019 0.015   330.76    414.88 84.13
+T02  EdaDemand         -0.025 0.022   348.17    403.52 55.34
+T05  CostLeverage      -0.047 0.036   347.68    396.05 48.37
+T04  IPAttach          -0.026 0.029   357.31    400.43 43.11
+T03  SimulationDemand  -0.022 0.028   359.51    399.03 39.52
+T01  TerminalGrowth    0.0275 0.041   358.64    391.00 32.36
+T07  CashTax             0.18 0.255   390.13    357.87 32.26
+T11  CycleDepth         0.075  0.22   388.56    367.44 21.12
+T10  TerminalROIC      -0.020 0.035   366.53    385.13 18.60
+T12  InterestSpread    -0.006 0.013   377.75    369.27  8.48
+T09  DeferredFactor      0.82  1.12   370.23    378.30  8.07
+T13  CashBuffer          0.04  0.10   377.21    370.79  6.43
+T08  CapexFactor         0.77  1.28   377.03    372.68  4.35
+T14  TrappedCash            0  0.45   375.91    373.40  2.50
+T17  NondeductibleAcq    0.70     1   376.61    374.30  2.31
+T15  StubCashWC             0  0.24   375.16    374.92  0.24
+T16  DistressAssetSale    3.5  10.5   375.07    375.10  0.03
+
+
+
+
+ID             : A
+Base           : 332.70
+Minus100bp     : 397.46
+Plus100bp      : 286.22
+NoNewBorrowing : 316.90
+HoldRatios     : 316.66
+
+ID             : B
+Base           : 617.49
+Minus100bp     : 760.26
+Plus100bp      : 516.14
+NoNewBorrowing : 601.41
+HoldRatios     : 591.85
+
+ID             : C
+Base           : 194.01
+Minus100bp     : 227.03
+Plus100bp      : 170.15
+NoNewBorrowing : 185.19
+HoldRatios     : 181.44
+
+ID             : D
+Base           : 280.52
+Minus100bp     : 333.92
+Plus100bp      : 242.15
+NoNewBorrowing : 267.15
+HoldRatios     : 265.11
+
+ID             : E
+Base           : 0
+Minus100bp     : 0
+Plus100bp      : 0
+NoNewBorrowing : 0
+HoldRatios     : 0
+
+
+
+
+
+Weighted       : 375.07
+Minus100bp     : 452.90
+Plus100bp      : 319.46
+NoNewBorrowing : 360.62
+HoldRatios     : 357.37
+
+
+
+

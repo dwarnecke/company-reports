@@ -1,0 +1,2 @@
+2026-12-11T22:41:13.289558Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CROX\CROX-20261211T213912Z-af0f\workings\03-refute-recompute.ps1:
+param([ValidateSet('summary','schedules','diagnostics','all')][string]$Section='summary')

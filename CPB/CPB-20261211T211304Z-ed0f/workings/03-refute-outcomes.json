@@ -1,0 +1,7 @@
+[
+  {"name": "Core Stabilization", "probability": 0.55, "fair_value": 29.66},
+  {"name": "Premium Meal Expansion", "probability": 0.20, "fair_value": 37.81},
+  {"name": "Shelf Economics Erode", "probability": 0.20, "fair_value": 6.13},
+  {"name": "Forced Restructuring", "probability": 0.05, "fair_value": 0.00}
+]
+

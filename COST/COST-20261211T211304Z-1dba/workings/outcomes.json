@@ -1,0 +1,6 @@
+[
+  {"name": "Warehouse Replication", "probability": 0.64, "fair_value": 374.10},
+  {"name": "Partner-Led Expansion", "probability": 0.20, "fair_value": 409.17},
+  {"name": "Club Convergence", "probability": 0.15, "fair_value": 195.10},
+  {"name": "Liquidity Failure", "probability": 0.01, "fair_value": 0.00}
+]

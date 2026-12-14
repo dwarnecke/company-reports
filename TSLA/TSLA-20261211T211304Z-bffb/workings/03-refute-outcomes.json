@@ -1,0 +1,8 @@
+[
+  {"name": "Industrial Expansion", "probability": 0.45, "fair_value": 20.38},
+  {"name": "Grid Integration", "probability": 0.10, "fair_value": 20.36},
+  {"name": "Robotaxi Network", "probability": 0.20, "fair_value": 23.11},
+  {"name": "Industrial Robotics", "probability": 0.08, "fair_value": 28.88},
+  {"name": "Vehicle Displacement", "probability": 0.15, "fair_value": 0.32},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

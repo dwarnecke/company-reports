@@ -1,0 +1,7 @@
+[
+  {"name": "Global Premium", "probability": 0.35, "fair_value": 171.88},
+  {"name": "Core Franchise", "probability": 0.40, "fair_value": 110.05},
+  {"name": "Premium Erosion", "probability": 0.20, "fair_value": 61.54},
+  {"name": "China Exclusion", "probability": 0.04, "fair_value": 86.98},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

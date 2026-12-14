@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Incumbent Production", "probability": 0.35, "fair_value": 16.40},
+  {"name": "New Platform Wins", "probability": 0.25, "fair_value": 33.41},
+  {"name": "Incumbency Erodes", "probability": 0.20, "fair_value": 4.04},
+  {"name": "Procurement Reset", "probability": 0.15, "fair_value": 7.74},
+  {"name": "Balance Sheet Failure", "probability": 0.05, "fair_value": 0.00}
+]

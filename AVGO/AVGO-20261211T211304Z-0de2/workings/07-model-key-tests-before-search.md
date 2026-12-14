@@ -1,0 +1,11 @@
+﻿# Model research directions recorded before the new source review
+
+The first DCF screen ranked long-run accelerator volume, direct AI unit costs, AI selling content, perpetual growth and normalized cash taxes highest. The decimal model and CSV show the initial ranges. Ranges are one-input-at-a-time, conditional on the existing outcomes.
+
+| Item | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|
+| Accelerator volume, A–F, effective volume versus baseline by P10 | Independent funded deployments, grid energization, repeat systems orders, customer spending beyond first installations and evidence of Broadcom content. | Delayed power or cancelled procurement, internally or rival supplied systems, deployment sites without commitments, lower replacement intensity after efficiency improvements. |
+| AI landed input cost, A–F, percentage points of AI sales at maturity | More HBM or higher memory price per rack, outsourced supply squeeze, customer requirements that add package or test content, fees with underutilized guarantees. | Confirmed memory/packaging yields or cheaper equivalent inputs, reuse of packaged designs, customer-owned expensive memory, binding vendor pricing. |
+| AI accelerator selling content per unit, A–F, maturity relative to base | Same-generation richer mix, validated premium for time, power or latency, priced chip/packaging disclosures, binding multi-generation price terms. | Comparable alternatives with low cost per workload, buyer silicon integration, conversion from rack to component sales, falling content or binding volume discounts. |
+| Terminal revenue growth, A–F, long-run nominal | Sustainable higher workload demand or economy-wide nominal growth outside the current surge, without sustained share gain. | Weaker growth of nominal output, normalized chip-price erosion, capacity reaching ordinary replacement conditions. |
+| Cash tax, A–F, normalized share of pre-tax operating earnings | Durable minimum tax, unfavorable jurisdictional mix, higher effective national rates or stock-award deductions falling away. | Applicable R&D deductions and credits that recur, documented incentives or lower tax observed on normalized income. |

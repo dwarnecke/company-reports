@@ -1,0 +1,1 @@
+2026-12-11T21:13:04.964183Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)

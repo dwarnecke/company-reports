@@ -1,0 +1,3 @@
+# Baseline
+
+The shell returned December 11, 2026, Central Standard Time (UTC−06:00). The security is Ciena Corporation's $0.01 par common stock, NYSE CIEN, one share per quoted unit. Ciena is incorporated in Delaware and reports in U.S. dollars. Forecast endpoints are December 11, 2031 and December 11, 2036. The latest reported twelve months end October 31, 2026. [Ciena, December 10, 2026 Form 8-K, cover](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/cien-20261210.htm) and [Ciena, December 10, 2026 FY2026 results, Exhibit 99.1, financial statements](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm), retrieved December 11, 2026.

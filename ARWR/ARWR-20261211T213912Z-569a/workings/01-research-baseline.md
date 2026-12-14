@@ -1,0 +1,3 @@
+# Baseline
+
+Arrowhead Pharmaceuticals, Inc., a Delaware corporation. Nasdaq Global Select Market, ARWR, common stock with $0.001 par value. One listed share is one common share. Valuation date December 11, 2026, read from PowerShell at 15:39:30 CST. Financial reporting in U.S. dollars under U.S. GAAP. The most recent reported twelve months ended September 30, 2026, also fiscal 2026. The board approved a December year-end effective January 1, 2027. The October–December 2026 transition period was unfinished on the valuation date. [Arrowhead FY2026 Form 10-K, cover, Note 2 and Note 19](https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm), retrieved December 11, 2026.

@@ -1,0 +1,8 @@
+# Moats
+
+| Item | Segment (or whole company) | Bucket | Benefit | Barrier | End condition | Durability class |
+|---|---|---|---|---|---|---|
+| FCS orphan exclusivity | RNAi therapeutics | Legal and regulatory position | Protects plozasiran against same-drug approval in protected U.S. use during term | FDA ODE-541 through November 18, 2032. Other drugs can obtain their own approvals and already have. | Expiry, revocation or statutory exception, including qualifying superiority. | Time-boxed |
+| Plozasiran-specific patent estate | RNAi therapeutics | Legal and regulatory position | Defends cash flows from direct copies of protected drug and uses | Issued drug/delivery patents and product-related trigger families; company estimates 2038 for APOC3 family. Separate drugs bypass the estate. | Expiry, invalidation or design-around. A third-party infringement claim can impair Arrowhead's ability to benefit even while its patents remain in force. | Structural against close copies |
+
+[FDA orphan drug record, approved use and end date](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=690119), [FDA, Patents and Exclusivity FAQ](https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity), [Arrowhead FY2026 10-K, Item 1 Patents and Note 7](https://www.sec.gov/Archives/edgar/data/879407/000087940726000078/arwr-20260930.htm), retrieved December 11, 2026. Peer-reviewed comparator evidence and Ionis approval rule out class protection, no observed price/retention premium or protected distribution. Platform novelty, Verona and partner selection do not demonstrate a replicable cost advantage or durable excess returns. Late-stage/early-stage programs belong to scenarios.

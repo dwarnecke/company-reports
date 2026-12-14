@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Systems Franchise", "probability": 0.35, "fair_value": 285.17},
+  {"name": "Dual Franchise", "probability": 0.15, "fair_value": 404.37},
+  {"name": "Open Procurement", "probability": 0.20, "fair_value": 158.36},
+  {"name": "Concentrated Clusters", "probability": 0.15, "fair_value": 140.02},
+  {"name": "Merchant Squeeze", "probability": 0.09, "fair_value": 62.87},
+  {"name": "Merchant Interconnects", "probability": 0.05, "fair_value": 247.59},
+  {"name": "Credit Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

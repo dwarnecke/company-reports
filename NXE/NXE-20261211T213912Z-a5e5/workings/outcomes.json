@@ -1,0 +1,8 @@
+[
+  {"name": "Arrow Mine Plan", "probability": 0.55, "fair_value": 4.33},
+  {"name": "PCE Integration", "probability": 0.10, "fair_value": 5.52},
+  {"name": "Cost Advantage Lost", "probability": 0.15, "fair_value": 1.80},
+  {"name": "Funding Pause", "probability": 0.10, "fair_value": 2.78},
+  {"name": "Operating Licence Block", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

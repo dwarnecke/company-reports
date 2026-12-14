@@ -1,0 +1,13 @@
+﻿Constants | as of=2026-12-11 | Treasury=0.0493 | ERP=0.0462 | r=0.0955 | diluted m=734.504012 | excess=794.518 | L=39.2375% | historical ROIC=-13.22%
+Opening | liquidity Sep=571.686 | capex=59.804 | exploration=6.143 | CFO use=16.595 | interest=8.000 | options=8.140 | December liquidity=489.284 | Sep IC=815.546 | Dec IC=881.492 | cash floor=60.000
+December 12-31 P1 stub | capex=16.612 | exploration=1.706 | cash HQ=2.598 | SBC=4.557
+Weighted base: 3.582354
+ID|probability|period PV|terminal PV|excess|unfloored equity|value|rate low|rate high|without new borrowing|ratios held
+A|55%|2461.466|0.000|794.518|3255.984|4.432902|4.782664|4.115928|4.284192|4.881486
+B|10%|3346.252|0.000|794.518|4140.770|5.637505|6.143975|5.183386|5.478056|6.041609
+C|15%|639.513|0.000|794.518|1434.031|1.952381|2.148485|1.777862|1.780011|2.033195
+D|10%|1318.288|0.000|794.518|2112.806|2.876507|3.240925|2.561173|2.752942|3.074032
+E|5%|-1338.405|0.000|794.518|-543.887|0.000000|0.000000|0.000000|0.000000|0.000000
+F|5%|-43.825|0.000||-43.825|0.000000|0.000000|0.000000|0.000000|0.000000
+Default estate=452.382; claims=510.000
+Weighted sensitivities | -100bp 3.891228 | +100bp 3.304895 | no new borrow 3.446407 | pre-fade 3.901361

@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Workflow Renewal", "probability": 0.45, "fair_value": 386.99},
+  {"name": "Agent Adoption", "probability": 0.25, "fair_value": 605.91},
+  {"name": "Creative Displacement", "probability": 0.25, "fair_value": 222.14},
+  {"name": "Suite Consolidation", "probability": 0.04, "fair_value": 141.85},
+  {"name": "Financial Distress", "probability": 0.01, "fair_value": 0.00}
+]

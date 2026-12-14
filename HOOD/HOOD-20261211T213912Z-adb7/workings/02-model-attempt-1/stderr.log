@@ -1,0 +1,2 @@
+2026-12-11T22:15:38.709252Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\HOOD\HOOD-20261211T213912Z-adb7\workings\02-model-tables.ps1:
+    $lines.Add('|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|')

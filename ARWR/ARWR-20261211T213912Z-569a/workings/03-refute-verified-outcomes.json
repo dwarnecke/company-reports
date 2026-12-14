@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Competitive Access", "probability": 0.50, "fair_value": 15.45},
+  {"name": "Persistent Step Therapy", "probability": 0.25, "fair_value": 0.00},
+  {"name": "Cardiovascular Expansion", "probability": 0.07, "fair_value": 49.09},
+  {"name": "Label Setback", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Patent Impairment", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

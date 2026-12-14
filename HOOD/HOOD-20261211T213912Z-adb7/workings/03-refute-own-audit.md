@@ -1,0 +1,13 @@
+# Independent audit before outside research
+
+December 11, 2026. Independent PowerShell reconstruction uses filings and the stated drivers. It reproduces all earlier going-concern values, explicit present values, terminal values and P8 ratio-freeze results to 1e-8 per share or better. TTM revenue 5.082, operating profit 2.320 and common income 1.984, in USD billions. Rate 9.55%, share count 912.225m, 1.613 excess assets, operating invested capital 10.537, L 20.6130777%. Q4 modeled revenue 1.3880922 and FY26 guidance-comparable operating expense plus SBC 2.712. Probability sum 1.00.
+
+F1 operating cash interest was derived from a synthetic balance instead of the forecast opening and closing operating cash shown in the balance sheet. Align average cash with the actual modeled balances and include the P2 reserve and capital sensitivity. Weighted share value 30.3855766093 to 30.3927333505.
+
+F2 the model implicitly holds a restricted debt repayment reserve below face while charging interest on gross note principal after refinance. Apply the reserve to refinancing on October 1, 2029, using the model's cash-principal and opening-balance conventions. O4 and O5 only. Weighted share value 30.3927333505 to 30.3927889862.
+
+The Webull Premium standard five-year holding period with competing matches makes M1 a nonexclusive retention mechanic. O1 and O3 continue to test whether customers make Robinhood their primary account, with asset retention after subsidized cohorts season as the test. There is no terminal rent from M1 in either version. M2 is a genuine appointment but has no verified term or post-launch return. The November 13 Supreme Court grant in Golubowski was omitted and belongs in the conditional legal risks of going concerns. Unspecified damages and unresolved liability do not establish a specific cash charge. The December 1 SEC order concerns administration of the existing Fair Fund. The review did not establish a new subsequent event by cut-off or evidence for changed scenario probabilities.
+
+Final independent weighted share value 30.3927889862, and the sum using the two-decimal scenario prints is 30.3912. Both round to 30.39. No analyst research used before this checkpoint.
+
+[Robinhood September 2026 10-Q](https://investors.robinhood.com/static-files/466e36e8-49f5-42be-ba40-e32c0e3fff7c) · [Fed H.15 December 11](https://www.federalreserve.gov/releases/h15/) · [Damodaran ERP](https://pages.stern.nyu.edu/adamodar/New_Home_Page/home.htm) · [Webull Premium IRA terms](https://www.webull.com/help/faq/11063-Benefits-with-Premium) · [SCOTUS November 13 order](https://www.supremecourt.gov/orders/courtorders/111326zr_09m1.pdf) · [SEC Fund Administrative Order](https://www.sec.gov/files/litigation/admin/2026/34-107018.pdf)

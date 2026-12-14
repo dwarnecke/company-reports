@@ -1,0 +1,8 @@
+[
+  {"name": "Broad Platform", "probability": 0.40, "fair_value": 39.50},
+  {"name": "Trading Destination", "probability": 0.20, "fair_value": 29.30},
+  {"name": "Wealth Migration", "probability": 0.20, "fair_value": 26.47},
+  {"name": "Secondary Brokerage", "probability": 0.15, "fair_value": 18.53},
+  {"name": "Routing Reset", "probability": 0.04, "fair_value": 16.86},
+  {"name": "Capital Failure", "probability": 0.01, "fair_value": 0.00}
+]

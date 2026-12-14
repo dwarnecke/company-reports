@@ -1,0 +1,9 @@
+[
+  {"name": "Contracted Fuel", "probability": 0.35, "fair_value": 14.03},
+  {"name": "Funded Fleet", "probability": 0.25, "fair_value": 17.90},
+  {"name": "Laser Commercialization", "probability": 0.08, "fair_value": 14.97},
+  {"name": "Supply Rebalance", "probability": 0.20, "fair_value": 7.88},
+  {"name": "Reload Erosion", "probability": 0.05, "fair_value": 11.53},
+  {"name": "Mine Impairment", "probability": 0.05, "fair_value": 6.75},
+  {"name": "Parent Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

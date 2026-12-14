@@ -1,0 +1,6 @@
+[
+  {"name": "Workflow Recovery", "probability": 0.40, "fair_value": 15.80},
+  {"name": "Competitive Erosion", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Wellspect Divestiture", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

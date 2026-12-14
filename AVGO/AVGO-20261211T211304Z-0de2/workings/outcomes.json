@@ -1,0 +1,9 @@
+[
+  {"name": "Recurring Custom Designs", "probability": 0.35, "fair_value": 296.86},
+  {"name": "Merchant ASIC Expansion", "probability": 0.20, "fair_value": 482.57},
+  {"name": "Design Substitution", "probability": 0.15, "fair_value": 198.35},
+  {"name": "VMware Workload Exit", "probability": 0.10, "fair_value": 262.85},
+  {"name": "Compute Spending Reset", "probability": 0.10, "fair_value": 122.94},
+  {"name": "Backstop Loss Survival", "probability": 0.08, "fair_value": 154.33},
+  {"name": "Corporate Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

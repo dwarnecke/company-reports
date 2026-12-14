@@ -1,0 +1,9 @@
+[
+  {"name": "Broad Coverage", "probability": 0.25, "fair_value": 26.43},
+  {"name": "Restricted Coverage", "probability": 0.35, "fair_value": 9.79},
+  {"name": "Rival Preference", "probability": 0.15, "fair_value": 6.40},
+  {"name": "Angelman Breakthrough", "probability": 0.10, "fair_value": 23.14},
+  {"name": "Early Generic Entry", "probability": 0.05, "fair_value": 8.71},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Tau Drug Launch", "probability": 0.05, "fair_value": 24.19}
+]

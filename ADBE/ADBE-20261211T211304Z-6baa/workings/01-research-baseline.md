@@ -1,0 +1,3 @@
+﻿# Baseline
+
+Adobe Inc., Delaware corporation, Nasdaq Global Select Market ADBE common stock, $0.0001 par, one common share per valuation unit. Valuation date 2026-12-11, checked in PowerShell at 15:13:18 Central Standard Time. Financial reporting and analysis use USD. No ADR conversion or currency translation applies. Latest completed reporting period is FY2026 ended November 27, furnished December 9 on Form 8-K. The FY2026 annual 10-K was unavailable on the valuation date. Periods 5 and 10 end December 11, 2031 and December 11, 2036. Adobe's nearby November fiscal years are used for rough sizing. [Adobe Form 8-K, December 9, cover and Item 2.02](https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm)

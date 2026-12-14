@@ -1,0 +1,7 @@
+﻿Like-for-like weighted value before evidence change: 0.85706321
+Mature cycle illustration: regular units 1.098901× cycle-average units; regular price 1.023277× cycle-average realized price.
+ID A: open op capital 800.536, P1 production 0.627658, P1 cash expenses before DA 112.229; P5/10 size deltas -6.67%/-8.00%, P7 rev 33.849; P-last D&A 17.16, capex 23.27, change WC 0.62, margin 26.57%, nominal revenue growth 3.69%, reinvestment/NOPAT 26.1780%
+ID B: open op capital 800.536, P1 production 0.627658, P1 cash expenses before DA 106.229; P5/10 size deltas 0.00%/0.00%, P7 rev 5.289; P-last D&A 1.69, capex 1.99, change WC 0.04, margin 3.03%, nominal revenue growth 2.27%, reinvestment/NOPAT 26.1780%
+ID C: open op capital 800.536, P1 production 0.627658, P1 cash expenses before DA 112.229; P5/10 size deltas -4.36%/-4.43%, P7 rev 69.747; P-last D&A 35.44, capex 56.47, change WC 0.97, margin 40.54%, nominal revenue growth 2.85%, reinvestment/NOPAT 26.1780%
+ID D: open op capital 800.536, P1 production 0.627658, P1 cash expenses before DA 112.229; P5/10 size deltas -6.57%/-3.66%, P7 rev 49.262; P-last D&A 53.39, capex 85.29, change WC 1.54, margin 41.34%, nominal revenue growth 2.50%, reinvestment/NOPAT 26.1780%
+ID E: open op capital 800.536, P1 production 0.627658, P1 cash expenses before DA 112.229; P5/10 size deltas -6.67%/-3.09%, P7 rev 33.849; P-last D&A 18.65, capex 30.97, change WC 1.47, margin 29.62%, nominal revenue growth 2.50%, reinvestment/NOPAT 26.1780%

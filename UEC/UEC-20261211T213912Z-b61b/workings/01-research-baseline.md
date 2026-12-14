@@ -1,0 +1,3 @@
+﻿# Baseline
+Uranium Energy Corp., common stock with $0.001 par value, NYSE American (UEC). One listed share is one common share. Valuation date 2026-12-11, from Get-Date in the working shell. FY ends July 31. U.S. GAAP financial statements in U.S. dollars, so no FX conversion. Latest 10-Q for October 31, 2026. Period 5 ends 2031-12-11 and period 10 ends 2036-12-11.
+Source (retrieved 2026-12-11) — Uranium Energy Corp. FY2026 10-K, cover and Item 8, https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm. UEC Q1 FY2027 10-Q, cover and Item 1, https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm.

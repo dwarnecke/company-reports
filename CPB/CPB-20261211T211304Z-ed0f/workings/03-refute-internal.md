@@ -1,0 +1,11 @@
+# Internal challenge completed before outside estimates
+
+Baseline and original calculation independently reproduced from the December 9 recast, quarter financial statements, dated amortization/capex drivers and model assumption vectors. No prior schedule is read by the independent engine. Discount and probability checks pass. No published December 11 Treasury row was verified by the time of this cut; latest row verified December 10 at 4.93%. ERP as of December 1 is 4.62%.
+
+F1: remove the 11% terminal return in A and B. Rao's shows consumer preference today, with retailer listings also showing a competing premium brand at similar price. There is no reliable measure of protected net realization and repeat at the necessary scale after year 10 or of an 11% incremental return for the portfolio. The industry ROC of 15.95% is a book return comparison, not proof of this protection. Keep operating margins, probabilities and B's expansion.
+F2: model the $357m already-consolidated minority purchase as a cash owner claim rather than investment eligible for borrowing under the operating-capital rule. No change to transaction timing, price or diluted shares. 0.6214887640 times 357 = 221.87m previously drawn.
+F3: keep the C operating case and add a debt limit based on the existing 3.25x revolver covenant, using next-period EBIT + DA + cash program + SBC divided by forecast cash interest, with the hybrid respected. C as published is 3.02x in P4 and 2.31x in P10 even with these addbacks. Apply the existing borrowing rule subject to this ceiling and model shareholder funding or retained cash for negative owner flows. Beyond revolver maturity this is an explicit conservative refinancing proxy, not a term of any signed future loan. Default remains D when funding or waivers fail.
+Retained: short sales path changes from appointments and product news are unsupported. Direct company report cites Rao's FY26 non-sauce growth of 17.7%; upside mechanism remains distinct from ordinary recovery. No basis for changing event probabilities observed.
+
+Before $26.00; after $25.10. Before/after A $30.31/$29.66, B $38.57/$37.81, C $8.07/$6.13, D $0.00/$0.00. Printed weighted check 25.1010. Verified all annual operating/funding balances, unrounded recomputation of original model, terminal NOPAT reinvestment and sensitivity reruns.
+

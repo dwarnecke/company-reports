@@ -1,0 +1,22 @@
+# Initial model evidence ranges. Multipliers affect only the identified driver.
+$ranges = [ordered]@{
+    LipidVolume = @(.65d,1.30d)
+    LipidNet = @(.70d,1.20d)
+    HaeVolume = @(.70d,1.25d)
+    HaeNet = @(.75d,1.35d)
+    RAndD = @(.78d,1.25d)
+    CommercialFloor = @(.80d,1.27d)
+    Manufacturing = @(.72d,1.38d)
+    ReplacementRoyalties = @(.50d,1.60d)
+    MilestoneFlow = @(.55d,1.40d)
+    SpanSpinraza = @(.76d,1.22d)
+    AngelmanVolume = @(.56d,1.28d)
+    AlzheimerRate = @(.07d,.15d)
+    Capex = @(.76d,1.32d)
+    Inventory = @(.34d,.80d)
+    NOL = @(.50d,1.15d)
+    TransitionReinvestment = @(.50d,1.00d)
+    RefiSpread = @(-.0125d,.0180d)
+    Growth = @(.015d,.035d)
+    Assets = @(1610d,1780d)
+}

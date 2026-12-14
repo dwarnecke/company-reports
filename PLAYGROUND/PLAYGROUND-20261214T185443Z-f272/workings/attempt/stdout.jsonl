@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a275e8-3f03-7ad3-9fb2-c9acd10e0d1c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll run the command and wait for it to finish."}}
+{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '1..240 | ForEach-Object { Get-Date -Format o | Set-Content beat.txt; Start-Sleep 1 }'","aggregated_output":"","exit_code":null,"status":"in_progress"}}

@@ -1,0 +1,7 @@
+[
+  {"name": "Parallel Franchises", "probability": 0.50, "fair_value": 322.16},
+  {"name": "Integrated Workflows", "probability": 0.25, "fair_value": 590.04},
+  {"name": "Workflow Portability", "probability": 0.15, "fair_value": 181.08},
+  {"name": "China Market Loss", "probability": 0.09, "fair_value": 271.05},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

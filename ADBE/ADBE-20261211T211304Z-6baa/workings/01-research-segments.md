@@ -1,0 +1,8 @@
+﻿# Segments
+
+| Segment (unallocated costs as a row) | What it sells and how it earns | Revenue, latest fiscal year FY26 | Revenue, prior fiscal year FY25 | Operating income, latest fiscal year FY26 |
+|---|---|---:|---:|---:|
+| Adobe, sole reportable segment | Creation, document productivity and marketing software, predominantly subscriptions, plus product licenses and services | 26.642 | 23.769 | 9.428 consolidated |
+| Unallocated costs | Full P&L is consolidated. R&D, sales and marketing, G&A and operating intangible amortization are embedded in the preceding row | — | — | No separate reconciling charge |
+
+USD billions. Q3 FY26 Form 10-Q Note 15 describes a single segment from Q1 FY26 and consolidated net income as its formal segment profit measure. FY25 Form 10-K Note 2 reported former FY25 Digital Media revenue $17.649bn, Digital Experience $5.864bn, Publishing and Advertising $0.256bn, gross profits $16.808bn, $4.239bn and $0.171bn respectively. FY24 equivalent revenues were $15.864bn, $5.366bn and $0.275bn. FY25 operating expenses of $12.512bn were unallocated in that old presentation. Adobe's FY27 product reporting has a FY26/FY25 subscription bridge of $11.89bn/$10.89bn Creativity, $7.49bn/$6.50bn Productivity, $6.39bn/$5.41bn CXO and an arithmetic residual to all revenue of approximately $0.872bn/$0.969bn. These product lines have no disclosed operating income. [Adobe Q3 FY26 10-Q, Note 15](https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm), [Adobe FY25 10-K, Note 2](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm), [Adobe December 9, 2026 Investor Data Sheet p. 1](https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/bsar3w4s5eyth.pdf#page=1)
