@@ -1,0 +1,3 @@
+## Baseline
+
+GE Vernova Inc., Delaware, NYSE ticker GEV, common stock with $0.01 par value. Each modeled share is one directly listed common share. Valuation date December 16, 2026, read with PowerShell at 10:15 a.m. Central Standard Time. Financial statements are in U.S. dollars under U.S. GAAP, so no reporting-currency exchange rate applies. Latest filed financial period is September 30, 2026. GE Vernova separated from GE on April 2, 2024. Earlier accounts are combined carve-out accounts with allocated GE expenses and capital. Source retrieved December 16, 2026. [GE Vernova, 3Q 2026 Form 10-Q, cover, statement headers and Note 1](https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm)

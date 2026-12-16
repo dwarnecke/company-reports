@@ -1,0 +1,24 @@
+﻿Rate 9.46%; days 15/92; shares 266.277066; cash 16.330851; equity cash bridge 8.380851; L 43.145038%; P1 52.360736; FY27 sales 52.238615; P1 NI 3.440115
+Revised shares 262.383524680; total repurchased 5.293541320; estimated incremental spend 3.615431; revised cash 12.715419; revised equity cash bridge 4.765419
+
+ID Published Recomputed InterestCorrection TerminalCorrection RepurchaseCorrection FairValue Minus100 Plus100 NoBorrow Frozen
+-- --------- ---------- ------------------ ------------------ -------------------- --------- -------- ------- -------- ------
+A     260.41     260.41             260.35             255.60               245.61    247.39   293.54  213.99   214.56 295.44
+B     340.81     340.81             340.75             332.56               323.71    325.49   388.09  280.14   288.35 384.62
+C     238.55     238.55             238.48             234.75               224.45    226.23   268.98  195.39   192.65 271.43
+D     265.36     265.36             265.38             259.96               250.04    251.82   296.49  219.42   225.41 300.21
+E     283.48     283.48             283.41             277.56               267.90    269.67   321.67  232.10   234.46 321.13
+F     207.16     207.16             207.09             202.97               192.21    193.98   220.99  172.71   162.68 247.12
+G          0          0                  0                  0                    0         0        0       0        0      0
+
+
+Printed weights: original 270.1254; interest stage 270.0716; terminal stage 264.7373; repurchase stage 255.0214; final 256.7827
+[
+  {"name": "Utility Buildout", "probability": 0.45, "fair_value": 247.39},
+  {"name": "Dedicated Power", "probability": 0.20, "fair_value": 325.49},
+  {"name": "Grid Substitution", "probability": 0.15, "fair_value": 226.23},
+  {"name": "Trench Blocked", "probability": 0.10, "fair_value": 251.82},
+  {"name": "Nuclear Replication", "probability": 0.05, "fair_value": 269.67},
+  {"name": "Aftermarket Opens", "probability": 0.04, "fair_value": 193.98},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

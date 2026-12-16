@@ -1,0 +1,35 @@
+﻿Base weighted value = 72.8288
+
+Key                 Assumption                                       Low  High WeightedLow WeightedHigh MaxMovement    Span
+---                 ----------                                       ---  ---- ----------- ------------ -----------    ----
+PriceMultiplier     Net realized BCA prices                         0.94  1.04     37.0937      99.0622     35.7351 61.9684
+UnitCostChange      Recurring BCA direct cost change              -0.015  0.03     83.2592      53.6228     19.2060 29.6364
+BorrowingMultiplier Debt-funded share of investment relative to L      0     1     47.6938      74.5850     25.1349 26.8912
+DeliveryMultiplier  Mature BCA throughput                           0.91  1.06     62.9021      79.2975      9.9267 16.3954
+G                   Terminal growth                                0.025  0.04     63.6116      78.6989      9.2171 15.0872
+DefenseCostChange   Recurring BDS costs                            -0.02  0.02     80.6095      65.6942      7.7807 14.9152
+ServiceCostChange   Recurring BGS costs                           -0.015  0.02     77.0894      67.3318      5.4969  9.7576
+AdvanceShift        Customer advance balance                          -7     5     67.7615      76.3846      5.0673  8.6232
+CouponChange        Coupon on opening funded debt                 -0.004 0.008     75.4659      67.5957      5.2331  7.8702
+NormalizedTaxRate   Mature combined income-tax rate                 0.21  0.28     76.0821      68.4764      4.3524  7.6057
+CapexChange         Recurring capex as sales fraction             -0.010 0.007     77.0270      69.7924      4.1982  7.2346
+MinimumCash         Operating cash floor                              10    15     75.2270      68.5690      4.2597  6.6580
+Depth               Commercial manufacturing downturn depth         0.25  0.51     71.1093      72.8288      1.7195  1.7195
+TaxPool             Beginning realizable cash tax shield             0.6   3.5     72.1539      73.7005      0.8717  1.5466
+ArcherValue         Archer gross mark proxy                         0.25  0.80     72.5115      73.1415      0.3173  0.6300
+RPremiumCase        A terminal return on new capital               0.105  0.14     72.6104      73.0471      0.2183  0.4367
+DistressAssetUplift Change in distress asset recovery                 -8    15     72.8288      72.9968      0.1680  0.1680
+
+
+
+
+ID       Minus100 Plus100 NoNewBorrow  Prefade
+--       -------- ------- -----------  -------
+A        128.6476 82.4463     68.3460 110.8596
+B         12.8698       0           0   1.2618
+C         75.0494 47.9380     32.6894  60.7830
+D               0       0           0        0
+Weighted  93.6999 58.3839     47.6938  78.3894
+
+
+

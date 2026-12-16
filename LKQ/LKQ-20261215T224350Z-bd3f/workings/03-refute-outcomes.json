@@ -1,0 +1,10 @@
+[
+  {"name": "European Repair", "probability": 0.40, "fair_value": 35.88},
+  {"name": "European Attrition", "probability": 0.20, "fair_value": 28.60},
+  {"name": "Collision Moat Erodes", "probability": 0.10, "fair_value": 26.12},
+  {"name": "Specialty Sale", "probability": 0.15, "fair_value": 34.75},
+  {"name": "Insurer Adoption Broadens", "probability": 0.05, "fair_value": 41.71},
+  {"name": "Whole Company Sale", "probability": 0.03, "fair_value": 30.59},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Europe Exit", "probability": 0.05, "fair_value": 27.15}
+]

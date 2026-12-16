@@ -1,0 +1,8 @@
+[
+  {"name": "Contracted Scale", "probability": 0.50, "fair_value": 1.01},
+  {"name": "Commercial Expansion", "probability": 0.15, "fair_value": 4.48},
+  {"name": "Commissioning Ceiling", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Federal Support Break", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Motor Substitution", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Platform Leader", "probability": 0.20, "fair_value": 4.66},
+  {"name": "Competitive Utility", "probability": 0.25, "fair_value": 0.00},
+  {"name": "Rival Displacement", "probability": 0.15, "fair_value": 2.23},
+  {"name": "Research Niche", "probability": 0.35, "fair_value": 1.61},
+  {"name": "Financial Distress", "probability": 0.05, "fair_value": 0.00}
+]

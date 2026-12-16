@@ -1,0 +1,9 @@
+﻿| ID | Period-5 revenue | Period-10 revenue | U.S. sports market today and period 10 | Company share today and period 10 | Basis |
+|---|---:|---:|---|---|---|
+| A | $8.9bn | $12.2bn | $251bn conventional stakes/$22bn traditional and offshore gross win at latest full benchmark, plus separately observed exchange activity; P10 $350bn conventional stakes, $36bn all-channel economic pool | Today legacy approx. 21% stakes and 17% net/GGR; P10 25% traditional stakes incl. offshore and 19% net/all-channel pool | Period 5/10 growth 6.8%/6.7% from TTM; strongest incremental channel casino, state sportsbook remains largest |
+| B | $12.5bn | $20.0bn | Same today; P10 $310bn conventional stakes, $60bn all-channel pool | Same today; P10 27% stakes, 21% net/all-channel pool | 14.3%/12.1%; sportsbook, exchange and casino all material |
+| C | $7.7bn | $9.2bn | Same today; P10 $265bn conventional stakes, $43bn all-channel pool | Same today; P10 22% stakes, 11% net/all-channel pool | 3.7%/3.7%; open routing and loss of spread reduce DraftKings capture |
+| D | $6.8bn | $8.2bn | Same today; P10 $300bn conventional stakes, $30bn all-channel pool | Same today; P10 22% stakes, 14% net/all-channel pool | 1.2%/2.5%; binding restrictions and leakage partly offset legal growth |
+| E | — | — | — | — | Financial restructuring |
+
+The conventional measure includes old retail and offshore/bookmaker routes. Economic pool adds exercise/execution-related sports event-contract fees and maker economics once. No consistently observed public total for conversion of bilateral contract notional, matched sides and maker volume into customer stakes. FY25 DraftKings U.S. share approximated using total geographic revenue mix. All future market and revenue values are conditional scenario judgments, not audited market shares. See 01-research-size.ps1 for component inputs.

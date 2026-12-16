@@ -1,0 +1,14 @@
+# Method and moats
+
+| Segment or stream | How to build revenue | Costs to build margin from | What drives capital | Accounting that changes what counts as operating |
+|---|---|---|---|---|
+| Consolidated – systems and leases | Accepted units by generation and contract form × recognized system price; enforceable milestone schedules; separate service fees | Build, validation, install, field service, warranty/spares; track expensed prototype work and D&A | Components, assembly work in process, deposits, contract assets, lease receivables, site build-out | ASC 606 delivery/commissioning or combined obligations over time; ASC 842 sales-type lease collections separately from inception revenue |
+| Consolidated – access and software | Paid active accounts × committed capacity or licenses, plus paid work by usable capacity × occupancy × realized net usage price | Capacity and uptime cost, labor, facility/laser/GPU/decode, channel fees, service and ongoing SBC | Owned compute fleet and replacement, stock of parts, cloud commitments, receivables and advances | Fixed fees over service term, variable usage when incurred; expense operating leases consistently; remove cash interest |
+| Consolidated – research and support | Active contracts × contractual deliverables/progress; recurring maintenance by installed base | Program labor, external collaborations and consumables; central R&D and SG&A as separate consolidated cost pools | Lab/test capex, milestone billings, advances, vendor prepayments and owned tools | Economic R&D already expensed; government customer contracts revenue, other eligible grants R&D offsets; conditional CHIPS funding separate |
+
+| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability |
+|---|---|---|---|---|---|---|
+| M1. AERO ion-trap exclusivity | Systems | Legal and regulatory position | Equivalent vendors cannot source this particular manufacturing path from AERO | March 2026 agreement with six-year field exclusion; division of IP and process integration | March 2032 or earlier termination; substitutes or qualified competing fabs bypass | Time-boxed |
+| M2. Integrated QCCD operating know-how | Systems and access | Scarce resources and know-how | Current customers can access demonstrated combinations of accuracy, reconfiguration and real-time correction with fewer hardware resources on tested workloads | Several generations of operating data and integrated controls, optics, calibration, compilers and codes | A competitor meets total cost, reliability, throughput and time-to-answer on the same workload; QCCD scaling can also fail | Outcome-dependent |
+
+Quantinuum Form 424B3, Business—Intellectual Property and Strategic Services and Supply Agreement, MD&A revenue and expense drivers; 10-Q Notes 9 and 13. Retrieved 2026-12-16.

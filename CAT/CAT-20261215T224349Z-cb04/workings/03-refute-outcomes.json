@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Grid Bridge", "probability": 0.40, "fair_value": 311.56},
+  {"name": "Dedicated Power", "probability": 0.25, "fair_value": 423.52},
+  {"name": "Funding Retrenchment", "probability": 0.25, "fair_value": 257.85},
+  {"name": "Aftermarket Opening", "probability": 0.09, "fair_value": 215.50},
+  {"name": "Credit Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

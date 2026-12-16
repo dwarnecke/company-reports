@@ -1,0 +1,4 @@
+# MSC Industrial Direct Co., Inc. — baseline
+
+- Security is Class A Common Stock, $0.001 par value, NYSE MSM. Each listed share is one actual common share with one vote. Class B was eliminated in fiscal 2024 through a 1.225-for-1 conversion. The valuation uses U.S. dollars, the reporting currency, with no FX or depositary conversion. MSC FY2026 Form 10-K, cover, Item 1 and Note 13, retrieved 2026-12-15. [SEC filing](https://www.sec.gov/Archives/edgar/data/1003078/000100307826000110/msm-20260829.htm)
+- PowerShell `Get-Date -Format yyyy-MM-dd` returned **2026-12-15**. Periods 5 and 10 end December 15, 2031 and December 15, 2036. Financial baseline is the latest publicly reported 52 weeks ended August 29, 2026. Fiscal 2027 Q1 was scheduled for January 6, 2027. MSC Events & Presentations, past and upcoming events, retrieved 2026-12-15. [Issuer event calendar](https://investor.mscdirect.com/events-presentations)

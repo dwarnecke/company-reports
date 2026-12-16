@@ -1,0 +1,3 @@
+{"type":"thread.started","thread_id":"01a28065-4c38-7f00-92de-2c3afcd06318"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll list the working folder and read the valuation date from the shell first, then use filings, regulator records, and independent evidence to build the research and outcome tables."}}

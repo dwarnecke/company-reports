@@ -1,0 +1,7 @@
+[
+  {"name": "Grid Handoff", "probability": 0.45, "fair_value": 32.90},
+  {"name": "Lasting Baseload", "probability": 0.30, "fair_value": 44.40},
+  {"name": "Compression Displacement", "probability": 0.15, "fair_value": 8.21},
+  {"name": "Baseload Amid Displacement", "probability": 0.08, "fair_value": 20.92},
+  {"name": "Funding Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

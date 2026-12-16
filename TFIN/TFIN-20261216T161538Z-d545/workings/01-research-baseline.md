@@ -1,0 +1,3 @@
+# Baseline
+
+Triumph Financial, Inc. is a Texas financial holding company. The security is TFIN common stock, $0.01 par value, listed on the New York Stock Exchange and also on NYSE Texas. The valuation date is December 16, 2026, from PowerShell at 10:16 a.m. Central. The filings are in U.S. dollars and the common share conversion is one-for-one. Periods 5 and 10 end December 16, 2031 and December 16, 2036. The latest financial statements are September 30, 2026, and the latest fiscal year ended December 31, 2025. Source retrieved December 16, 2026. [Triumph Financial, Q3 2026 Form 10-Q, cover, Item 1 and Note 13](https://ir.triumph.io/sec-filings/all-sec-filings/content/0001539638-26-000037/tbk-20260930.htm)

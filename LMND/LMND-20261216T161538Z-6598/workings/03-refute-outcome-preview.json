@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Broadline Challenger", "probability": 0.50, "fair_value": 31.62},
+  {"name": "Auto Distribution Breakout", "probability": 0.20, "fair_value": 147.58},
+  {"name": "Capacity Retreat", "probability": 0.20, "fair_value": 5.64},
+  {"name": "Capital Failure", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Liability Migration", "probability": 0.05, "fair_value": 8.51}
+]

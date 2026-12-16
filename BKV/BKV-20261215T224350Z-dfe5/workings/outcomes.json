@@ -1,0 +1,8 @@
+[
+  {"name": "Eagle Ford Merchant", "probability": 0.35, "fair_value": 4.56},
+  {"name": "Contracted Expansion", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Barnett Merchant", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Temple First", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Financial Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Eagle Ford Modular", "probability": 0.15, "fair_value": 2.01}
+]

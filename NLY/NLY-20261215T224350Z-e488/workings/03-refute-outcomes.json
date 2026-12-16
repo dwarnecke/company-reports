@@ -1,0 +1,7 @@
+[
+  {"name": "Portfolio Reinvestment", "probability": 0.60, "fair_value": 18.27},
+  {"name": "Institutional Expansion", "probability": 0.20, "fair_value": 21.01},
+  {"name": "Funding Retrenchment", "probability": 0.10, "fair_value": 9.66},
+  {"name": "Collateral Default", "probability": 0.05, "fair_value": 1.09},
+  {"name": "Guarantee Retrenchment", "probability": 0.05, "fair_value": 13.95}
+]

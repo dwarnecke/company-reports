@@ -1,0 +1,17 @@
+﻿[
+    {
+        "name":  "Embedded Freight Network",
+        "probability":  0.4,
+        "fair_value":  54.89
+    },
+    {
+        "name":  "Competitive Freight Services",
+        "probability":  0.55,
+        "fair_value":  1.54
+    },
+    {
+        "name":  "Capital Impairment",
+        "probability":  0.05,
+        "fair_value":  0
+    }
+]

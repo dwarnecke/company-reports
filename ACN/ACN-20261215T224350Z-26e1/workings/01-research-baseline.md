@@ -1,0 +1,3 @@
+# Accenture plc baseline
+
+The valuation date is December 15, 2026, from the local PowerShell clock (UTC−06:00). The security is Accenture plc Class A ordinary shares, NYSE ACN, $0.0000225 par, directly listed. Accenture is incorporated in Ireland and files in U.S. dollars. No ADS conversion or currency translation is required. The latest available twelve months ended August 31, 2026. The next quarterly release is scheduled for December 17, 2026. Sources retrieved December 15, 2026. [Accenture FY2026 Form 10-K, cover and Note 1](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm), [Accenture Investor FAQs, next quarterly earnings call](https://investor.accenture.com/investor-resources/investor-faqs).

@@ -1,0 +1,6 @@
+[
+  {"name": "Selective Rotation", "probability": 0.55, "fair_value": 0.24},
+  {"name": "Channel Share Gain", "probability": 0.20, "fair_value": 1.35},
+  {"name": "Defensive Runoff", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.21}
+]

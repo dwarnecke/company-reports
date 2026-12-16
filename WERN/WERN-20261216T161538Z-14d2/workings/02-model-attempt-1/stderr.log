@@ -1,0 +1,2 @@
+2026-12-16T16:45:45.936524Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\WERN\WERN-20261216T161538Z-14d2\workings\02-model-inputs.ps1:
+$nearTermWagePremium = @(.005,.003,.001,0,0,0,0,0,0,0)

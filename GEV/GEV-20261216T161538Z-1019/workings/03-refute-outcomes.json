@@ -1,0 +1,9 @@
+[
+  {"name": "Utility Buildout", "probability": 0.45, "fair_value": 247.39},
+  {"name": "Dedicated Power", "probability": 0.20, "fair_value": 325.49},
+  {"name": "Grid Substitution", "probability": 0.15, "fair_value": 226.23},
+  {"name": "Trench Blocked", "probability": 0.10, "fair_value": 251.82},
+  {"name": "Nuclear Replication", "probability": 0.05, "fair_value": 269.67},
+  {"name": "Aftermarket Opens", "probability": 0.04, "fair_value": 193.98},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Core Renewal", "probability": 0.40, "fair_value": 11.10},
+  {"name": "Partner Expansion", "probability": 0.15, "fair_value": 24.09},
+  {"name": "Domestic Displacement", "probability": 0.20, "fair_value": 0.87},
+  {"name": "Trade Reset", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Electrical Substitution", "probability": 0.05, "fair_value": 7.95}
+]

@@ -1,0 +1,6 @@
+[
+  {"name": "Incumbent Recovery", "probability": 0.65, "fair_value": 103.32},
+  {"name": "Production Impairment", "probability": 0.20, "fair_value": 6.91},
+  {"name": "Third Supplier", "probability": 0.10, "fair_value": 61.00},
+  {"name": "Distressed Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,13 @@
+# Evidence tests written before searching new sources
+
+The first full rerun ranked cash noninterest costs, loan yields, interest-bearing funding cost, installed freight network expansion, and factoring take rate. Test ranges are one input at a time. The detailed operating paths can be reconciled to the research outcome sizes without changing either cause or probability.
+
+| Assumption | Evidence that would raise the modeled input | Evidence that would lower the modeled input |
+|---|---|---|
+| Cash operating costs, both | Operating costs at comparable invoice/expense processors are largely fixed on only one side of the market, settlement and control costs scale with exposures, or high costs persist despite multi-year adoption. | Similar processors demonstrably grow transaction volume faster than cash costs, or Triumph has already executed absolute cuts with unchanged controls and transaction performance. |
+| Banking ex-rebate loan yield, both | Recent bank portfolio mix and new-credit rates persistently yield above model, even after excluding factoring and after normalizing short rates. | Mortgage warehouse remains a larger low-spread share, or conventional regional lending achieves materially lower yields on similar credits without a compensating deposit advantage. |
+| Interest-bearing funding cost, both | Live insured products and funding-market disclosures show incremental rates at the high end, with beta rising and core balances vulnerable to cheaper competitors. | Meaningful term-priced interest-bearing deposits and competitive franchise funding quotes persist at the low end in comparable banks or in TBK’s own term book. |
+| Embedded workflow volume, A | Customers make Triumph the default integrated route for multiple paid workflows, with adoption visible beyond announced logos and customer-reported routing. | Customers can keep equivalent payment/advance paths, partners retain competing providers, and fee mix and adoption fail to follow gross throughput. |
+| Factoring realized discount, both | Contractual or posted competing fees and like-for-like comparable transaction data support effective all-in discounts materially above Triumph's reported mix, with no retention penalty. | Comparable plain-vanilla freight financing is bid below the model floor, rates converge through competitive bidding, or Triumph’s scale wins come at materially lower realized effective fees. |
+
+After evidence: retain the tested scenario definition unless primary evidence demonstrates a change in the operating cause. Use contracts and issuer reports wherever available. These tests concern operating inputs. No stock quotes, analyst price targets or consensus inputs are used.

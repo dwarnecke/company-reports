@@ -1,0 +1,6 @@
+[
+  {"name": "Embedded Incumbent", "probability": 0.55, "fair_value": 70.74},
+  {"name": "Multi-Plant Conversion", "probability": 0.25, "fair_value": 89.51},
+  {"name": "Portable Procurement", "probability": 0.15, "fair_value": 37.34},
+  {"name": "Liquidity Restructuring", "probability": 0.05, "fair_value": 0.88}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Selective Integration", "probability": 0.55, "fair_value": 240.88},
+  {"name": "Managed AI Expansion", "probability": 0.20, "fair_value": 322.38},
+  {"name": "Platform Bypass", "probability": 0.20, "fair_value": 130.28},
+  {"name": "Security Trust Break", "probability": 0.04, "fair_value": 158.69},
+  {"name": "Liquidity Failure", "probability": 0.01, "fair_value": 0.00}
+]

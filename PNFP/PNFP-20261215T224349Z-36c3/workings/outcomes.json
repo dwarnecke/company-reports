@@ -1,0 +1,6 @@
+[
+  {"name": "Franchise Compounds", "probability": 0.65, "fair_value": 112.72},
+  {"name": "Franchise Leakage", "probability": 0.25, "fair_value": 69.47},
+  {"name": "BHG Funding Break", "probability": 0.09, "fair_value": 101.78},
+  {"name": "Regulatory Resolution", "probability": 0.01, "fair_value": 0.00}
+]

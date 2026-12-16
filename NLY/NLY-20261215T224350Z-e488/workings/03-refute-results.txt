@@ -1,0 +1,40 @@
+﻿Original A 18.252883717941
+Original B 20.989750334772
+Original C 9.637211418309
+Original D 1.093312081642
+Original E 13.932060404484
+Original weighted 16.864670063856
+F1 delta 0.0167212886; weighted 16.881391352416
+A 18.2528837179 -> 18.2704850743
+B 20.9897503348 -> 21.0073516912
+C 9.6372114183 -> 9.6548127747
+D 1.0933120816 -> 1.0933120816
+E 13.9320604045 -> 13.9496617609
+F2 delta 0.0011366328; weighted 16.882527985178
+A 18.2704850743 -> 18.2716392159
+B 21.0073516912 -> 21.0085058327
+C 9.6548127747 -> 9.6559669163
+D 1.0933120816 -> 1.0941160470
+E 13.9496617609 -> 13.9508159024
+F3 delta 0.0000854358; weighted 16.882613420974
+A 18.2716392159 -> 18.2717291483
+B 21.0085058327 -> 21.0085957651
+C 9.6559669163 -> 9.6560568487
+D 1.0941160470 -> 1.0941160470
+E 13.9508159024 -> 13.9509058349
+Final A: 18.2717291483; r low 20.97795; r high 16.09217; no new debt 18.27173; pre-fade holds 22.23072 -> 23.68526; explicit 6.183680; terminal 8.279544; terminal investment 0.681678
+Final B: 21.0085957651; r low 24.59877; r high 18.14975; no new debt 21.00860; pre-fade holds 26.10919 -> 27.71887; explicit 5.186535; terminal 11.443091; terminal investment 0.920528
+Final C: 9.6560568487; r low 11.28823; r high 8.34007; no new debt 9.65606; pre-fade holds 12.28566 -> 13.03686; explicit 2.438914; terminal 5.204463; terminal investment 0.447973
+Final D: 1.0941160470; r low 1.14549; r high 1.04548; no new debt 1.09412; pre-fade holds 1.09412 -> 1.09412; explicit 0.866062; terminal 0.000000; terminal investment 
+Final E: 13.9509058349; r low 16.21416; r high 12.13281; no new debt 13.95091; pre-fade holds 17.31442 -> 17.89236; explicit 3.906148; terminal 7.136872; terminal investment 0.597785
+Fair value raw 16.882613420974; from printed 16.882000000000
+P1 weighted Rev 8.0234453 NI 1.5894809 EPS 2.0080284; most likely Rev 8.4457319 NI 1.6731378 EPS 2.1137141
+P2 weighted Rev 8.5330400 NI 1.3694818 EPS 1.7300984; most likely Rev 9.0300000 NI 1.6720168 EPS 2.1122979
+P1 consensus revenue 2.2912329; net income 2.3246466; EPS 2.9367803; net income gap +0.6515088
+P1 weighted revenue 8.0234453; net income 1.5894809; EPS 2.0080284
+P1 A revenue 8.4457319; net income 1.6731378; EPS 2.1137141
+P2 consensus revenue 2.3959039; net income 2.3046590; EPS 2.9115296; net income gap +0.6326422
+P2 weighted revenue 8.5330400; net income 1.3694818; EPS 1.7300984
+P2 A revenue 9.0300000; net income 1.6720168; EPS 2.1122979
+Filed LTM after direct funding and servicing costs 2.446507; after GAAP other loss 1.364668; GAAP common 0.951680; EAD common 2.254533; EAD minus GAAP common 1.302853
+Checked JSON, all five rows, all 13 monetary changes, probability sum 1.000000000, and weighted fair value 16.88 (unrounded printed-row total 16.882).

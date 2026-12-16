@@ -1,0 +1,11 @@
+# Evidence screen before targeted research
+
+The decimal model initially values the four cases at weighted $68.5150 per share using r of 9.46%. A one-factor-at-a-time screen held the other inputs fixed and ranked the span between the two supported ends. Initial terms, ranges and weighted values remain reproducible with `02-model-dcf.ps1 -Mode Ranges -Initial`.
+
+| ID | Assumption | Evidence that would move it higher | Evidence that would move it lower |
+|---|---|---|---|
+| N1 | Sustainable cash payroll and other overhead productivity | Repeated realized reductions after wages, backfills and service spending, or sustained growth in output per hour and order density across a complete cycle. | Reversal of savings, more field or warehouse labor per dollar of constant-price sales, mandated site staffing, or savings reinvested just to retain service. |
+| N2 | Sustainable gross margin | Evidence that realized product pricing covers landed cost with private-label mix or vendor discounts surviving competitive bids, and gross margins holding after price growth rolls off. | Comparable selling prices weaken, suppliers raise cost faster than distributors can reprice, mix shifts to big contracts, or competitors expressly trade gross margin for share. |
+| N3 | Ordinary real demand and usage per site | Broad gains in physical factory output, metalworking units, or repeat consumables demand that survive calendar, pricing and pre-buying effects. | Strong order dollars with weak unit counts, evidence of customer destocking or demand pull-forward, or more output with lower tool consumption per unit. |
+| N4 | Perpetual nominal growth | Industrial end-market output trend higher with sustainable prices rising near the long-run inflation anchor, evidence that existing customers’ plant capacity keeps expanding after P10. | Long-run real demand below the model's implied 0.5%, durable substitution or fewer consumables per part, or persistently weaker relevant price trends. |
+| N5 | B national-account conversion | Primary evidence of repeated named multi-plant awards, additional wallet share after migration, or comparable growth in actively buying locations and contribution. | Awards concentrate in small sites, contracts are nonexclusive and customers can exit readily, or selling and implementation spend grows with little net share capture. |

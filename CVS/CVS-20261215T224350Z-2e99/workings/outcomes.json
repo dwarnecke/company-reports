@@ -1,0 +1,8 @@
+[
+  {"name": "Orderly Separation", "probability": 0.35, "fair_value": 114.81},
+  {"name": "Open Network Wins", "probability": 0.15, "fair_value": 157.69},
+  {"name": "PBM Unbundling", "probability": 0.20, "fair_value": 58.01},
+  {"name": "Separation Abandoned", "probability": 0.08, "fair_value": 116.01},
+  {"name": "Medicare Retrenchment", "probability": 0.20, "fair_value": 99.94},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

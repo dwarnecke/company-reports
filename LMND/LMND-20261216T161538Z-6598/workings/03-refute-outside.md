@@ -1,0 +1,13 @@
+# Outside research and consensus
+
+Retrieved December 16, 2026, after reproducing and correcting the independent valuation. The sources follow ending-calendar dates. The DCF keeps the December 16, 2026 valuation date, 89.725558m diluted share proxy, 9.46% discount rate, and owner cash flows.
+
+| Rank | Source | Use |
+|---|---|---|
+| 1 | [Lemonade Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1691421/000169142126000068/lmnd-20260930.htm) and [2026 Investor Day](https://www.lemonade.com/investor-relations-bo/wp-content/uploads/docs/LMND-Investor-Day-Presentation-2026.pdf#page=83) | SEC historical authority and primary evidence of management's FY2028 net income goal. Distinguish aspirations from filed results. |
+| 2 | [Piper Sandler summarized by Investing.com, November 23](https://www.investing.com/news/analyst-ratings/piper-sandler-cuts-lemonade-stock-price-target-on-growth-concerns-93CH-5045127) and [KBW upgrade summarized by StreetInsider, December 11](https://www.streetinsider.com/Upgrades/Keefe%2C%2BBruyette%2B%26%2BWoods%2BUpgrades%2BLemonade%2BInc.%2B%28LMND%29%2Bto%2BOutperform/27464948.html) | Named but excerpted analyst judgments. Public reports lack their full cash flows and valuation assumptions. |
+| 3 | [ChartMill, LMND yearly analyst estimates](https://www.chartmill.com/stock/quote/LMND/estimates) and [Fintel, Revenue Forecast](https://fintel.io/sfo/us/lmnd) | FY2027/28 ChartMill revenue and reported net income consensus, independent quarter-end revenue check at Fintel. Financial contributors differ by metric. |
+| 4 | [Intrinsic Alpha, LMND DCF](https://intrinsicalpha.com/stocks/nyse/lmnd/insurance-property-casualty/lemonade-inc-intrinsic-value/dcf) and [QDD Research, December 14](https://www.qddresearch.com/us/lmnd/) | Method differences in the automated DCF and investment revenue treatment. |
+| 5 | [MoneyWeek, October 19](https://moneyweek.com/investments/tech-stocks/investors-will-sour-on-insurer-lemonade) and [Walnut AI summary](https://walnutinvest.com/stocks/lmnd/forecast) | Contemporary commentary and derivative summaries, useful as leads to primary evidence. |
+
+ChartMill FY27 $1,688m revenue and −$91.65m net income. FY28 $2,194m revenue and +$34.035m net income. Q4 FY26 revenue $346.57m from the quarter panel. Q4 net loss proxy −$23.689m is FY26 consensus −$146.589m less the filed nine-month −$122.9m. The date conversion and EPS conversion are in 03-refute-consensus.ps1. The public consensus does not disclose all normalization or contributor share-count conventions. Only the estimated $3.03m/$3.04m P1/P2 excess investment income exclusion is identified in the earnings basis gap. The rest stays in the reported residual. No outside input changed the valuation.

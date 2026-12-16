@@ -1,0 +1,18 @@
+﻿# Bounds chosen before follow-up research. Values are levels except stated tilts.
+$Ranges = @(
+    ,@('TerminalGrowth',.020,.040)
+    ,@('CostTilt',-.012,.017)
+    ,@('MediumTermDemandTilt',-.018,.012)
+    ,@('InterestRate',.045,.064)
+    ,@('CapexTilt',-.014,.010)
+    ,@('MaterialsPriceTilt',-.014,.012)
+    ,@('MoatROICTilt',-.006,.018)
+    ,@('WorkingCapitalTilt',-.015,.022)
+    ,@('TaxRate',.205,.265)
+    ,@('DealPriceTilt',-.35,.45)
+    ,@('CycleDepth',.060,.30)
+    ,@('AmortizationTilt',-.007,.006)
+    ,@('MinorityIncomeBase',.035,.115)
+    ,@('EquityMethodIncomeBase',.010,.065)
+    ,@('DistressMultiple',3.75,6.50)
+)

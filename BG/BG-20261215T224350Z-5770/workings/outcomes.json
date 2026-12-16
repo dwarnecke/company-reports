@@ -1,0 +1,7 @@
+[
+  {"name": "Integrated Network", "probability": 0.55, "fair_value": 125.27},
+  {"name": "Competitive Bypass", "probability": 0.15, "fair_value": 52.33},
+  {"name": "Fuel Contracting", "probability": 0.15, "fair_value": 184.98},
+  {"name": "Feedstock Substitution", "probability": 0.10, "fair_value": 82.79},
+  {"name": "Funding Failure", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+[
+  {"name": "Dedicated Retention", "probability": 0.60, "fair_value": 13.57},
+  {"name": "Rail Conversion", "probability": 0.20, "fair_value": 18.66},
+  {"name": "Fleet Displacement", "probability": 0.15, "fair_value": 7.33},
+  {"name": "Autonomous Disintermediation", "probability": 0.04, "fair_value": 9.56},
+  {"name": "Credit Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

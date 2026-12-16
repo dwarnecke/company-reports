@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Local Compounding", "probability": 0.60, "fair_value": 90.01},
+  {"name": "Utility Platform", "probability": 0.20, "fair_value": 122.95},
+  {"name": "Local Advantage Erodes", "probability": 0.08, "fair_value": 52.54},
+  {"name": "Highway Funding Reset", "probability": 0.10, "fair_value": 75.67},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

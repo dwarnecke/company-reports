@@ -1,0 +1,6 @@
+[
+  {"name": "Brand Recovery", "probability": 0.55, "fair_value": 15.63},
+  {"name": "Format Expansion", "probability": 0.15, "fair_value": 16.57},
+  {"name": "Premium Erosion", "probability": 0.25, "fair_value": 5.94},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,3 @@
+# Baseline
+
+Lemonade, Inc., Delaware public benefit corporation, NYSE LMND common stock, par value $0.00001. Valuation date December 16, 2026, from PowerShell `Get-Date`. One listed share is one common share. Statements use US dollars, so no FX conversion applies. Latest statements reviewed are through September 30, 2026. [Lemonade, FY2025 Form 10-K, cover and Note 1](https://www.sec.gov/Archives/edgar/data/1691421/000169142126000016/lmnd-20251231.htm), [Lemonade, Q3 2026 Form 10-Q, cover](https://www.sec.gov/Archives/edgar/data/1691421/000169142126000068/lmnd-20260930.htm). Retrieved December 16, 2026.

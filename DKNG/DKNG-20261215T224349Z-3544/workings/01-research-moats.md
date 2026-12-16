@@ -1,0 +1,6 @@
+﻿| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability |
+|---|---|---|---|---|---|---|
+| Limited state licenses and contracted access where applicable | Sportsbook and iGaming | Legal and regulatory position | Access to demand unavailable to blocked entrants; some protection from fresh operators | Finite awards and, in tethered states, approved local partner agreements; qualified rivals can bid, contract or buy incumbents | Expiry/nonrenewal, uncapping, state enforcement or overturning of state exclusivity by a rival federal product | Outcome-dependent |
+| ESPN odds and sportsbook integration | Sportsbook and related offerings | Distribution and platform control | Exclusive placement within covered ESPN inventory | Rival operators can buy other media or bid for the channel after the contract; Disney controls inventory | Expiry, termination or changed terms; public release says multi-year and does not specify an expiry | Time-boxed |
+
+No underwriting of structural excess returns based on market share, brand awareness, combined wallet, first-party data, buying scale, internal trading and casino content, or exchange liquidity. These are observable advantages or potential advantages; relevant rivals already match the capabilities or the evidence does not demonstrate customer captivity or a defended cost gap.

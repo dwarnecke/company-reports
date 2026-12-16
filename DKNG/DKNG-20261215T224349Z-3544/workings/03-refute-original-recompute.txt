@@ -1,0 +1,17 @@
+﻿Mode cycle False, exact refi timing False; dates 2026-12-15; r=9.46%; g=3.50%; cash bridge=0.131636; excess=0.859029; shares=545.378090; L=133.283669%
+Reported starting figures: TTM revenue 6.407567, EBIT -0.403696, NI -0.378834; gross debt 2.236000; carrying 2.193480; FY25 book invested capital proxy reproduced separately.
+Historical handles: 2006-09 win down 28.7974%, 2019-20 stakes down 18.3081%; discount Check = passed
+A | 0.45 | 32.194735 | 32.194735 | 40.180690 | 26.660032 | 22.047874 | 29.407571
+  P1 rev 6.986558, NI 0.214568; P2 rev 7.514556, NI 0.401246; P3 book stakes 42.419148, hold 7.7500%, NI 0.045153; P5 rev 8.877429; P10 rev 12.295730, EBIT 2.148342
+  explicit 4.561594 terminal PV 12.137680, NOPAT 1.677545, investment 0.620656, interest 0.123131, terminal FCFE 1.786226
+B | 0.25 | 67.406572 | 67.406572 | 84.574194 | 55.504641 | 45.410925 | 64.682087
+  P1 rev 7.510468, NI 0.282046; P2 rev 8.990101, NI 0.676023; P3 book stakes 37.169609, hold 7.7500%, NI 0.141978; P5 rev 12.236080; P10 rev 18.334886, EBIT 4.550294
+  explicit 9.795648 terminal PV 26.107390, NOPAT 3.553123, investment 1.314581, interest 0.190342, terminal FCFE 3.842060
+C | 0.20 | 16.844684 | 16.844684 | 21.109501 | 13.897710 | 10.970252 | 14.716670
+  P1 rev 7.049804, NI 0.046342; P2 rev 7.651391, NI 0.064910; P3 book stakes 40.939997, hold 7.1000%, NI -0.367406; P5 rev 7.621202; P10 rev 9.185149, EBIT 1.231558
+  explicit 1.845389 terminal PV 6.482303, NOPAT 0.961669, investment 0.355797, interest 0.160556, terminal FCFE 0.953960
+D | 0.07 | 8.071338 | 8.071338 | 10.219030 | 6.597391 | 4.794751 | 7.283609
+  P1 rev 6.462099, NI -0.188255; P2 rev 6.615150, NI -0.146030; P3 book stakes 38.751016, hold 7.2000%, NI -0.368255; P5 rev 6.840947; P10 rev 8.318266, EBIT 0.688077
+  explicit 0.254508 terminal PV 3.288394, NOPAT 0.537289, investment 0.198786, interest 0.151793, terminal FCFE 0.483932
+E | 0.03 | 0.000000 | -1.845605 | 0.000000 | 0.000000 | 0.000000 | 0.000000
+Weighted underlying 35.273203993; recomputed from two-decimal rows 35.270900000 => 35.27; p total 1.0000000000

@@ -1,0 +1,3 @@
+# Baseline
+
+PowerShell local time on December 15, 2026, Central Standard Time. MercadoLibre, Inc. common stock, $0.001 par value, Nasdaq Global Select Market, MELI. One common share per exchange-traded unit. No depositary conversion. Consolidated U.S. GAAP presentation in USD, regardless of subsidiary functional currencies. The last filed outstanding count was 50,696,802 on November 4, 2026. Q3 diluted 50,697,106 less Q3 basic 50,696,994 gives 112 incremental shares. Current diluted proxy 50,696,914. Source: MELI Q3 2026 Form 10-Q cover, balance sheet, statements of income and Note 2, retrieved 2026-12-15. https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm

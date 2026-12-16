@@ -1,0 +1,9 @@
+# Baseline
+
+PowerShell valuation date 2026-12-16. Pernod Ricard S.A., sponsored Level I U.S. OTC ADR PRNDY, ISIN US7142643060. Five receipts represent one Euronext Paris ordinary share, RI, ISIN FR0000120693. J.P. Morgan Chase Bank, N.A. is the depositary. Financial statements are in euros and fiscal year ends June 30.
+
+Use $1.0704 per euro throughout, the ECB reference dated 16 December 2026. For SWA and other sterling sources use the same fixing's GBP 0.83885 per euro as the cross-rate input.
+
+Latest November share bulletin (December 8 filing) gives 252,269,195 shares and a 397,608 theoretical-versus-exercisable vote difference. With this proxy for treasury stock and June dilutive awards of 578,172, the estimate is 252,449,759 diluted ordinary shares or 1,262,248,795 ADR equivalents before December 18 issuance. The option to receive the December balance in shares can add up to 9,730,289 ordinary shares, with a corresponding reduction in cash payout. The actual election result could not be verified at the research cutoff.
+
+[Pernod Ricard, Share & Debt Information, ADR and share sections](https://www.pernod-ricard.com/en/investors/share-debt-information) · [ECB, 16 December USD and GBP rows](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html?date=2026-11-16) · [Pernod Ricard, November voting bulletin](https://www.pernod-ricard.com/system/files/2026-12/DROITSVOTE_2026%2011%2030.pdf) · [Pernod Ricard, FY26 consolidated accounts, notes 3.4 and 6.1](https://www.pernod-ricard.com/system/files/2026-10/7%20-%20202526%20Consolidated%20financial%20statements.pdf) · [Pernod Ricard, 2026 AGM Appendix 1](https://www.pernod-ricard.com/system/files/news/downloads/2026-11/2026%2011%2020%20General%20Assembly_0.pdf#page=2). Retrieved 2026-12-16.

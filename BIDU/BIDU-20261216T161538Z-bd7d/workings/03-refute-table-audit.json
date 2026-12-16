@@ -1,0 +1,37 @@
+﻿[
+    {
+        "name":  "Search Retained",
+        "probability":  0.20,
+        "fair_value":  148.35
+    },
+    {
+        "name":  "Dual Engines",
+        "probability":  0.15,
+        "fair_value":  168.59
+    },
+    {
+        "name":  "Search Erosion",
+        "probability":  0.30,
+        "fair_value":  97.81
+    },
+    {
+        "name":  "Cloud Pivot",
+        "probability":  0.25,
+        "fair_value":  117.14
+    },
+    {
+        "name":  "Robotaxi Network",
+        "probability":  0.05,
+        "fair_value":  91.46
+    },
+    {
+        "name":  "Rights Disruption",
+        "probability":  0.04,
+        "fair_value":  0
+    },
+    {
+        "name":  "Financial Restructuring",
+        "probability":  0.01,
+        "fair_value":  0
+    }
+]

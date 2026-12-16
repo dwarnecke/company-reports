@@ -1,0 +1,5 @@
+﻿# Baseline
+
+Valuation date 2026-12-15 (PowerShell Get-Date local UTC−06:00). Bunge Global SA, Swiss registrant, NYSE BG registered shares, $0.01 par, direct share. Consolidated U.S. GAAP statements in USD. Periods 5 and 10 end 2031-12-15 and 2036-12-15. Latest reporting date September 30, 2026. Working diluted count 193,902,983 = October 27 outstanding shares 192,143,784 + Q3 diluted award increment 1,759,199. December 4 CPP filing uses same October base. Nov. 23 statutory capital reduction cancels repurchased shares and no second reduction is taken.
+
+Source retrieval 2026-12-15. Bunge 2025 10-K Note 1 and cover https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/bg-20251231.htm . Bunge 2026 Q3 10-Q cover, Note 18 https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/bg-20260930.htm . Bunge Nov. 24 8-K Item 5.03 https://www.sec.gov/Archives/edgar/data/1996862/000162828026075684/bg-20261123.htm . CPPIB Dec. 4 Schedule 13D/A cover and Item 5 https://www.sec.gov/Archives/edgar/data/1283718/000119312526488550/xslSCHEDULE_13D_X02/primary_doc.xml .

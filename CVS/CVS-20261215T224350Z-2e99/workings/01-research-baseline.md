@@ -1,0 +1,7 @@
+﻿# Baseline
+
+- CVS Health Corporation common stock, $0.01 par, NYSE: CVS, one U.S. common share. U.S.-dollar statements; no ADS or currency conversion. Valuation date 2026-12-15, PowerShell Get-Date at 16:44:14 Central (UTC−06:00). Period 5 ends 2031-12-15 and period 10 ends 2036-12-15.
+- Latest periodic report: Q3 2026 Form 10-Q (filed November 4) and FY2025 Form 10-K. The latest public basic count is 1,279,474,188 dated October 28, 2026. Diluted share estimate is 1,288.474188 million, derived by adding the Q3 treasury-stock dilution of 7m RSUs/PSUs and 2m options/SARs. Q3 and 9M diluted averages are 1,291m and 1,286m, respectively. Exact December dilution isn't reported.
+- Opening value includes both securities received if the H1 2028 plan closes. CVS November 4 8-K Item 7.01 and Exhibit 99.1 announce an intended tax-free separation of Retail and Community Healthcare and the retained Healthcare Solutions group. Form 10, final board approval and customary tax confirmation remain conditions.
+- Sources, retrieved 2026-12-15: [CVS 2026 Q3 10-Q, cover and Note 6](https://www.sec.gov/Archives/edgar/data/64803/000006480326000108/cvs-20260930.htm), [CVS 2025 10-K, cover and statements](https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm), [CVS separation 8-K exhibit, Transaction Details](https://www.sec.gov/Archives/edgar/data/64803/000119312526446150/d148827dex991.htm).
+

@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Core Replacement", "probability": 0.50, "fair_value": 30.60},
+  {"name": "Repeatable Expansion", "probability": 0.20, "fair_value": 56.47},
+  {"name": "Inventory Exhaustion", "probability": 0.15, "fair_value": 5.80},
+  {"name": "Oil Displacement", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Credit Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

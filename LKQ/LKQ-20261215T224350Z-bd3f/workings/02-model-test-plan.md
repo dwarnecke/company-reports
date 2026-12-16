@@ -1,0 +1,12 @@
+﻿# Evidence tests recorded before follow-up research
+
+1. North America durable gross margin: raise for verified route-scale and sourcing savings or pricing that recovers landed cost without shedding units. Lower for larger competitors matching service, import cost that is absorbed or a higher PBE/mechanical mix.
+2. Europe recurring fixed expense: lower it for documented ERP-enabled network consolidation with measured savings and retained availability. Raise it for duplicated systems, weaker retention, a largely fixed branch labor base or peer restructuring expenses that recur.
+3. Europe recovered gross margin: raise for documented private-label penetration or sustainably higher supplier rebates and fulfillment. Lower for like-for-like price pressure, availability-driven lost orders or regions requiring discounts to win back business.
+4. Mature growth: raise for positive same-market replacement volumes, aging fleet and recurring prices above inflation. Lower for a shrinking repairable basket, maintenance moving to software and dealers, or falling real household repair volumes. Report persistent nominal and real drivers separately.
+5. Normalized tax: lower for verified recurring deductions, cash realization of losses or near-statutory jurisdictions. Raise for enduring country mix and limits on interest and loss usage.
+6. North America alternative eligibility: raise for new binding insurer permissions or rising alternative usage after holding vehicle mix fixed. Lower for explicit OEM-only restrictions or demonstrated declining repairable parts per claim.
+7. European garage recapture: raise for reported restored availability with customers then ordering from LKQ. Lower for customers retained by rival platforms and continued LKQ competition once service returns.
+8. Capital intensity: raise for documented investment to sustain service or poor inventory productivity. Lower for disclosed automated throughput or a sustained drop in inventory without loss of orders.
+9. Refinancing and deals: a lower reported issuer spread or comparable mature distribution debt supports cheaper credit. A disclosed lower deal multiple or bidder discounts for separation raise the burden. Risk rows will be ranked by weighted per-share range before targeted sourcing.
+10. Terminal return: look for a positive mature after-tax return on incremental capital at a parts distributor including goodwill. Lower the return for low incremental profit despite rising inventory, capex or acquisition spend.

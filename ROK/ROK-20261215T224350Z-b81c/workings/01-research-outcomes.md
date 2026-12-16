@@ -1,0 +1,50 @@
+# Outcomes and market sizing
+
+Valuation date 2026-12-15. P5 ends 2031-12-15 and P10 ends 2036-12-15. Probabilities and rough endpoint revenues are judgment. Three going concerns each assume a distinct cycle from P2 to P4 with global motion/control supplier spending down approximately 8.4% peak-to-trough and an approximately 9% company revenue decline during that stretch. Initial recovery precedes the P5 endpoints. A 2008–09-type credit shock is a more severe conditional path under each thesis. Test the full 18% industry and 24% Rockwell historical amplitude if credit also freezes. Ordinary recycling of maintenance and capex survives in each going concern; barriers may survive or erode as defined below. The 1% distress allocation is funded by one percentage point from the otherwise rounded 15% erosion case.
+
+| ID | Name | Operating path | Probability | Rationale | Resolved by |
+|---|---|---|---:|---|---|
+| A | Installed Base Renewal | Replacements and extensions through incumbent Logix, selective software/service attach, measured share gains and bolt-ons. Revenue grows broadly with markets over time. | 0.60 | Commissioning cost and customer migration evidence; slower ARR and services bookings despite strong controls growth; mature growth analogs. | FY2031 evidence on same-vendor renewals, realized price and normal paid software attach across verticals, then FY2036 persistence. |
+| B | Multi-site Standardization | Rockwell becomes the paid plant-wide standard at multiple enterprise customers for controllers, software and lifecycle orchestration. Factory/fab and data center work converts to repeated deployments. | 0.25 | QTS case, Logix growth, software margin, NVIDIA demo, TSMC capital and IEA workload. Rival suites, unproven revenue per site, and 5% organic ARR temper the weight. | By FY2031, multiple unaffiliated customers independently confirm repeated paid deployments, renewal and recognized revenue growth, including following a cycle. |
+| C | Controls Become Interchangeable | OEMs and buyers qualify portable logic and competing equipment at renewal; Rockwell remains incumbent in parts of the base but loses system-wide price and attach. | 0.14 | ExxonMobil commercial OPA, UAO/Schn., Inovance; multi-brand migration feasible, though incumbent downtime and requalification preserve much of stock today. | By FY2031 repeated independent cross-vendor deployments at incumbent customer sites; FY2036 price/attach tells whether competitive immunity materially erodes. |
+| D | Debt Restructuring | Large debt-funded strategic move or equivalent durable leverage commitment, then cash flow impaired and credit unavailable; creditors recapitalize the company. | 0.01 | S&P A- cohort ten-year default experience was 1.07% (Table 26). The current A grades, liquidity, coverage and December issue argue against an imminent break. Sensia and external restructurings show adverse mechanisms. | Missed payment, distressed exchange, or bankruptcy through 2036-12-15. |
+
+| ID | Driver | What the outcome assumes | Evidence and comparables |
+|---|---|---|---|
+| A | Revenue | Installed replacements and within-standard expansions anchor demand. Greenfield follows industrial cycle; routine software and service attach and selective acquisitions. | Rockwell FY26 Notes 2 and 20, E Tech, Cognex, Interact, ATS. |
+| A | Costs | Recovered volume and current cost programs improve absorption; weaker project utilization in down years, normal reinvestment in engineering. | Rockwell FY24–26 segment reconciliation; Siemens 2026 Digital Industries. |
+| A | Reinvestment | Capacity upgrades and internal software; inventory and receivables rebuild on recovery. Bolt-ons require cash expenditure. | FY26 Note 4 and Item 7, Investor Day capital allocation; ATS project terms. |
+| A | Financing | Revolver and commercial paper supported by operating cash; notes refinanced normally, buybacks flexible and separate from operations. | FY26 10-K Note 7 and Dec 1 8-K. |
+| A | Moat | M1 past P10 in existing plants; market penetration elsewhere stays gradual. | E Tech/CommScope, Midstates, ExxonMobil. |
+| B | Revenue | Repeat multi-site enterprise control, orchestration, attached services and AMRs. Revenue earns paid attach that follows deployment. | QTS (Rockwell Q4 remarks), TSMC Q3 capex, IEA, Siemens, ATS. |
+| B | Costs | More recurring software and reusable engineering improve mix; support cloud integration, upfront product engineering and deployment. | FY26 Software & Control margin and cost lines; Siemens software and integration. |
+| B | Reinvestment | Greater early capacity, design, deployment and software spend; lower incremental tangible spend after replication. Include cash cost for acquired growth. | FY26 New Berlin, Investor Day, Clearpath and AGILOX, Teradyne. |
+| B | Financing | Retained cash and ordinary refinancing support buildout, with discretionary payouts after investment. | Revolver and December 8-K; FY26 cash return. |
+| B | Moat | M1 past P10, broader within customer sites with qualified templates. Incremental products are a commercialization assumption. | E Tech/CommScope, QTS press commentary, rival platforms. |
+| C | Revenue | Formal multi-vendor qualification reduces replacement share, price and bundled software/service attach, while substitution and cyclical end demand continue. | ExxonMobil, UAO, Schneider and Inovance/Interact. |
+| C | Costs | Less favorable software mix and slower fixed-cost absorption; domestic component competition pressures price; necessary safety R&D remains. | ROK segment leverage 2024/2026, Teradyne, robot prices. |
+| C | Reinvestment | Lower physical expansion but data connectors, certification and migrations continue to absorb spend; avoid large share-buying deals. | OPA migration, Rockwell engineering, Sensia. |
+| C | Financing | Wider credit spreads and less discretionary repurchase, operating cash and liquidity meet maturities through reshaping. | Note 7, December note, Sensia cash obligations. |
+| C | Moat | M1 shrinks during refresh, no material company-wide protection by P10. Residual plants remain costly to switch. | OPA, IEC 61499, Midstates. |
+| D | Credit, operations, capital, moat | New leverage, lost cash returns, constrained capex and restructuring; creditor waterfall and recovery for this equity. Existing installed base may survive under creditors. | Balance sheet and S&P 2024 default study, plus iRobot 2025 Form 8-K as a mechanism analogue only. |
+
+| ID | Period-5 revenue | Period-10 revenue | Market and its size, today and in period 10 | Company's share of it, today and in period 10 | What the figures rest on |
+|---|---:|---:|---|---|---|
+| A | $11.3bn | $14.6bn | Global plant control, automation, production logistics and qualifying manual/in-house substitutes; $135bn to ~$210bn at 4.5%. | 6.7% to 7.0% proxy. | CAGRs 4.68%/4.97%, 5.26% between endpoints. Historic 4.3% over FY16–26, 5.1% FY21–26. |
+| B | $13.0bn | $18.7bn | Same need / measured scope; $135bn to ~$231bn at 5.5%. | 6.7% to 8.1% proxy. | CAGRs 7.66%/7.60%, 7.54% between endpoints; repeated paid sites and control attach, investment and measured share gain. |
+| C | $9.3bn | $10.4bn | Same need / measured scope; $135bn to ~$200bn at 4.0%. | 6.7% to 5.2% proxy. | CAGRs 0.68%/1.47%, 2.26% between endpoints; core volume growth offset by competitive price and attach losses during conversions. |
+| D | — | — | — | — | Value common shares under restructuring waterfall in model. |
+
+$135bn is $120bn Rockwell-addressed vendor estimate plus $15bn judgment for residual economic substitutes such as in-house software/control support and manual handling and inspection where commercially contestable. Existing PLC/relay/controls, conventional integration, fixed conveyors and conventional services are included in concept; avoid double counting vendor purchases embedded in the manual/in-house increment. BLS May 2024 manufacturing hand movers/inspectors have roughly $37bn combined annual payroll as magnitude check; the global boost here is a rough 300,000 task-equivalents at ~$50,000, not a measured substitution rate. Product category counts overlap and there is no uniform multi-segment unit. IFR robot installations are corroboration rather than count of Rockwell's addressable sites or share. A $120bn supplier-only share check gives about 7.5% today. Published Grand View and MarketsandMarkets markets are broader and include categories Rockwell does not fully serve.
+
+| Possibility | Evidence | Result and why |
+|---|---|---|
+| Restocking or broad recession | Interact, Omdia, Rockwell FY09/FY21/FY26 | Conditions A/B/C; normal contraction included across paths. |
+| Data centres and semis | TSMC Q3 transcript, IEA 2026, Rockwell Q4 QTS | Conditions all. Repeated paid deployment plus control and service attach drives B. |
+| Multi-vendor choice and lower-cost commodity alternatives | ExxonMobil, UniversalAutomation.org, Schneider, Inovance | Drives C if adopted at incumbent refreshes; otherwise normal competition in A/B. |
+| AI design and simulation | Rockwell/NVIDIA demo, Siemens FY26 joint development | Conditions A/B/C. Paid multi-site conversion drives B; rival availability prevents stand-alone moat status. |
+| AGILOX | Nov 18 announcement; Teradyne segment contraction | Conditions A/B/C, announced close FY27 Q2 subject to approvals. No assumed fixed price or mega-deal. |
+| Data center slowdown, Ford EV retrenchment, FX or tariff pressure | IEA, Ford Form 8-K, ROK FY26 10-K Note 1 | Conditions A/B/C; projects, tariffs and mix feed ordinary demand, price and costs. |
+| Product security liability or export restriction | April 2026 joint federal advisory; FY26 10-K Item 1C | Assurance cost and switching risk in A/B/C; insufficient primary evidence of an issuer-level cash crisis. |
+| Mega-merger / take-private | 2017 Emerson proposed acquisition, no active deal verified | Rejected as distinct outcome. |
+| Default/recapitalization | Rockwell FY26 liquidity, December issue, S&P and iRobot | Drives D under the rare leverage break. |

@@ -1,0 +1,7 @@
+[
+  {"name": "State-Led Growth", "probability": 0.45, "fair_value": 32.09},
+  {"name": "Integrated Exchanges", "probability": 0.25, "fair_value": 67.20},
+  {"name": "Exchange Displacement", "probability": 0.20, "fair_value": 16.72},
+  {"name": "Core Retrenchment", "probability": 0.07, "fair_value": 7.97},
+  {"name": "Financial Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

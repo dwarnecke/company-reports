@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Marketplace Lead", "probability": 0.50, "fair_value": 3302.88},
+  {"name": "Primary Banking", "probability": 0.25, "fair_value": 5301.45},
+  {"name": "Marketplace Parity", "probability": 0.15, "fair_value": 613.86},
+  {"name": "Credit Retrenchment", "probability": 0.08, "fair_value": 2207.37},
+  {"name": "Parent Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,4 @@
+2026-12-16T16:49:42.357955Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BIDU\BIDU-20261216T161538Z-bd7d\workings\02-model-dcf.ps1:
+param([switch]$WriteSchedules, [switch]$Rank)
+2026-12-16T16:53:18.121043Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BIDU\BIDU-20261216T161538Z-bd7d\workings\02-model-dcf.ps1:
+                if ($firstYear -eq 5 -and $end -eq 10) { $pace = [decimal]'0.55' * $pace + [decimal]'0.45' * (1 - (1 - $pace) * (1 - $pace)) }
