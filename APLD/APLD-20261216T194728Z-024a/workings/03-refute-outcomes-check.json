@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Campus Buildout", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Power Lead", "probability": 0.25, "fair_value": 4.80},
+  {"name": "Power Parity", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Tenant Reset", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Parent Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Power Approval Failure", "probability": 0.10, "fair_value": 0.00}
+]

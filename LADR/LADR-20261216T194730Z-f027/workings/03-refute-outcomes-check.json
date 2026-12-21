@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Balance Sheet Lending", "probability": 0.50, "fair_value": 0.00},
+  {"name": "Conduit Rebuild", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Funding Retrenchment", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Orderly Portfolio Runoff", "probability": 0.10, "fair_value": 6.72}
+]

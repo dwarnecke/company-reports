@@ -1,0 +1,7 @@
+[
+  {"name": "Performance Rebuild", "probability": 0.50, "fair_value": 24.89},
+  {"name": "Training Category Breakout", "probability": 0.20, "fair_value": 31.78},
+  {"name": "Lifestyle Premium Erosion", "probability": 0.25, "fair_value": 14.44},
+  {"name": "China Access Break", "probability": 0.04, "fair_value": 18.38},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

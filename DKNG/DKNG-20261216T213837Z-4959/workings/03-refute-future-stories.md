@@ -1,0 +1,10 @@
+# December 2036 futures written before evidence collection
+
+| Angle | Story |
+|---|---|
+| Trend | By December 2036, the customers added over the last several years have become repeat payers. Sports stakes and casino participation keep rising, but openings matter less and incremental marketing still competes for every marginal customer. Use the result to test the relationship between growth and profitability. |
+| Downside | By 2036, DraftKings is worth a small fraction of its valuation-date value because several large states restrict its most profitable bet combinations and promotions, raise taxes, and block the closest substitute. Customer activity moves elsewhere before spending adjusts, making the refinancing calendar bind. |
+| Attacker | By 2036, a low-fee wealth app owns the active customer's default trading account, holds the balance between events, and routes sports contracts to exchanges competing for liquidity. DraftKings keeps many casino customers but loses high-frequency sports activity and shares more of each fee with intermediaries. |
+| Break | By 2036, the ability to offer sports contracts through a federal exchange has failed after state and tribal litigation. DraftKings abandons acquired cohorts in holdout states and pays the cost of winding down marketing and market making. The sportsbook survives where it holds licenses. |
+| Upside | By 2036, a federally permitted sports exchange combined with a state-licensed casino lets DraftKings retain the account and the order flow. Mainstream users trade more frequently, and casino authorizations convert a substantially larger portion of that attention into repeat profitable play. |
+| Other | By 2036, two mechanisms outside ordinary market share change economics. Banks and app stores make age, deposit and loss limits enforceable across operators, cutting heavy-player revenue. Separately, leagues and their data vendors can redirect real-time sports attention and extract pricing or integrity fees from exchanges and sportsbooks. |

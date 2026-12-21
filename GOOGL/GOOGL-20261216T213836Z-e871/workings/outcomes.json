@@ -1,0 +1,10 @@
+[
+  {"name": "Integrated Discovery", "probability": 0.40, "fair_value": 143.50},
+  {"name": "Assistant Displacement", "probability": 0.20, "fair_value": 50.48},
+  {"name": "Mandated Competition", "probability": 0.10, "fair_value": 91.88},
+  {"name": "Commerce Gateway", "probability": 0.15, "fair_value": 193.86},
+  {"name": "Compute Retrenchment", "probability": 0.04, "fair_value": 110.08},
+  {"name": "Robotaxi Networks", "probability": 0.05, "fair_value": 147.67},
+  {"name": "Capital Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Frontier Release Limits", "probability": 0.05, "fair_value": 135.57}
+]

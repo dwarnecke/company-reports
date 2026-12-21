@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Contract Consolidation", "probability": 0.5, "fair_value": 55.42},
+  {"name": "Agent Security Budget", "probability": 0.15, "fair_value": 60.98},
+  {"name": "Merger Abandoned", "probability": 0.15, "fair_value": 33.35},
+  {"name": "Suite Displacement", "probability": 0.15, "fair_value": 20.53},
+  {"name": "Reliability Rupture", "probability": 0.04, "fair_value": 12.87},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

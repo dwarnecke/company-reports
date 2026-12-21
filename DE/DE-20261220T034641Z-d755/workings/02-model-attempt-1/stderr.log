@@ -1,0 +1,16 @@
+2026-12-20T04:23:27.882589Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\DE\DE-20261220T034641Z-d755\workings\02-model-dcf.ps1:
+$q1Weights = @(.197, .169, .165, .25)
+$q1FixedExpenseShare = .25
+$peakReferenceYear = 6
+$nominalRealization = @(0,0,.020,.020,.020,.023,.030,.005,-.015,.025,.0225)
+$vsFy26Unit = @(
+    @(0,1.10,1.18,1.24,1.29,1.33,1.46,1.12,.74,1.23,1.253),
+    @(0,.982,1.010,1.040,1.070,1.095,1.155,.990,.830,1.046,1.065),
+    @(0,1.050,1.080,1.120,1.152,1.184,1.277,1.055,.832,1.119,1.140)
+)
+$inventoryStress = @(0,0,0,0,0,0,0,.012,.028,.004,0)
+$factoryFlex = @(0,0,0,0,0,0,0,.040,.075,.030,0)
+$creditAdd = @(0,0,0,0,0,0,0,.0030,.0080,.0015,0)
+$netFundingStress = @(0,0,0,0,0,0,0,.0030,.0080,.0020,0)
+2026-12-20T21:51:00.614038Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\DE\DE-20261220T034641Z-d755\workings\02-model-assumptions.md:
+| Opening cash, A–E | Reserve 3.000 equipment and all 3.202 FS cash and securities. Pro forma 0.250 industrial cash-to-inventory movement in the first 48 days. Excess assets 2.083. | FY26 supplemental balance sheet and prior first-quarter cash flows. Post-close cash and account movements unreported. The equipment buffer includes allowance for inaccessible operating cash. Restricted trust and pension assets unavailable for this bridge. December 2 declared 1.70 dividend remains cum-dividend on valuation date, payable February 8, and is represented within owner cash flow. [Dividend 8-K](https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-20261202x8k.htm) |

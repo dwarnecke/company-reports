@@ -1,0 +1,9 @@
+[
+  {"name": "Brownfield Balance", "probability": 0.45, "fair_value": 150.77},
+  {"name": "Low-Cost Supply", "probability": 0.20, "fair_value": 61.26},
+  {"name": "Costly New Mines", "probability": 0.15, "fair_value": 294.13},
+  {"name": "Chile Restriction", "probability": 0.08, "fair_value": 139.64},
+  {"name": "Direct Extraction", "probability": 0.05, "fair_value": 149.69},
+  {"name": "Greenbushes Restriction", "probability": 0.05, "fair_value": 112.20},
+  {"name": "Credit Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

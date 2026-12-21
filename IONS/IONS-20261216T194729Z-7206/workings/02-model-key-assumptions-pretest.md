@@ -1,0 +1,13 @@
+# IONS model checks recorded before follow-up source searches
+
+December 16, 2026. The initial decimal model ranked 16 one-at-a-time ranges by the span in probability-weighted value. Its five largest spans were the post-expiry lipid net price, mature research program spending, broad-access treated years, Dawnzera treated years and incremental direct commercial expense.
+
+| Test | Initial input and range | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|---|
+| N1 TRYNGOLZA period-10 U.S. manufacturer net revenue per paid year | $18k, $12k–$25k. Restricted path starts $2k lower. | Longer enforceable patents, expensive or slow generic entry, paid branded persistence, or comparable sustained net prices in an outcomes-based lipid market. | Multiple generic entrants, strong preferred-formulary steering, or a first entrant forced into a substantially lower sustainable competitive price. |
+| N2 Period-10 research program costs before SBC and D&A | $785m broad normal-credit baseline, $620m–$950m. | Fixed platform costs and late-stage trials remain high as similar firms scale. A recurring stream of trials is required to offset expirations. | Demonstrated spending cuts with subsequent launches maintained, significant sponsor-bearing development, or more completed in-house trials than replacements. |
+| N3 Broad-access U.S. TRYNGOLZA period-10 paid years | 64k, 43k–85k. | Realized commercial uptake of specialty lipid drugs after payer policies liberalize, broad coverage without event-history gates, and scalable dispensing. | Multi-step coverage, low fill conversion, substantial rival preferences, and low persistence at net price supportable by the label. |
+| N4 U.S. DAWNZERA period-10 paid years | 1,800, 1,250–2,350. | Observed prophylaxis starts and persistence at a similar post-launch age, verified switches from established treatments and a larger effectively treated U.S. population. | Rival launches gain share or coverage, easy switching, step therapy, more attractive oral preventives or substantially fewer regularly treated eligible patients. |
+| N5 Commercial variable cost per incremental dollar of direct revenue | 17.0%, 12.5%–23.0%. | Realized commercial expense scales with new selling territories, payer support, adherence and additions to field teams. | Specialty peers scale incremental sales over a fixed field footprint and program-level expenses flatten once initial referral and payer systems are in place. |
+
+The inputs are operating estimates. Search for evidence at each end, including counterexamples to the provisional midpoint. Update only where the midpoint should change, and recalculate the same endpoints on the resulting final model.

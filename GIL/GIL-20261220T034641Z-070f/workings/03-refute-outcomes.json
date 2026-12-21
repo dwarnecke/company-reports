@@ -1,0 +1,12 @@
+﻿[
+  {"name": "Integration Delivery", "probability": 0.30, "fair_value": 42.48},
+  {"name": "Retail Shelf Gains", "probability": 0.15, "fair_value": 50.29},
+  {"name": "Distributor Reset", "probability": 0.15, "fair_value": 29.50},
+  {"name": "Network Disruption", "probability": 0.10, "fair_value": 35.21},
+  {"name": "Trade Dislocation", "probability": 0.10, "fair_value": 33.79},
+  {"name": "Retail Brand Displacement", "probability": 0.05, "fair_value": 32.94},
+  {"name": "On-Demand Expansion", "probability": 0.05, "fair_value": 47.75},
+  {"name": "License Loss", "probability": 0.04, "fair_value": 40.53},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Receivables Funding Exit", "probability": 0.05, "fair_value": 42.31}
+]

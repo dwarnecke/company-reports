@@ -1,0 +1,9 @@
+[
+  {"name": "Replacement Supply", "probability": 0.40, "fair_value": 97.85},
+  {"name": "Demand Substitution", "probability": 0.20, "fair_value": 46.48},
+  {"name": "Constrained Supply", "probability": 0.20, "fair_value": 143.38},
+  {"name": "Stabroek Reset", "probability": 0.07, "fair_value": 87.10},
+  {"name": "Contracted Power", "probability": 0.02, "fair_value": 98.37},
+  {"name": "Balance Sheet Failure", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Producer Competition", "probability": 0.10, "fair_value": 73.46}
+]

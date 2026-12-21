@@ -1,0 +1,14 @@
+[
+  {"name": "Staged Greenfields", "probability": 0.35, "fair_value": 21.03},
+  {"name": "Low-Cost Supply", "probability": 0.20, "fair_value": 13.87},
+  {"name": "Constrained Supply", "probability": 0.15, "fair_value": 32.70},
+  {"name": "Fleet Buildout", "probability": 0.10, "fair_value": 22.25},
+  {"name": "Mine Impairment", "probability": 0.02, "fair_value": 14.40},
+  {"name": "Qualified Competition", "probability": 0.02, "fair_value": 16.96},
+  {"name": "Westinghouse Restructuring", "probability": 0.02, "fair_value": 14.52},
+  {"name": "Cameco Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Adverse Tax", "probability": 0.05, "fair_value": 20.57},
+  {"name": "Paducah Commercialization", "probability": 0.05, "fair_value": 21.20},
+  {"name": "Conversion Interruption", "probability": 0.01, "fair_value": 18.95},
+  {"name": "Inkai Severance", "probability": 0.02, "fair_value": 18.96}
+]

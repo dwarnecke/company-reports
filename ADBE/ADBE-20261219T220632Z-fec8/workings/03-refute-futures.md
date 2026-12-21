@@ -1,0 +1,10 @@
+# Stories written before evidence searches
+
+| Angle | Story in December 2036 |
+|---|---|
+| Trend | Adobe is a larger recurring-revenue company, with professional creation growing more slowly than document workflows and enterprise marketing. Customers still pay for editable assets and approval, but a smaller share of new creators starts in Creative Cloud. Gross profit grows faster than support burden only where usage becomes paid. |
+| Downside | Creators and their clients accept editable browser-native files and agents assemble work inside those files. Adobe loses the next cohort first, then incumbent teams stop buying seats. Document and marketing subscriptions cushion the loss. Equity retains only a fraction of the standalone continuity value despite operating profitability. |
+| Attacker | Microsoft and CRM or model platforms sell the agent, control the identity and data, and meter end-to-end creation through APIs. They take the account and most of the workflow margin while paying Adobe for engines or specialist finishing. |
+| Break | Adobe's ability to sell AI as a low-risk commercial tool breaks when courts restrict a training or output practice, rights owners demand much more, or independent video providers withhold acceptable terms. In a narrower variant one upstream cloud or model transition makes fulfillment temporarily expensive. Enterprises keep seats where workflows matter and move risky generation elsewhere. |
+| Upside | Agencies and large brands run automated campaigns in Adobe from design and rights to distribution, testing and measurement. Procurement directs a material part of agency, assembly and production budgets into Adobe contracts, allowing embedded professional tools and the meter to compound together. |
+| Other | First, a new safety or identity regime makes provenance and content authorization contractually necessary and a neutral credential system captures a new budget. Second, the customer buys an outcome from a digital production service, or a strategic acquirer purchases Adobe, so software seat economics lose relevance for different reasons. |

@@ -1,0 +1,9 @@
+[
+  {"name": "Merchant Led Growth", "probability": 0.35, "fair_value": 14.37},
+  {"name": "Everyday Card Adoption", "probability": 0.25, "fair_value": 37.94},
+  {"name": "Deposit Advantage Erodes", "probability": 0.15, "fair_value": 5.23},
+  {"name": "Gatekeeper Capture", "probability": 0.10, "fair_value": 1.08},
+  {"name": "Credit Rule Reset", "probability": 0.03, "fair_value": 5.38},
+  {"name": "Funding Led Resolution", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Capital Light Lending", "probability": 0.10, "fair_value": 17.75}
+]

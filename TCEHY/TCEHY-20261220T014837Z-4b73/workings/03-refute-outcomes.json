@@ -1,0 +1,11 @@
+﻿[
+  {"name": "Core Platforms Compound", "probability": 0.4, "fair_value": 73.70},
+  {"name": "Enterprise AI Scales", "probability": 0.2, "fair_value": 72.82},
+  {"name": "Rival Agents Intercept", "probability": 0.1, "fair_value": 60.71},
+  {"name": "External Market Separation", "probability": 0.08, "fair_value": 66.81},
+  {"name": "Platform Access Mandated", "probability": 0.07, "fair_value": 57.70},
+  {"name": "Game Spending Curbed", "probability": 0.07, "fair_value": 64.38},
+  {"name": "Contractual Control Breaks", "probability": 0.02, "fair_value": 14.36},
+  {"name": "Parent Debt Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Game Communities Migrate", "probability": 0.05, "fair_value": 59.31}
+]

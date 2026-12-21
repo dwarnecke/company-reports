@@ -1,0 +1,10 @@
+[
+  {"name": "Portfolio Renewal", "probability": 0.35, "fair_value": 11.97},
+  {"name": "Launch Breakthrough", "probability": 0.20, "fair_value": 14.78},
+  {"name": "Label Retrenchment", "probability": 0.10, "fair_value": 9.13},
+  {"name": "Binding Settlement", "probability": 0.15, "fair_value": 8.57},
+  {"name": "Court Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Vylor Rebid", "probability": 0.05, "fair_value": 11.51},
+  {"name": "Trait Displacement", "probability": 0.05, "fair_value": 11.20},
+  {"name": "Precision Substitution", "probability": 0.05, "fair_value": 10.77}
+]

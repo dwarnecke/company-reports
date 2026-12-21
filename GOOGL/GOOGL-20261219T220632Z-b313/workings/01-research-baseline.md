@@ -1,0 +1,5 @@
+# Baseline
+
+Alphabet Inc., Nasdaq Global Select Market, Class A common stock, GOOGL. The reporting and valuation currency is USD. One directly listed Class A share is the unit. Class A has one vote, Class B has ten and converts one-for-one into A, and Class C generally has no vote. The three common classes share common equity economics. Valuation date 2026-12-19, read from PowerShell in America/Chicago. P5 ends 2031-12-19 and P10 ends 2036-12-19. Alphabet's 2025 10-K cover, Item 1A and Note 12, and September 2026 10-Q cover and Note 12 apply. All sources retrieved 2026-12-19.
+
+For isolated foreign-currency obligations and regulatory amounts, ECB 2026-12-18 reference rates are 1.0704 USD and 1.5453 CAD per EUR, so each CAD is 1.0704 / 1.5453 USD. December 19 is a Saturday. Alphabet's USD financial statements need no currency translation. [ECB, Euro foreign exchange reference rates, December 18, 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html).

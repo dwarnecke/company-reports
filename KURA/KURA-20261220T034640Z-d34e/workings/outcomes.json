@@ -1,0 +1,10 @@
+[
+  {"name": "Frontline Adoption", "probability": 0.45, "fair_value": 8.00},
+  {"name": "Specialty Franchise", "probability": 0.25, "fair_value": 0.62},
+  {"name": "Rival Displacement", "probability": 0.10, "fair_value": 0.26},
+  {"name": "Solid Tumor Franchise", "probability": 0.05, "fair_value": 1.23},
+  {"name": "Early Generic Entry", "probability": 0.02, "fair_value": 0.03},
+  {"name": "Safety Restriction", "probability": 0.01, "fair_value": 0.04},
+  {"name": "Partner Exit", "probability": 0.02, "fair_value": 1.29},
+  {"name": "Financing Restructuring", "probability": 0.10, "fair_value": 0.00}
+]

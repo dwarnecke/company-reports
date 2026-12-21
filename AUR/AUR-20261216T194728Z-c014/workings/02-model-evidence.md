@@ -1,0 +1,23 @@
+# AUR model evidence, 16 December 2026
+
+r = 0.0484 + 0.0462 = 0.0946. Treasury 15 December daily nominal 10-year par rate and Damodaran 1 December trailing-12-month adjusted-payout implied U.S. ERP. Excess assets $674.760869565m, 2,206.447857m gross A-equivalent diluted shares, no financing debt and L=0. Amounts USD millions unless stated.
+
+| ID | Assumption | Final range and model impact, dollars per share | Decision |
+|---|---|---|---|
+| N1 | Active licensed fleet, A/B/C | 0.72–1.36 of base by P5 throughout the remaining forecast, weighted low/high $0.7833/$5.4596 | Base P10 65k/31k/11.25k. Atlas customer delivery schedule 28 to 100 and AUMOVIO actual integration work substantiate a repeatable product. Milestone and SLA termination terms and the difference between a scheduled deployment and a paid fleet constrain confidence. No change to base count. |
+| N2 | Net license fee, A/B/C | -$0.12 to +$0.10 per paid mile from P5, $0.6722/$4.8589 | P10 $0.80/$0.61/$0.82. Atlas, amended agreement sections 16 and 28, illustrates license monetization, pricing redaction and proration. Mobileye 2025 Item 7, average system price fell 6% on mix, demonstrating realized capture can fall with OEM channel mix. For A, fade to $0.73 at P20 from preliminary $0.795; no disclosed same-route net highway rate to reset P10. |
+| N3 | DaaS cash cost per paid mile, A/B/C | -$0.075 to +$0.09 by P5, $4.3476/$1.0742 | Keep P10 $0.335/$0.316/$0.415. Waymo 3,000 vehicles and about 70 agents on duty worldwide incl. event response show remote staffing can scale, albeit with a mixed fleet denominator. Atlas amended MSA sections 13,19–21 allocate tractor maintenance to fleet and vehicle-tech warranty/support in part to licensor, with insurance on both sides. ATRI May 2026 conventional liability $0.102/mile and +33.1% participant losses across 2021–24 support caution; no AV vendor absolute settlement. |
+| N4 | Paid miles per installed customer-owned tractor, A/B/C | -38k to +30k from preliminary scheduled gross-mile anchor by P5, final weighted bounds $1.7368/$4.2213 | Model -10k versus original anchor by P5, P10 225k/195k/185k pre-cycle. Atlas 23,500 quarterly operating hours and 28 quarter-end driverless trucks are genuine utilization with no equivalent paid highway mileage. BTS VIUS exhibits broad mileage dispersion; Aurora’s selected annualized mileage lacks a billed-mile denominator. |
+| N5 | Shared R&D, SG&A and SBC, A/B/C | 0.84–1.21 × the profiles, $3.4808/$1.8217 | Keep A’s broader spend. Replace B/C’s original cost structure with narrower engineering and administration conditional on reusable/partner work and ending unsupported programs. Kodiak FY25 10-K $50.2m R&D and $36.7m G&A while scaling a small base, rising to $65.7m and $39.4m in 9m 2026. Mobileye FY25 $1.151bn net R&D at $1.894bn sales illustrates breadth risk. P5 shared overhead changes B $1,033m to $483m, C $386m to $255m. No change to probabilities. |
+
+New sources read 2026-12-16:
+- Atlas amended master services agreement sections 9, 13, 16, 19–21 and 28: https://www.sec.gov/Archives/edgar/data/1853138/000162828026054835/q226ex101xatlasamendedmsa.htm
+- Atlas 31 July expansion release, deployments and operating hours: https://ir.atlas.energy/news-events/press-releases/detail/74/atlas-energy-solutions-expands-ai-enabled-digital
+- AUMOVIO Aurora partnership, mass production and hardware design: https://www.aumovio.com/en/solutions/driver-assistance/automated-assisted-driving/autonomous-trucks/aurora-partnership.html
+- Mobileye FY2025 10-K, Item 7 results and Note 2 R&D reimbursements: https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm
+- Waymo February 17 remote assistance staffing paragraph: https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/
+- ATRI May 2026 insurance cost and loss evidence: https://truckingresearch.org/2026/05/new-atri-research-analyzes-motor-carrier-responses-to-rising-insurance-costs/
+- BTS VIUS Summary Statistics Report Section 1.3 and truck tractor categories: https://www.bts.gov/sites/bts.dot.gov/files/2026-01/BTS_VIUS_SSR_FinalReport_20250311-102025%20RRS%2011625.pdf
+- Kodiak FY2025 10-K and September 2026 10-Q Item 2: https://www.sec.gov/Archives/edgar/data/1853138/000162828026016910/kdk-20251231.htm and https://www.sec.gov/Archives/edgar/data/1853138/000162828026071686/kdk-20260930.htm
+
+Final A/B/C/D unfloored values $7.644196/$1.061274/$0.521676/-$0.014086. The zero floor for D produces weighted value $2.769040. Historical operating capital $837m/$888m matched September endpoints and trailing EBIT loss $1,005m imply -116.5% pre-profit trailing ROIC proxy. Terminal R remains r and reinvestment is 31.7125% of terminal NOPAT.

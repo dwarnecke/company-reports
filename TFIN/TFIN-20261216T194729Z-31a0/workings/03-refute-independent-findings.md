@@ -1,0 +1,6 @@
+﻿# Independent review before outside estimates
+F1. Set A's terminal return on new capital to 9.46%. NTG selected an alternative end-to-end payment workflow, DAT reconciles pricing data against settlements, and the inaugural Triumph API announcement discloses no protections beyond the explicit data partnership. ACI's 11.41% historical book result is reproducible and does not evidence a Triumph marginal return. Preserve A's operating path.
+F2. The modeled opening NOL pools already deduct a full year of 2026 utilization. Remove the 15-day 2026 reuse of the cap from period 1.
+F3. Use the filed acquired intangible amortization estimates and exclude the reported 0.850 indefinite-lived asset from the amortizable balance. Allocate the post-2030 11.002 balance and calendarize it.
+Independent rebuild matches the starting values and freeze/no-borrow/rate sensitivities. Original centered growth stays within 25% of research sizes. No primary evidence supports additional outcomes or different probabilities. The Form 4 discloses changes in beneficial ownership, without option exercises or an issuer share-count update. Original latest nominal Treasury row checked for December 15.
+Before outside work, exact corrected weighted value is 61.359808518436703048402563054. A/B/C/D at printed values: 87.50, 62.06, 35.69, 0.00. Probabilities: 0.25, 0.55, 0.15, 0.05.

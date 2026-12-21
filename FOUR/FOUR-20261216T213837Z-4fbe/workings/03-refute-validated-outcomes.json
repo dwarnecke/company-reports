@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Embedded Core", "probability": 0.50, "fair_value": 66.25},
+  {"name": "Global Cross-Sell", "probability": 0.25, "fair_value": 79.60},
+  {"name": "Open Routing", "probability": 0.15, "fair_value": 10.17},
+  {"name": "Refund Bypass", "probability": 0.07, "fair_value": 59.37},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

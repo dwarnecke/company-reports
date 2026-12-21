@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Haynesville Clears", "probability": 0.40, "fair_value": 16.02},
+  {"name": "Associated Surplus", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Constrained Supply", "probability": 0.15, "fair_value": 49.09},
+  {"name": "Contracted Power", "probability": 0.15, "fair_value": 19.93},
+  {"name": "Eagle Ford Breaks", "probability": 0.05, "fair_value": 10.77},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Ecosystem Compounds", "probability": 0.50, "fair_value": 1721.95},
+  {"name": "Primary Banking", "probability": 0.15, "fair_value": 2570.86},
+  {"name": "Marketplace Parity", "probability": 0.25, "fair_value": 425.08},
+  {"name": "Credit Retrenchment", "probability": 0.08, "fair_value": 1198.14},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

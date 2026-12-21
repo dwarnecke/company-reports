@@ -1,0 +1,6 @@
+2026-12-16T20:48:46.401050Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LAR\LAR-20261216T194729Z-46cd\workings\03-refute-recompute.ps1:
+ $v=$all["5$id"]
+ $lo=Value-Case $id 5 ($r-[decimal].01)
+ $hi=Value-Case $id 5 ($r+[decimal].01)
+ $nd=Value-Case $id 5 $r $true
+ $fr=Value-Case $id 5 $r $false $true

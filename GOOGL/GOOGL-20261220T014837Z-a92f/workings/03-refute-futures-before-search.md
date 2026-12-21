@@ -1,0 +1,18 @@
+# Ten-year pre-mortem, written before external searches
+
+Valuation date December 19, 2026. Imagine assessing the error in December 2036. These are hypotheses, with no outcome or probability changes yet.
+
+| Direction | Distinct cause and sequence | What to try to falsify |
+|---|---|---|
+| Too high | Merchant assistants became the primary checkout, effectively auctioning orders ahead of Search. Users still made informational queries. High-value queries, conversion data and bids migrated together. | Search volume can survive without preserving commercial yield. Check live transaction rails, merchant participation and revealed bids. |
+| Too high | Publishers and regulators made premium answer inputs and default access costly at the same time. More attribution and opt-outs reduced depth while distribution fees stayed high. | Search remedies can jointly affect volume and unit expense. Inspect actual orders and product changes separately from litigation requests. |
+| Too high | Several frontier buyers depended on the same funding and on one another's compute suppliers. Once a buyer cut orders, committed capacity, warrants and vendor investments lost value together. | B05 may need linked operating and investment losses, including take-or-pay enforceability, timing and release restrictions. |
+| Too high | Customer hardware sales stayed strong but generic accelerators and open software removed most recurring attachment. Buyers paid commodity system margins and retained the inference relationship. | TPU shipments can grow while merchant value accrues elsewhere. Test actual contracts, portability and hosted-versus-hardware economics. |
+| Too high | Fleet expansion created larger losses. Partners ran depots but left vehicle financing and collision liability with Alphabet. | Distinguish fleet management from capital and insurance risk transfer, with city economics after replacement. |
+| Too low | A steep fall in serving cost let Google ship richer, higher-converting answers and buy back idle capacity needs. Cash margins recovered despite high aggregate usage. | Test effective cost per completed query and asset intensity, rather than list price per token in isolation. |
+| Too low | Default access and wallet identity let Google's transaction rail become a separate toll on buying, including off-Search channels. Apple and merchants used Google infrastructure but branded their own experiences. | Check if real fees and distribution rights can support a distinct business beyond ads, subscriptions and available Cloud use. |
+| Too low | Third parties paid for racked hardware, energy and land. Google retained the software or licensing relationship while cash capex fell substantially. | Test retained obligations and customer prepayments. Contract financing can shift capex timing or change long-run economics. |
+| Too low | The constrained input was grid hookups. Alphabet used vertical integration to energize sites before rivals and captured scarcity rents on Cloud delivery. | Test proprietary energy or interconnection access and duration, and whether scarce sites are already reflected in Cloud scale outcomes. |
+| Either | Outstanding coupons, preferred conversion, capped calls and tax basis are misread. Restrictions on strategic holdings either disappear quickly or prevent timely monetization. A bridge error changes equity despite a good operating forecast. | Independently reconstruct the claims and cash bridge before value comparisons. |
+
+Priority for external tests: merchant/query economics and Cloud utilization/capital given terminal value concentration, followed by the investment bridge and financing, enforcement, fleet economics and the 2027 guidance bridge.

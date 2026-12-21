@@ -1,0 +1,9 @@
+[
+  {"name": "Shale Replacement", "probability": 0.45, "fair_value": 50.63},
+  {"name": "Abundant Supply", "probability": 0.20, "fair_value": 4.94},
+  {"name": "Scarce Barrels", "probability": 0.15, "fair_value": 104.30},
+  {"name": "Woodford Repeatability", "probability": 0.10, "fair_value": 68.54},
+  {"name": "Network Bypass", "probability": 0.05, "fair_value": 43.37},
+  {"name": "Permit Bottleneck", "probability": 0.03, "fair_value": 16.23},
+  {"name": "Credit Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

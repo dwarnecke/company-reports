@@ -1,0 +1,9 @@
+[
+  {"name": "Greenfield Economics", "probability": 0.45, "fair_value": 593.69},
+  {"name": "Packaging Bottleneck", "probability": 0.20, "fair_value": 1120.41},
+  {"name": "Brownfield Abundance", "probability": 0.15, "fair_value": 358.39},
+  {"name": "Platform Displacement", "probability": 0.10, "fair_value": 508.56},
+  {"name": "Memory Tiering", "probability": 0.05, "fair_value": 460.50},
+  {"name": "Taiwan Interruption", "probability": 0.04, "fair_value": 373.01},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

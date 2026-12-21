@@ -1,0 +1,8 @@
+# Own challenge frozen before opening analyst research or consensus
+
+Independent Decimal engine reproduced the original 90 annual owner flows, the original values, all four original sensitivities, balance identities, and valuation-date constants. Changes adopted before outside research:
+
+- F1: On A's residual CASGEVY franchise, 40% profit-and-cost participation protects contractual receipts but fails to show higher returns on the next dollar of capital. Royalty Pharma's purchase IRRs are a different measure. Set A R from 11.00% to r=9.46%, including the explicit growth-capital transition and terminal investment. Keep margins.
+- F2: Where the original model forecast paying Vertex the $221.8m deferred cost pool out of profitable CASGEVY years, its September 2026 Note 6 also provides a voucher offset of up to $43m. Offset the first qualifying recoveries up to $43m in surviving outcomes using their existing profitable-quarter proxy, and assume no separate transfer windfall or pre-valuation receipt. G has no modeled qualifying recovery.
+- Keep outcome probabilities, volume assumptions, maturities, cash conventions and chosen operating paths. Medical alternatives and changes to access or clinical data change how the stories could play out without establishing a different middle case or showing probabilities with contradictory premises. FDA date and partner contract rights do not establish incremental A returns.
+- The original pre-tax gross-up, period cash timing, discounting and size gates reproduced. Original raw weighted $25.37053058. After F1, $25.30315141. After F2, $25.60760983. From final cent-rounded outcome values, $25.6047, displayed $25.60. No market/analyst data used.

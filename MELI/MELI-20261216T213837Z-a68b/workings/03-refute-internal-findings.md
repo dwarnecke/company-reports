@@ -1,0 +1,9 @@
+# Internal challenge before outside analyst research
+
+Valuation date 2026-12-16. The attached independent rebuild consumes driver vectors only. It reproduces the original A–E values from the September filing anchors, the modeled December cash bridge and each annual operating path.
+
+F1, confirmed calculation error. Fixed opening debt and growing new borrowing produce an affine debt balance. Growing P11 owner cash wholesale at g omits the corporate-interest cost of the difference between P10 debt and the steady-state debt component implied by new borrowing. Preserve actual P11 cash flow, g/R reinvestment, debt share and financing rates. Value the growing component and the constant interest component explicitly. The independent unrounded adjusted values before any outside comparison are A 2386.1366965833, B 2864.7271034018, C 1126.8811498805, D 2092.1783903108 and E zero.
+
+F2, partly confirmed diagnostic. A P5 ratio freeze is useful for testing late recovery, but the model has applied 52% of terminal transition weights by P5. Also test a literal FY2026 pre-forecast freeze. The FY2026 ratio anchor uses filed 9M 2026 EBIT $1.970bn, cash capex $1.215bn and D&A $0.844bn, plus the separately rebuilt Q4 stub. This affects the stress column only.
+
+Keep the five operating paths and probabilities on internal evidence. The new Google checkout expansion and Brazilian digital markets bill support the existing fragmentation mechanism. Argentine banking licensing supports the existing deposit scale mechanism. The local lane economics needed to prove competitive parity are undisclosed. The Walmart benchmark should be read with its pre-tax grossed-up numerator and denominator explicitly reconciled. The fixed share denominator, company-adjusted cash measures, macro path and ending operating margin are judgments or conventions where precise forecasts cannot be proved.

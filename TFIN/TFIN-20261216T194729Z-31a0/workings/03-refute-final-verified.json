@@ -1,0 +1,6 @@
+﻿[
+  {"name": "Partner Network", "probability": 0.25, "fair_value": 87.51},
+  {"name": "Embedded Workflow", "probability": 0.55, "fair_value": 62.07},
+  {"name": "Broker Control", "probability": 0.15, "fair_value": 35.71},
+  {"name": "Capital Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

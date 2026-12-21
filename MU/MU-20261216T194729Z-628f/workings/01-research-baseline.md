@@ -1,0 +1,3 @@
+﻿## Baseline
+Micron Technology, Inc., Delaware corporation, Nasdaq Global Select Market common stock, $0.10 par value, ticker MU. The shell returned December 16, 2026 Central Standard Time. U.S. GAAP reporting currency and the security are U.S. dollars. One directly listed common share is the unit of valuation. Periods 5 and 10 end December 16, 2031 and December 16, 2036. FY2027 Q1 results were scheduled for December 17, 2026, at 4:30 p.m. Eastern. Sources retrieved December 16, 2026. [Micron FY2026 Form 10-K, cover and Item 8](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm) · [Micron FY2027 Q1 call notice](https://investors.micron.com/events-and-presentations/event-details/2026/Microns-First-Quarter-2027-Financial-Call/default.aspx).
+

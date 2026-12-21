@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Portfolio Stabilization", "probability": 0.45, "fair_value": 9.85},
+  {"name": "Traffic Recapture", "probability": 0.20, "fair_value": 14.90},
+  {"name": "Franchise Network Fracture", "probability": 0.15, "fair_value": 2.00},
+  {"name": "International Franchise Breakout", "probability": 0.05, "fair_value": 9.98},
+  {"name": "Negotiated Takeover", "probability": 0.10, "fair_value": 7.62},
+  {"name": "Parent Debt Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

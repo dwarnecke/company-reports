@@ -1,0 +1,3 @@
+# Baseline
+
+Matador Resources Company, a Texas corporation, NYSE common stock, $0.01 par value, MTDR. The valuation date is December 16, 2026, confirmed from the PowerShell host in Central Standard Time. Fiscal year ends December 31. U.S. GAAP statements are in U.S. dollars. Each valuation unit is one listed common share. Periods 5 and 10 end December 16, 2031 and December 16, 2036. The trailing reporting period ends September 30, 2026. Source retrieved December 16, 2026. [Matador Resources Company, September 2026 Form 10-Q, cover and Part I Item 1](https://www.sec.gov/Archives/edgar/data/1520006/000152000626000058/mtdr-20260930.htm)

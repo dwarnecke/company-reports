@@ -1,0 +1,2 @@
+2026-12-19T22:43:22.826413Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MELI\MELI-20261219T220632Z-abec\workings\02-model-dcf.ps1:
+param([ValidateSet('Base','Ranges','Export')][string]$Mode = 'Base')

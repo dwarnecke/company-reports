@@ -1,0 +1,8 @@
+[
+  {"name": "Shale Replacement", "probability": 0.45, "fair_value": 93.07},
+  {"name": "Cheap Replacement", "probability": 0.20, "fair_value": 26.28},
+  {"name": "Scarce Replacement", "probability": 0.15, "fair_value": 193.43},
+  {"name": "Woodford Commercialization", "probability": 0.10, "fair_value": 102.49},
+  {"name": "Disposal Constraint", "probability": 0.07, "fair_value": 40.53},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

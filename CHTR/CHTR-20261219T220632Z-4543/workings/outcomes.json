@@ -1,0 +1,6 @@
+[
+  {"name": "Convergence Holds", "probability": 0.35, "fair_value": 739.59},
+  {"name": "Fiber Displaces Cable", "probability": 0.45, "fair_value": 312.34},
+  {"name": "Wireless Breaks Through", "probability": 0.15, "fair_value": 71.79},
+  {"name": "Refinancing Fails", "probability": 0.05, "fair_value": 0.00}
+]

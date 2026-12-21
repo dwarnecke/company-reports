@@ -1,0 +1,14 @@
+﻿# Model assumption tests written before new evidence searches
+
+Each test must be assessed symmetrically. Published market forecasts and the equity price cannot choose the forecast.
+
+- Early and late core expansion: Raise the rate for same-product expansion or renewal orders showing additional products, committed volumes and durable price, particularly at platform-scale peers. Lower it for renewal downsizing, multi-vendor replacement, a mature company's multi-year ACV slowdown, or contractual evidence that headline additions earn little incremental spend.
+- Paid AI monetization: Raise the path for published unit rates paired with committed minimum volumes, repeat purchases or actual earned recurring revenue. Lower it for embedded free capacity, measured paid attach below volume adoption, or contracts that credit back low-use entitlements.
+- Stock compensation: Lower the expense ratio for comparable economic SBC after retention grants with sustained GAAP operating leverage. Raise the ratio if stock-based incentives remain very high at peers with comparable acquisition, R&D and sales demands, or contracts add recurring compensation despite management's target.
+- Sales efficiency: Lower cost if direct sales productivity and partner distribution genuinely reduce acquisition and cross-sell expense after commission capitalization. Raise it for high sustained marginal selling cost or firms scaling adjacent products with persistent sales expense.
+- Hosting and inference: Lower the cost burden for demonstrated declines in inference unit cost or lower delivery cost net of fixed commitments. Raise it for leading-edge workload mix, multi-region duplication and signed compute commitments or supplier economics that limit passthrough.
+- R&D: Lower intensity for a mature workflow product sustaining equivalent functionality with shared engineering. Raise it for continuous retraining, data infrastructure, security and integration that make mature peer engineering spending persistent.
+- Terminal growth and return on capital: Raise growth if executable budgets keep growing near nominal income and repricing extends to mature cohorts. Lower it if measured real spending on mature workflows or paid seats trails real output. Raise terminal return if a comparable installed workflow vendor still earns high incremental operating returns after acquisitions and SBC. Lower it if capitalized growth spending, security investment and renewal leverage dissipate those returns.
+
+
+- Core renewal losses: Raise retention for direct multi-year renewal evidence with comparable whole-account loss definitions and large production workloads. Lower it for hard evidence of repeat displacements, stressed customer cohorts, or migration costs falling in complex installations. Track downsells separately and avoid treating a net expansion metric as gross retention.

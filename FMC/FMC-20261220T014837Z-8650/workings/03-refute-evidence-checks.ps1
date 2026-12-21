@@ -1,0 +1,32 @@
+$ErrorActionPreference='Stop'
+$cashSept26=735.8
+$shortDebtSept26=222.8
+$quarter27Debt=3940.0
+$quarter27Ebitda=573.0
+$cashDeductionThreshold=150.0
+$illustrativeEligibleCash=500.0
+$quarter27LeverageCap=6.75
+$inrPerEuro=98.8130
+$usdPerEuro=1.0704
+$croreToMillions=10.0
+$latestIndiaCrore=1447.0
+$priorLicenseCrore=422.1
+$targetPayableCrore=438.37
+$apparentOldShareCount=125.2
+$runShareCount=156.0
+$publishedOutsideEquity=-2090.0
+
+$inrPerDollar=$inrPerEuro/$usdPerEuro
+[pscustomobject]@{
+    SeptCashOverCurrentDebt=$cashSept26/$shortDebtSept26
+    SeptCurrentDebtShare=$shortDebtSept26/4177.7
+    AIllustrativeGross=$quarter27Debt/$quarter27Ebitda
+    AIllustrativeNet=($quarter27Debt-($illustrativeEligibleCash-$cashDeductionThreshold))/$quarter27Ebitda
+    EligibleCashAtLeverageCap=$cashDeductionThreshold+$quarter27Debt-$quarter27LeverageCap*$quarter27Ebitda
+    INRPerUSD=$inrPerDollar
+    IndiaAnnouncedEquityUSDm=$latestIndiaCrore*$croreToMillions/$inrPerDollar
+    IndiaOldLicenseUSDm=$priorLicenseCrore*$croreToMillions/$inrPerDollar
+    IndiaTargetPayablesUSDm=$targetPayableCrore*$croreToMillions/$inrPerDollar
+    OutsideEquityPerOldShare=$publishedOutsideEquity/$apparentOldShareCount
+    OutsideEquityPerRunShare=$publishedOutsideEquity/$runShareCount
+} | ConvertTo-Json -Compress

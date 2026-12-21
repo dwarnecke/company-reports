@@ -1,0 +1,8 @@
+[
+  {"name": "Checkout Compounding", "probability": 0.45, "fair_value": 7.16},
+  {"name": "Everyday Wallet", "probability": 0.20, "fair_value": 0.00},
+  {"name": "U.S. Bank Scale", "probability": 0.10, "fair_value": 10.27},
+  {"name": "Checkout Commoditization", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Funding Franchise Break", "probability": 0.04, "fair_value": 0.02},
+  {"name": "Bank Resolution", "probability": 0.01, "fair_value": 0.00}
+]

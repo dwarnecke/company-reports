@@ -1,0 +1,2 @@
+2026-12-20T02:44:02.747298Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\DKNG\DKNG-20261220T014837Z-d4a4\workings\03-refute-rebuild.ps1:
+"Held constant: \$r=$rate, \$L=$capitalShare, excess=$nonOperating, shares=$shares"

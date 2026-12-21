@@ -1,0 +1,7 @@
+[
+  {"name": "Incumbent Renewal", "probability": 0.60, "fair_value": 74.22},
+  {"name": "Platform Consolidation", "probability": 0.20, "fair_value": 106.07},
+  {"name": "Modular Displacement", "probability": 0.15, "fair_value": 22.81},
+  {"name": "Operational Rupture", "probability": 0.04, "fair_value": 30.60},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

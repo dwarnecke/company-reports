@@ -1,0 +1,9 @@
+[
+  {"name": "HAE franchise", "probability": 0.25, "fair_value": 10.81},
+  {"name": "Dual franchise", "probability": 0.25, "fair_value": 30.38},
+  {"name": "Neuropathy approval", "probability": 0.20, "fair_value": 13.90},
+  {"name": "Licensed HAE", "probability": 0.15, "fair_value": 0.24},
+  {"name": "Cardiac rescue", "probability": 0.06, "fair_value": 15.82},
+  {"name": "Neuropathy rescue", "probability": 0.04, "fair_value": 1.32},
+  {"name": "Creditor wind-down", "probability": 0.05, "fair_value": 0.00}
+]

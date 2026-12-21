@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Wallet Holds", "probability": 0.50, "fair_value": 103.35},
+  {"name": "Checkout Commoditizes", "probability": 0.30, "fair_value": 35.71},
+  {"name": "Primary Wallet", "probability": 0.15, "fair_value": 185.57},
+  {"name": "Processor Carveout", "probability": 0.04, "fair_value": 105.80},
+  {"name": "Funding Failure", "probability": 0.01, "fair_value": 0.00}
+]

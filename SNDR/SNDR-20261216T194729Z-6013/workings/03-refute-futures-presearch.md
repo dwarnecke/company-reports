@@ -1,0 +1,10 @@
+﻿# Futures written before searching, December 16, 2026
+
+- Trend, 2036. Schneider earns a living on Dedicated and some rail lanes, but for years it has traded lower-margin customers for higher yield on fewer trucks. Nominal sales grow slowly and pay, claims and tractor replacement take much of the gain.
+- Downside, 2036. Schneider survives yet equity is worth very little. Insurers withdraw affordable excess layers, shippers refuse corresponding rate increases, and the company closes enough older lanes to preserve liquidity. It keeps making payments, but its sustainable cash earnings are much smaller.
+- Attacker, 2036. A rival intermodal network pairs guaranteed arrival with truck backup on the best lanes. It sells to Schneider’s former customers at a price tied to trucking savings. Schneider keeps ordinary lanes but loses the fees and turns that paid for its boxes.
+- Break, 2036. Schneider’s own rail agreement changes after an eastern or western partner rearranges its network. A priority slot that made a service reliable disappears. A separate renewal of short-term insurance financing draws liquidity when the carrier needs to pay for a lane transition.
+- Upside, 2036. A national rail partner gives Schneider repeatable domestic coast-to-coast service with materially lower handoff friction. Large shippers transfer routable truck freight and outsource site fleets to one provider. Schneider fills underused ramps before buying the next wave of equipment.
+- Other, 2036. A manufacturer or technology vendor proves it can supply and service autonomous tractors on commercial terms. Schneider is among the first to use them successfully, retaining savings on customer contracts while rivals wait for capacity. Separately, a policy-driven overhaul of North American sourcing could replace some long-haul port traffic with regional or Mexico–U.S. Dedicated work.
+
+The analysis below must test these narratives and may reject them. Analyst research and consensus are excluded until the independent audit is finished.

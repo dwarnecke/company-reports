@@ -1,0 +1,8 @@
+﻿| Segment or end market | How to build revenue | Costs to build margin from | What drives capital | Operating accounting |
+|---|---|---|---|---|
+| Datacenter | Installed server/workload cohorts × SSDs per server × GB per drive × contract/mix-adjusted $/GB. Model contracted volumes and prepayments. | Qualified TLC/QLC cost per good GB, controller and DRAM, firmware, assembly, yield loss and warranty | Qualification inventory and receivables, JV wafers and packaging/test ramp | Recognize sales on transfer. Separate security deposits from revenue and unconditional advance payments from encumbered cash. |
+| Edge | PCs, phones and other OEM units × flash attach rate and GB per device × realized $/GB. | NAND variable cost and yield, controller, assembly/test, yield and reserve, idle fab costs | Same shared fabs, OEM working capital and node transitions | Model discounts and returns against gross billings where applicable. |
+| Consumer | Units and capacity mix by channel × net price per GB | Media/controller cost, packaging, marketing, distribution, promotions, returns/warranty | Channel stock and receivables, limited incremental dedicated PP&E | Cash tied up in the channel differs from orders and reported shipments. |
+| Shared and consolidated | Reconcile end markets into total reported segment | Wafer cost and overhead, development expense, selling and corporate overhead, SBC | Own PP&E; JV funding, prepayments, lease and building reimbursements; WC | Economic JV operating spend is partly inside cost, partly below EBIT and partly in investing. Deduplicate cash costs, JV D&A, reimbursements and operating cash flows. |
+
+Sources Sandisk FY26 Form 10-K Part I Item 1, MD&A, Notes 2, 9–11; FY27 Q1 10-Q Notes 4, 9–10; both retrieved 2026-12-16.

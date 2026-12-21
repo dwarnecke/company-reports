@@ -1,0 +1,13 @@
+[
+  {"name": "Core Compounding", "probability": 0.35, "fair_value": 63.83},
+  {"name": "Paid AI Platform", "probability": 0.20, "fair_value": 79.14},
+  {"name": "Global Games Network", "probability": 0.10, "fair_value": 74.80},
+  {"name": "Merchant Gateway Loss", "probability": 0.10, "fair_value": 45.66},
+  {"name": "Domestic Game Reset", "probability": 0.05, "fair_value": 47.83},
+  {"name": "Compute Supply Ceiling", "probability": 0.04, "fair_value": 48.21},
+  {"name": "Overseas Asset Separation", "probability": 0.03, "fair_value": 53.49},
+  {"name": "Franchise Migration", "probability": 0.05, "fair_value": 46.63},
+  {"name": "Onshore Cash Ringfence", "probability": 0.02, "fair_value": 35.51},
+  {"name": "Funding Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Regulated Fee Compression", "probability": 0.05, "fair_value": 62.06}
+]

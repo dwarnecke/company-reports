@@ -1,0 +1,8 @@
+# Futures written before evidence search
+- Trend, December 2036. Charter still has local cable scale. Another decade of leaking broadband accounts and video revenue has overwhelmed mobile additions in dollars. It cut growth capex but kept the plant working and is a smaller subscription business.
+- Downside, December 2036. Even after Cox integration savings, more fiber and fixed wireless addresses brought repeat residential discounts. Creditors declined ordinary rollover at the large 2030 maturity and today's common was impaired.
+- Attacker, December 2036. A national carrier that already controls local spectrum and regional fiber matched the paid family bundle, including suburban accounts with attractive lifetime value. It moved fixed wireless customers onto fiber where needed and forced Charter to sell service through larger promotions.
+- Break, December 2036. Verizon repriced wholesale mobile access or restricted the terms of marketing it. Paid converged cohorts became expensive to retain just as the refinancing window opened. Charter sought another carrier, but replacement had transition and bargaining costs.
+- Upside, December 2036. Simpler price and packaging raised broadband retention after the free mobile period, former Cox areas converged, and targeted rural fiber and cheaper reuse attracted enough subscribers to restore growth while the debt came down.
+- Other, December 2036. A competing open-access network, new shared wholesale channel, or bulk-billing rule caused a loss of exclusive reach into multi-family buildings. Separately, targeted sale or wholesale reuse of dense fiber and enterprise infrastructure released cash for refinancing and changed the economics of the combined footprint.
+

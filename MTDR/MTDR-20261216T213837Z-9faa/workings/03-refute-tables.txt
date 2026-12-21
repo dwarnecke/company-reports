@@ -1,0 +1,103 @@
+Consensus (sales, earnings, EPS); modeled weighted; modeled A; gap = known basis + scale + residual
+P1 Market 4829.48, 1193.92, 9.64 | Wtd 4819.85, 933.64, 7.54 | A 4821.54, 934.30, 7.55 | Gap 259.62, -120.80, 1.54, 378.88 | Book A 813.50/6.57, book weighted 812.84/6.56
+P2 Market 4791.65, 966.52, 7.81 | Wtd 3908.48, 238.92, 1.93 | A 3956.70, 285.70, 2.31 | Gap 680.82, -70.00, 60.29, 690.53 | Book A 215.70/1.74, book weighted 184.69/1.49
+Stage changes (rounded per share)
+Stage 0 weighted 48.84 | 50.47 | 5.12 | 104.23 | 68.06 | 43.20 | 16.70 | 0.00
+Stage 1 weighted 48.83 | 50.47 | 5.11 | 104.22 | 68.06 | 43.20 | 16.70 | 0.00
+Stage 2 weighted 48.70 | 50.34 | 4.95 | 104.09 | 67.92 | 43.07 | 16.54 | 0.00
+Stage 3 weighted 49.22 | 50.85 | 5.90 | 104.12 | 68.44 | 43.57 | 17.10 | 0.00
+Stage 4 weighted 48.81 | 50.50 | 4.88 | 104.12 | 68.38 | 43.27 | 16.18 | 0.00
+Stage 5 weighted 48.81 | 50.50 | 4.88 | 104.12 | 68.38 | 43.27 | 16.18 | 0.00
+Stage 6 weighted 48.95 | 50.66 | 4.97 | 104.33 | 68.57 | 43.39 | 16.26 | 0.00
+Stage 7 weighted 48.93 | 50.63 | 4.94 | 104.30 | 68.54 | 43.37 | 16.23 | 0.00
+Sensitivities (lower rate, higher rate, no funding, fixed four ratios; old land-held diagnostic)
+A | 59.50 | 43.68 | 44.67 | 53.44 | 53.17
+B | 7.48 | 2.99 | 2.64 | 7.90 | 7.88
+C | 122.94 | 89.84 | 94.24 | 106.38 | 105.95
+D | 81.38 | 58.58 | 60.85 | 69.03 | 68.31
+E | 51.11 | 37.31 | 37.65 | 45.69 | 45.59
+F | 20.50 | 12.92 | 10.99 | 20.27 | 19.76
+G | 0.00 | 0.00 | 0.00 | 0.00 | 0.00
+All annual changed schedules (USD millions)
+A | Annual rows P1–P10 with cash NI / net debt issued / FCFE / closing group debt
+934 / -270 / 222 / 6070
+286 / 51 / 148 / 6117
+-443 / -292 / -663 / 5770
+480 / 144 / 296 / 5913
+846 / 155 / 648 / 6065
+911 / 111 / 770 / 6171
+959 / 100 / 832 / 6266
+742 / 77 / 643 / 6338
+839 / 72 / 747 / 6404
+865 / 73 / 771 / 6472
+A | FY10 margin 28.41%; PV explicit 2274.8; PV terminal 3994.5; Y11 NOPAT 1173.3; NI 884.0; net invest 246.5; borrowing 108.3; owner 745.8
+B | Annual rows P1–P10 with cash NI / net debt issued / FCFE / closing group debt
+827 / -353 / 321 / 5996
+-261 / -138 / -234 / 5824
+-724 / -1897 / -2339 / 3847
+36 / 29 / -1 / 3872
+405 / 77 / 307 / 3943
+454 / 20 / 428 / 3957
+460 / 13 / 444 / 3963
+232 / 7 / 223 / 3962
+276 / 13 / 260 / 3968
+289 / 35 / 245 / 3995
+B | FY10 margin 18.90%; PV explicit -684.3; PV terminal 1295.7; Y11 NOPAT 465.3; NI 296.7; net invest 97.8; borrowing 43.0; owner 241.9
+C | Annual rows P1–P10 with cash NI / net debt issued / FCFE / closing group debt
+1109 / -233 / 170 / 6097
+806 / 288 / 451 / 6416
+-22 / 63 / -99 / 6482
+974 / 241 / 666 / 6723
+1555 / 57 / 927 / 6778
+1730 / -3 / 1150 / 6772
+1826 / -4 / 1293 / 6764
+1565 / -3 / 1083 / 6758
+1725 / -4 / 1248 / 6750
+1788 / -4 / 1297 / 6742
+C | FY10 margin 36.84%; PV explicit 4454.5; PV terminal 8461.1; Y11 NOPAT 2128.7; NI 1830.4; net invest 447.2; borrowing 196.5; owner 1579.7
+D | Annual rows P1–P10 with cash NI / net debt issued / FCFE / closing group debt
+919 / -247 / 193 / 6088
+278 / 120 / 136 / 6239
+-449 / -64 / -547 / 6179
+511 / 172 / 292 / 6350
+954 / 215 / 681 / 6562
+1111 / 211 / 842 / 6770
+1247 / 6 / 793 / 6772
+1044 / -4 / 699 / 6764
+1204 / -5 / 922 / 6755
+1260 / -5 / 1026 / 6746
+D | FY10 margin 30.39%; PV explicit 2572.4; PV terminal 5914.9; Y11 NOPAT 1590.0; NI 1291.6; net invest 334.0; borrowing 146.8; owner 1104.3
+E | Annual rows P1–P10 with cash NI / net debt issued / FCFE / closing group debt
+930 / -250 / 209 / 6094
+280 / 58 / 141 / 6152
+-443 / -342 / -727 / 5749
+451 / 84 / 209 / 5771
+816 / 172 / 596 / 5935
+860 / 129 / 695 / 6056
+887 / 112 / 744 / 6158
+677 / 106 / 542 / 6255
+751 / 101 / 622 / 6346
+768 / 43 / 552 / 6379
+E | FY10 margin 28.89%; PV explicit 1833.9; PV terminal 3536.1; Y11 NOPAT 1075.4; NI 786.8; net invest 225.9; borrowing 99.3; owner 660.2
+F | Annual rows P1–P10 with cash NI / net debt issued / FCFE / closing group debt
+878 / -96 / 53 / 6248
+170 / 81 / -2 / 6329
+-497 / -1157 / -1706 / 5115
+375 / 304 / -13 / 5416
+727 / 314 / 326 / 5725
+671 / 156 / 472 / 5876
+644 / 129 / 479 / 5999
+428 / 103 / 297 / 6097
+464 / 95 / 342 / 6186
+474 / 110 / 333 / 6290
+F | FY10 margin 25.37%; PV explicit -98.3; PV terminal 2108.3; Y11 NOPAT 763.8; NI 483.6; net invest 160.5; borrowing 70.5; owner 393.6
+Unrounded weighted from printed prices 48.9259; final 48.93; probabilities 1.00
+[
+  {"name": "Shale Replacement", "probability": 0.45, "fair_value": 50.63},
+  {"name": "Abundant Supply", "probability": 0.20, "fair_value": 4.94},
+  {"name": "Scarce Barrels", "probability": 0.15, "fair_value": 104.30},
+  {"name": "Woodford Repeatability", "probability": 0.10, "fair_value": 68.54},
+  {"name": "Network Bypass", "probability": 0.05, "fair_value": 43.37},
+  {"name": "Permit Bottleneck", "probability": 0.03, "fair_value": 16.23},
+  {"name": "Credit Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,2 @@
+﻿# TFIN market return, set before retrieving the closing quote
+The market rate is 11.0%, rounded to the nearest half percent. As a reference for the company's continuing financing economics, use the midpoint of the modeled 6.0% to 7.0% parent borrowing cost. Add a judgmental 4.5 percentage points for the common claim's residual exposure to recurring swings in loan spreads, net credit costs and permitted cash upstream from TBK Bank. The estimate conditions on continued operations and does not add a premium for any of the outcome events.

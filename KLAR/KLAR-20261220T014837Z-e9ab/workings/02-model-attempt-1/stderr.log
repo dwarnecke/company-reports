@@ -1,0 +1,5 @@
+2026-12-20T02:25:31.154621Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261220T014837Z-e9ab\workings\02-model-dcf.ps1:
+$PeakCapexStart = 0.013
+$LongDandA = 0.017
+2026-12-20T02:31:10.756852Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261220T014837Z-e9ab\workings\02-model-dcf.ps1:
+$BaseOpex = @(490, 415, 190, 299)

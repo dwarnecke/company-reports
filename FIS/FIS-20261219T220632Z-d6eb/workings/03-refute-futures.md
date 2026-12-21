@@ -1,0 +1,11 @@
+# Future stories registered December 19, 2026, before evidence searches
+
+| Angle | Story from December 2036 | Evidence that would distinguish it |
+|---|---|---|
+| Trend | FIS has a larger recurring book as banking and capital-markets technology keeps growing, but conversions take longer and license revenue shrinks. Cost savings mostly pay for newer and older systems operating side by side. | Recurring cohort growth, live conversions, multiyear renewals, operating cost and transition cash. |
+| Downside | A reconciliation failure prompts multiple bank exits during the refinancing wall, and creditors take control after a cash shortfall. | Outages leading to contract exits, regulatory remedies, credit availability, maturities, leverage and recovery precedents. |
+| Attacker | A core-agnostic rival sells deposits, digital accounts and issuing as interoperable services. Banks buy these before replacing an FIS ledger and extract lower incumbent prices. | Paid migrations, customer announcements, production dates, incumbent fees and existing volumes lost. |
+| Break | A supplier or settlement sponsor restricts FIS's access to a critical service, or a major issuing customer internalizes it. FIS can continue with some workloads while it absorbs the cost of replacement and smaller scale. | Disclosed concentration, transfer and exit rights, network or cloud dependencies, renewal and transaction evidence. |
+| Upside | Large banks take multiple FIS products in production. FIS handles more accounts and trades with similar staffed and computing capacity, and savings survive client rebids. | Implementations, new workloads, achieved recurring sales and incremental direct costs. |
+| Other | Real-time and tokenized deposits make banks buy a new settlement layer, or cheap remediation eliminates the cost of replacing ledgers. FIS becomes an orchestration supplier or loses the renewal economics. | Production transaction volumes, commercial terms, who earns the fees, and professionally supervised replacement evidence. |
+| Other | A large financial-infrastructure buyer or activist forces separation of Capital Markets from Banking. Transferable contracts preserve enterprise earnings while the seller pays tax and stranded central costs. | Binding proposals, credible regulatory pathway, comparable realized proceeds and separable expenses. |

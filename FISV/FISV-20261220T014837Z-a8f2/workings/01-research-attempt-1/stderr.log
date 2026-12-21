@@ -1,0 +1,2 @@
+2026-12-20T02:04:41.429419Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FISV\FISV-20261220T014837Z-a8f2\workings\01-research-company.md:
+| Covenants | |

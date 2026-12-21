@@ -1,0 +1,11 @@
+﻿[
+  {"name": "Enterprise Cloud Migration", "probability": 0.25, "fair_value": 419.75},
+  {"name": "Paid Agent Workflows", "probability": 0.20, "fair_value": 639.88},
+  {"name": "AI Capacity Glut", "probability": 0.15, "fair_value": 229.58},
+  {"name": "Forced Licensing Parity", "probability": 0.10, "fair_value": 224.04},
+  {"name": "Lab Credit Break", "probability": 0.07, "fair_value": 358.99},
+  {"name": "Agent Platform Bypass", "probability": 0.07, "fair_value": 178.55},
+  {"name": "Power Connection Delays", "probability": 0.05, "fair_value": 359.13},
+  {"name": "Accelerator Replacement Burden", "probability": 0.10, "fair_value": 308.76},
+  {"name": "Corporate Debt Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

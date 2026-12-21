@@ -1,0 +1,7 @@
+# Moats
+
+| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability |
+|---|---|---|---|---|---|---|
+| M1 Delaware core blocks | E&P | Scarce resources and know-how, physical acreage | Repeatable oil-rich, long lateral drilling and lower connections and capital per recovered barrel on the better tracts | Existing exclusive lease/mineral ownership, contiguity and stacked geology. Competitors can buy neighboring or comparable blocks at market, but cannot take the same hydrocarbons while Matador holds title. | Tier exhaustion, interference, lease loss or permit impairment. Local peers already match unit cash operating costs and repeatability is uncertain. | Time-boxed, presume runoff of today's advantage before the end of 2036 |
+| M2 Legacy dedicated gathering | Midstream | Customer captivity | Firm local flows, fee and utilization protection on dedicated tracts with minimums under the parent contracts | Connected systems and 15-year fixed-fee dedications from 2017 and 2019 limit competing access while enforceable | Approximate 2032/2034 contract anniversaries, renegotiation, counterparty distress or lower non-guaranteed flows | Time-boxed |
+| M3 Pronto dedication | Midstream | Customer captivity | Protected throughput on relevant Ranger/Antelope Ridge acreage | 15-year dedication beginning in 2024 and installed network restrict third-party diversion | Around 2039, or contract termination/credit failure. Fee transfers from Matador to San Mateo partly benefit Five Point. | Structural through period 10 |

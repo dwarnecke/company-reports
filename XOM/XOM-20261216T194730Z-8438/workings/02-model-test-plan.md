@@ -1,0 +1,20 @@
+# Pre-search key assumption test plan
+
+Recorded before the second-pass evidence search. Initial ranges draw on the research sources and filed units. A range is the size of one common perturbation even where states have different underlying anchors.
+
+| Input | Initial value and evidence range | Would raise it | Would lower it |
+|---|---|---|---|
+| Long-run Brent levels | $72 modal, ±$7 from $65–79 given modern $66 WTI replacement hurdle and uncertain quality/basis. Paired constant real perturbation across clearing states | Higher hurdle on newly sanctioned competitive capacity or depleted core inventory, downside demand bias | New FIDs with lower full-cycle break-evens, spare capacity made available or lower end-market demand |
+| Net upstream volumes by P5–10 | A approx. 5.5–5.6 million boe/d, shift −0.45 to +0.40 million boe/d on all paths separately from oil price | Independently verified offshore and LNG rampup, greater commercial inventory and faster in-fill | Project slippage, entitlement leakage, congestion or field declines |
+| Refining gross crack per run barrel | $19 normal before cash conversion and marketing earnings, $15–23 evidence range | Closure of swing plants, sustained diesel premium and ability to hold throughput | New low-cost refining capacity, worsening refinery cash cost, occupancy and smaller distillate spreads |
+| Upstream field cash cost | $11.30 per boe, $9.60–13.60 across audited and comparison cost evidence | Deeper, less productive wells and worsening service or logistics costs | Verified cheaper completed wells and rising low-cost offshore share |
+| Growth development dollars per annual boe | $12.90 base coefficient, $10.9–15.4 before timing and project supplements | Evidence more capital per replacement barrel after adjusting for affiliate definition and decline | Sanctioned project unit capex and exploitation of existing installed platforms |
+| End-cycle tax | 27–31% by state, common adjustment −3 to +4 pts based on recent cash rates, ETR and mix | Higher statutory and cash rates in marginal projects, expiring loss pools | Durable cash tax credits and larger share of tax-advantaged barrels |
+| Long-term nominal growth | 2%, range 1–2.75%; steady prices, mostly mature volume, Fed anchor, rising nominal product mix in some segments | A reinvestible late-period portfolio with reliable net capacity additions | Oil and chemical end-market contraction or weaker long-term inflation |
+| Return on new capital with M1 | 11.6%, 10.7–13.0% benchmark range only for A/B/C/E | High, independently evidenced incremental Guyana returns and meaningful remaining pipeline | Contracts/recovery profile reduce the retained post-P10 economics or lower future-project returns |
+| Gas and LNG effective price | $4.40 central, $3.70–5.40 average before state basis/cycle, USD per Mcf | Long contracts at premium, bottlenecks or high Henry Hub feedgas prices passed through | More spot exposure and sanctioned LNG competition combined with stranded associated gas |
+| Chemicals revenue spread | $0 adjustment, −$65 to +$55 per tonne from capacity-driven lows to historical normalization | Realized polymer price improvement without equivalent feed inflation | Excess capacity, feedstock penalties or lower value mix |
+| Working capital | 2.7% of sales, 1.8–3.7% before ownership proxy | Inventory or customer credit days rise | Improved netting/supply or shrinkage of inventory intensity |
+| Guyana incremental annual fiscal cost in D | $2bn real, $1–4bn in addition to independently modeled lower entitlement volume | Fiscal documents imply larger resource rent transfer | Bound scope and improved arbitration/remediation |
+| Specialty product real mix improvement | 1.2% annually, 0–1.8% | Durable sales mix shift with customer/contract evidence | Premium compression or substitution |
+| Minimum unrestricted cash | $6bn, $4.5–8bn plus $1bn separate trapped-cash judgment | Evidence of restricted/geographically unavailable balances or peak margin needs | More fungible affiliate distributions and demonstrated efficient cash sweeps |

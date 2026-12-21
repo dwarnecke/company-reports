@@ -1,0 +1,7 @@
+[
+  {"name": "Trapped Ion Scale", "probability": 0.20, "fair_value": 7.13},
+  {"name": "Open Supplier Market", "probability": 0.20, "fair_value": 6.23},
+  {"name": "Research Plateau", "probability": 0.30, "fair_value": 6.04},
+  {"name": "Rival Stack Wins", "probability": 0.25, "fair_value": 5.95},
+  {"name": "Forced Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

@@ -1,0 +1,8 @@
+[
+  {"name": "Dual Launch", "probability": 0.35, "fair_value": 39.93},
+  {"name": "Cardiac Setback", "probability": 0.25, "fair_value": 7.96},
+  {"name": "Restricted Access", "probability": 0.15, "fair_value": 5.01},
+  {"name": "ATTR Rescue", "probability": 0.10, "fair_value": 16.87},
+  {"name": "Rights Disruption", "probability": 0.05, "fair_value": 4.14},
+  {"name": "Distressed Winddown", "probability": 0.10, "fair_value": 0.00}
+]

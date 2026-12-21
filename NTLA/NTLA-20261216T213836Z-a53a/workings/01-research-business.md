@@ -1,0 +1,7 @@
+# Business and market
+One reportable segment. Lonvo-z in HAE is wholly owned. Nex-z in ATTR is led by Intellia and Regeneron shares about 25% of worldwide development costs and commercial profit. Treatment demand runs through specialist centers and payer approval. Contract manufacturers, component suppliers, research organizations and investigators are operating dependencies. No product sales or approved-product unit economics. HAELO published phase 3 80 randomized, 0.26 vs 2.10 monthly attacks and 62% vs 11% attack- and prophylaxis-free. FDA priority action date 2027-03-10. ACAAI follow-up up to four years is small and substantially uncontrolled. MAGNITUDE is a CV mortality/events study and has prior severe liver injury and clinical holds, since lifted with monitoring. MAGNITUDE-2 is a separate neuropathy indication and completed recruitment. The clinically close substitutes, reimbursement and finite prevalent pool matter more than broad biotech funding cycles. Sources SEC Sep 2026 10-Q Notes 7 and 15 and MD&A, Intellia Sep 8 Form 8-K, Cohn et al NEJM, November ACAAI update and MAGNITUDE-2 enrollment release. Retrieved 2026-12-16.
+
+| Segment | What it sells and how it earns | FY25 revenue $m | FY24 revenue $m | FY25 operating income $m |
+|---|---|---:|---:|---:|
+| Gene-editing therapies | Development services, cost shares and contract milestones today, then indication-specific products or licensing | 67.671 | 57.877 | -440.990 |
+| Unallocated costs | Corporate G&A stays inside the sole segment | — | — | — |

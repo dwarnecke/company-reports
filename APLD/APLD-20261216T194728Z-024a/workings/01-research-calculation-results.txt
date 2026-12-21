@@ -1,0 +1,146 @@
+Known-value check passed. USD 100 grows to USD 121 at 10% over two years.
+
+Line                                             TTM     FY26     FY25     FY24    Aug26   Aug25
+----                                             ---     ----     ----     ----    -----   -----
+Revenue                                      872.252  611.311  228.569  165.575  341.875  80.934
+Operating income                            -289.079 -236.462  -72.175  -98.338  -62.379  -9.762
+Net income, consolidated                    -351.468 -184.339 -231.065 -149.671 -184.055 -16.926
+Net income, common holders                  -468.843 -250.263  -233.68 -149.274 -237.082 -18.502
+D&A, cash-flow line                          105.147   67.387   97.945    79.36   41.912   4.152
+SBC, cash-flow line                          271.169  220.135   22.704   17.362   66.499  15.465
+Cash capex and other assets                 4690.549 2865.765  681.603  141.809 2074.698 249.914
+Operating cash flow                          235.137   89.685 -115.402   13.794   63.921 -81.531
+Finance lease prepayments                          0        0    6.178   50.089        0       0
+Loans to related parties                      58.632   58.632        0        0        0       0
+Investment purchases                          25.181       17    4.873    0.391    8.181       0
+HPC rent and other rental revenue            193.822  114.702        0        0    79.12       0
+HPC base rental revenue                      165.611   99.811        0        0     65.8       0
+HPC services revenue                         427.824  270.602        0        0  183.518  26.296
+Bitcoin hosting revenue                      154.237  154.403  144.193  136.618   37.755  37.921
+ChronoScale revenue                           96.368   71.604   84.376   28.957   41.482  16.718
+Operating working-capital investment, broad -141.353    7.529  149.381   -6.068  -52.185  96.697
+
+
+
+
+ContractMW                         : 1560
+YetToDeliverMW                     : 1285
+InvestmentGradeMWPct               : 74.358974358974358974358974359
+ContractBaseTermBillion            : 41.13
+TermAverageRentBillion             : 2.682000
+RentPerMWMillion                   : 1.719231
+ImpliedSiteCostPerMWMillion        : 0.2448717948717948717948717949
+NoiYieldOnCapexLow                 : 11.341222879684418145956607495
+NoiYieldOnCapexHigh                : 13.403263403263403263403263403
+LiveMW                             : 275
+CurrentMarketSharePct              : 0.239130434782608695652173913
+Period10MarketGW                   : 354.312200
+HistoricalConsolidatedCagrPct      : 92.14705103076994419097900390
+HistoricalCoreCagrPct              : 98.75820404849946498870849610
+HistoricalFY26GrowthPct            : 167.45140417116931867401091137
+HistoricalFY25GrowthPct            : 38.045598671296995319341688060
+HpcFitOutGrossMarginPct            : 4.6027006452280470949956023976
+UnallocatedFY26LossMillion         : 286.883
+CensusProxy2003DeclinePct          : -1.3422070196311719214753123100
+LegacyFy26RevenuePerMWMillion      : 0.5398706293706293706293706294
+LegacyFy26DirectCostPerMWMillion   : 0.3600699300699300699300699301
+LegacyFy26DirectProfitPerMWMillion : 0.1798006993006993006993006993
+
+
+
+
+
+Id                           : A
+P5Revenue                    : 4.15
+P10Revenue                   : 5.4
+P5CagrPct                    : 36.6
+P10CagrPct                   : 20.0
+P5ToP10CagrPct               : 5.4
+P5CoreCagrPct                : 33.2
+P10CoreCagrPct               : 19.0
+P5RecurringComparisonCagrPct : 56.3
+P10SharePct                  : 0.66
+
+
+
+
+
+Id                           : B
+P5Revenue                    : 5.65
+P10Revenue                   : 9.55
+P5CagrPct                    : 45.3
+P10CagrPct                   : 27.0
+P5ToP10CagrPct               : 11.1
+P5CoreCagrPct                : 43.7
+P10CoreCagrPct               : 27.1
+P5RecurringComparisonCagrPct : 68.7
+P10SharePct                  : 1.27
+
+
+
+
+
+Id                           : C
+P5Revenue                    : 3.55
+P10Revenue                   : 3.75
+P5CagrPct                    : 32.4
+P10CagrPct                   : 15.7
+P5ToP10CagrPct               : 1.1
+P5CoreCagrPct                : 27.8
+P10CoreCagrPct               : 13.5
+P5RecurringComparisonCagrPct : 50.1
+P10SharePct                  : 0.44
+
+
+
+
+
+Id                           : D
+P5Revenue                    : 3.15
+P10Revenue                   : 3.95
+P5CagrPct                    : 29.3
+P10CagrPct                   : 16.3
+P5ToP10CagrPct               : 4.6
+P5CoreCagrPct                : 23.7
+P10CoreCagrPct               : 14.3
+P5RecurringComparisonCagrPct : 45.2
+P10SharePct                  : 0.47
+
+
+
+
+
+Id                           : F
+P5Revenue                    : 3.5
+P10Revenue                   : 4.85
+P5CagrPct                    : 32.0
+P10CagrPct                   : 18.7
+P5ToP10CagrPct               : 6.7
+P5CoreCagrPct                : 27.4
+P10CoreCagrPct               : 17.4
+P5RecurringComparisonCagrPct : 49.5
+P10SharePct                  : 0.58
+
+
+
+
+
+UndrawnCommittedCreditMillion          : 106.61
+QuarterDebtPlusNewIssueMillion         : 8210.605
+NewIssueProceedsBeforeFeesMillion      : 1423.58823
+NewIssueAnnualCouponMillion            : 126.565
+NewIssueGrossProceedsLessEscrowMillion : 434.58823
+QuarterEbitToExpense                   : -0.8061072845457012522130183632
+QuarterEbitToExpensePlusCapitalized    : -0.5516213754498907881821317086
+AwardAndGrossWarrantShareCount         : 345729808
+GrossIfConvertedAndExercisedShares     : 394129808
+EndFY24BasicShares                     : 139051142
+FY25BuybackAverageDollars              : 7.3600465151558203709048263936
+CashOutsideTopCo2Million               : 40.537
+LegacyPlusHpcBaseRentTTMMillion        : 319.848
+CoreReportedTTMMillion                 : 775.884
+ProbabilitySum                         : 1.00
+
+
+
+

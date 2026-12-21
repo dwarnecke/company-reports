@@ -1,0 +1,11 @@
+﻿# WERN refute | independent findings frozen before outside views
+
+- F1. Calculation error. Acquired intangible amortization was charged to net fleet rather than to other net operating assets. Reclassify in A–D with zero cash-flow or equity effect (Q3 2026 10-Q Note 5). Row-by-row rechecked.
+- F2. Assumption. Retain B conversions and operating margins. Remove the 11% above-hurdle perpetual incremental return. Integrated-customer switching friction is real, but competitor retention and long cost-plus contracts, Werner's normalized peak funding return and FirstFleet economics do not establish that new post-P10 investment escapes bidding. B R becomes 9.46%. $38.18 to $37.19; weighted $19.52 to $19.32. Same probabilities.
+- F3. Calculation error. B's described 5.3% P4–P10 mean differs from the annual schedule average. Correct narrative to 5.57% simple, about 5.6% revenue weighted. No cash-flow effect.
+- F4. Assumption. New Kodiak IKEA service proves the first driver-out trunk lane; it does not establish network-scale bargaining, so leave D probability and calendar.
+- F5. Assumption. The Montgomery decision confirms a negligent-selection path for brokerage liability. Include the mechanism under E where it exhausts credit and under normal claims risk otherwise. No issuer-specific booked claim or insurance price found to move probability or recurring cost.
+- F6. Assumption. Present receivables facility caps funding at $375m, with prior proposed accordion to $400m at lender acceptance and March 2028 termination. Later modeled scale is expressly an assumed renewal; do not infer denial or grant from today's contract. Keep because contract changes with new eligible assets and the unsecured facility is an available mix.
+- F7. Assumption. Electric depot terms and control acquisition reviewed. No evidence of Werner-specific adverse concession, committed deal or lender deterioration. No additional cause beyond equipment costs, conversion, displacement or the existing failure trigger.
+- F8. Assumption. P10 normalized margins depend on post-exit and post-displacement sizes and efficiency. Repeating one earlier peak would amplify value; averaging every early year would mix incompatible deployed fleets. No evidenced alternative steady-state margin. Publish the pre-fade diagnostics.
+

@@ -1,0 +1,8 @@
+[
+  {"name": "Franchise Repair", "probability": 0.45, "fair_value": 93.12},
+  {"name": "Platform Wins", "probability": 0.20, "fair_value": 139.93},
+  {"name": "Merchant Unbundling", "probability": 0.20, "fair_value": 59.03},
+  {"name": "Core Displacement", "probability": 0.08, "fair_value": 58.12},
+  {"name": "Rail Bypass", "probability": 0.05, "fair_value": 48.91},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

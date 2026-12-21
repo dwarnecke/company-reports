@@ -1,0 +1,7 @@
+[
+  {"name": "Marketplace compounds", "probability": 0.50, "fair_value": 2384.11},
+  {"name": "Deposit-funded scale", "probability": 0.20, "fair_value": 2863.99},
+  {"name": "Marketplace fragments", "probability": 0.15, "fair_value": 1124.41},
+  {"name": "Credit retrenches", "probability": 0.10, "fair_value": 2090.38},
+  {"name": "Funding crisis", "probability": 0.05, "fair_value": 0.00}
+]

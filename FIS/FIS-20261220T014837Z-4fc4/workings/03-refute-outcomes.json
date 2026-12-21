@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Managed Renewal", "probability": 0.50, "fair_value": 67.05},
+  {"name": "Integrated Adoption", "probability": 0.20, "fair_value": 93.87},
+  {"name": "Portable Workflows", "probability": 0.15, "fair_value": 33.45},
+  {"name": "Card Rail Substitution", "probability": 0.08, "fair_value": 49.79},
+  {"name": "Integration Reset", "probability": 0.05, "fair_value": 53.46},
+  {"name": "Credit Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

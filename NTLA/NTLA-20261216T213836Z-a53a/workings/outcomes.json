@@ -1,0 +1,10 @@
+[
+  {"name": "HAE Franchise", "probability": 0.35, "fair_value": 5.59},
+  {"name": "Dual Franchise", "probability": 0.30, "fair_value": 17.38},
+  {"name": "Neuropathy Addition", "probability": 0.10, "fair_value": 5.37},
+  {"name": "Licensed Niche", "probability": 0.06, "fair_value": 0.26},
+  {"name": "ATTR Rescue", "probability": 0.08, "fair_value": 5.43},
+  {"name": "Funding Failure", "probability": 0.06, "fair_value": 0.00},
+  {"name": "Neuropathy Refocus", "probability": 0.03, "fair_value": 1.16},
+  {"name": "Patent Blockade", "probability": 0.02, "fair_value": 0.19}
+]

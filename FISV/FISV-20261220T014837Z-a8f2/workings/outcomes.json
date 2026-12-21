@@ -1,0 +1,11 @@
+[
+  {"name": "Installed Base Stabilizes", "probability": 0.30, "fair_value": 91.73},
+  {"name": "Integrated Commerce Wins", "probability": 0.20, "fair_value": 126.25},
+  {"name": "Merchant Channels Defect", "probability": 0.15, "fair_value": 54.93},
+  {"name": "Core Migration Losses", "probability": 0.15, "fair_value": 51.86},
+  {"name": "Alternative Rails Win", "probability": 0.05, "fair_value": 61.93},
+  {"name": "Enforcement Remediation", "probability": 0.03, "fair_value": 60.35},
+  {"name": "Service Trust Breaks", "probability": 0.05, "fair_value": 49.97},
+  {"name": "Debit Network Sale", "probability": 0.05, "fair_value": 92.10},
+  {"name": "Creditor Led Workout", "probability": 0.02, "fair_value": 0.00}
+]

@@ -1,0 +1,18 @@
+# Ten-year pre-mortem, written before this part's searches
+
+| Story | What had to fail in the model |
+|---|---|
+| Low: silicon benchmarks improve, but replacing a production fleet costs just as much after memory, networking, power, useful-life shortening and workload complexity. Discounting then passes lower token cost to buyers. | Aggregate productive replacement cost falls independently of yield and raises cash generation for twenty years. |
+| Low: technical price declines support explosive demand, but almost all value flows to labs or customer labor budgets. Azure fills equipment with low-return usage. | Demand volumes, pricing, utilization and contribution move together favorably enough to earn the modeled margin. |
+| Low: financing or policy failure at a major lab stops collections. Long leases and committed component finance then erode liquidity and trigger repricing by creditors before servers can be reused. | Cash conversion of lab commitments and availability of alternate tenants. The strategic minority stake holds its marked value. |
+| Low: neutral enterprise agents choose applications and models, eliminating seat premiums while interoperability orders make data and license switching cheaper. | Interface control and access-management friction are durable, and platform substitution and mandatory portability impact distinct incremental cash flows. |
+| Low: a grid operator bars new firm load or demands more generation, delaying delivery while lease payments start and GPUs sit unproductive. | Operating cost, PP&E delivery and contract delivery dates adapt together. |
+| Low: regulated buyers move permanently to jurisdictions with local control, while trade restrictions split the fleet. Incumbent distribution cannot prevent home-grown providers from winning. | Sovereign demand provides addressable growth without a much larger fixed-cost or share penalty. |
+| Low: a material tax or security settlement arrives amid weaker bookings and absorbs more cash than the reserve-based forecast. | Disclosed reserves and forecast payments cover the cash tail. |
+| High: lower cost per completed task unlocks repeat automation across large labor budgets, and Microsoft charges for completion, security and hosting. | Paid agent demand grows only through the volume and ARPU assumed in the adoption case. |
+| High: mostly mature CPU and inference workloads downshift to more efficient silicon and software, making fleet replenishment substantially cheaper without a corresponding price collapse. | Benefit from compute efficiency is modest and fades as the fleet matures. |
+| High: customers finance or supply high-cost hardware and pay for committed capacity up front, enabling profitable growth with less Microsoft balance-sheet capital. | Microsoft pays for capacity under a fixed gross-intensity schedule with only a gradual reduction in supplier financing needs. |
+| High: mainstream IT buyers migrate because regulated sovereign deployment and multiple models can be offered in one product, while incumbent licenses preserve a defensible acquisition channel. | Sovereign clouds are primarily duplicate capacity and standard migration contributes the rest. |
+| High: the lab stake realizes through a transferable flotation or sale without a big discount, while commercial commitments pay as written. | Minority economics, taxes, rights and illiquidity reduce expected realizations by the applied haircut. |
+
+Primary tests, in order: fleet replacement and pricing, major contractual and funding exposure, commercial adoption and switching, regulatory and physical supply. Then independently rebuild the valuation. Compare outside opinions only after recording independent findings.

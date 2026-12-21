@@ -1,0 +1,8 @@
+[
+  {"name": "Embedded Claude", "probability": 0.35, "fair_value": 34.55},
+  {"name": "Portable Models", "probability": 0.25, "fair_value": 13.44},
+  {"name": "Autonomous Work", "probability": 0.20, "fair_value": 68.47},
+  {"name": "Supplier Squeeze", "probability": 0.10, "fair_value": 13.27},
+  {"name": "Restricted Frontier", "probability": 0.06, "fair_value": 14.18},
+  {"name": "Contract Restructuring", "probability": 0.04, "fair_value": 0.00}
+]

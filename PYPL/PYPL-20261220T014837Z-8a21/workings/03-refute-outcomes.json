@@ -1,0 +1,10 @@
+﻿[
+  {"name": "Processing Led Growth", "probability": 0.30, "fair_value": 109.57},
+  {"name": "Checkout Share Recovery", "probability": 0.20, "fair_value": 148.92},
+  {"name": "Venmo Commerce Flywheel", "probability": 0.15, "fair_value": 119.50},
+  {"name": "Wallet Default Loss", "probability": 0.15, "fair_value": 64.10},
+  {"name": "Bank Network Substitution", "probability": 0.05, "fair_value": 99.53},
+  {"name": "Mandated Wallet Repricing", "probability": 0.09, "fair_value": 66.85},
+  {"name": "Settlement Funding Failure", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Commerce Media Scale", "probability": 0.05, "fair_value": 114.80}
+]

@@ -1,0 +1,12 @@
+# Evidence tests written before the key-assumption search
+
+The model screens each parameter independently at its stated bounds, keeping the research outcomes and their probabilities intact. The evidence sought below can change the middle case, the bounds, or neither.
+
+| Assumption | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|
+| Net DaaS fee per paid mile | Signed contracts with disclosed per-mile minimums or recurring revenues and paired paid miles. Independently itemized customer savings after incremental truck, support and insurance costs. | A comparable lower price on the same service, OEM revenue sharing borne by Aurora, servicing obligations worth more than assumed, or evidence of customer economics that leave an inadequate budget. |
+| DaaS variable cash cost per paid mile | Higher demonstrated staffing or field intervention ratios, higher actual maintenance or insurance losses, or contractual transfer of substantial costs to the driver vendor. | Measured portfolio-level intervention rates and insurance experience during paid service, lower supplier cost at comparable capabilities, or documented transfer of maintenance obligations to fleet owners. |
+| Active customer trucks | Irrevocable purchase and take-or-pay commitments, homologated products with funded lines and hardware allocated, rapid actual fulfilled deliveries. | Cancellable expressions of interest, documented concentration, delivery or qualification shortages, smaller repeat orders or production shortfalls. |
+| Paid miles per active customer truck | Multi-season active-fleet dispatch or billed-mile data with an explicit average denominator, strong end-to-end utilization after deadhead. | Data including inactive vehicles and downtime, seasonal restrictions, low dispatch fill, weather and maintenance evidence or minimums short of the base. |
+| Shared R&D, SG&A and stock compensation | Actual spending for new operating domains or safety updates at scale, new required staff, persistent expensive engineering in comparable fleets. | A disclosed mature engineering and administrative operating budget, repeat use across routes and additional platforms, actual reductions consistent with sustained deployment. |
+| Stable nominal growth | Long-term official or carrier data showing higher durable real combination-truck freight output with a lasting, sustainable fee or mix uplift. | Freight modes or productivity absorbing demand, structurally lower mileage, competitive price erosion or persistent below-trend nominal long-haul activity. |

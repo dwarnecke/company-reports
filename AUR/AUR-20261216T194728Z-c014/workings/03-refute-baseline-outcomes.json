@@ -1,0 +1,22 @@
+﻿[
+    {
+        "name":  "Differentiated Driver",
+        "probability":  0.30,
+        "fair_value":  7.64
+    },
+    {
+        "name":  "Competitive Drivers",
+        "probability":  0.35,
+        "fair_value":  1.06
+    },
+    {
+        "name":  "Regional Corridors",
+        "probability":  0.20,
+        "fair_value":  0.52
+    },
+    {
+        "name":  "Capital Exhaustion",
+        "probability":  0.15,
+        "fair_value":  0
+    }
+]

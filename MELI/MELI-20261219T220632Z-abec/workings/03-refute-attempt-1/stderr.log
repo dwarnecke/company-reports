@@ -1,0 +1,4 @@
+2026-12-19T23:03:30.838759Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MELI\MELI-20261219T220632Z-abec\workings\03-refute-recompute.ps1:
+param([switch]$Export, [switch]$LegacyOnly)
+2026-12-19T23:09:12.806561Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\MELI\MELI-20261219T220632Z-abec\workings\03-refute-recompute.ps1:
+param([switch]$Export, [switch]$LegacyOnly, [switch]$ShowDifferences)

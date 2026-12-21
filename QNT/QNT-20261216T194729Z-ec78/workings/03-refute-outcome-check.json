@@ -1,0 +1,7 @@
+﻿[
+  {"name": "Trapped-Ion Lead", "probability": 0.20, "fair_value": 6.88},
+  {"name": "Competitive Utility", "probability": 0.25, "fair_value": 3.85},
+  {"name": "Research Franchise", "probability": 0.30, "fair_value": 2.51},
+  {"name": "Rival Displacement", "probability": 0.20, "fair_value": 3.40},
+  {"name": "Orderly Winddown", "probability": 0.05, "fair_value": 1.05}
+]

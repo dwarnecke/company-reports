@@ -1,0 +1,8 @@
+[
+  {"name": "Melanoma Franchise", "probability": 0.40, "fair_value": 19.39},
+  {"name": "Oncology Expansion", "probability": 0.30, "fair_value": 24.73},
+  {"name": "Vaccine Specialist", "probability": 0.15, "fair_value": 22.47},
+  {"name": "Access Fracture", "probability": 0.07, "fair_value": 18.38},
+  {"name": "Metabolic Franchise", "probability": 0.05, "fair_value": 16.67},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

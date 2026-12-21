@@ -1,0 +1,114 @@
+﻿[
+  {
+    "key": "g",
+    "low": 0.02,
+    "high": 0.039,
+    "scope": "A B C",
+    "test": "Lower if average real share/volume plateaus or realized prices trail inflation. Raise if durable nominal spend and paid workflows compound near long-run nominal output."
+  },
+  {
+    "key": "terminalDeliveryDelta",
+    "low": -0.02,
+    "high": 0.037,
+    "scope": "A B C",
+    "test": "Lower on falling per-output model prices and disciplined generation. Raise on video, repeated generation, vendor tolls, and capacity commitments."
+  },
+  {
+    "key": "creativeSeatShift",
+    "low": -0.025,
+    "high": 0.017,
+    "scope": "A B C",
+    "test": "Lower if teams eliminate paid named users or migrate files and approval work. Raise if enterprise seats expand and incumbent tooling remains required for approval and handoff."
+  },
+  {
+    "key": "enterpriseUsageScale",
+    "low": 0.53,
+    "high": 1.65,
+    "scope": "A B C",
+    "test": "Lower if pilots and bundled features rarely lead to paid recurring volume. Raise on recurring contract payments or verified expanding paid enterprise usage."
+  },
+  {
+    "key": "terminalSalesDelta",
+    "low": -0.035,
+    "high": 0.045,
+    "scope": "A B C",
+    "test": "Lower if paid conversion, renewal, and direct channels let mature sales spend grow slower than revenue. Raise if the company needs persistent acquisition spend or partner commissions."
+  },
+  {
+    "key": "meterCost",
+    "low": 0.24,
+    "high": 0.78,
+    "scope": "A B C",
+    "test": "Lower if the cost per paid dollar falls with routing and smaller models. Raise if expensive video reruns or unfunded bundled credits increase delivery cost."
+  },
+  {
+    "key": "RMoat",
+    "low": 0.105,
+    "high": 0.235,
+    "scope": "A B",
+    "test": "Lower if replacement and rising capital intensity erode incremental returns. Raise if a scaled, durable peer earns large returns with economic R&D capital."
+  },
+  {
+    "key": "taxShift",
+    "low": -0.028,
+    "high": 0.035,
+    "scope": "A B C",
+    "test": "Lower with reproducible foreign mix/credits. Raise with shrinking incentives, tax minimums or effective cash leakage."
+  },
+  {
+    "key": "otherInvestScale",
+    "low": 0.45,
+    "high": 2.25,
+    "scope": "A B C",
+    "test": "Lower with one-off acquisitions and low organic capital needs. Raise with repeated funded rights/acquisitions and asset-heavy development."
+  },
+  {
+    "key": "deferredEndShift",
+    "low": -0.06,
+    "high": 0.03,
+    "scope": "A B C",
+    "test": "Lower with monthly or in-arrears billing. Raise with annual prepayments and multiyear upfront enterprise coverage."
+  },
+  {
+    "key": "reserveShift",
+    "low": -0.55,
+    "high": 0.8,
+    "scope": "A B C",
+    "test": "Lower with ready credit and predictable collections. Raise with tighter liquidity and purchase commitments."
+  },
+  {
+    "key": "refinancingShift",
+    "low": -0.01,
+    "high": 0.022,
+    "scope": "A B C",
+    "test": "Lower when A-band refinancing spreads and benchmarks compress. Raise with deterioration in credit and demand for refinancing."
+  },
+  {
+    "key": "opTrainingShift",
+    "low": -0.02,
+    "high": 0.031,
+    "scope": "A B C",
+    "test": "Lower if external models are sufficient and joint training is efficient. Raise if competitive parity requires repeated proprietary model work and many AI specialists."
+  },
+  {
+    "key": "capexScale",
+    "low": 0.68,
+    "high": 1.85,
+    "scope": "A B C",
+    "test": "Lower if cloud suppliers fund infrastructure. Raise with dedicated compute and data infrastructure ownership."
+  },
+  {
+    "key": "meterRenewalShift",
+    "low": -0.16,
+    "high": 0.085,
+    "scope": "A B C",
+    "test": "Lower if generative consumption is low-recurrence and episodic. Raise with durable usage commitments and recurring credit plans."
+  },
+  {
+    "key": "terminalProductivityPriceShift",
+    "low": -0.015,
+    "high": 0.015,
+    "scope": "A B C",
+    "test": "Lower if basic paid tasks migrate into bundled office or free alternatives. Raise if high-assurance document workflows command net upsell."
+  }
+]

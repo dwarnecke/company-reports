@@ -1,0 +1,9 @@
+[
+  {"name": "Dual Franchises", "probability": 0.30, "fair_value": 30.61},
+  {"name": "Neuropathy Adjunct", "probability": 0.15, "fair_value": 9.10},
+  {"name": "HAE Franchise", "probability": 0.25, "fair_value": 6.46},
+  {"name": "Cardiac Pivot", "probability": 0.10, "fair_value": 12.31},
+  {"name": "Neuropathy Specialist", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Rights Constrained", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Capital Wind-down", "probability": 0.10, "fair_value": 0.44}
+]

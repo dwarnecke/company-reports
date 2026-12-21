@@ -1,0 +1,2 @@
+﻿# Market return judgment
+10.5% annually. Rare-disease treatment demand offers some insulation from broad economic activity. Intellia commits research and launch spending well before it receives commercial cash, leaving the equity with above-market exposure to market-wide funding conditions. This judgment reflects that exposure across the operating paths. The probabilities account for company-specific clinical, patent and financing breaks.

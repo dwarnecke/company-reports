@@ -1,0 +1,10 @@
+[
+  {"name": "Search Adapts", "probability": 0.30, "fair_value": 148.78},
+  {"name": "Assistant Bypass", "probability": 0.20, "fair_value": 56.59},
+  {"name": "Distribution Opens", "probability": 0.10, "fair_value": 91.83},
+  {"name": "TPU Platform", "probability": 0.15, "fair_value": 166.24},
+  {"name": "Compute Commoditizes", "probability": 0.10, "fair_value": 140.24},
+  {"name": "Commerce Interface", "probability": 0.10, "fair_value": 177.38},
+  {"name": "Waymo Scales", "probability": 0.04, "fair_value": 152.00},
+  {"name": "Funding Break", "probability": 0.01, "fair_value": 0.00}
+]

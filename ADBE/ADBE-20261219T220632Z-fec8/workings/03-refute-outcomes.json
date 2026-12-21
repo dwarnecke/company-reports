@@ -1,0 +1,8 @@
+[
+  {"name": "Workflow Continuity", "probability": 0.40, "fair_value": 354.35},
+  {"name": "Adobe Orchestration", "probability": 0.20, "fair_value": 515.75},
+  {"name": "Agent Gatekeepers", "probability": 0.15, "fair_value": 225.52},
+  {"name": "Portable Production", "probability": 0.15, "fair_value": 167.31},
+  {"name": "Enterprise Consolidation", "probability": 0.09, "fair_value": 252.16},
+  {"name": "Acquisition Led Default", "probability": 0.01, "fair_value": 0.00}
+]

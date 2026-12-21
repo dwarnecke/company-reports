@@ -1,0 +1,2 @@
+2026-12-16T22:46:55.326692Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\GOOGL\GOOGL-20261216T213836Z-e871\workings\03-refute-audit.ps1:
+$cashCoupons=@($totalCoupon,$totalCoupon,(2d*$totalCoupon/4d),0d,0d,0d,0d,0d,0d,0d)

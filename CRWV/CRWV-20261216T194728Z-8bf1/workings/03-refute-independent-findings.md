@@ -1,0 +1,8 @@
+# Independent challenge before consulting outside valuation research
+
+- F1. The quoted cumulative RPO windows and the annual allocations disagree. Retain the calendar allocation judgments where possible, solve for the two straddling years, and finish recognition within the disclosed period.
+- F2. Assign overlap cash and revenue to the proper fiscal year using its own calendar. The first period took the full next calendar year's equipment placements plus the remainder of the current quarter. Use the same calendar overlap for commissioning and refresh; restore the single P1 time weighting on incremental site service costs.
+- F3. The issuer's exact nine-month placed-in-service disclosure implies a $7.350 billion Q4 anchor at the unchanged midpoint. Replace the rounded $7.300 billion bridge assumption.
+- F4. B's evidence supports repeat work and a differentiated operating path. Paid retention across enough of the fleet to support a perpetual spread on new capital is unsupported by the field evidence, vendor alternatives and CoreWeave's demonstrated returns. Use R=r and retain the modeled operating margin and probability.
+- The six economic paths still cover the tested stories. Customer-owned equipment and sovereign projects require evidence on fee and volume before they warrant a separate material path. Funded facilities and the conditions controlling cash release do not furnish evidence for a better central borrowing or excess asset estimate. Retain the requested constant-share, deficit-financing and terminal capitalization conventions.
+- The independent rebuild reproduced all six prior values and raw values before any correction. The adjusted exact weighted value is $86.56730615612122575938909775 before outside research.

@@ -1,0 +1,3 @@
+# Baseline
+
+Valuation date 2026-12-16, from `Get-Date` in PowerShell at 13:50:01 UTC−06:00. Value NYSE XOM, ExxonMobil Holdings Corporation common stock, $0.001 par value, in USD. The July 1, 2026 Texas redomiciliation exchanged old Exxon Mobil Corporation shares one for one and retained operating history. No ADS or currency conversion. Source retrieved 2026-12-16, [ExxonMobil Holdings Corporation Q3 2026 Form 10-Q, cover and Notes 1–2](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm) and [October 2026 prospectus supplement, redomiciliation](https://www.sec.gov/Archives/edgar/data/2115436/000119312526401391/d137820d424b2.htm).

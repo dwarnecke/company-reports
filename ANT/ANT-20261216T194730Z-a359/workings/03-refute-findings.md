@@ -1,0 +1,17 @@
+# Refute findings and evidence index
+
+| ID | Type | Disposition | Exact weighted effect per share before presentation rounding | Evidence and decision |
+|---|---|---|---:|---|
+| F1 | calculation error | confirmed | +0.009367637795588352022592826 | The operating schedule's state carryforward stocks fell when the foreign floor prevented use. Cap use at the amount that can actually reduce modeled cash taxes. See 424B4 Income Taxes, F-57–F-58, and California FTB 3523, section E. |
+| F2 | calculation error | confirmed | +0.060816524512684823584621591 | The terminal bridge omitted finite future cash-tax benefits already implied by B and R's residual federal and eligible state carryforwards. Discount these separately while preserving the steady-state terminal formula. See 424B4 Income Taxes and Form 1120 instructions, line 29a. |
+| F3 | assumption | rejected | 0 | The proposed Rhode Island order affects frontier development and release. R already assumes that break, and an effective order was not established. S and X cover economic and financing breaks. |
+| F4 | assumption | rejected | 0 | The Google and Microsoft routing offerings make B practical but do not establish the rate at which embedded enterprise deployments switch. Neither provider evidence nor Anthropic pricing supports a terminal economic moat. |
+| F5 | assumption | rejected | 0 | Anthropic internal agent production and field experiments cannot settle enterprise-scale paid substitution or secure financing for C. The original judgment survives. |
+| F6 | assumption | rejected | 0 | The SEC register and filings give near-term runway and conditional partner financing, but do not establish an independent public utility concession or an Anthropic prepaid customer financing path. |
+| F7 | assumption | rejected | 0 | All five operating paths are inside their original P5/P10 size tolerance. Contract and deployment evidence does not settle a different cost fade, receivables or mature capex path. |
+| F8 | outside discrepancy | rejected | 0 | Penmark Research's diluted count includes 846.841M consolidated benefit shares and a net option convention. Final 424B4, closing 8-K and S-8 support the run's gross approximation before distributions. |
+| F9 | outside discrepancy | rejected | 0 | Penmark uses 25% terminal return and 33% valued operating margin, on different compute, recurring equity pay, customer prepay, cash and discount-rate assumptions. The primary evidence does not support adopting the long-run economics. |
+| F10 | outside discrepancy | rejected | 0 | Morningstar's published narrow moat and faster growth do not prove durable terminal scarcity across leading model providers. |
+| F11 | outside discrepancy | rejected | 0 | Damodaran's earlier offer-based enterprise DCF, reinvestment and option treatment explain a different scope. Its utility possibility is conditional on governance intervention that the cited state action does not seek. |
+| F12 | outside discrepancy | rejected | 0 | Reported sell-side FY31 margin and market estimates have different or unavailable definitions. Independent source evidence covers the adoption and recursive improvement mechanisms in A/C without supporting new probabilities. |
+| F13 | outside discrepancy | rejected | 0 | Published consensus data show far faster near-term sales, and inconsistent or opaque EPS/profit bases. No unit demand or contract evidence supports adopting those forecasts. |

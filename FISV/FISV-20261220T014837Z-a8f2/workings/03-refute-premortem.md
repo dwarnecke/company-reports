@@ -1,0 +1,15 @@
+﻿# Fiserv ten-year pre-mortem, recorded before new searches
+
+| Ten-year story | Assumption at risk | Tentative coverage |
+|---|---|---|
+| The recovery was much larger because US banks handed a shared platform their merchant and deposit onboarding while merchants adopted the full software stack. | Bank distribution and Clover attach grow separately or only gradually. | B if chiefly integrated distribution wins. |
+| A lender or activist forced a disposal and separated two businesses, unwound overhead, and redirected debt-funded buybacks to returns on capital. | Current perimeter and blended cost structure persist. | Potentially missing if separation is causal and material. |
+| The existing merchant installed base stayed but sponsor banks and ISO partners captured most of the fee economics at renewal. | Hardware captivity protects Fiserv's own channel economics. | C if unit economics, not physical defections, are central. |
+| Banks migrated gradually and then a shared conversion utility made migration cheap, shrinking pricing first and account counts later. | Legacy switching friction lasts and direct costs scale down evenly. | D if core migration caused the loss. |
+| Rules rather than consumer adoption moved interchange and routing. Cards stayed but Fiserv lost account economics or gained alternative routing scale. | E starts mostly with alternative tender switching. | Potentially missing if a separate regulatory mechanism or gain. |
+| Recurring low apparent capital intensity proved to be capitalized labor and financing. Flat demand did not eliminate resilience spending. | Procurement savings and legacy amortization runoff become distributable cash. | Potentially a common-input error. |
+| Disappointing cash conversion hit rating, then covenants, then bids during a forced sale, while partner and settlement collateral calls amplified losses. | Refinance and incremental availability are separable and routine. | X if creditor control results. |
+| A merchant or bank processing outage drove refunds and defections across both businesses and triggered surveillance. | A single failure cannot impair both segment relationships before renewal. | Potentially missing as a distinct common-cause failure. |
+| SMB agents shifted onboarding to neutral payment orchestration and Fiserv captured more through the rails under competing storefronts. | Merchant front-end power and back-end fee economics move together. | B or E only if similar economics and cause. |
+| A portfolio of retained minority contracts and distribution rights monetized at multiples above book while the common share count shrank through internally funded buybacks. | Small equity bridge and fixed economic share count approximate the claim. | Common balance-sheet test. |
+| Payouts persist but higher discount rates, thinner marginal returns, or a wide gap between growing debt and growing interest reduce terminal equity. | Latest inputs and terminal convention approximate recurring owner cash. | Common valuation test. |

@@ -1,0 +1,10 @@
+[
+  {"name": "Broad Adoption", "probability": 0.40, "fair_value": 268.60},
+  {"name": "Integration Capture", "probability": 0.20, "fair_value": 357.81},
+  {"name": "Compute Retrenchment", "probability": 0.15, "fair_value": 189.40},
+  {"name": "China Displacement", "probability": 0.10, "fair_value": 220.21},
+  {"name": "Qualification Erosion", "probability": 0.10, "fair_value": 203.36},
+  {"name": "Taiwan Disruption", "probability": 0.02, "fair_value": 183.62},
+  {"name": "Export Suspension", "probability": 0.02, "fair_value": 178.56},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

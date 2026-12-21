@@ -1,0 +1,8 @@
+[
+  {"name": "Platform Compounding", "probability": 0.50, "fair_value": 488.86},
+  {"name": "Succession Expansion", "probability": 0.20, "fair_value": 591.32},
+  {"name": "Portability Break", "probability": 0.15, "fair_value": 248.61},
+  {"name": "Sweep Repricing", "probability": 0.10, "fair_value": 348.73},
+  {"name": "Integration Fracture", "probability": 0.04, "fair_value": 392.00},
+  {"name": "Forced Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

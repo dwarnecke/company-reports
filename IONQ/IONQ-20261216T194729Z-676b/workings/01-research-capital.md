@@ -1,0 +1,7 @@
+﻿# Capital
+
+September cash/marketable liquidity $1,662.4m, October equity net proceeds $1,990m, illustrative $3,652.4m before intervening activity. September face debt $67.114m and carrying $65.610m, maturities $1.998m remainder 2026/$8.557m 2027/$8.425m 2028/$8.563m 2029/$37.265m 2030/$2.306m thereafter. Finance/operating lease liabilities $28.392m/$60.252m. Gross EBIT to accrued interest −450x for nine months, not positive coverage. No verified unused committed revolver or public agency issuer rating. Major preexisting foundry debt repaid at close. VIE security and triggers, tool loan terms, October finance and November consideration in filings.
+
+October 28 basic 432.462651m plus 32.233274m Elisity = 464.695925m issued bridge. Economics include 29.5m Oct prefunded warrants less uncertain overlaps. 491.18–494.20m core equivalents under disclosed-count reconciliation; estimated 521.38–524.40m gross diluted incl Sep employee/options expected PSU and customer warrants, excluding strike proceeds and pre-Nov award movements. 4.265934m contingent Elisity shares separately. Separately 36.042530m $99.88, 43.010800m $155, 100m $69.46 private warrants. Public warrants expired Sep. No open-market buyback identified. 2024 and 2025 year-end basic 221.919m/362.593m. Does not use GAAP period-average diluted EPS.
+
+Sources retrieved 2026-12-16: IonQ FY25 10-K Items 5, 7 and 8; IonQ Q3 10-Q cover, Notes 3, 12–15, 17–18, 20–23; IonQ Nov. 3 8-K Items 2.01 and 3.02 and October prospectus.

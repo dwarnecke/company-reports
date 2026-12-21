@@ -1,0 +1,7 @@
+[
+  {"name": "Wallet coexistence", "probability": 0.45, "fair_value": 105.65},
+  {"name": "Wallet flywheel", "probability": 0.20, "fair_value": 173.80},
+  {"name": "Checkout displacement", "probability": 0.30, "fair_value": 56.40},
+  {"name": "Mandatory unbundling", "probability": 0.04, "fair_value": 50.67},
+  {"name": "Settlement failure", "probability": 0.01, "fair_value": 0.00}
+]

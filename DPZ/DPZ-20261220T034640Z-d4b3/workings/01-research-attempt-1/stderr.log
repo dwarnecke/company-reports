@@ -1,0 +1,2 @@
+2026-12-20T03:46:42.498490Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-20T03:46:42.624019Z ERROR codex_models_manager::manager: failed to load models cache: EOF while parsing a value at line 1 column 0

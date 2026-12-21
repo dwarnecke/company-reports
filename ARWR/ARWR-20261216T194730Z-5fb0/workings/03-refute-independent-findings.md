@@ -1,0 +1,7 @@
+# Independent challenge completed before outside valuation research
+
+- F1. Use the two contractual maturity dates and only the residual amount refinanced. The old schedule used a full P5 secured coupon and charged the new coupon and fee on repaid portions of the zero-coupon notes.
+- F2. Deduct the 337,188 shares withheld on December 8 against previously counted performance awards. Keep the aggregate unpublished net cash bridge, which can already contain the associated tax payment. The updated share denominator remains a proxy.
+- F3. Recognize the omitted Bisirna minority investment outside the operating forecast, using the parent share of its latest equity-method carrying amount as a conservative proxy. The preferred pricing and transfer restrictions are undisclosed.
+- F4. Carve 0.05 from Shared Coverage to Partner Withdrawal. Full pre-approval termination rights and the new mixed DM1 data support the cause. Progress in FSHD and the remaining license incentives limit the probability. There is no assumption that a notice existed at the valuation date.
+- Treasury and premium, official starting balance and capital convention, original probability arithmetic, stated revenue sizes, terminal formula, patent expiration, and working-capital assignments otherwise tested. Acquisition and formal Medicare selection are plausible prospects without enough company-specific evidence to specify their timing and economics.

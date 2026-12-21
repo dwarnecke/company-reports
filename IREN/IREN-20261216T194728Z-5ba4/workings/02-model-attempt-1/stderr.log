@@ -1,0 +1,2 @@
+2026-12-16T20:26:21.954806Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\IREN\IREN-20261216T194728Z-5ba4\workings\02-model-dcf.ps1:
+        $gpuRevenue = $gpu * $rate * ($reserved + (1 - $reserved) * [decimal]0.76 * $utilization)

@@ -1,0 +1,8 @@
+[
+  {"name": "Channel Reset", "probability": 0.35, "fair_value": 14.39},
+  {"name": "Broadacre Adoption", "probability": 0.20, "fair_value": 25.72},
+  {"name": "Generic Displacement", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Restricted Uses", "probability": 0.05, "fair_value": 4.06},
+  {"name": "Creditor Restructuring", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Waste Liability", "probability": 0.05, "fair_value": 13.59}
+]

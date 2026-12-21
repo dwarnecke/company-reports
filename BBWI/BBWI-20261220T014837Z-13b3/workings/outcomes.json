@@ -1,0 +1,8 @@
+[
+  {"name": "Core Fleet Repair", "probability": 0.35, "fair_value": 38.84},
+  {"name": "Partner Distribution Breakout", "probability": 0.20, "fair_value": 59.44},
+  {"name": "Customer Migration", "probability": 0.25, "fair_value": 7.37},
+  {"name": "Supplier Network Fracture", "probability": 0.10, "fair_value": 14.80},
+  {"name": "Distressed Recapitalization", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Strategic Sale", "probability": 0.05, "fair_value": 31.39}
+]

@@ -1,0 +1,11 @@
+[
+  {"name": "Shared Coverage", "probability": 0.35, "fair_value": 3.98},
+  {"name": "Restricted Access", "probability": 0.30, "fair_value": 0.00},
+  {"name": "Obesity Adjunct", "probability": 0.10, "fair_value": 8.54},
+  {"name": "Expansion Blocked", "probability": 0.08, "fair_value": 2.22},
+  {"name": "Early Substitution", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "One-Time Displacement", "probability": 0.03, "fair_value": 0.06},
+  {"name": "Adverse License", "probability": 0.05, "fair_value": 3.37},
+  {"name": "Partner Withdrawal", "probability": 0.05, "fair_value": 0.00}
+]

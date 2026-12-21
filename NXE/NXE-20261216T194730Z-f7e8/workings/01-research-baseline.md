@@ -1,0 +1,9 @@
+# NXE baseline
+
+Valuation date 2026-12-16, verified in PowerShell on the U.S. Central clock. NexGen Energy Ltd., NYSE NXE no-par common shares, one NYSE share per company common share. No ADR conversion applies. Financial statements in IFRS Canadian dollars. Currency conversion uses the ECB December 16 daily reference EUR/USD 1.0704 and EUR/CAD 1.5461, or 1.444413303437967 C$ per US$. The Bank of Canada same-day average was pending at the afternoon research cutoff.
+
+[NexGen 2025 SEC Form 40-F, cover and exhibit 99.3 note 3](https://www.sec.gov/Archives/edgar/data/1698535/000119312526089376/d84755d40f.htm), [ECB 2026-12-16 currency rows](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html), [Bank of Canada publication convention](https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/). Retrieved 2026-12-16.
+
+December share count is a public filing roll-forward. NexGen ASX Appendix 4A filed December 3, sections 2.2a and 2.2b, reports 128,789,658 CDIs at 1:1 and 560,411,770 common shares outside the CDI register, totaling 689,201,428 basic. It reports 44,793,433 options and a maximum 23,299,161 shares from the 2024 convertible bond. The December 10 coupon issue adds 509,151 basic shares. This yields 689,710,579 basic, 734,504,012 gross options-only and 757,803,173 including gross options and potential convertible principal. This excludes future issuance and unreported December option movements.
+
+[NexGen Appendix 4A December 3, sections 2.2a and 2.2b](https://www.listcorp.com/asx/nxg/nexgen-energy-canada-ltd/news/statement-of-cdis-on-issue-nxg-3447080.html), [NexGen December 10 clearing notice, p. 1](https://www.marketindex.com.au/asx/nxg/announcements/notice-under-section-708a5e-6A1360151). Retrieved 2026-12-16.

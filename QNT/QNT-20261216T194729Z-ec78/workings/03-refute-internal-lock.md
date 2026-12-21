@@ -1,0 +1,8 @@
+# Independent challenge locked before analyst research
+
+Checked 2026-12-16. Original base values reproduced to 1e-8 using a separate driver-based calculation, with all 60 annual operating balance sheets balanced. No probability or scenario definition revision.
+
+F1: The prescribed held-ratio sensitivity froze software additions as well as PP&E capex. Keep software on its base schedule. This raises the original-basis D sensitivity from 2.6721333205 to 2.6744630218, with no base effect.
+F2: Quantinuum and Monarch announced $40m of senior secured convertible note funding on Dec. 15. Reduce opening and excess cash by $40m, add the note at transaction cost as a separate financial asset. In E substitute the note at cost for $40m cash in the settlement schedule. The optional $20m is uncommitted. The bridge has no modeled base-value effect. This treatment assumes realizability at cost and excludes interest and upside.
+F3: The company's 424B3 annual Note 5 disclosed CY2026–30 estimated purchased-intangible amortization of $16.7m, $15.7m, $15.7m, $15.1m, $5.7m and $43.0m thereafter. Use nine-month actual $12.554m, rebase remaining amounts to Sep. carrying $101.027m, allocate the updated after-2030 remainder over 2031–38 as a judgment, and align the calendar values with valuation anniversaries. Revised full-precision case values A 6.8833822, B 3.8463253, C 2.5075134, D 3.4001189, E 1.0503589. Weighted 3.8230535 vs 3.8571716. Signed effect −0.0341181.
+No primary evidence established a live supply termination, durable terminal moat, or distinct uncovered value path. The models for A and B continue to depend on funding conditional on their drivers.

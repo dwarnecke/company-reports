@@ -1,0 +1,2 @@
+2026-12-20T04:21:17.231034Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\PANW\PANW-20261220T034641Z-a064\workings\05-model-dcf.ps1:
+        $netOperatingAssets=$operatingAssets-$operatingLiabilities

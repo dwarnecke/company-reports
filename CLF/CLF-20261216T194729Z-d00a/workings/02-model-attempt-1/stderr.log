@@ -1,0 +1,8 @@
+2026-12-16T20:29:26.490699Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CLF\CLF-20261216T194729Z-d00a\workings\02-model-dcf.ps1:
+    $table = @("# $Version CLF model","",("USD million. r {0}, g {1}, L {2}, shares {3}, weighted value \${4}." -f $rate,$base.Growth,$leverage,$shares,(Format-Value $mid.Weighted)))
+2026-12-16T20:32:42.670856Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CLF\CLF-20261216T194729Z-d00a\workings\02-model-dcf.ps1:
+        $table += '| P | Tons | ASP | Steelmaking | Other sales | EBIT | Interest | Tax | Common NI | D&A | Capex | ΔWC | Other | Net debt | Owner CF | PV | Invested | Closing debt |'
+        $table += '|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|'
+        foreach ($row in $scenario.Rows) {
+            $values = @($row.P,(Format-Value $row.Tons),(Format-M $row.Price))
+            $values += @('Steelmaking','OtherBus','Ebit','Interest','Tax','NI','Dda','Capex','WC','Other','Borrow','Owner','PV','Invested','Debt') | ForEach-Object { Format-M $row.$_ }

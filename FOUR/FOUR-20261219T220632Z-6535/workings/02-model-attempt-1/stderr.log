@@ -1,0 +1,2 @@
+2026-12-19T22:35:43.933917Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FOUR\FOUR-20261219T220632Z-6535\workings\02-model-dcf.ps1:
+        [decimal]$purchaseDa = Low $balances.Purchased $PurchasedAmortization[$i]

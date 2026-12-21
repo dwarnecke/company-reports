@@ -1,0 +1,7 @@
+[
+  {"name": "Balanced Crush", "probability": 0.55, "fair_value": 130.09},
+  {"name": "Mandates Pull Oil", "probability": 0.20, "fair_value": 181.70},
+  {"name": "Feedstocks Displace Oil", "probability": 0.15, "fair_value": 93.44},
+  {"name": "Routing Advantage Fails", "probability": 0.09, "fair_value": 65.45},
+  {"name": "Liquidity Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

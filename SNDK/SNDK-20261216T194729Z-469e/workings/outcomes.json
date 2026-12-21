@@ -1,0 +1,8 @@
+[
+  {"name": "Capacity Catches Up", "probability": 0.50, "fair_value": 126.46},
+  {"name": "Scarce Qualified Capacity", "probability": 0.20, "fair_value": 221.84},
+  {"name": "Low Cost Supply", "probability": 0.15, "fair_value": 64.89},
+  {"name": "Inference Flash Adoption", "probability": 0.10, "fair_value": 167.86},
+  {"name": "Wafer Access Erodes", "probability": 0.04, "fair_value": 79.67},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

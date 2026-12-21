@@ -1,0 +1,12 @@
+[
+  {"name": "Shale Replacement", "probability": 0.30, "fair_value": 78.77},
+  {"name": "Spare Capacity", "probability": 0.20, "fair_value": 14.00},
+  {"name": "Scarce Barrels", "probability": 0.15, "fair_value": 163.99},
+  {"name": "Woodford Repeatability", "probability": 0.05, "fair_value": 118.63},
+  {"name": "Inventory Erosion", "probability": 0.10, "fair_value": 43.34},
+  {"name": "Gathering Bypass", "probability": 0.04, "fair_value": 73.54},
+  {"name": "Federal Bottleneck", "probability": 0.03, "fair_value": 53.91},
+  {"name": "LNG Tightness", "probability": 0.10, "fair_value": 99.99},
+  {"name": "Water Bottleneck", "probability": 0.02, "fair_value": 64.60},
+  {"name": "Credit Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

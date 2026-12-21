@@ -1,0 +1,10 @@
+[
+  {"name": "Scale Converts", "probability": 0.35, "fair_value": 2502.99},
+  {"name": "Primary Banking", "probability": 0.20, "fair_value": 3792.67},
+  {"name": "Delivery Parity", "probability": 0.20, "fair_value": 550.28},
+  {"name": "Platform Neutrality", "probability": 0.10, "fair_value": 1278.77},
+  {"name": "Credit Retrenchment", "probability": 0.04, "fair_value": 1620.22},
+  {"name": "Funding Failure", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Currency Controls", "probability": 0.05, "fair_value": 1581.21},
+  {"name": "Discovery Shifts", "probability": 0.05, "fair_value": 623.66}
+]

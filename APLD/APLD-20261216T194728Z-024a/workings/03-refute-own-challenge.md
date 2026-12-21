@@ -1,0 +1,18 @@
+# Independent challenge before outside equity research
+
+Valuation snapshot is December 16, 2026, before that day's Treasury publication. Read the original analysis and driver assumptions. Implemented an independent pipeline using cumulative construction fractions, separate functional expense build, owner cash flow, balance sheet and terminal calculations. The unchanged rebuild reproduced baseline MW, rent, sales, NI common, cash interest, owner cash flow, assets, senior debt and common equity for all 50 years. The rate is 0.0946. Research sizes and probabilities still satisfy the supplied rules.
+
+| ID | Independent conclusion | Primary test |
+|---|---|---|
+| F1 | Replace inferred residual Series G count with 14,750, and derive the remaining E-1 units from filed total; keep the filed $34 Series G conversion floor as the proxy and keep the gross share methodology. | November POSASR, Prospectus Summary and Description of Capital Stock. |
+| F2 | Replace the initial E-1 book amount used for cash claims with $1,000 stated value per unit and the 10% of book dividend with 9% of stated. | FY26 10-K Note 16, November capitalization. |
+| F3 | Date the Macquarie dividend step-ups on October 7, 2030 and October 7, 2031. Keep the modeled P6 common and preferred exit. | FY26 10-K Note 16. |
+| F4 | Include interest on project and operating cash already carried in the model. Exclude excess security income. Use 4% while construction reserves are deployed and 3.5% on mature modeled balances. | August 10-Q Item 2 interest income and cash flow statement. December Treasury short curve. |
+| F5 | Roll named debt instruments at contractual maturity and estimated installment dates at their individual original coupons, retain the same outcome refinancing rates, and remove Delta Forge's coupon on its redemption date in F. | ComputeCo 1–4 indentures Art. 14; ComputeCo 4 Art. 15; August 10-Q Note 9. |
+| F6 | Reject a new capital-recycling transaction in the cash forecast. Existing partner and asset-liquidity optionality belongs in the A/B operating stories. No incremental ownership proceeds, retained economics or third-party pricing are evidenced. | November APLD presentation Macquarie summary; Digital Realty Fund closings and asset contributions. |
+| F7 | Reject a separate European sovereignty or failed-power scenario. Finland remains a potential source of megawatts inside B and additional lease approval risk belongs inside F. | EU CADA proposal and APLD Finland release, November new-award conditions. |
+| F8 | Reject importing an additional positive $300m unconditional parent cash inflow at all Ellendale RFS. Return of equity and downstream financing are being researched, but there is no verified incremental consolidated inflow beyond the counted cash and debt. | November APLD presentation, Macquarie transaction summary. |
+| F9 | Reject additional persistent return on new capital. Local lead and installed connections are real, but competitors match the large-capacity product on other utility territories. | Core Scientific Q3 presentation and 10-Q; APLD August 10-Q. |
+| F10 | Reject changing P5/P10 sizes or size-based probabilities. None of the independently reproduced differences hits 25%; duration of new-book power lead remains the distinction. | Research sizes vs independent revenue cohorts. |
+
+The foreseen downside, tenant loss, utility loss and capital-strain stories are captured in D, E and F. The trend and faster origination are A and B. ALOC / EU policy can make access harder before or after the signed pipeline but neither one supplies an APLD cash flow of its own. The refutation does not use outside consensus or stock market expectations to choose changes.

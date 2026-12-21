@@ -1,0 +1,9 @@
+[
+  {"name": "Embedded Expansion", "probability": 0.45, "fair_value": 123.22},
+  {"name": "Governance Standard", "probability": 0.25, "fair_value": 185.44},
+  {"name": "Interface Capture", "probability": 0.15, "fair_value": 72.30},
+  {"name": "Workflow Migration", "probability": 0.10, "fair_value": 35.31},
+  {"name": "Acquisition Unwind", "probability": 0.02, "fair_value": 83.72},
+  {"name": "Procurement Restriction", "probability": 0.02, "fair_value": 111.54},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

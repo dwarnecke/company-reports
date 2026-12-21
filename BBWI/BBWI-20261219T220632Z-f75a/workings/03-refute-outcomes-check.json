@@ -1,0 +1,6 @@
+﻿[
+  {"name": "Incremental Discovery", "probability": 0.30, "fair_value": 59.22},
+  {"name": "Core Stabilization", "probability": 0.45, "fair_value": 31.22},
+  {"name": "Brand Substitution", "probability": 0.20, "fair_value": 9.63},
+  {"name": "Distressed Recapitalization", "probability": 0.05, "fair_value": 0.00}
+]

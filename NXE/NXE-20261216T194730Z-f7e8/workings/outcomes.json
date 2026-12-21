@@ -1,0 +1,10 @@
+[
+  {"name": "Greenfield Incentive", "probability": 0.30, "fair_value": 4.03},
+  {"name": "Abundant Feed", "probability": 0.15, "fair_value": 1.96},
+  {"name": "Segmented Scarcity", "probability": 0.15, "fair_value": 5.98},
+  {"name": "Difficult Ground", "probability": 0.15, "fair_value": 1.08},
+  {"name": "District Feed", "probability": 0.10, "fair_value": 5.01},
+  {"name": "Creditor Recapitalization", "probability": 0.06, "fair_value": 0.00},
+  {"name": "Operating Veto", "probability": 0.04, "fair_value": 0.62},
+  {"name": "Financing Standstill", "probability": 0.05, "fair_value": 2.91}
+]

@@ -1,0 +1,25 @@
+﻿r=0.0960; Treasury=0.0498; ERP=0.0462; opening invested capital=13.406; debt share=0.454423392511; shares=385; excess=4.847; g=0.0350
+A: FY27 = 27.958; Q1FY27 = 7.323; Q1FY28 = 7.212; subtract stub 1.645; add stub 1.268; P5 revenue 36.213; P10 revenue 49.593
+  Terminal sales 51.329; EBIT 20.468; NOPAT 15.965; interest 0.506; NI 15.571; capex 0.513; D&A 1.807; WC -0.396; other 4.631; net investment 2.941; net borrow 1.336; owner CF 13.966; terminal value 228.956; cash flow PV 62.453; terminal PV 91.547; equity PV 158.848
+B: FY27 = 28.574; Q1FY27 = 7.475; Q1FY28 = 7.657; subtract stub 1.682; add stub 1.346; P5 revenue 44.277; P10 revenue 71.413
+  Terminal sales 73.913; EBIT 27.669; NOPAT 21.582; interest 0.477; NI 21.209; capex 0.924; D&A 2.299; WC -0.529; other 4.925; net investment 3.021; net borrow 1.373; owner CF 19.561; terminal value 320.667; cash flow PV 72.699; terminal PV 128.218; equity PV 205.764
+C: FY27 = 27.449; Q1FY27 = 7.195; Q1FY28 = 6.710; subtract stub 1.614; add stub 1.180; P5 revenue 29.488; P10 revenue 36.808
+  Terminal sales 38.097; EBIT 12.203; NOPAT 9.519; interest 0.608; NI 9.045; capex 0.381; D&A 1.457; WC -0.252; other 3.796; net investment 2.468; net borrow 1.121; owner CF 7.698; terminal value 126.200; cash flow PV 39.499; terminal PV 50.461; equity PV 94.807
+D: FY27 = 27.620; Q1FY27 = 7.240; Q1FY28 = 6.806; subtract stub 1.625; add stub 1.197; P5 revenue 29.624; P10 revenue 36.183
+  Terminal sales 37.449; EBIT 12.397; NOPAT 9.670; interest 0.562; NI 9.232; capex 0.374; D&A 1.304; WC -0.238; other 3.283; net investment 2.115; net borrow 0.961; owner CF 8.078; terminal value 132.422; cash flow PV 42.448; terminal PV 52.949; equity PV 100.243
+E: FY27 = 27.843; Q1FY27 = 7.294; Q1FY28 = 6.801; subtract stub 1.638; add stub 1.196; P5 revenue 30.988; P10 revenue 40.936
+  Terminal sales 42.369; EBIT 14.972; NOPAT 11.678; interest 0.563; NI 11.239; capex 0.436; D&A 1.532; WC -0.316; other 3.816; net investment 2.404; net borrow 1.093; owner CF 9.927; terminal value 162.743; cash flow PV 46.310; terminal PV 65.072; equity PV 116.229
+
+ID Name                  Prob             Base           LowerR          HigherR         NoBorrow             Peak PeakPeriod
+-- ----                  ----             ----           ------          -------         --------             ---- ----------
+A  Workflow Renewal      0.45 412.591526076522 494.663947510319  353.77901135736  388.70172759579 412.591526076522         10
+B  Agentic Expansion      0.2 534.451908770144 648.134497016922 453.282394519385  510.01147504091 534.451908770144         10
+C  Creative Substitution  0.2 246.251519023034 291.756254347627 213.578525205757 226.253863633465 273.416622260574          1
+D  Suite Consolidation    0.1  260.37220536459 308.246282761931 225.969574640288 243.063578372149 281.095032737373          1
+E  Rights Constraint     0.04 301.893106222997 360.285801830867 260.035530912783 282.514651112667 301.893106222997         10
+F  Forced Restructuring  0.01                0                0                0                0                0        n/a
+
+
+
+F: raw residual at event -2.600; unfloored PV/share -4.27; floored PV/share 0.00
+Weighted model value per share 379.92

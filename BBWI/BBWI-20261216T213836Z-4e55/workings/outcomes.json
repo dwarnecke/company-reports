@@ -1,0 +1,6 @@
+[
+  {"name": "Core Renewal", "probability": 0.50, "fair_value": 34.63},
+  {"name": "Wholesale Breakout", "probability": 0.15, "fair_value": 53.95},
+  {"name": "Franchise Erosion", "probability": 0.30, "fair_value": 8.50},
+  {"name": "Credit Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

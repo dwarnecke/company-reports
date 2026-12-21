@@ -1,0 +1,1 @@
+2026-12-20T22:06:09.591227Z ERROR codex_core::tools::router: error=invalid type: null, expected struct SearchQuery at line 1 column 174

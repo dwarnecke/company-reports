@@ -1,0 +1,165 @@
+# Anthropic, PBC · Nasdaq ANT · Refute
+
+## Findings
+
+Two tax calculation errors increased probability-weighted fair value from **$31.25 to $31.32 per Class A share**. The first used up tax carryforwards in years when the model’s foreign tax floor prevented any cash benefit. The second omitted usable carryforwards after the explicit forecast. The evidence supported keeping all six operating paths and probabilities.
+
+The valuation cutoff was December 16, 2026 at 3:09:58 p.m. Eastern. The discount rate was **9.46%**, from the December 15 nominal 10-year Treasury par yield of **4.84%** and Damodaran’s December 1 adjusted-payout trailing-12-month implied U.S. equity risk premium of **4.62%**. Treasury’s December 16 observation falls after the cutoff. Terminal growth was **4.00%**. Financial amounts below are in USD billions unless labeled per share. Sources were retrieved December 16, 2026. [U.S. Treasury, December 2026 Daily Treasury Par Yield Curve Rates, December 15 row and methodology](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=daily_treasury_yield_curve&page=20), [Damodaran, Equity Risk Premiums, December 1 update](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm).
+
+### Independent challenge
+
+I wrote the six December 2036 stories before searching for evidence. They tested six different mechanisms. Embedded deployments can sustain adoption in A, customer-controlled routing can erode it in B, and paid autonomous work can open new budgets in C. S requires suppliers to capture more of the economics or delay usable capacity. R requires a binding constraint on frontier development or release. X requires liquidity to fail and creditors to take priority. General adoption or pricing variation belongs within those cases. The SEC register and same-day developments I reviewed yielded no later issuer financial disclosure that changed the opening figures. [SEC, Anthropic submissions register](https://data.sec.gov/submissions/CIK0002130357.json), [Anthropic, final prospectus, customers, distribution dependencies and Material Cash Requirements](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+
+**Moats and competition.** Workflow revalidation is a credible switching cost in deployed accounts with company-specific permissions, evaluations and approvals. Google now offers Claude inside its own enterprise agent, and Microsoft documents a router that switches among suppliers on cost and capability. Those products put a real path behind B and S. They leave open how many direct Claude customers will move, the price they will pay and which party will retain the deployment relationship. Anthropic’s multichip sourcing and internal research productivity can improve operating margins, but comparable capabilities at large rivals and the absence of sustained positive historical operating returns leave the terminal case for excess returns unsupported. I kept \(R=r\) for every going concern. [Google, *Bringing the Gemini agent to businesses everywhere*, model choice and Workspace distribution](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/), [Microsoft, *Model router in Microsoft Foundry*, routing and model selection](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router), [Anthropic, final prospectus, quarterly results and Compute Investments](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+
+**Release, capacity and financing.** The December 16 Rhode Island motion seeks independent assessment before specified high-risk training and releases. It provides a concrete trigger for R and remains a request for relief. The contractual record also supports both a capacity squeeze and a separate insolvency path. The prospectus reports **$900.9 billion** in aggregate obligations and **$70.7 billion** expected in the 12 months after September, including **$4.2 billion** subject to specified conditions or pre-commencement termination rights. Equipment delivery triggers, remedies and conditional financing can soften the timing. The disclosed agreements cannot establish the exact annual cash burden or a particular default probability. Oracle’s **$11.9 billion** in net cloud customer prepayments demonstrates the financing mechanism in the Other story. I found no Anthropic customer agreement with comparable disclosed terms. Government research collaboration and the requested safety order likewise give no evidence of a regulated access concession. [Rhode Island Attorney General, December 16 release and preliminary-injunction motion, Case 1:26-cv-00944](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent), [Anthropic, final prospectus, Material Cash Requirements and Notes 7, 9 and 17](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [Oracle, November 30 Form 10-Q, Note 1, cloud infrastructure prepayments](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm), [DOE, Genesis Mission collaboration agreements](https://www.energy.gov/articles/energy-department-announces-collaboration-agreements-24-organizations-advance-genesis).
+
+**Upside and owner funding.** Anthropic’s December 15 study reports growing use of longer-running internal agent work. A field study found productivity gains in customer support, while a separate randomized experiment at 66 firms found time savings without a detectable shift in the quantity or composition of workers’ tasks. The evidence supports production use and leaves economy-wide paid delegation uncertain. In C, the corrected peak cumulative owner cash deficit is **$286.54 billion**, about **$61.47 billion** beyond estimated distributable opening cash before option proceeds. The specified owner-funding convention covers that difference. The available facilities have conditions and possible dilution, so actual financing remains part of C’s execution risk. [Anthropic Institute, *Evidence from scaling agents at Anthropic*, sections 1–4](https://www.anthropic.com/institute/scaling-agents), [Brynjolfsson, Li and Raymond, *Generative AI at Work*, NBER w31161](https://www.nber.org/papers/w31161), [Dillon et al., *Shifting Work Patterns with Generative AI*, NBER w33795](https://www.nber.org/papers/w33795), [Anthropic, final prospectus, Convertible Notes and Credit Facility](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+
+### Rebuilt economics and starting figures
+
+- **History and first period.** Filed revenue of $4.585 billion in FY25 plus $33.242 billion for 9M26 less $2.545 billion for 9M25 gives **$35.282 billion** LTM. The same bridge gives **−$4.096 billion** LTM GAAP operating income and **−$120.897 billion** GAAP net income. Q3 revenue was **$16.956 billion**. The October **$81 billion run rate** annualizes a short usage and subscription window, and I found no published FY27 revenue guidance. The first period includes **$3.726 billion** of modeled December 17–31 revenue and **350/365** of calendar 2027. The rebuilt first-period revenues for A/B/C/S/R are **$101.73/$86.15/$135.61/$92.68/$79.47 billion**. The spread reflects five different adoption, capacity and restriction assumptions. [Anthropic, final prospectus, statements of operations, quarterly results and Run-Rate Revenue](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+- **Shares and excess assets.** The 424B4 and closing 8-K support approximately **12.549 billion** issued Class A economic equivalents before the resale S-8 settlement update. Options, unsettled awards, acquisition holdback, Amazon rollover equivalents, vested matching and the **964,565-share** S-8 adjustment take the gross modeled count to **17.500920360 billion**. Pro forma liquidity of **$232.351 billion** plus **$12.201 billion** from the full underwriting option rolls to **$243.195 billion** after the modeled October–December cash movement. Deducting **$17.675 billion** of operating cash and **$0.450 billion** of settlement reserve leaves **$225.070 billion**. Adding the **$5.163 billion** strike-proceeds credit against gross option dilution gives **$230.234 billion** in the equity bridge. Actual December liquidity, award activity and the exercise timing are undisclosed. The strike credit is a valuation convention for gross option dilution. [Anthropic, final prospectus, cover note 1, The Offering, Capitalization and Notes 9 and 11](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [Anthropic, closing Form 8-K, Items 3.02 and 8.01](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm), [Anthropic, resale S-8, Selling Stockholders share calculation](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074934/anthropicpbc-sx8resale.htm).
+- **Capital, cost and reinvestment.** I rebuilt September operating capital of **$27.230 billion** from the operating cash reserve, **$0.558 billion** adjusted trade working capital, **$3.061 billion** PP&E, **$0.029 billion** net operating lease assets and **$5.907 billion** other net operating assets. Commenced financing leases of **$1.674 billion** give \(L=6.147631289\%\). The model charges interest on opening financial debt and draws \(L\) times net investment. It captures uncommenced commitments through modeled operating and capital cash requirements as delivery occurs. The exact annual split of those obligations is undisclosed. In B, for example, P5–P10 incremental EBIT is **$0.47 per added revenue dollar** as the modeled operating commitment floor declines from **$59.4 billion to $23.5 billion** and training, idle and selling intensity fall. Absolute compute expense still rises from **$90.6 billion to $107.4 billion**. The forecast needs this reduction in fixed cost intensity to achieve its recovery. Hosted capacity and equipment leases both have filed support, but delivery timing, unit inference cost and mature working capital remain model judgments. [Anthropic, final prospectus, Material Cash Requirements and Notes 2, 7, 8, 10 and 17](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [Nscale, November 12 filing, Anthropic Services Agreements](https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm).
+- **Size and fade.** The independent P5/P10 revenues for A/B/C/S/R were **247.48/444.95**, **133.66/193.29**, **519.09/1,069.06**, **168.91/261.15** and **120.02/228.98**. The largest gap from research’s midpoint is **8.14%**, in C at P5. Final nominal sales growth is **5.91%/4.69%/5.50%/6.03%/6.23%**. S and R are at the upper edge of the fade tolerance and still depend on continuing subscription and workload additions. I tested the pre-fade cost, capex, D&A and working-capital ratios from P6 for A/B/S/R and P12 for C. The final operating margins are **22.82%/14.93%/25.79%/9.45%/15.77%**. The freeze tests measure the value exposed to achieving those margins and investment ratios. No new cost, procurement or customer evidence established a replacement fade.
+
+### Outside views
+
+I ranked issuer and counterparty filings and regulatory records first for facts. Published brokerage and equity research followed. The detailed Penmark and Damodaran models allowed more comparison of valuation mechanics than secondhand accounts of bank initiations. Aggregators supplied dated consensus snapshots with weaker accounting detail. News reports supplied leads and reported forecasts. I used no unattributed blog or AI summary as evidence.
+
+- **Penmark Research, December 10.** Its December 9 base DCF is **$95.28** and its probability-weighted value on that date is **$99.26**. The **$109.82** figure is a 12-month target. Penmark discounts unlevered FCF through FY36 at **10.64%** and uses **3.5%** terminal growth, **25%** terminal return and **18.3032 billion** shares. Changing its weighted value to this run’s denominator alone gives **$103.81** on its original date and other assumptions. Its denominator includes the **846.841 million** benefit-fund shares held by a consolidated subsidiary and nets options under its treasury-stock method. The closing and resale filings support this run’s share bridge before outside distribution. Penmark’s **33%** valued mature margin and **14%** terminal reinvestment of NOPAT reflect lower compute and recurring SBC intensity and a substantially higher return on new capital. Its FCF also strips customer prepayment flows and treats opening deferred revenue in the equity bridge. The available filings support the procurement channels but give insufficient evidence for those mature economics. [Penmark Research, *Anthropic Stock Analysis*, Exhibits 44, 55, 66–71 and methodology](https://penmarkresearch.com/reports/ant-initiation-2026-12-10/read), [Anthropic, final prospectus, Public Benefit Fund and Notes 2 and 11](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+- **Morningstar Equity Research, November 11 and 19.** Its **$92** fair value, approximately **$1.7 trillion** of equity, implies roughly **18.5 billion shares** from the rounded published figures. It forecasts **47% five-year sales growth from 2027 to 2031** and assigns a narrow moat based on research know-how and compute cost. I could verify neither a precise share bridge nor the discount rate and full cash-flow build from the public note. The optimistic case maps to adoption and value capture in C. Open-weight competition and supplier constraints map to B and S. Its ten-year moat argument supplies no basis for a return premium after the forecast horizon. [Morningstar, *Chasing New Frontiers*, pp. 2–6 and 11–13](https://assets.contentstack.io/v3/assets/blt9415ea4cc4157833/bltd7cb0f2b8b031b0c/Chasing-Frontiers-Anthropic-IPO.pdf), [Morningstar, November 19 trading-day update](https://www.morningstar.com/stocks/anthropic-investors-should-focus-adoption-capabilities-value-capture).
+- **Damodaran, November 18.** His enterprise-cash-flow update was anchored to a preliminary offering bridge and a 2036 operating horizon. It reported roughly **$77 per share**, **17.676 billion** fully diluted units as one denominator and an alternative option-adjusted equity method. The earlier analysis disclosed a **9.74%** cost of capital. The update lowered early sales per new capital dollar to **$2.75** and its target operating margin to **26.5%**. The older financing bridge and different reinvestment method prevent a direct per-share comparison. His possible conversion into a government-controlled utility also tests the Other story. The actual state action seeks controls on high-risk models and supplies no evidence of an ownership transfer or regulated price. [Damodaran, *The Rocky Road from Aggregate to Per Share Value*, share count and updated valuation](https://aswathdamodaran.blogspot.com/2026/11/the-rocky-road-from-aggregate-to-per.html), [Damodaran, *The Anthropic Feedback Loop*, IPO valuation](https://aswathdamodaran.blogspot.com/2026/11/the-anthropic-feedback-loop-cost-of.html), [Rhode Island, preliminary-injunction motion](https://riag.ri.gov/media/9591/download).
+- **Broker initiations and reported estimates.** Globlex’s November 18 pre-IPO report gives an upside case of **$141.0 billion FY27** and **$256.7 billion FY28** under deeper adoption. Axios reported Morgan Stanley’s adjusted EBIT breakeven in FY28 and **26% FY31 adjusted margin**, and Bank of America’s industry opportunity of up to **$3.5 trillion by 2031**. The reports use fiscal years and, where identified, adjusted earnings or sales multiples. The press excerpts provide no reproducible share basis, discount rate or complete market definition. The company’s own adjusted EBIT excludes SBC and selected other expenses. These views put more weight on better unit economics and faster demand than A assumes. The production evidence supports those mechanisms in C without establishing the broker forecasts. [Globlex, *Anthropic (IPO)*, November 18, financial forecasts](https://www.globlex.co.th/research/research_36639_1_20261118%20ANTHROPIC%20%28IPO%29.pdf), [Axios, December 14 initiation coverage](https://www.axios.com/2026/12/14/anthropic-wall-street-analyst), [Anthropic, final prospectus, adjusted operating income reconciliation](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+
+### Consensus alignment
+
+The complete public fiscal-year snapshot I used supplies FY26/FY27/FY28 revenue of **$54.74/$131.96/$242.67 billion** and labeled net income of **$1.18/$1.09/$3.49 billion**. Its revenue estimates cover 28, 29 and 40 analysts. The earnings counts and basis differ from the revenue series. Its published EPS of **$0.55/$0.20/$1.62** cannot be reconstructed from the displayed net income on a single plausible share count. An S&P Global Market Intelligence snapshot displayed by Stock Analysis reports **−$120.85 billion** FY26 net income and **$0.15** adjusted EPS, with later annual values gated. These snapshots expose a material accounting-basis problem. The exact time of the complete snapshot is unavailable, so it is a same-day diagnostic. [Undervaluable, ANT forecast, *Analyst estimates by fiscal year*](https://undervaluable.com/stock/ant/forecast), [Stock Analysis, ANT forecast, financial forecast and data-source disclosure](https://stockanalysis.com/stocks/ant/forecast/).
+
+P1 revenue uses \(15/92\) of FY26 revenue less filed 9M26 revenue, plus \(350/365\) of FY27 revenue. P2 uses \(15/365\) of FY27 and \(351/366\) of FY28. The same P2 weights applied to the displayed net income give **$3.39 billion**, or **$0.19** on this run’s share count. For P1, there is no disclosed Q4 earnings estimate and 9M bridge on the same basis as that net-income series. The filing shows a **$94.324 billion** 9M26 notes and derivatives fair-value loss and an expected **$14.7 billion** IPO-triggered cumulative RSU charge. Allocating full-year earnings uniformly to the December stub would mix materially different bases. The P2 scale component is computable. Investment interest, legacy SBC and other adjustments cannot be tied to the contributor set, so the basis and margin components are individually not computable. The weighted model row is the contribution from the five modeled going concerns. X provides restructuring collections and claims, with no comparable accrual revenue or net income forecast. [Anthropic, final prospectus, nine-month non-GAAP reconciliation and Critical Accounting Estimates](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [Undervaluable, annual estimate table](https://undervaluable.com/stock/ant/forecast).
+
+## Corrections and recheck
+
+**F1 · State tax carryforwards.** The original schedule deducted state losses and credits from the carryforward stocks before enforcing the cash-tax floor. A, for example, originally left P4 with zero state NOL and zero state credit. Capping use to the amount that can reduce modeled cash taxes leaves **$1.629 billion** of state NOL and **$0.2744 billion** of state credit after A’s P4. I kept the original tax-rate, expiry and eligibility judgments. The five changed operating rows follow. Lower tax increases normalized earnings and owner cash flow dollar for dollar. Balance-sheet equity still reconciles because the modeled distribution changes by the same amount. [Anthropic, final prospectus, Income Taxes, F-57–F-58](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [California FTB, Form 3523 instructions, section E and Part II](https://www.ftb.ca.gov/forms/2025/2025-3523-instructions.html).
+
+| ID | Period | Tax before | Tax after | Net income after | Owner cash flow after | PV after |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 4 | 6.3304 | 6.2097 | 19.2935 | −5.0226 | −3.4987 |
+| A | 5 | 8.6657 | 8.3261 | 26.3367 | −0.0618 | −0.0393 |
+| C | 6 | 17.9939 | 17.6401 | 54.3355 | −39.5531 | −22.9957 |
+| C | 7 | 24.4792 | 24.3397 | 73.5770 | −33.5827 | −17.8372 |
+| R | 10 | 6.9036 | 6.7830 | 28.7744 | 14.8177 | 6.0010 |
+
+**F2 · Finite tax benefits after P10.** B and R still carry modeled federal NOLs of **$46.705 billion** and **$55.556 billion**, respectively, plus eligible state balances after P10. I applied the existing annual offset caps and forecast taxable income until the usable benefits ran out. At P11 the combined tax benefits are **$1.976 billion** for B and **$2.125 billion** for R. B realizes benefits through P17 and R through P18. The respective present values are **$3.351 billion** and **$3.775 billion**, added as finite cash flows. S retains state balances but its modeled foreign floor binds at its mature profitability. The filing’s full valuation allowance and the absence of a recent disclosed ownership-limit study make use conditional on the modeled profitable futures and the assumed annual cap. [Anthropic, final prospectus, Income Taxes and ownership limits, F-57–F-58](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [IRS, Form 1120 instructions, line 29a, net operating loss deduction](https://www.irs.gov/instructions/i1120).
+
+| ID | PV of explicit owner cash flow after corrections | Terminal NOPAT | Terminal net investment | Terminal owner cash flow | PV of perpetuity | PV of finite tax benefits |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 27.331 | 79.203 | 33.490 | 46.785 | 347.026 | 0.000 |
+| B | −96.251 | 22.506 | 9.516 | 13.189 | 97.827 | 3.351 |
+| C | 101.809 | 493.211 | 208.546 | 288.380 | 866.289 | 0.000 |
+| R | −108.530 | 28.157 | 11.906 | 16.530 | 122.613 | 3.775 |
+
+I independently rebuilt **60 operating periods** and the four-year distress waterfall. Before corrections, all six per-share values reproduced within \(10^{-9}\). The operating balance sheets balanced within \(10^{-9}\) billion in the base cases and sensitivity runs. Each terminal investment equals **42.2833% of terminal NOPAT**, from \(g/R\). In X, **$38.10 billion** of recoverable assets and **$115.40 billion** of claims at P4 give an unfloored value of **−$3.08 per share** and a common recovery of **$0.00**. The final probabilities sum to **1.00**, and the JSON was parsed and checked against the displayed values. [Independent recomputation](03-refute-recompute.ps1), [Consensus and final-table checks](03-refute-diagnostics.ps1).
+
+## Futures
+
+| Angle | Story set in December 2036 | Strongest evidence today, cited | Outcome that covers it |
+|---|---|---|---|
+| Trend | Claude becomes a profitable enterprise incumbent as existing customers deepen deployments and development costs spread over more paid work. | Filed customer and usage growth and the unified enterprise workflow. [Anthropic, prospectus, Customer and Claude Diffusion](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [Claude Enterprise, unified Cowork and chat](https://claude.com/resources/articles/unified-claude-enterprise) | A |
+| Downside | Customers keep buying model services, but idle commitments absorb the IPO liquidity and creditors take control. | The aggregate fixed obligations, near-term payments and conditions in [Anthropic, prospectus, Material Cash Requirements](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). | X |
+| Attacker | Google or Microsoft keeps procurement and workflow permissions, then routes requests among model suppliers on price and quality. | [Google, Gemini agent model choice](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/), [Microsoft, Foundry Model Router](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router) | B for switching, S for supplier terms |
+| Break | An enforceable safety gate stalls new models, or contracted power and hardware arrive too late to serve expanding customers. | [Rhode Island, preliminary-injunction motion](https://riag.ri.gov/media/9591/download), [Anthropic, prospectus, Infrastructure Equipment Leases](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) | R for release restrictions, S for delivery, X if liquidity fails |
+| Upside | Enterprises buy verified work across several functions, and paid volumes outrun falling unit prices. | Internal production scaling plus heterogeneous field results. [Anthropic Institute, scaling agents](https://www.anthropic.com/institute/scaling-agents), [NBER w31161](https://www.nber.org/papers/w31161), [NBER w33795](https://www.nber.org/papers/w33795) | C |
+| Other | Government access terms constrain economics, or major customers finance capacity in exchange for priority access and pricing rights. | [DOE, Genesis Mission agreements](https://www.energy.gov/articles/energy-department-announces-collaboration-agreements-24-organizations-advance-genesis), [Oracle, November 30 Form 10-Q, Note 1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | F6. Public constraints condition R. Capacity finance conditions C and S. |
+
+## Findings
+
+| ID | Type | Finding and source | Disposition | Effect on weighted value |
+|---|---|---|---|---:|
+| F1 | Calculation error | The state tax formula consumed carryforwards when its foreign cash-tax floor prevented their use. [Anthropic, Income Taxes](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [California FTB Form 3523](https://www.ftb.ca.gov/forms/2025/2025-3523-instructions.html) | Confirmed, applied | +$0.00937 |
+| F2 | Calculation error | The valuation omitted usable finite tax benefits carried beyond P10 in B and R. [Anthropic, Income Taxes](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), [IRS Form 1120 instructions](https://www.irs.gov/instructions/i1120) | Confirmed, applied | +$0.06082 |
+| F3 | Assumption | The Rhode Island motion supports the restriction mechanism already in R and gives no probability of an effective order. [Rhode Island, preliminary-injunction motion](https://riag.ri.gov/media/9591/download) | Rejected | $0.00 |
+| F4 | Assumption | Enterprise routing demonstrates a credible B path without establishing broad switching or a durable cost advantage for Anthropic. [Google, Gemini agent](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/), [Microsoft, Foundry Model Router](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router) | Rejected | $0.00 |
+| F5 | Assumption | Internal agent gains and field experiments leave both paid autonomous adoption and C’s future funding uncertain. [Anthropic Institute, scaling agents](https://www.anthropic.com/institute/scaling-agents), [NBER w33795](https://www.nber.org/papers/w33795) | Rejected | $0.00 |
+| F6 | Assumption | The government collaboration and customer-finance precedent do not establish an independent Anthropic concession or financing path. [DOE, Genesis Mission](https://www.energy.gov/articles/energy-department-announces-collaboration-agreements-24-organizations-advance-genesis), [Oracle, November Form 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | Rejected | $0.00 |
+| F7 | Assumption | The five forecasts fit research’s size bounds and the contract record leaves the precise reinvestment and cost fades unsettled. [Anthropic, MD&A and Material Cash Requirements](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) | Rejected | $0.00 |
+| F8 | Outside discrepancy | Penmark, detailed independent equity research, uses a higher denominator chiefly because it counts consolidated benefit-fund shares and uses a different option method. [Penmark, Exhibit 71](https://penmarkresearch.com/reports/ant-initiation-2026-12-10/read), [Anthropic, The Offering and Public Benefit Fund](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) | Rejected | $0.00 |
+| F9 | Outside discrepancy | Penmark’s 33% valued margin and 25% terminal return lack primary support for adoption in this run. [Penmark, valuation and margin build](https://penmarkresearch.com/reports/ant-initiation-2026-12-10/read) | Rejected | $0.00 |
+| F10 | Outside discrepancy | Morningstar, published equity research, assigns a narrow moat and faster growth without demonstrating a terminal structural advantage. [Morningstar, *Chasing New Frontiers*](https://assets.contentstack.io/v3/assets/blt9415ea4cc4157833/bltd7cb0f2b8b031b0c/Chasing-Frontiers-Anthropic-IPO.pdf) | Rejected | $0.00 |
+| F11 | Outside discrepancy | Damodaran, a disclosed academic model, uses an earlier offering bridge and different reinvestment and option economics, while the public-utility possibility remains speculative. [Damodaran, November 18 IPO update](https://aswathdamodaran.blogspot.com/2026/11/the-rocky-road-from-aggregate-to-per.html) | Rejected | $0.00 |
+| F12 | Outside discrepancy | Globlex’s brokerage scenario and the bank initiations reported by Axios assume greater near-term value capture on different or incompletely disclosed bases. [Globlex, IPO report](https://www.globlex.co.th/research/research_36639_1_20261118%20ANTHROPIC%20%28IPO%29.pdf), [Axios, December 14 coverage](https://www.axios.com/2026/12/14/anthropic-wall-street-analyst) | Rejected | $0.00 |
+| F13 | Outside discrepancy | The Undervaluable and Stock Analysis aggregator snapshots show higher modeled near-term demand and incompatible earnings bases, with no underlying unit or contract evidence for changing the DCF. [Undervaluable, forecast](https://undervaluable.com/stock/ant/forecast), [Stock Analysis, forecast](https://stockanalysis.com/stocks/ant/forecast/) | Rejected | $0.00 |
+
+## Workings
+
+| Outcome | Modeled value | Independently recomputed value after corrections |
+|---|---:|---:|
+| A · Embedded Claude | $34.53 | $34.55 |
+| B · Portable Models | $13.25 | $13.44 |
+| C · Autonomous Work | $68.46 | $68.47 |
+| S · Supplier Squeeze | $13.27 | $13.27 |
+| R · Restricted Frontier | $13.96 | $14.18 |
+| X · Contract Restructuring | $0.00 | $0.00 |
+
+## Consensus
+
+| Period | Series | Revenue | Net income | EPS |
+|---|---|---:|---:|---:|
+| P1 · December 16, 2027 | Public consensus, rebased | 130.04 | Not computable | Not computable |
+| P1 | Probability-weighted modeled contribution, 96% of probability | 98.30 | −8.80 | −$0.50 |
+| P1 | Most likely outcome, A | 101.73 | −3.82 | −$0.22 |
+| P2 · December 16, 2028 | Public consensus, rebased on published NI basis | 238.15 | 3.39 | $0.19 |
+| P2 | Probability-weighted modeled contribution, 96% of probability | 143.36 | −9.68 | −$0.55 |
+| P2 | Most likely outcome, A | 149.77 | 3.23 | $0.18 |
+
+## Gaps
+
+Net income gap is consensus less A. Scale uses A’s net margin for the period.
+
+| Period | Net income gap | Basis | Scale | Margin |
+|---|---:|---|---:|---|
+| P1 | Not computable | Not computable, common Q4 earnings basis unavailable | −1.06 | Not computable |
+| P2 | +0.16 | Not computable separately, consensus adjustment amounts unavailable | +1.91 | Not computable separately. Basis and margin together are −1.74 before presentation rounding. |
+
+## Sensitivities
+
+| ID | Base minus 100 bp | Base plus 100 bp | Without new borrowing | Ratios held at the pre-fade year |
+|---|---:|---:|---:|---:|
+| A | $39.43 | $30.80 | $33.57 | $27.78 |
+| B | $14.69 | $12.50 | $13.15 | $8.47 |
+| C | $88.22 | $54.22 | $65.34 | $50.99 |
+| R | $15.75 | $13.00 | $13.83 | $9.77 |
+
+## Outcome table
+
+| ID | Name | Probability | Per-share value |
+|---|---|---:|---:|
+| A | Embedded Claude | 0.35 | $34.55 |
+| B | Portable Models | 0.25 | $13.44 |
+| C | Autonomous Work | 0.20 | $68.47 |
+| S | Supplier Squeeze | 0.10 | $13.27 |
+| R | Restricted Frontier | 0.06 | $14.18 |
+| X | Contract Restructuring | 0.04 | $0.00 |
+
+**Weighted fair value is $31.32 per share.** The printed rows sum to $31.3243 before cent rounding.
+
+## Change log
+
+| Finding | ID | Probability before → after | Value before → after |
+|---|---|---|---|
+| F1 | A | 0.35 → 0.35 | $34.53 → $34.55 |
+| F1 | C | 0.20 → 0.20 | $68.46 → $68.47 |
+| F1 | R | 0.06 → 0.06 | $13.96 → $13.96, a $0.00279 increase before rounding |
+| F2 | B | 0.25 → 0.25 | $13.25 → $13.44 |
+| F2 | R | 0.06 → 0.06 | $13.96 → $14.18 |
+
+```json
+[
+  {"name": "Embedded Claude", "probability": 0.35, "fair_value": 34.55},
+  {"name": "Portable Models", "probability": 0.25, "fair_value": 13.44},
+  {"name": "Autonomous Work", "probability": 0.20, "fair_value": 68.47},
+  {"name": "Supplier Squeeze", "probability": 0.10, "fair_value": 13.27},
+  {"name": "Restricted Frontier", "probability": 0.06, "fair_value": 14.18},
+  {"name": "Contract Restructuring", "probability": 0.04, "fair_value": 0.00}
+]
+```

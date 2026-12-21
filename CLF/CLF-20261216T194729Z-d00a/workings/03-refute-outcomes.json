@@ -1,0 +1,10 @@
+[
+  {"name": "Domestic Replacement", "probability": 0.40, "fair_value": 0.00},
+  {"name": "Import Parity", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Constrained Supply", "probability": 0.10, "fair_value": 28.37},
+  {"name": "Qualification Erodes", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Commercial Alliance", "probability": 0.05, "fair_value": 13.77},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Canadian Curtailment", "probability": 0.05, "fair_value": 1.81},
+  {"name": "Domestic Surplus", "probability": 0.05, "fair_value": 0.00}
+]

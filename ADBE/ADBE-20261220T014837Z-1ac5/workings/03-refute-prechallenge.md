@@ -1,0 +1,22 @@
+# Ten-year failure stories written before external searches
+
+Starting point is the December 19, 2026 research and model. These are hypotheses to test, not findings.
+
+| Direction | Story | Assumption to test |
+|---|---|---|
+| Higher | Customers need editable/source files, approvals and audit trails even when prompts move elsewhere. External assistants feed production into Adobe. High-value paid output expands faster than seat losses. | Is Adobe still the paid execution layer, with incremental margin after partner costs? |
+| Higher | Perfect substitutes arrive for individual models and inference costs fall faster than output pricing. Customers use several suppliers while Adobe controls routing and preserves the subscriber relationship. | Does model commoditization create a different distribution of rents from adoption in B? |
+| Higher | Risk officers mandate contractually cleared training and output rights. Buyers concentrate spend with qualifying operators and pay a demonstrable premium. | The model treats rights primarily as an added cost or constraint and grants no independent pricing moat. |
+| Higher | Agent-mediated shopping and creative variation multiply brand assets, personalized campaigns and measurement. Enterprise orchestration becomes a system of record and acquires a new stand-alone budget. | Distinguish new enterprise budget from reclassification of existing spend and B's existing usage channel. |
+| Higher | Acrobat turns freely interoperable PDFs into governed multi-source agent workspaces. It sells a new workflow over a broad base while collaboration remains open. | D covers enterprise bundle downside. Is paid document-specific expansion already inside B? |
+| Higher | Customers fund growth through long prepayment cycles and supplier substitution keeps tangible and acquired capital modest. The model’s terminal allowance overstates capital actually needed. | Test whether historical gross reinvestment and obligation schedules require recurring P10 spend. |
+| Lower | An assistant, browser or new file format can recreate the output and reconstruct an editable project. Paid seats and project starts move first and client briefs, handoffs and training follow. | M1 fails and M2 may be pulled along by a fall in Adobe-authored input. |
+| Lower | Microsoft, Google or Salesforce bundles document and workflow agents with software already deployed. Buyers treat Adobe as a component and keep high-end creative seats. | Test a document-first mechanism as well as D’s enterprise orchestration consolidation. |
+| Lower | Talent and agency seats contract as customers generate more with fewer people. A model partner captures the usage economics, so more usage raises cost faster than net revenue even with retained project files. | Determine whether supplier rent needs a separate cause from C and B, and assess paid units, compute and fee disclosure. |
+| Lower | An injunction, claims or procurers' indemnity rules apply differently to Adobe and model partners. A developer switches models, customer deployment slows, refunds and cash demand follow. | Test E against actual cases and what eligibility or rights terms cover. |
+| Lower | Prepayment weakens as use-based or cancellable sales replace annual commitments, while new capacity contracts lock in spend. Operating cash and lending capacity fall even if reported revenue looks healthy. | Test distinct financing cascade versus C/D/E or F. |
+| Lower | Management funds an acquisition, processing commitments or buybacks using liquidity. A recession then exposes renewal losses, cost floors and a refinancing gap. | F may require stacked conditions. Test gross coverage, capital allocation and claim priority. |
+| Lower | Terminal financing seems cheap because positive borrowing enters owner cash but the implied accumulating interest never enters the growing perpetuity consistently. | Test the prescribed one-year Gordon convention separately from implementation errors. |
+| Both | Share count, cash, cost classification or rollover timing is measured on the wrong date, or terminal reinvestment and expensed development overlap. | Seek source and arithmetic errors before debating business assumptions. |
+
+Highest-priority mechanisms are paid production routing and supplier rent, erosion of both workflow moats or either one, rights as a demand preference, prepayment/capacity mismatch, and the terminal borrowing/return calculation. Pure macro or regulatory shocks get an outcome only if causally distinct and material.

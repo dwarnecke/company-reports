@@ -1,0 +1,4 @@
+2026-12-19T23:05:09.604330Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261219T220632Z-492a\workings\03-refute-dcf.ps1:
+    $weightedMoat += $moatOnly[$id].Value*$prior[$id].Probability
+2026-12-19T23:07:02.184223Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261219T220632Z-492a\workings\03-refute-dcf.ps1:
+    $weightedMembership += $membershipOnly[$id].Value*$prior[$id].Probability

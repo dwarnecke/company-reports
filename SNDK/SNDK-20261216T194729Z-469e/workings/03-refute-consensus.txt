@@ -1,0 +1,45 @@
+﻿
+
+P                                  : 1
+Days                               : 365
+Weights                            : 2027Q2=16/91, 2027Q3=91/91, 2027Q4=91/91, 2028Q1=91/91, 2028Q2=76/91
+ConsensusRevenue                   : 54.967560439560439560439560440
+ConsensusIncome                    : 36.565538461538461538461538461
+ConsensusRebasedEPS                : 30.885275490521279635923110472
+ConsensusNativeEPSDiagnostic       : 30.870989010989010989010989011
+CentralRevenue                     : 40.867802197802197802197802198
+CentralIncome                      : 25.031165266483516483516483517
+CentralEPS                         : 21.14270615534055140002499801
+WeightedRevenue                    : 40.915728571428571428571428572
+WeightedIncome                     : 25.058732685521978021978021978
+WeightedEPS                        : 21.165991121660987279371411231
+Gap                                : 11.534373195054945054945054944
+Scale                              : 8.635976484830245299810797785
+Unallocated                        : 2.898396710224699755134257159
+ReportedMeanNonOperatingDiagnostic : -2.9121098901098901098901098902
+
+P                                  : 2
+Days                               : 366
+Weights                            : 2028Q2=15/91, 2028Q3=91/91, 2028Q4=91/91, 2029Q1=91/91, 2029Q2=78/91
+ConsensusRevenue                   : 60.987780219780219780219780219
+ConsensusIncome                    : 36.415857142857142857142857142
+ConsensusRebasedEPS                : 30.758846372894044495311248499
+ConsensusNativeEPSDiagnostic       : 35.267582417582417582417582417
+CentralRevenue                     : 28.152456989010989010989010988
+CentralIncome                      : 12.35837971384154945054945055
+CentralEPS                         : 10.438570800207120838167535341
+WeightedRevenue                    : 28.390145504835164835164835164
+WeightedIncome                     : 12.344952686786074161172161172
+WeightedEPS                        : 10.427229590776737707784070474
+Gap                                : 24.057477429015593406593406592
+Scale                              : 14.414066689488770532308200497
+Unallocated                        : 9.643410739526822874285206095
+ReportedMeanNonOperatingDiagnostic : -6.2306373626373626373626373623
+
+
+
+FY29 Q2 annual-residual proxy Revenue=13.864666666666666666666666667 NI=9.717
+FY29 Q2 Q1 run-rate alternative P2 sales=62.795780219780219780219780219 NI=35.255285714285714285714285714
+Morningstar quoted split equivalent=108.75 equity on run shares=100.31379619744972890450607718
+VertexUno quoted split equivalent=142.46625 equity on run shares=144.68100461137866224373623064
+Argus quoted split equivalent=200

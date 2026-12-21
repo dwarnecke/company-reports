@@ -1,0 +1,9 @@
+[
+  {"name": "Managed Diversification", "probability": 0.45, "fair_value": 5.32},
+  {"name": "Abundant Feedstock", "probability": 0.15, "fair_value": 0.10},
+  {"name": "Restricted Supply", "probability": 0.15, "fair_value": 17.29},
+  {"name": "Commercial Replication", "probability": 0.10, "fair_value": 4.38},
+  {"name": "Federal Withdrawal", "probability": 0.08, "fair_value": 0.00},
+  {"name": "Industrial Bottleneck", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Balance Sheet Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

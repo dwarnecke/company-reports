@@ -1,0 +1,9 @@
+﻿[
+  {"name": "New Mine Incentive", "probability": 0.35, "fair_value": 1.42},
+  {"name": "Low-Cost Supply", "probability": 0.20, "fair_value": 0.91},
+  {"name": "Restricted Supply", "probability": 0.15, "fair_value": 5.79},
+  {"name": "Hub Access Lost", "probability": 0.10, "fair_value": 1.01},
+  {"name": "Roughrider Sanctioned", "probability": 0.10, "fair_value": 2.32},
+  {"name": "Conversion Funded", "probability": 0.07, "fair_value": 1.50},
+  {"name": "Forced Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

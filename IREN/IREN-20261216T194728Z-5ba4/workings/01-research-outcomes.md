@@ -1,0 +1,45 @@
+# IREN outcomes as of December 16, 2026
+
+Probabilities and endpoint market sizes are judgments. Company size is nominal USD revenue for the years ending December 16, 2031 and December 16, 2036. A–D assume no financial restructuring, major signed customers remain solvent and the mining exit is substantially completed. Apply E first if default occurs, D next if there is lasting IREN-specific loss of contracted or priority capacity, then distinguish the industry equilibria A–C. Intermediate milestone slippage and common shocks run within the affected paths.
+
+| ID | Name | Operating path | Probability | Rationale | Resolved by |
+|---|---|---|---:|---|---|
+| A | Competitive Buildout | Accepted anchor GPU contracts fund phased expansion. Entry brings renewal prices to replacement economics | 0.45 | Horizon 1 in use and competitors entering. Funding, customer leverage and commissioning risk cap growth | By 2031, repeat financing of accepted builds and renewals covering new-entry economics amid rival supply |
+| B | Power Scarcity | IREN commissions multiple priority campuses and serves recurring outsourced AI at premium rents | 0.20 | Existing power lead meets Microsoft demand and long lead times. ERCOT backlog, similarly placed rivals and self-build limit certainty | By 2031, energization and paid Sweetwater and other campus offtake, sustained premiums despite financing and supply response |
+| C | In-House Inference | Inference moves to owned and custom compute, surplus merchant GPUs reprice. IREN increasingly leases facilities and services smaller customers | 0.15 | Amazon and Google already commercialize alternatives. Multiple-source procurement and heterogeneous inference preserve a merchant floor | By 2031, customs gain sustained production volumes and fleet renewal prices stay below cost of entry through a refresh |
+| D | Campus Impairment | IREN permanently loses priority expansion or a material anchor tranche owing to project-level delivery failure. Existing footprint survives | 0.15 | Sweetwater status conditional and deliveries have acceptance gates. Horizon 1 and Microsoft-requested design-change protection support survival | Interconnection or contract loss, failed replacement by 2030, and refinancing achieved |
+| E | Creditor Restructuring | Acceptance or liquidity failure creates acceleration or restructuring. Lenders operate or sell projects | 0.05 | Secured and recourse debt plus commitments can overlap. Existing prepayments, scope reduction and funded projects make survival more likely | Payment, waiver/exchange or filing through the 2029–33 maturity/refinancing window |
+
+| ID | Driver | Assumption | Principal evidence and comparables |
+|---|---|---|---|
+| A | Revenue and costs | Big anchor tranches accepted, renew or relet. Mixed reserved, merchant and lease economics, direct cash costs grow with footprint, depreciation follows GPU vintages | IREN original Microsoft 8-K and Q1 10-Q Item 2, Nebius Q3, CoreWeave S-1 and results |
+| A | Reinvestment, financing and moat | Fund contracted projects first and refresh against bookings. Financed with cash, prepayments, project finance and equity as required. Energized-site advantage fades by mature stage | IREN Q1 10-Q Notes 11, 19 and 24, Applied Digital FY26 10-K |
+| B | Revenue and costs | Inference grows merchant demand along with training. Large liquid-cooled rent premiums survive customer negotiation even though density raises power, repair and network expense | IDC Outlook, McKinsey Scaling AI Inference Ex. 1, Microsoft FY27 Q1 call, IEA WEO 2026 Box 3.5 |
+| B | Reinvestment, financing and moat | Scarce site position extends through P10 as attached power energizes ahead of peers. Stage finished halls with customer-funded take-up; rolling refresh and creditworthy prepayments plus project equity/debt | IREN Q1 10-Q and presentation, ERCOT audit, Applied Digital and CoreWeave |
+| C | Revenue and costs | Long-run standardized merchant rents stay below replacement cost as hyperscalers redirect demand. Re-lease existing fleet while it covers avoidable costs and tilt toward powered shells | Anthropic Google/Broadcom, Amazon Rainier, Gartner AI infrastructure impairment, Applied Digital |
+| C | Reinvestment, financing and moat | Retire underwater equipment, fund selective preleased halls and funded refreshes only. Lenders refinance bankable infrastructure; negotiated equity supports the transition. No material scarcity rents after initial contracts | IREN contract economics, lender covenants, Applied Digital FY26 10-K |
+| D | Revenue and costs | Durable loss of an IREN-specific campus or offtake tranche. Serve surviving counterparties and price new capacity at A's industry level. Rebase fixed expenses to surviving campuses | ERCOT Batch Zero report, IREN Microsoft agreement and Q1 10-Q |
+| D | Reinvestment, financing and moat | Cancel, defer or redeploy unneeded hardware, recognizing unavoidable contractual costs. Obtain financing against remaining assets. Lost site advantage has no replacement within this period | IREN Q1 Notes 11, 19 and 24; Core Scientific hosting replacement economics |
+| E | Revenue, costs, reinvestment, financing and moat | Stop discretionary capex, preserve assets with positive cash contribution and settle claims by priority including guarantees. Gross market capacity still follows A when inferring resale value | Core Scientific Chapter 11 and restructuring filings; IREN parent guarantees and escrow notes |
+
+| ID | Period-5 revenue | Period-10 revenue | Global annual AI compute economic market 2026 / P10 | IREN share now / P10 | Basis and annual CAGR from TTM to P5 / P10 |
+|---|---:|---:|---:|---:|---|
+| A | $7.5bn | $12.5bn | $300bn / $1,400bn | 0.27% / 0.89% | Funded anchor program plus phased mixed owned compute, re-leases and fee-bearing software. 60.9% / 33.5% |
+| B | $12bn | $25bn | $300bn / $2,200bn | 0.27% / 1.14% | Multi-campus contracting at premium rents, material conversion of rights to high-density IT. 76.8% / 43.1% |
+| C | $3.5bn | $4.5bn | $300bn / $950bn | 0.27% / 0.47% | Legacy GPU run-off and selective high-utility replacements, facility leases and smaller customers. 38.2% / 20.5% |
+| D | $4.5bn | $6.5bn | $300bn / $1,400bn | 0.27% / 0.46% | Existing accepted/working sites plus modest alternate builds at A price, with major planned site/capacity removed. 45.3% / 25.1% |
+| E | — | — | — | — | Recovery analysis by claim and asset |
+
+| Possibility | Evidence | Result |
+|---|---|---|
+| Power shortage and funding of quality sites | IEA WEO, Microsoft capex, ERCOT reports | B when durable and monetized, otherwise A |
+| Cheap proprietary accelerators and in-house capacity | Amazon and Anthropic primary publications | C when merchant fleet replacement economics break |
+| Sweetwater loses queue priority or an anchor tranche is cancelled | ERCOT December 10 audit and IREN Microsoft contract / November filing | D if persistent without default. Routine slippage conditions A–D |
+| General credit shock, poor utilization or customer failure during an ordinary industry cycle | IREN 10-Q and Gartner | Conditions A–D until it forces E |
+| Foreclosure or negotiated debt restructuring | IREN financing exhibits and Core Scientific LCD and Chapter 11 filings | E |
+| Vendor backstop or equity makes GPU orders riskless | NVIDIA 10-Q Part I Note 10, IREN 10-K Notes 19 and 24 | Conditions A–D. Rejected as a guarantee |
+| Lease-only conversion or asset monetization | Applied Digital FY26 10-K, Core Scientific September 2026 10-Q | Conditions C and D, and a capital-saving option in A |
+| Bitcoin secular boom preserves mining | IREN Q1 10-Q Item 2 and Cambridge Figure 12 | Rejected as a standalone material outcome. Affects exit proceeds and residual cash |
+| Mirantis becomes stand-alone dominant software platform | IREN Q1 10-Q Notes 2 and 7 | Rejected as separate for now. Managed services and retention may improve A and B |
+
+Key source references, retrieved December 16, 2026. [IREN September 2026 10-Q](https://iren.gcs-web.com/static-files/67ed720a-021d-471a-8d9c-ea109edec817), [Microsoft contract IREN 8-K Item 1.01](https://www.sec.gov/Archives/edgar/data/1878848/000114036125040072/ef20058139_8k.htm), [ERCOT December 10](https://www.ercot.com/news/release/12102026-ercot-publishes-data), [Industry spending Synergy](https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion), [IDC Outlook](https://www.idc.com/resource-center/blog/ai-infrastructure-spending-holds-near-90-billion-in-q1-2026-as-arm-overtakes-x86-in-accelerated-servers-2026-forecast-raised-to-497-billion/), [Gartner downside estimates](https://www.gartner.com/en/newsroom/press-releases/2026-10-14-gartner-says-over-us-dollars-three-and-a-half-trillion-of-artificial-intelligence-infrastructure-spending-could-be-exposed-to-impairment-by-the-end-of-2030), [Core Scientific Chapter 11](https://www.sec.gov/Archives/edgar/data/1839341/000119312522312655/d426367d8k.htm).

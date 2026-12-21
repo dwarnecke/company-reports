@@ -1,0 +1,2 @@
+2026-12-20T02:27:40.102298Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\CHTR\CHTR-20261220T014837Z-a303\workings\02-model-dcf.ps1:
+    $modelText.Add(('## {0} â€” {1}' -f $id,$s.Name))

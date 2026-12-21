@@ -1,0 +1,2 @@
+2026-12-20T03:18:01.154918Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\KLAR\KLAR-20261220T014837Z-e9ab\workings\04-report-valuation.ps1:
+for ($j=$heading+1; $j -lt $lines.Count -and $lines[$j].StartsWith('|'); $j++) {

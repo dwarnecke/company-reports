@@ -1,0 +1,10 @@
+[
+  {"name": "CASGEVY Franchise", "probability": 0.55, "fair_value": 15.19},
+  {"name": "Lipid Editing Launch", "probability": 0.15, "fair_value": 46.29},
+  {"name": "Cell Therapy Launch", "probability": 0.10, "fair_value": 32.56},
+  {"name": "Franchise Erosion", "probability": 0.05, "fair_value": 8.28},
+  {"name": "Anticoagulant Launch", "probability": 0.05, "fair_value": 38.38},
+  {"name": "Multiple Franchises", "probability": 0.05, "fair_value": 66.07},
+  {"name": "Capital Restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Blood Therapy Successor", "probability": 0.02, "fair_value": 70.71}
+]

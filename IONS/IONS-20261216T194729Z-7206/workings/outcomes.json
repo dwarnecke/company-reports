@@ -1,0 +1,11 @@
+[
+  {"name": "Broad Lipid Access", "probability": 0.35, "fair_value": 32.53},
+  {"name": "Restricted Lipid Access", "probability": 0.25, "fair_value": 9.18},
+  {"name": "Dual Franchise Growth", "probability": 0.10, "fair_value": 51.84},
+  {"name": "Neurology Leads", "probability": 0.10, "fair_value": 29.40},
+  {"name": "Lipid Offset", "probability": 0.05, "fair_value": 32.29},
+  {"name": "Royalty Cliff", "probability": 0.05, "fair_value": 8.88},
+  {"name": "Growth Despite Generics", "probability": 0.02, "fair_value": 51.63},
+  {"name": "Neurology Offsets Generics", "probability": 0.03, "fair_value": 29.13},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

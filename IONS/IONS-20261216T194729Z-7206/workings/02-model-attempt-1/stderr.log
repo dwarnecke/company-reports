@@ -1,0 +1,2 @@
+2026-12-16T20:34:25.185901Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\IONS\IONS-20261216T194729Z-7206\workings\02-model-tables.ps1:
+    '| ID | P1â€“10 PV | TV PV | Finite tax PV | Finite royalty and lease PV | T NOPAT | T NI | T investment | T new debt | T FCFE | T value | Per share | Unfloored |'

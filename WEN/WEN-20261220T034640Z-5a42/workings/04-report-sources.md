@@ -1,0 +1,35 @@
+### Sources
+
+Retrieval dates are December 19 or 20, 2026, U.S. Central time, as shown below.
+
+| Source | Locator | Retrieved |
+|---|---|---|
+| U.S. Treasury, Daily Treasury Par Yield Curve Rates | [December 18, nominal ten-year column](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve) | December 19 |
+| Aswath Damodaran, Damodaran Online | [Equity Risk Premiums, December 1 adjusted payout](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm) | December 19 |
+| The Wendy’s Company, FY2025 Form 10-K | [Item 1, Item 7, financial statements, Notes 5, 9, 14, 20–22 and 26](https://www.sec.gov/Archives/edgar/data/30697/000003069726000009/wen-20251228.htm) | December 20 |
+| The Wendy’s Company, Q3 FY2026 Form 10-Q | [Cover, financial statements, Notes 2–7, 10–11, 16 and 19, MD&A and Part II Item 1A](https://www.sec.gov/Archives/edgar/data/30697/000003069726000179/wen-20260927.htm) | December 20 |
+| The Wendy’s Company, Second Quarter 2026 Results | [Outlook, dividend and capital allocation](https://www.sec.gov/Archives/edgar/data/30697/000119312526339132/d130352dex991.htm) | December 20 |
+| The Wendy’s Company, Third Quarter 2026 Results | [Dave’s Way, operating tables, dividend and commentary](https://www.irwendys.com/news/news-details/2026/THE-WENDYS-COMPANY-REPORTS-THIRD-QUARTER-2026-RESULTS/default.aspx) | December 20 |
+| Quality Is Our Recipe, 2026 U.S. Franchise Disclosure Document | [Items 6, 7 and 19](https://storage.googleapis.com/franchiseindx_fdds/Food-Beverage/Wendy%E2%80%99s_2026_MKdkaxm1#page=58) | December 19 |
+| The Wendy’s Company, Wright and Cirulis appointments | [May 20 CEO release, opening paragraphs](https://www.sec.gov/Archives/edgar/data/30697/000119312526231809/d122885dex991.htm), [June 23 Form 8-K, Item 5.02](https://www.sec.gov/Archives/edgar/data/30697/000119312526278576/d158135d8k.htm) | December 19 |
+| Potbelly Corporation, FY2024 annual report | [Consolidated statements of operations, PDF page 63](https://www.sec.gov/Archives/edgar/data/1195734/000119312525073561/d902273dars.pdf#page=63) | December 19 |
+| Wendy’s Funding and Citibank, Base Indenture and Amendment No. 1 | [Sections 2.2, 5.10, 5.12, 8.6, 9.1 and Annex A](https://www.sec.gov/Archives/edgar/data/30697/000119312525321131/d561958dex41.htm), [October amendment, Section 1](https://www.sec.gov/Archives/edgar/data/30697/000003069726000179/twc_ex102xq3-26.htm) | December 20 |
+| Wendy’s Funding, Series 2021-1 Supplement | [Section 3.6 and renewal date definition](https://www.sec.gov/Archives/edgar/data/30697/000119312521196835/d182510dex41.htm) | December 20 |
+| Wendy’s Funding, Series 2025-1 Purchase Agreement | [Pricing term sheet and S&P issue rating](https://www.sec.gov/Archives/edgar/data/30697/000119312525288625/d86432dex101.htm) | December 19 |
+| Meritage Hospitality Group, FY2025 audited financial statements | [Financial statements and Notes 2, 6 and 9](https://meritagehospitality.com/documents/67/Fiscal_2025_OTCQX_Annual_Report_12.28.2025.pdf) | December 20 |
+| U.S. Bankruptcy Court, Western District of Michigan, Meritage Hospitality Group | [Case number 26-02947, hearing materials](https://www.miwb.uscourts.gov/content/meritage-hospitality-group-inc-26-2947) | December 20 |
+| Trian, October 28 Schedule 13D amendment | [Exhibit 46, proposal and financing paragraphs](https://www.sec.gov/Archives/edgar/data/1345471/000093041326003164/c117910_ex46.htm) | December 20 |
+| The Wendy’s Company, November 5 Form 8-K | [Rights plan, Items 1.01 and 5.03](https://www.sec.gov/Archives/edgar/data/30697/000119312526448576/d305992d8k.htm), [Exhibit 99.1, committee response and rights expiration](https://www.sec.gov/Archives/edgar/data/30697/000119312526448576/d305992dex991.htm) | December 20 |
+| The Wendy’s Company, Q1 2021 Form 10-Q | [MD&A, System Optimization and NPC store transfers](https://www.sec.gov/Archives/edgar/data/30697/000003069721000005/wen-20210404.htm) | December 19 |
+| The Wendy’s Company, international development announcements | [Australia master agreement](https://www.irwendys.com/news/news-details/2023/The-Wendys-Company-and-Flynn-Restaurant-Group-Announce-New-Master-Franchise-Agreement-for-Australia/default.aspx), [European development agreements](https://www.irwendys.com/news/news-details/2024/The-Wendys-Company-Announces-Plans-to-Enter-New-European-Markets-as-the-Brand-Continues-Global-Growth-Momentum/default.aspx), [Q1 2026 results, China development](https://www.irwendys.com/news/news-details/2026/THE-WENDYS-COMPANY-REPORTS-FIRST-QUARTER-2026-RESULTS/default.aspx) | December 19 |
+| Restaurant Brands International, Third Quarter 2026 Results | [Burger King and International results, Reclaim the Flame](https://rbi.com/English/news/news-details/2026/Restaurant-Brands-International-Inc--Reports-Third-Quarter-2026-Results/default.aspx) | December 19 |
+| McDonald’s Corporation, Third Quarter 2026 Results | [Comparable sales and value commentary](https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q3-2026-results.html) | December 20 |
+| USDA Economic Research Service, Livestock, Dairy, and Poultry Outlook | [December 2026, beef and cattle outlook](https://www.ers.usda.gov/media/30538/ldp-m-390.pdf#page=1) | December 19 |
+| California Department of Industrial Relations, Fast Food Minimum Wage FAQ | [Questions 1 and 2](https://www.dir.ca.gov/dlse/Fast-Food-Minimum-Wage-FAQ.htm) | December 19 |
+| InForuptcy, Meritage docket text | [Case number 26-02947, December 18 notice, docket 785](https://www.inforuptcy.com/browse-filings/michigan-western-bankruptcy-court/1:26-bk-02947/bankruptcy-case-meritage-hospitality-group-inc) | December 20 |
+| Cbonds and Investing.com, reports of S&P’s Wendy’s parent rating action | [Cbonds, November 19 rating report](https://cbonds.com/news/4179349/), [Investing.com, November 17 rationale](https://ca.investing.com/news/stock-market-news/sp-downgrades-wendys-to-b-on-elevated-leverage-and-persistent-sales-declines-4965293) | December 19 |
+| Stock Analysis, with S&P Global Market Intelligence, Wendy’s Statistics & Valuation | [Stock Price Statistics, five-year beta at the December 18 close](https://stockanalysis.com/stocks/wen/statistics/) | December 20 |
+| MarketScreener, Wendy’s Financial Data Forecasts Estimates and Expectations | [Annual and quarterly projected income statements](https://www.marketscreener.com/quote/stock/THE-WENDY-S-COMPANY-9691436/finances/) | December 20 |
+| Oninvest, Analyst Sees Upside in Upgrade on Wendy’s as Turnaround Gains Traction | [December 18, Northcoast rationale](https://en.oninvest.com/article/analyst-flags-35-upside-in-upgrade-on-wendy-s-as-turnaround-gains-traction) | December 20 |
+| MT Newswires, Wendy’s US Comps Remain Weak With Little Improvement Seen | [August 10, Morgan Stanley note summary](https://finance.yahoo.com/markets/stocks/articles/wendy-apos-us-comps-remain-153457229.html) | December 20 |
+| Undervaluable, Wendy’s Stock Forecast | [Discounted cash flow assumptions and projections](https://undervaluable.com/stock/wen/forecast) | December 20 |

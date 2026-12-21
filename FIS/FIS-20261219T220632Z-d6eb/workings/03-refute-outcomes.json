@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Installed Base", "probability": 0.50, "fair_value": 66.92},
+  {"name": "Platform Adoption", "probability": 0.20, "fair_value": 84.09},
+  {"name": "Modular Migration", "probability": 0.15, "fair_value": 51.54},
+  {"name": "Issuer Insourcing", "probability": 0.10, "fair_value": 59.43},
+  {"name": "Service Failure", "probability": 0.04, "fair_value": 37.78},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

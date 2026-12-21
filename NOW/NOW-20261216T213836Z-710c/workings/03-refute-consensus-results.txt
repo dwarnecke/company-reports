@@ -1,0 +1,42 @@
+﻿P1 consensus 19.12643478 2.16298913 2.06789491 | weighted 19.32816119 1.11975232 1.07052323 | A 19.54825525 1.18890212 1.13663292 | gap 0.97408701 scale -0.02565463 residual 0.99974164
+P2 consensus 22.57078261 3.20969565 3.06858376 | weighted 22.89462928 1.79779470 1.71875599 | A 23.28215533 2.13330616 2.03951694 | gap 1.07638949 scale -0.06518193 residual 1.14157142
+CMBI $166.671bn / our shares = 159.3434; Sikuli $104 x 1.04bn / our shares = 103.4048; MCH $97.12 x 1.044bn / our shares = 96.9356
+F1 A P 0.45 -> 0.45 Value 153.87 -> 150.57
+F1 B P 0.25 -> 0.25 Value 244.24 -> 238.38
+F1 C P 0.15 -> 0.15 Value 45.80 -> 43.27
+F1 D P 0.09 -> 0.09 Value 198.80 -> 193.98
+F1 E P 0.05 -> 0.05 Value 118.30 -> 115.60
+Printed prior 160.978500 | Printed corrected 157.080200 | Change -3.898300 | total probability 1.000000000
+[
+    {
+        "name":  "Workflow Expansion",
+        "probability":  0.45,
+        "fair_value":  150.57
+    },
+    {
+        "name":  "Agent Orchestration Standard",
+        "probability":  0.25,
+        "fair_value":  238.38
+    },
+    {
+        "name":  "Suite Displacement",
+        "probability":  0.15,
+        "fair_value":  43.27
+    },
+    {
+        "name":  "Security Platform Consolidation",
+        "probability":  0.09,
+        "fair_value":  193.98
+    },
+    {
+        "name":  "Procurement Restrictions",
+        "probability":  0.05,
+        "fair_value":  115.60
+    },
+    {
+        "name":  "Liquidity Restructuring",
+        "probability":  0.01,
+        "fair_value":  0
+    }
+]
+

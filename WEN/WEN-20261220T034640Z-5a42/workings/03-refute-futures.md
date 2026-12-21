@@ -1,0 +1,12 @@
+# WEN 2036 futures and coverage
+
+| Story | Assumption it breaks | Strongest evidence today | Coverage |
+|---|---|---|---|
+| Faster service and simpler menus restore habitual visits and access to finance. | Initial response fades and operating leverage stops at A. | Wendy's Q3 2026 results, Dave's Way, and Holiday Box release. Buyer interest in a seasonal campaign supplies an outside test of persistence. | B, F7 |
+| Several funded master partners create a second growth engine. | The international system expands only at its ordinary pace. | Wendy's Australia development release targets 200 stores by 2034. Q3 10-Q Executive Overview records the China termination window. | D, F10 |
+| Owned sites fund an independent recapitalization. | Site control earns rents but cannot release substantial capital. | Wendy's FY25 10-K Note 5 and indenture §§5.10(e) and 8.6. Meritage FY25 Note 6 demonstrates feasibility on a different collateral and lease base. | F5. Monetization can condition A or C. A stand-alone windfall is unsupported. |
+| Securitization conditions cut off financing before operations run out of cash. | Compliant credit lines remain available throughout the plan. | Indenture §2.2(b)(vi), §9.1 and Annex A. Series 2021-1 Supplement §3.6. | F if replacement fails. F4 for surviving C with replacement only. |
+| Operator failures feed into royalty, rent and unit losses. | Weak stores transfer promptly at ordinary rents and renewal economics. | Meritage FY25 audited statements, Notes 2 and 9, and Wendy's Q3 10-Q Item 1A. | C conditional on liquidity, F if the parent must restructure. |
+| Burgers permanently lose occasions to other formats. | Traffic losses are predominantly company-specific or cyclically recoverable. | McDonald’s Q3 U.S. comps −0.2%, Wendy’s −5.7%. Evidence supports competitive share loss. Persistent category substitution of the modeled magnitude is unverified. | F12. Competitive pressure conditions A/C; stand-alone story unsupported. |
+| Deal negotiations lapse or the board rejects revised terms. | The old proposal is an executable floor. | Trian Schedule 13D/A Exhibit 46 and Wendy's rights-plan 8-K Exhibit 99.1, including its expiry. | A–D/F on independent causes if no deal. E for consummation, F10. |
+| The terminal model credits proceeds without the resulting debt interest. | Interest grows with operating cash flow even as leverage evolves differently. | Rebuilt debt roll and valuation against indenture payment terms. | F3. Valuation correction across A–D. |

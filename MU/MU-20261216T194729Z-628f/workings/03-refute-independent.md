@@ -1,0 +1,12 @@
+# Independent challenge before opening analyst research
+
+December 16, 2026. See the presearch stories in 03-refute-futures.md. Completed company, regulator, competitor and operating-model challenge before outside research.
+
+- Reproduced the six DCFs from the product/time/cost inputs and the preliminary creditor waterfall without using the model schedules as inputs. The weighted initial replicate was $636.2038796481. Rates, opening cash, annual owner cash flow, funding, period ends, P5/P10 sizes, P8 holds and all closing balance sheets reconciled.
+- The statements of operations show FY26 GAAP COGS $25.684bn and SG&A $1.947bn. Correct the model prose. Micron Note 23 primarily leaves SBC unallocated and assigns SG&A to business units. Correct segment cost attribution without changing consolidated results.
+- Singapore's first Pillar Two tax return is due 18 months after fiscal year-end, with payment one month later under IRAS guide section 10.10. The $9.03bn FY26 Singapore DTT accrual therefore models as a P2 payment. Subsequent Singapore DTT is paid 16 months after the relevant year-end. Start cash timing estimates from $9.03/$99.671 of positive worldwide taxable income, taper to zero by P8 as incentive and mix support fade, and keep the consolidated tax expense policy unchanged. Preserve remaining tax balances and use P1 for the residual $2.39bn, P3 for $4bn from the FY27 stub. Stage weighted effect +$6.82.
+- Settle the P9/P10 depreciation-capex loop to decimal precision. Repair the pre-fade trading working-capital component reconciliation. Neither changes the printed base cases.
+- Put terminal return on new capital at r for A and F. In A and F, same industry prices and greenfield marginal capacity support conventional returns. Rival HBM matches and lack of observed durable qualification premiums weaken the 11.5% incremental benchmark. B's restricted access to commercially viable yields remains in its defined scenario and still underwrites 11.5%, below its prior cycle reference. Change no margin directly. Weighted effect -$9.22.
+- The power grid and domestic procurement evidence changes the business risk description, within existing outcomes. SEC, IR and EDGAR were checked. FY27 Q1 remains scheduled for December 17. No later actual was available at the cutoff.
+
+Independent corrections leave an unrounded probability-weighted value of $633.8037642411, before considering independent outside research. The $633.80 result recomputes from the rounded stage-4 outcome values.

@@ -1,0 +1,8 @@
+[
+  {"name": "Franchise Compounding", "probability": 0.50, "fair_value": 278.78},
+  {"name": "Solo Meals", "probability": 0.15, "fair_value": 344.19},
+  {"name": "Asian Buildout", "probability": 0.15, "fair_value": 292.06},
+  {"name": "Network Erosion", "probability": 0.10, "fair_value": 160.75},
+  {"name": "Master Retrenchment", "probability": 0.08, "fair_value": 258.11},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

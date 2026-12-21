@@ -1,0 +1,22 @@
+# MTDR model evidence tests registered before follow-up search
+
+Initial one-at-a-time test on the cohort draft. Each endpoint changes one input while all other inputs and the six research probabilities are held fixed. The follow-up tests both directions. Registration captures the draft before imposing research-size guardrails on B and E or revising terminal reinvestment.
+
+| ID | Assumption | Initial figure and tested endpoints | Initial weighted value at endpoints | Evidence that would raise the figure | Evidence that would lower the figure |
+|---|---|---|---|---|---|
+| N1 | First-calendar-year net oil from each year’s net operated-equivalent wells, all going concerns | 0.315 kb/d per net well, 0.260 to 0.370 | 79.07 / 131.12 | Cohort or company evidence of higher oil-weighted first-year volumes after working interest and time on line, with spacing or longer-lateral confirmation | Independently reported lower productivity, lower oil cuts, interference, shorter effective perforated lengths or slow turn-in cadence |
+| N2 | Core replacement WTI, A D E | $68, $61 to $75 real | 87.19 / 123.11 | Actual investment plans needing high-$60s/$70s and a growing demand call that requires more expensive replacement | Sustained production at lower prices, approved cheaper offshore supply or an independent lower-cost demand and supply case |
+| N3 | Adjustment to blended upstream gas realization, A–E | $0/Mcf, −$0.80 to +$0.75 | 88.74 / 120.39 | Verified route and volume coverage, direct contracts or producer data supporting tighter realized basis after fees and processing | Reported recurring negative regional basis, overlapping commitments, sour/treating limits, or persistent discounts after takeaway additions |
+| N4 | Ordinary lease operating cost, A–E | $5.55/BOE, $4.85 to $6.40 | 111.16 / 97.83 | Matador or geographically comparable producers show rising unit LOE including workovers and normal water costs | Actual persistent cost reductions in comparable wells, with accounting scope reconciled and no omission of water or operating labor |
+| N5 | Upstream DD&A/cycle-normal field depletion, A–E | $15.50/BOE, $13.80 to $17.20 | 111.45 / 98.62 | Higher full-cost depletion despite volume growth, acquired leasehold or a slower reserve denominator, plus replacement-cost evidence | Established lower replacement/development cost per reserve BOE or larger proved reserve additions per dollar, with accounting basis matched |
+
+Core model draft weighted value $105.167645. B and E exceed the preceding research P10 revenue by more than 25%, so the baseline operating schedules must be adjusted unless evidence supports a change in size. The draft sensitivities are diagnostic, and the five pre-registered items are rerun after model and evidence changes.
+
+After the revenue and capital reconciliation and the gas adjustment, the expensive replacement WTI in C entered the top five. Register N6 before its distinct search. Raise $85 real WTI if independent supply cases or project sanctions show persistent dependence on substantially higher-cost offshore or mature shale even after trade and investment normalize. Lower it if permitted offshore expansions, concrete approved investment and mature producers cover enough of the gap at lower all-in costs. Test $77 and $94, currently $79.36 and $91.46 per share weighted. Retain the preliminary N5 depletion test in the evidence record.
+
+Explicit separation of drilling cadence and second-calendar-year cohort contribution from new-well initial production ranked both in the final five. Register these tests before using new follow-up evidence.
+
+| ID | Assumption | Endpoints | Evidence that would raise the figure | Evidence that would lower the figure |
+|---|---|---|---|---|
+| N7 | Oil contribution in the second calendar year versus the turn-in year, A–E | 0.74 to 0.96 around 0.85 | Well-month records showing slower physical declines or a heavier late-year turn-in mix, after measuring both periods on a calendar basis | Independent Delaware well vintages showing faster declines or early-year turn-ins giving the first year more producing months |
+| N8 | Program change across the planned net-well paths after P1, A–E | 12 fewer to 10 more net wells, centered on no change | Multiple sustained rig or completion additions with a visible, economically funded plan and acreage access | Verified rig releases, constrained retained cash, disposal bottlenecks or net wells repeatedly deferred when oil weakens |

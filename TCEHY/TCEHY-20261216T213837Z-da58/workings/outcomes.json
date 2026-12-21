@@ -1,0 +1,11 @@
+[
+  {"name": "Core Compounds", "probability": 0.40, "fair_value": 90.52},
+  {"name": "Paid AI Scale", "probability": 0.20, "fair_value": 100.72},
+  {"name": "Open Checkout", "probability": 0.10, "fair_value": 72.83},
+  {"name": "Attention Migrates", "probability": 0.05, "fair_value": 61.93},
+  {"name": "Studio Divestiture", "probability": 0.08, "fair_value": 86.05},
+  {"name": "Compute Rationing", "probability": 0.08, "fair_value": 80.83},
+  {"name": "Contract Rights Break", "probability": 0.03, "fair_value": 25.05},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Game Spending Caps", "probability": 0.05, "fair_value": 79.90}
+]

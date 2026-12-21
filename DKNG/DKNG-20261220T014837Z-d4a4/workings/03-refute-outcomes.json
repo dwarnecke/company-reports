@@ -1,0 +1,9 @@
+﻿[
+  { "name": "State-Led Growth", "probability": 0.35, "fair_value": 20.18 },
+  { "name": "Casino Legalization", "probability": 0.15, "fair_value": 22.60 },
+  { "name": "Exchange Breakthrough", "probability": 0.20, "fair_value": 29.60 },
+  { "name": "Exchange Displacement", "probability": 0.15, "fair_value": 9.46 },
+  { "name": "Tax Squeeze", "probability": 0.08, "fair_value": 3.54 },
+  { "name": "Concession Reset", "probability": 0.05, "fair_value": 20.11 },
+  { "name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00 }
+]

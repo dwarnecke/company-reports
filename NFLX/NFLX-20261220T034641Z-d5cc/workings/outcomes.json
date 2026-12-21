@@ -1,0 +1,8 @@
+[
+  {"name": "Subscription Compounding", "probability": 0.45, "fair_value": 59.49},
+  {"name": "Advertising Breakthrough", "probability": 0.20, "fair_value": 76.75},
+  {"name": "Broadcaster Aggregation", "probability": 0.10, "fair_value": 70.67},
+  {"name": "Rival Bundle Squeeze", "probability": 0.15, "fair_value": 40.49},
+  {"name": "Creator Video Shift", "probability": 0.09, "fair_value": 28.95},
+  {"name": "Liquidity Failure", "probability": 0.01, "fair_value": 0.00}
+]

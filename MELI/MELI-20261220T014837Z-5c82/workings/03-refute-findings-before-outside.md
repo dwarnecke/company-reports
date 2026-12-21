@@ -1,0 +1,9 @@
+# Challenge findings recorded before outside valuations
+
+- F1 provisional confirmed calculation error. Growing terminal borrowing and charging interest on opening debt cannot produce the Gordon interest stream unless first terminal borrowing equals g times P10 debt. Test the cash-flow recurrence independently, without changing the mandated growth, leverage or R conventions.
+- F2 provisional confirmed omission. An independent shopping-discovery platform can divert placement, ads and checkout even when MELI remains competitive in parcel delivery. TikTok operates in Brazil and reports rapid growth from launch, with its absolute balance unavailable. Google offers direct-checkout infrastructure. Test where it is live in core countries and whether MELI competes or participates. Distinguish this state from C’s carrier parity and D’s legal intervention. A modest probability is warranted if core-market commercial evidence holds.
+- F3 provisional partly confirmed caveat. Reported shipment cost and co-user retention do not prove a comparable competitor cost deficit or monetization through the next cycle. This is evidence against declaring M1 or M2 structural. The conditional classifications, historical ROIC discount and branch structure already reflect uncertainty.
+- F4 provisional check. Offsite ads and true loan sales exist. Confirm reach and retained risk before treating these as new earnings mechanisms instead of upside within the existing cases. No change solely for a named partner or a securitization issuance.
+- F5 provisional check. Rebuild cash, credit, tax and gross revenue from company baseline and input drivers. Compare FY27 growth to Q3 and P5/P10 to the filed research sizes. Distinguish an executable accounting error from a disclosed convention.
+
+No analyst estimates, targets, stock price or outside valuations were used to formulate these findings.

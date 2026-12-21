@@ -1,0 +1,6 @@
+[
+  {"name": "Channel Repair", "probability": 0.45, "fair_value": 7.32},
+  {"name": "Partner-led Adoption", "probability": 0.25, "fair_value": 24.30},
+  {"name": "Generic Displacement", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.20, "fair_value": 0.00}
+]

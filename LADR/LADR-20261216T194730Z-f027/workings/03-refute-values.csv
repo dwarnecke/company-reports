@@ -1,0 +1,6 @@
+"ID","Name","Probability","Raw","FairValue"
+"A","Balance Sheet Lending","0.50","-0.7864044341403252556023746539","0"
+"B","Conduit Rebuild","0.15","-0.0006097227947284177733276382","0"
+"C","Funding Retrenchment","0.20","-0.5754329178232698205407758787","0"
+"D","Creditor Restructuring","0.05","-1.2167857627617993089119184197","0"
+"E","Orderly Portfolio Runoff","0.10","6.7174823358065858603685829324","6.72"

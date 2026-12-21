@@ -1,0 +1,5 @@
+# Baseline
+
+The PowerShell clock returned December 16, 2026, Central Standard Time. Value Lithium Argentina AG’s NYSE-listed registered common share, ticker LAR, one Swiss registered common share per traded unit. The same class trades in Toronto, and there is no ADS ratio. The parent and Minera Exar statements are presented in thousands of U.S. dollars. The financial tables use U.S. dollars in millions. No statement-currency translation is needed. Periods 5 and 10 end December 16, 2031 and December 16, 2036.
+
+Sources retrieved December 16, 2026. Lithium Argentina AG, [2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1440972/000119312526118478/lar-20251231.htm), cover and Note 1. Lithium Argentina AG, [September 2026 interim financial statements](https://www.sec.gov/Archives/edgar/data/1440972/000162828026072491/lar-20260930xex991fs.htm), cover and Notes 1 and 14. Minera Exar, [2025 audited statements](https://www.sec.gov/Archives/edgar/data/1440972/000119312526118478/lar-ex99_1.htm), statement headings.

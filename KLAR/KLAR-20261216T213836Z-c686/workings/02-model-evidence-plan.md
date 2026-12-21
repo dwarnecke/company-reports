@@ -1,0 +1,10 @@
+# Prior evidence criteria
+
+Recorded before targeted external research. Candidate ranges and raise/lower rules are in the model input file. The first completed rank had the following five leading inputs, measured by the change in weighted value between endpoints.
+
+1. Retained lifetime credit losses. Raise if independent pool performance shows seasoned installment loss above the base rates at comparable terms or if credit stacking increases losses. Lower if realized cumulative losses through a full cohort stay below the anchors at comparable approvals, terms and borrower quality.
+2. Cash operating cost leverage. Raise expense if staffing, dispute and servicing costs scale nearly with revenue, or peers with similar mix retain negative incremental overhead leverage. Lower expense for observed recurring cost reductions after SBC, or documented servicing productivity that holds as volumes rise.
+3. Fair Financing economics. Raise the revenue spread if matched loan-sale bid yields and realized consumer interest on comparably seasoned cohorts support it. Lower for materially higher discounts, subsidized APR mix or exit terms that leave more risk or cost with Klarna.
+4. Processing costs. Raise if direct card routing, rewards and partner charges keep total cost per unit above the assumed mix-adjusted path; lower if a meaningful volume of portfolio payments migrates to demonstrably cheaper rails or improves acquisition terms.
+5. Deposit yield. Raise if household term deposits reprice at rates above the model or wholesale substitutes are more expensive. Lower if recent deposit costs and country-specific retail term quotes document durable funding below the base through comparable rate conditions.
+6. Check the close-ranking checkout yield after the evidence rerun. Raise for actual net merchant receipts that hold up after PSP shares and incentives at stable product mix. Lower for lower comparable yield despite growth, reduced fulfillment premiums or non-exclusive merchant routing. Posted prices only set a broad envelope for negotiated rates.

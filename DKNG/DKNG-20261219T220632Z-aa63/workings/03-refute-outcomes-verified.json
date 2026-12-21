@@ -1,0 +1,8 @@
+﻿[
+  {"name": "State Gatekeeping", "probability": 0.45, "fair_value": 21.34},
+  {"name": "Casino Legalization", "probability": 0.15, "fair_value": 23.65},
+  {"name": "Exchange Breakthrough", "probability": 0.15, "fair_value": 25.34},
+  {"name": "Liquidity Concentration", "probability": 0.15, "fair_value": 12.70},
+  {"name": "Wagering Restrictions", "probability": 0.08, "fair_value": 10.56},
+  {"name": "Debt Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

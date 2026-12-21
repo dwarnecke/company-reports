@@ -1,0 +1,2 @@
+2026-12-16T21:00:09.278930Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NTLA\NTLA-20261216T194730Z-3ab2\workings\03-refute-independent.ps1:
+param([int]$Stage=0,[ValidateSet('summary','objects','schedules')][string]$Mode='summary',[decimal]$RateOverride=0)

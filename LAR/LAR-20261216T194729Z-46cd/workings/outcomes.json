@@ -1,0 +1,9 @@
+[
+  {"name": "Marginal Builds", "probability": 0.40, "fair_value": 5.85},
+  {"name": "Abundant Supply", "probability": 0.25, "fair_value": 0.65},
+  {"name": "Scarce Capacity", "probability": 0.15, "fair_value": 22.02},
+  {"name": "Water Curtailment", "probability": 0.07, "fair_value": 0.17},
+  {"name": "Partner Deadlock", "probability": 0.05, "fair_value": 1.89},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00},
+  {"name": "Technology Denial", "probability": 0.05, "fair_value": 3.25}
+]

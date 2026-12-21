@@ -1,0 +1,7 @@
+[
+  {"name": "State-Led Gaming", "probability": 0.50, "fair_value": 30.27},
+  {"name": "Direct Exchange", "probability": 0.25, "fair_value": 51.11},
+  {"name": "Broker-Led Markets", "probability": 0.15, "fair_value": 24.75},
+  {"name": "Binding Gaming Limits", "probability": 0.08, "fair_value": 10.68},
+  {"name": "Creditor Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

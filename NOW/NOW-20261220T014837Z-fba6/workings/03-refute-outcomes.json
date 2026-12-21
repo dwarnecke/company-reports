@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Workflow Compounding", "probability": 0.45, "fair_value": 91.99},
+  {"name": "Independent Control Layer", "probability": 0.20, "fair_value": 175.67},
+  {"name": "Workflow Displacement", "probability": 0.15, "fair_value": 23.24},
+  {"name": "Security Portfolio Unwinds", "probability": 0.10, "fair_value": 82.79},
+  {"name": "Federal Access Restricted", "probability": 0.04, "fair_value": 86.42},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Embedded Workflow Utility", "probability": 0.05, "fair_value": 54.82}
+]

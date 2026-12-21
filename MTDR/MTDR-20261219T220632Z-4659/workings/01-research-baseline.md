@@ -1,0 +1,5 @@
+# Baseline
+
+Matador Resources Company, NYSE: MTDR, common stock with $0.01 par value. Valuation date December 19, 2026, as returned by PowerShell `Get-Date` in America/Chicago. The U.S. listed common share is the valuation unit. Financial statements and working currency are U.S. dollars, with no FX or ADR conversion. Latest filed trailing period ends September 30, 2026. The October 1 Paloma closing and November 19 San Mateo refinancing belong in the capitalization and operating starting point.
+
+Sources retrieved December 19, 2026. Matador, 2025 Form 10-K cover and Item 8 (https://www.sec.gov/Archives/edgar/data/1520006/000152000626000002/mtdr-20251231.htm); September 2026 Form 10-Q cover and Notes 6 and 14 (https://www.sec.gov/Archives/edgar/data/1520006/000152000626000058/mtdr-20260930.htm); December 17 8-K/A (https://www.sec.gov/Archives/edgar/data/1520006/000152000626000062/mtdr-20261001.htm); November 19 San Mateo refinancing release (https://www.matadorresources.com/index.php/news-releases/news-release-details/matador-resources-company-announces-closing-san-mateo-midstream).

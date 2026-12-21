@@ -1,0 +1,2 @@
+2026-12-19T22:36:27.146918Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\FISV\FISV-20261219T220632Z-9242\workings\02-model-dcf.ps1:
+    $bookCapital = $openingDebt + $openingEquity - $excessInvestments - $excessCash

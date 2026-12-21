@@ -1,0 +1,8 @@
+[
+  {"name": "Platform Adoption", "probability": 0.45, "fair_value": 133.46},
+  {"name": "AI Control Layer", "probability": 0.20, "fair_value": 224.29},
+  {"name": "Native Bundle Displacement", "probability": 0.20, "fair_value": 26.95},
+  {"name": "Integration Retrenchment", "probability": 0.09, "fair_value": 73.29},
+  {"name": "Trust Break", "probability": 0.05, "fair_value": 28.05},
+  {"name": "Formal Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

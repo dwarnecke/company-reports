@@ -1,0 +1,8 @@
+[
+  {"name": "Independent Capacity Supplier", "probability": 0.35, "fair_value": 84.63},
+  {"name": "Embedded Workflow Platform", "probability": 0.20, "fair_value": 284.74},
+  {"name": "Hyperscaler Insourcing", "probability": 0.20, "fair_value": 0.00},
+  {"name": "Compute Demand Reset", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.15, "fair_value": 0.00},
+  {"name": "Power Delivery Stall", "probability": 0.05, "fair_value": 0.00}
+]

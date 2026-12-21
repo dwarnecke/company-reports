@@ -1,0 +1,32 @@
+﻿# ALB valuation evidence and persistence
+
+Retrieved December 16, 2026 unless stated. USD figures, with commodities and site inputs expressed in 2026 purchasing power. Figures in the range and outcome columns are model judgments or derived arithmetic.
+
+| ID | Assumption and outcomes | Figure and range | Weighted value at each end | What would raise or lower it | Evidence | Figure after and why |
+|---|---|---|---|---|---|---|
+| N1 | Mid-regime lithium index, A1/A4/A5/A6 | $15/kg, $12–18 | $121.88 / $182.91 | High-cost capacity commitments increase the figure, economic scalable conversions and brine expansions lower it | Lithium Argentina SEC Ex 99.1 Table 1.12: $1,013.676m, 45 kt, $5.006/kg opex. Ioneer Updated DFS headline cost and production table: $1,683m, 24.5 kt, $4.628/kg AISC early life. Derived 12% simple recovery costs $7.74 and $13.39/kg before project-specific adjustments. PLS P2000 FID pages 1, 5, 7 provides real committed additional mineral capacity and costs, excluding chemical refining. | $15 kept. The low cost of one brine expansion is an upper-inventory supply addition, and the premium for harder-to-build tonnes is real. |
+| N2 | Portfolio contained-LCE realization multiplier at $15/kg, A1–A6 | Initially 95%; 85–101% | $115.46 / $182.00 | Dominant qualified full-price salts raises it, concentrate, deductions or pricing asymmetry lower it | Lithium Argentina Q3 MD&A Ex 99.2 Exar table and non-GAAP discussion, $17.580/kg and delivery/quality deductions; LibertyStream S-1/A Business/Offtake, first 600 t/yr terms; ALB Q3 presentation slides 9 and 23. | 94% plus 0.004 per $1/kg below $15 and symmetric decline above $15. Quarter realization remains separate. |
+| N3 | Sensitivity of Energy Storage feed costs to index before Chile commissions, A1–A6 | Initially $0.225/kg per $1/kg, $0.17–0.27 | $161.79 / $117.64 | More market-priced feed raises it, greater self-supply or second-stage buffering lowers it | ALB Q3 earnings slides 9 and 23 impose $500m implied change in residual consolidated adjusted costs for either $10 index step, or about $0.217/kg proxy before commission / tax-reconciliation adjustment. IGO September quarterly report p. 4 and PLS September activities pp. 1 and 3 independently corroborate market-linked feed. | $0.19, remaining cost slope is partly Chile commission. Consolidated purchase/tolling contracts do not disclose equivalent feed-priced tonnes. |
+| N4 | Base non-index production and conversion site variable cost, A1–A6 | $3.20/kg, $2.70–4.10 | $166.29 / $128.83 | Higher actual reagents, recovery loss and toll rates raise it; comparable steady-state savings lower it | Piedmont Carolina SEC technical report Table 1-9 is $1,760/t of LiOH monohydrate, or ~$2/kg LCE in 2021 before ore. IGO September report pp. 5 and 9 shows large losses and high cash conversion costs at subscale Kwinana. Exar Q3 $5.801/kg includes brine, logistics, overhead. | $3.20 kept as portfolio variable cost; wider or lower site-alone figures are different cost boundaries. |
+| N5 | Windfield SC6 pricing ratio to reference LCE unit price, A1–A6 | 10%, 7.5–11.5% | $133.85 / $164.51 | Stronger actual matched SC6 settlements raise it, sustained oversupply, shorter index or discount clauses lower it | IGO September report p. 4 US$2,130/t; PLS September quarterly report pp. 1 and 3 US$2,077/t grade-corrected CIF; ALB Q3 slides 22–23 use ~$19.73/kg and model 10%. Derived comparison ratios 10.80% and 10.53%. | 10% kept. The open evidence cannot remove timing, shipping and grade differences to form a precise long-run contract ratio. |
+
+| ID | P10 economic operating margin | What supports persistence | Qualifying moat | R | Reinvest NOPAT |
+|---|---:|---|---|---:|---:|
+| A1 | 31.2% | $15 regime, cost curve and cycle-time weight; continuing low-cost feed | Greenbushes grade and incumbent mine rights | 12% | 16.67% |
+| A2 | 16.0% | $10.50 index limits conversion profit; Windfield provides $524m of $1,073m economic P10 EBIT | Greenbushes grade and incumbent mine rights | 12% | 16.67% |
+| A3 | 42.3% | $22 incentive price covers expensive incremental projects and leaves rents to incumbent suppliers | Greenbushes grade and incumbent mine rights | 12% | 16.67% |
+| A4 | 30.3% | 40 kt Chile production and low-cost mine retains support | Greenbushes grade and incumbent mine rights | 12% | 16.67% |
+| A5 | 30.3% | Staged expansion and renewable economics with a post-rights provision; DLE is not an independent terminal moat | Greenbushes grade and incumbent mine rights | 12% | 16.67% |
+| A6 | 23.1% | ~53% physical mine impairment and extra sourcing costs with Chile ring-fenced to contractual term | None continuing at qualifying scale | 9.46% | 21.14% |
+
+Benchmark 12% is a judgment informed by an 18% unlevered after-tax project IRR in Ioneer's October 2025 updated DFS economics table and observed Greenbushes economics in IGO's FY26 results and September 2026 quarterly release. Corporate 2023–25 incentive adjusted ROIC was 10.33% (proxy CD&A), with its own numerator and a denominator that excludes some unproductive construction. Discount r = 9.46% and g = 2%. The before-evidence same-method rerun at realization 0.95 and feed slope 0.225 is $141.78. Final is $153.01. All other final inputs same in the controlled comparison.
+
+Source URLs:
+- Ioneer, DFS Summary and Project Economics https://www.ioneer.com/investors/dfs-summary-2025-update/
+- Lithium Argentina Q3 2026 MD&A https://www.sec.gov/Archives/edgar/data/1440972/000162828026072491/lar-20260930xexx992mda.htm and technical report https://www.sec.gov/Archives/edgar/data/1440972/000106299326005797/exhibit99-1.htm
+- LibertyStream S-1/A https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm
+- ALB Q3 presentation https://www.albemarle.com/sites/default/files/q4/attachments/Q32026_presentation.pdf
+- IGO September quarterly report https://www.igo.com.au/site/pdf/dd3bde88-4ef3-466d-89c2-ab99d1d66e59/Platform/ListPage/September-2026-Quarterly-Activities-Report.pdf
+- PLS September activities and FID https://announcements.asx.com.au/asxpdf/20261028/pdf/075vy4hpd7cv63.pdf and https://www.pls.com/storage/announcements/pls-approves-p2000-fid-to-lift-production-to-circa-2mtpa-2026-10-16.pdf
+- Piedmont SEC Carolina report https://www.sec.gov/Archives/edgar/data/1728205/000114036122003285/ny20002379x1_ex96-1.htm
+- 2026 ALB proxy https://www.sec.gov/Archives/edgar/data/915913/000091591326000050/alb-20260323.htm

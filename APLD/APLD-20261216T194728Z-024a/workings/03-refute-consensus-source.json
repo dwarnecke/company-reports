@@ -1,0 +1,21 @@
+{
+  "Publisher": "MarketScreener, Applied Digital Corporation Financial Data Forecasts Estimates and Expectations",
+  "Url": "https://www.marketscreener.com/quote/stock/APPLIED-DIGITAL-CORPORATI-120787468/finances/",
+  "Location": "Projected Income Statement, annual Net sales and Net income, USD millions as displayed",
+  "Retrieved": "2026-12-16",
+  "FilingBasisNote": "The vendor's historical FY26 net income series reconciles to SEC net income to common at the displayed precision. The future classification and contributor denominator are not disclosed. EPS is recomputed as a run-share equivalent of that series.",
+  "FiscalYears": [
+    {"Start":"2026-06-01","End":"2027-06-01","Revenue":0.991,"NetIncomeToCommon":-0.5046,"EPS":null,"EPSDenominator":null},
+    {"Start":"2027-06-01","End":"2028-06-01","Revenue":1.948,"NetIncomeToCommon":-0.163,"EPS":null,"EPSDenominator":null},
+    {"Start":"2028-06-01","End":"2029-06-01","Revenue":2.967,"NetIncomeToCommon":-0.03725,"EPS":null,"EPSDenominator":null}
+  ],
+  "PublishedQuarters": [
+    {"Start":"2026-12-01","End":"2027-03-01","Revenue":0.2195,"NetIncomeToCommon":-0.1102},
+    {"Start":"2027-03-01","End":"2027-06-01","Revenue":0.3003,"NetIncomeToCommon":-0.09136},
+    {"Start":"2027-06-01","End":"2027-09-01","Revenue":0.3871,"NetIncomeToCommon":-0.0684},
+    {"Start":"2027-09-01","End":"2027-12-01","Revenue":0.4289,"NetIncomeToCommon":-0.03547},
+    {"Start":"2027-12-01","End":"2028-03-01","Revenue":0.4801,"NetIncomeToCommon":-0.01442},
+    {"Start":"2028-03-01","End":"2028-06-01","Revenue":0.5455,"NetIncomeToCommon":0.01671},
+    {"Start":"2028-06-01","End":"2028-09-01","Revenue":0.6813,"NetIncomeToCommon":0.1021}
+  ]
+}

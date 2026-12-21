@@ -1,0 +1,13 @@
+# XOM model constants and evidence decisions
+
+Valuation date 2026-12-16, rate 0.0484 Treasury 2026-12-15 plus 0.0462 Damodaran 2026-12-01 = 0.0946, g 0.0200, diluted shares 4.098781609260655 billion estimated, excess USD 4.805391304348 billion, debt share 0.116146578677862. The denominator rolls forward the research share proxy of 4.125092554 billion with USD 4.9bn Q4 scheduled buybacks, 77/92 calendar allocation and the last issuer-disclosed average gross paid of USD 155.87. Exact Q4 share and cash figures are unavailable. [Treasury December par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612) · [Damodaran Online, Equity Risk Premiums](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm) · [ExxonMobil Q3 2026 Form 10-Q, share count, issuer purchases and cash flow](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm)
+
+| Evidence | Decision | Endpoints, weighted USD/share |
+|---|---|---|
+| N1 Real Brent ±$7 | Keep $55/72/92. Shell long-run real $70, BP $70 2025 real, lower-cost BP Gulf project and USGS resource optionality vs 2030 start and no evidence all new capacity comes at cheap hurdle. | $79.41 / $109.87 |
+| N2 Normal refinery crack $15–23 | $19 to $18. XOM 2025 pre-interest segment bridge implies about $17 at observed volumes. Marathon $16.01–23 and BP $15 indicative margin plus new integration competition. US closures support midpoint above weak-period margins. | $85.48 / $110.24 |
+| N3 Field lifting $9.60–13.60/boe | $11.30 to $11.00 after lower-cost Guyana/affiliates and cost mix evidence. Conoco $12.01 consolidated, $6.69 affiliates, and Chevron $9.71 consolidated show scope and portfolio effects. | $100.66 / $83.82 |
+| N4 Development $10.90–15.40 per produced annual boe | Keep $12.90 before project staging and mature offsets. New BP standardization and comparable actual capital levels oppose a blanket higher cost, but offshore/LNG and shale sustaining needs oppose a blanket lower one. | $100.53 / $87.57 |
+| N5 P5–10 production −0.45 to +0.40 million boe/d | Keep A 5.48/5.61 and other physical paths. MODEC confirms 250 kb/d Uaru capacity and startup, while SBM's FEED disclosures and FERC listings show greater uncertainty for later gas modules. | $88.72 / $100.15 |
+
+Final weighted USD 94.7707019633/share. A 97.6554764923, B 46.2861468756, C 143.1907300595, D 86.9132178862, E 98.1831539041, F 0 after floor (unfloored -1.0868410718). Probabilities are 0.50, 0.20, 0.20, 0.07, 0.02, 0.01. The operating balance sheet residual was checked for every forecast year. All terminal cash flows use the terminal reinvestment formula.

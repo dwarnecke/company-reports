@@ -1,0 +1,6 @@
+﻿[
+  {"name": "Bundle Recovery", "probability": 0.20, "fair_value": 537.24},
+  {"name": "Footprint Stabilization", "probability": 0.50, "fair_value": 172.07},
+  {"name": "Access Displacement", "probability": 0.25, "fair_value": 12.06},
+  {"name": "Refinancing Failure", "probability": 0.05, "fair_value": 0.00}
+]

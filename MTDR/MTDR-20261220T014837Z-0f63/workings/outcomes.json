@@ -1,0 +1,9 @@
+[
+  {"name": "Marginal Shale", "probability": 0.45, "fair_value": 80.04},
+  {"name": "Abundant Barrels", "probability": 0.20, "fair_value": 16.92},
+  {"name": "Scarce Replacement", "probability": 0.15, "fair_value": 155.17},
+  {"name": "Woodford Repeatability", "probability": 0.10, "fair_value": 92.11},
+  {"name": "Core Inventory Loss", "probability": 0.05, "fair_value": 33.49},
+  {"name": "Disposal Bottleneck", "probability": 0.03, "fair_value": 50.93},
+  {"name": "Borrowing Base Failure", "probability": 0.02, "fair_value": 0.00}
+]

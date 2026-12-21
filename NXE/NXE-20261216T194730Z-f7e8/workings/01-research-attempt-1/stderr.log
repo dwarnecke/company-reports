@@ -1,0 +1,2 @@
+2026-12-16T20:06:30.037395Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NXE\NXE-20261216T194730Z-f7e8\workings\01-research-cycles.ps1:
+$worldTroughTonneU = @(54500, 55000)

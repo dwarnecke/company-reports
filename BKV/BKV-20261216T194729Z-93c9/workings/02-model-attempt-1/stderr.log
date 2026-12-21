@@ -1,0 +1,2 @@
+2026-12-16T20:27:58.390468Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BKV\BKV-20261216T194729Z-93c9\workings\02-model-dcf.ps1:
+    GatherinG     = @(.76, .60, .87, 'Higher: tariff, fuel and low utilization; lower: enforceable lower gathers or owned-system throughput.');

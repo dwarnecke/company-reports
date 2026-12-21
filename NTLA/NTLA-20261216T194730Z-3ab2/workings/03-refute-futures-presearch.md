@@ -1,0 +1,7 @@
+﻿# Future stories registered before evidence search
+Trend | By December 2036 collaboration receipts are still irregular, innovation never pays for trials, and capital providers force a sale of the remaining rights.
+Downside | By December 2036 the HAE filing had failed to produce a launch and the ATTR safety or efficacy record defeated partners' willingness to fund pivotal development. Secured creditors and landlords took most of the recovery.
+Attacker | By December 2036 convenient oral HAE prophylaxis and cheap ATTR stabilizers have taken the easier-to-treat patients. Plans reserve editing for recurrent attacks or progression on existing medicines, so launch cohorts and net prices disappointed.
+Break | By December 2036 a foundational patent decision or its settlement had taken away the right to sell directly in large territories, with approval and some product economics preserved through a license. If there is no deal, liquidity breaks next.
+Upside | By December 2036 a clean HAE launch financed durable ATTR event reduction, payers accepted substitution for years of repeat dosing and two direct franchises benefited from old patients switching plus new diagnoses.
+Other | By December 2036 a pharmaceutical company or its existing partner acquired the ATTR or whole-company rights before the cardiac readout, funding commercialization and pre-empting dilution. Alternatively a one-time treatment works clinically, but a multiyear payment contract transfers financing and durability risk back to the manufacturer.

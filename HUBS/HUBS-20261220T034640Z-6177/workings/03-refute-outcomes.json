@@ -1,0 +1,11 @@
+﻿[
+  {"name": "Suite Renewal", "probability": 0.30, "fair_value": 296.56},
+  {"name": "Agent Monetization", "probability": 0.20, "fair_value": 613.04},
+  {"name": "Vendor Consolidation", "probability": 0.10, "fair_value": 365.63},
+  {"name": "Inbound Erosion", "probability": 0.15, "fair_value": 135.37},
+  {"name": "Workflow Commoditization", "probability": 0.10, "fair_value": 60.23},
+  {"name": "Execution Fracture", "probability": 0.05, "fair_value": 138.99},
+  {"name": "Trust Break", "probability": 0.04, "fair_value": 79.17},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Interface Displacement", "probability": 0.05, "fair_value": 184.66}
+]

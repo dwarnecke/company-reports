@@ -1,0 +1,29 @@
+# Business, method and moats
+
+USD millions. K is the Intellia FY2025 10-K, Q is the Intellia September 2026 10-Q, and REGN is Regeneron's June 2026 10-Q. All retrieved December 16, 2026.
+
+| Segment (unallocated costs as a row) | What it sells and how it earns | Revenue, latest fiscal year | Revenue, prior fiscal year | Operating income, latest fiscal year |
+|---|---|---:|---:|---:|
+| Gene-editing-based therapies, single reportable segment | Development collaboration fees, reimbursements, milestone and license revenue. Candidates have generated zero commercial sales. | 67.671 | 57.877 | (440.990) including overhead |
+| Unallocated costs, included above | Other R&D $250.655m, including unallocated R&D and some program costs, and corporate and launch G&A $119.800m. | — | — | (370.455) combined residual by subtraction, included above |
+
+[SEC, Intellia FY2025 10-K, Note 15 Segment Information and F-4](https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm)
+
+No industry cycles table. The markets are chronic disease treatment with product and reimbursement transitions. The historical ATTR franchise expansion and HAE prophylaxis sales support that classification. Early-stage biotech funding varies materially and affects financing in every outcome.
+
+| Segment (or whole company) | How to build revenue | Costs to build the margin from | What drives capital | Accounting that changes what counts as operating (or none) |
+|---|---|---|---|---|
+| HAE within sole segment | Untreated eligible cohort, newly eligible flow, specialist referrals, payer approval and infusion throughput, times geography-weighted realized net price, plus earned partner receipts | Released product, distribution, quality, supplier commitments, patient support, continuing studies, launch organization and royalties | Manufacturing validation and lots, inventory, collection time, rebates and long-term follow-up | Net product revenue after discounts and outcome rebates. Write off preapproval clinical supply as applicable. |
+| ATTR within sole segment | Distinct CM and hereditary PN cohorts, switching and incident diagnoses, eligibility, approval and site access, times realized price. Deduplicate mixed phenotype. | Sourcing, quality, monitoring, specialist channel, postmarketing and partner's share of project economics | Phase 3 outlays, validation, inventory and receivables; Regeneron shares project losses and profits | Reimbursements recognized in collaboration revenue historically. Model 100% of direct net sales and deduct the partner share of project profit, regardless of eventual presentation. |
+| Collaborations and other programs | Contracted funding, performance obligations, contingent milestones and royalties by program | Program costs and rights pass-through; include only economically funded or investable programs | Deferred revenue, receivables and contractual milestones | ASC 606 reimbursement and upfront timing can separate cash from GAAP. Treasury income and investment marks are nonoperating. |
+| Corporate and unallocated | None | Staffing, field build, legal, cash comp and SBC, lease cost and overhead | Labs and offices, lease and software commitments, taxes and dilution | Keep SBC as compensation. Choose a consistent operating lease treatment. Carry tax attributes into cash taxes subject to limitations. |
+
+[SEC, Intellia FY2025 10-K, Notes 2, 7, 9, 12 and 15](https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm) · [SEC, Regeneron June 2026 10-Q, Intellia subsection](https://www.sec.gov/Archives/edgar/data/872589/000087258926000025/regn-20260630.htm)
+
+| Item | Segment (or whole company) | Bucket (or Other: mechanism) | Benefit | Barrier | End condition | Durability class |
+|---|---|---|---|---|---|---|
+| Defined licensed and owned IP rights | Whole company | Legal and regulatory position | Monetizable field rights and leverage in licensing; weaker product-specific claim | Exclusive as to Caribou's licensed interests in the field, subject to reciprocal consents; existing patents block specific claims. Broad, other co-owners, independent platforms and mature drugs can compete. | Claim expiry, invalidation, contractual termination, or adverse complementary rights. March 2026 PTAB ruling and pending appeal reduce confidence. Owned candidate-related patents, if issued, expire no earlier than 2037 per K; portfolio exclusivity through that date is unproven. | Outcome-dependent |
+| Reference-product and orphan rights if awarded | HAE or ATTR | Legal and regulatory position | Protect applicable product from abbreviated same-product entry | Licensing and statutory clock. Rival independent therapies and existing chronic products can compete immediately. | Seven years for applicable US orphan exclusivity and twelve years for qualifying US biosimilar bar. Approval, scope, licensure and legal exceptions determine protection. | Outcome-dependent, future only |
+| Customer captivity, cost and scale, scarce know-how, distribution | Whole company | Respective buckets tested | None identified as a durable economic barrier | Competitors have paid prescriber access and established recurring products. Trial experience and site build are useful but yield no verified exclusive distribution, relative cost or price retention. | N/A | No demonstrated moat |
+
+[SEC, Intellia FY2025 10-K, Item 1 Intellectual Property and Item 1A](https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm) · [SEC, Intellia September 2026 10-Q, Part II Item 1A](https://www.sec.gov/Archives/edgar/data/1652130/000119312526449862/ntla-20260930.htm) · [U.S. Code, 42 USC 262(k)(7)](https://uscode.house.gov/us/usc/119-120/t42/s262/) · [U.S. Code, 21 USC 360cc](https://uscode.house.gov/us/usc/119-118/t21/s360cc/)

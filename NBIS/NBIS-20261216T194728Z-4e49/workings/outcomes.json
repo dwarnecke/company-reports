@@ -1,0 +1,8 @@
+[
+  {"name": "Independent Compute", "probability": 0.35, "fair_value": 27.46},
+  {"name": "Managed Platform", "probability": 0.20, "fair_value": 195.08},
+  {"name": "Buyer Insourcing", "probability": 0.20, "fair_value": 11.22},
+  {"name": "Site Retrenchment", "probability": 0.10, "fair_value": 0.00},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Demand Repricing", "probability": 0.10, "fair_value": 0.00}
+]

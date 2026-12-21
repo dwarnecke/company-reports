@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Managed Expansion", "probability": 0.40, "fair_value": 552.18},
+  {"name": "Clinical Expansion", "probability": 0.15, "fair_value": 763.42},
+  {"name": "Coverage Retrenchment", "probability": 0.20, "fair_value": 345.57},
+  {"name": "Rival Substitution", "probability": 0.10, "fair_value": 346.97},
+  {"name": "Early Copying", "probability": 0.10, "fair_value": 324.34},
+  {"name": "Class Restriction", "probability": 0.04, "fair_value": 238.18},
+  {"name": "Credit Failure", "probability": 0.01, "fair_value": 0.00}
+]

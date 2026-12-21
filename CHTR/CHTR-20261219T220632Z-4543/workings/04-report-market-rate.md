@@ -1,0 +1,3 @@
+# Charter market return judgment
+
+The market rate is 11.0% a year. Charter's recent secured financing priced from 6.05% to 7.85%. Treat the roughly 7% cost of newly issued secured debt as a company-specific reference for funding, with roughly four percentage points of additional required return for the common claim's sensitivity to broad credit and discretionary-spending conditions. In a continuing business, financing reprices before common owners receive cash, and ongoing network replacement and customer retention limit how quickly spending can adjust. Recurring subscription receipts temper the premium. Scenario probabilities already account for technology displacement and failure to refinance, so neither event adds to this rate.

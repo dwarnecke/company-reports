@@ -1,0 +1,4 @@
+# Baseline
+
+Valuation date 2026-12-16 from PowerShell Get-Date. Uranium Energy Corp., Nevada corporation, NYSE American UEC common stock ($0.001 par), direct common shares. U.S. dollars and U.S. GAAP, July 31 fiscal year end. No FX or ADS ratio needed. The Q1 FY27 Form 10-Q cover gives 495,652,696 shares December 8 and confirms exchange and class. Its notes 11–12 give October awards and EPS. Fiscal 2026 Form 10-K note 13 gives 2,863,154 maximum unvested performance shares, some cash-settleable. Fully issued proxy 503,825,325 including 3,774,307 options and 1,535,168 RSUs; gross exercise proceeds $14.984m. Proxy has a mixed observation date. Keep exercise cash and denominator consistent. 
+Sources retrieved 2026-12-16. [UEC October 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm) [UEC FY26 10-K](https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm)

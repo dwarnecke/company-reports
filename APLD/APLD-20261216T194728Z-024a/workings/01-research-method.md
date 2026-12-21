@@ -1,0 +1,10 @@
+# Method
+
+| Segment | How to build revenue | Costs to build the margin from | What drives capital | Accounting that changes what counts as operating |
+|---|---|---|---|---|
+| HPC Hosting | By building and 25 MW hall, acceptance date and billable IT MW times contractual cash rent and escalators. Separate power/tenant recoveries and temporary fit-out. | Site staffing, maintenance, insurance, property taxes, contracts and credit losses. Matched reimbursables. Corporate overhead, SBC and taxes downstream. | Land and power access, substation, shell, mechanical/electrical fit-out, cooling, refresh and tenant-funded construction/AR. | ASC 842 straight-line on operating leases vs cash timing. ASC 606 fit-out and service. Strip capitalized interest from unlevered capex if modeled in financing. Apply project waterfalls. |
+| Data Center Hosting | Contracted MW, realized uptime and monthly hosting charges, plus contractual electricity recoveries. | Actual tariffs, cooling and site labor, fixed and variable O&M, power curtailment terms. | Power infrastructure, maintenance, conversion costs or disposition. | Gross power treatment can change revenue and measured margin. Derive cash margin after utility costs. |
+| ChronoScale | Available GPU hours by vintage times paid utilization times realized hourly contract price. Add verified resales separately. | GPU depreciation/refresh, power/third-party colo, network, support, credits and hardware COGS. | GPU renewal, deployment, prepaid customer contracts, hardware financing, external JV equity. | ASC 606. Exclude intercompany sales, assess JV control and net equity distributions, attribute to actual APLD stake. |
+| Corporate | None from outside customers. | Staff, diligence, support and SBC, with discrete-event normalization. | Cash overhead, restricted vs general-purpose reserves and taxes. | Reconcile common-equity value after revolver, convertibles, preferred, guarantees and noncontrolling equity. |
+
+Based on FY26 10-K Notes 2 and 19, FY27 Q1 10-Q Notes 2, 17 and 19, Digital Realty 10-Q Item 2 leasing and investment schedules and Nareit FFO white paper. Site-level cash flow is the primary measure.

@@ -1,0 +1,2 @@
+2026-12-16T20:19:57.708539Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\NBIS\NBIS-20261216T194728Z-4e49\workings\02-model-dcf.ps1:
+    [decimal]$nonCloudOpex = $avride * [decimal]0.70 + $tripleTen * [decimal]0.76 + [decimal]0.135 - (Min-Decimal 0.13 ([decimal]0.012 * $index))

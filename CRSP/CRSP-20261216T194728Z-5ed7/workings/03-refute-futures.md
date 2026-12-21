@@ -1,0 +1,8 @@
+# 2036 stories written before evidence search
+
+- Trend. Vertex opens more reimbursed centers and makes the patient-to-infusion funnel more reliable. CASGEVY transitions from backlog conversion to treating new eligible patients, but the CRSP portfolio still largely consists of research spending.
+- Downside. A rival captures the high-value blood-disorder referrals, cash advances to partners continue and lead trials fail. The 2031 maturity forces a lender-led deal before CRSP can right-size its cost base.
+- Attacker. A rival wins share with a different approved product and acceptable safety, then offers hospitals and payers an easier treatment or lower net price. The new entrant redirects a limited number of transplant slots and taps part of the remaining eligible patient pool.
+- Break. The economics of a license or the lead partnership fail. A patent/remedy stops access, the partner exercises an opt-out, or continuity of commercial supply fails. CRSP loses cash contribution and has to fund the transition before another product is commercial.
+- Upside. Two independently successful products are taken up at scale and CRSP keeps enough economics to fund later trials without sacrificing its ownership interest. A separate path has a simpler blood treatment replacing transplant-intensive care at materially higher volumes.
+- Other. A policy or buyer creates a broad outcomes-based funding pool, raising demand but becoming a stronger price setter. Alternatively, a cash-rich buyer/licensee acquires the portfolio or takes over its development and recasts funding and costs before another franchise is independently established.

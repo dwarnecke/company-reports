@@ -1,0 +1,13 @@
+# Independent challenge frozen before opening analyst estimates
+
+Valuation date and research cutoff: December 19, 2026. The independently rebuilt base recovers all prior per-outcome values to the cent. The unrounded original weighted value is $99.145268; the table's displayed values sum to $99.1422 and round to $99.14. Final displays must recompute from displayed prices.
+
+F1 calculation error: Projected fiscal calendar forecasts were bridged only in P1. Build each subsequent rolling December 19 period by adding the prior late-December slice and removing the current slice, including expenses and amortization. Exact weighted $99.145268 -> $98.997691.
+
+F2 assumption: Q4 FY2026 Financial was modeled +3.3% even though the CFO expected low-single-digit decline including the closed disposals and quantified their Issuing/Digital effects; calendar 2027 also carried divested revenue embedded in FY2026 nine-month run rates. Reset Q4 Merchant to the management range midpoint of +7%, reset Q4 Financial to segment growth less stated divestiture effects, and remove approximately $197m of estimated 9M contribution from the continuing base, using the Q3 filing sale dates. Result $98.997691 -> $97.046362.
+
+F3 assumption: The interagency September joint statement and the October Federal Reserve supervisory distribution went beyond the RFI cited in the original case. They explicitly prioritize exit fees, interface barriers, billing and deconversion in examination allocation and potential enforcement. Transfer a single 5 percentage-point step from A to C (A .45 -> .40; C .15 -> .20), keeping C's severe case conditional and historic migration frictions intact. No known direct portability order or Fiserv enforcement established. Result $97.046362 -> $94.753906.
+
+The buyer-routing threat, operational failure, direct-acquiring charter replication, Open Banking and strategic portfolio sale were tested. Existing A–F states cover these events' effects where evidence is strong enough. There is no substantiated Fiserv-specific failure of capital access or new Group-level strategic review by the cutoff. The Core Portability case still depends on covenant resilience and accommodation. Existing protected contracts and documented software switching friction support the surviving moats; prior book ROIC is weaker than independent benchmark use suggests and the company does not disclose incremental ROIC by moat. No margin haircut is implied simply by R = r.
+
+Independent drivers, stages and cash-flow and balance-sheet outputs are in 03-refute-recompute.ps1 and its stage CSVs. Analyst estimates, stock prices and targets were not used in any step to set these inputs.

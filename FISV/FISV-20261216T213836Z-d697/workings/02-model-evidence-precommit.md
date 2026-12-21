@@ -1,0 +1,18 @@
+# Assumption tests recorded before the second research pass
+
+All ranges are in the DCF script. Values will be ranked by the difference between the two one-at-a-time reruns. Only the five widest require a new primary-source test.
+
+| Assumption | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|
+| Retained productivity savings | A filing reconciles realized run-rate savings to lower ongoing cash cost after transition, at a processor with comparable distributed systems. Similar program disclosure shows less recurring reinvestment. | Workforce or processing cost grows despite a platform migration, or partner compensation, retention spend and parallel estates absorb the savings. |
+| Annual net Merchant pricing and mix | Stable net processing yield after network fees or higher retained yield from mix/services while volumes remain strong. Contract terms show the processor owns the add-on and retains economics. | Replicable products, competitive rebids, pass-through expenses, or stable volume accompanied by lower net revenue or contribution per dollar. Published card prices alone cannot settle it. |
+| Nominal terminal growth | Long-horizon official real demand and nominal spending justify sustained growth and mature processors retain a consistent share and fees per dollar. | Mature market volumes flatten, or merchant fees fall as software and payment networks compete, outweighing nominal commerce growth. |
+| Capital outlays | Audited replacement lease and internally developed software additions, and comparable processing capex plus finance-lease capex, show lasting high investment intensity. | Reconciliations show cloud and leased assets mostly replace already-expensed costs, or the same Fiserv unit scales without commensurate replacement investment. |
+| External merchant wins | Historical Fiserv-like processors added net active merchants and converted processing traffic to direct relationships, net of attrition and acquisitions. | Counts are locations or total back-end relationships, comparable acquired volumes drive most growth, or bank/software partners own renewals and route away. |
+| Effective tax | Higher jurisdictions' statutory rates and thin credit usability alter actual normalized cash tax. | Realized credits, deductions or persistent geographic mix support lower sustainable cash tax. |
+| Return on new capital | A mature peer with similar banking and merchant franchise earns a sustainably higher tax-adjusted incremental return with intangibles, leases and acquisition capital included. | Incremental earnings lag capital additions through a cycle, or measured yield relies on excluding acquisitions used for growth. |
+| Refinancing spread | Recent external note funding and signed revolver pricing show structurally higher costs after portfolio maturities. | Investment-grade issuance at lower fully hedged effective yields and improved headroom. |
+| Bank retention | Renewal, open-platform and signed implementation disclosures demonstrate stable sold cores after allowing for deconversions. | Competitive core migrations and explicit bank contract terms support more recurring losses and weaker cross-sell. |
+| Clover paid software per location | Contracted subscriptions, attached paid services and same-cohort evidence show realized fee expansion. | Fees get rebated, attached services remain optional or customer counts outgrow software revenue per store. |
+| Pre-date debt movement | Filed repayment or cash receipt after September supports further deleveraging. | Filed repurchase, cash acquisition, higher financing balances or liquidity draw absorbs cash. |
+

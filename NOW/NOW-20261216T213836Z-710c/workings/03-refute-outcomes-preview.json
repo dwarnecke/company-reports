@@ -1,0 +1,32 @@
+﻿[
+    {
+        "name":  "Workflow Expansion",
+        "probability":  0.45,
+        "fair_value":  150.57
+    },
+    {
+        "name":  "Agent Orchestration Standard",
+        "probability":  0.25,
+        "fair_value":  238.38
+    },
+    {
+        "name":  "Suite Displacement",
+        "probability":  0.15,
+        "fair_value":  43.27
+    },
+    {
+        "name":  "Security Platform Consolidation",
+        "probability":  0.09,
+        "fair_value":  193.98
+    },
+    {
+        "name":  "Procurement Restrictions",
+        "probability":  0.05,
+        "fair_value":  115.60
+    },
+    {
+        "name":  "Liquidity Restructuring",
+        "probability":  0.01,
+        "fair_value":  0
+    }
+]

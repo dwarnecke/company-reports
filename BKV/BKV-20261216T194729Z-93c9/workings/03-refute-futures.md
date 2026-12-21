@@ -1,0 +1,10 @@
+# December 2036 scenarios written before searching
+
+| Angle | Story |
+|---|---|
+| Trend | BKV owns more wells than it did a decade ago and sells more liquids into Gulf markets. Acreage purchases and bolt-ons grow output, but rising sustaining capital and partner claims absorb much of the extra gross cash. Existing Temple plants sell recurring peak availability while intermittently dispatching. |
+| Downside | Cheap associated gas persists, the Eagle Ford inventory exhausts its best oil locations faster than expected, and refinance debt remains expensive. Existing wells still generate cash, but replacement capital and interest leave little to common owners. A true liquidity failure sends secured creditors to the front of the queue. |
+| Attacker | An established ERCOT generator bundles several existing plants, firm fuel, batteries and grid power for the compute customers BKV wanted. It offers earlier availability and fewer construction guarantees. At the same time local gathering counterparties retain most of the benefit of upstream scale through tolls. |
+| Break | A bridge market shuts or a large financing condition fails while BKV has equipment commitments. Escrow, turbine cancellation and reassignment rights determine which commitments are recovered. If the Eagle Ford deal still closes, short-dated liabilities may force a distressed sale. |
+| Upside | U.S. Gulf LNG reaches sustained high utilization and marginal demand requires expensive delivered gas. BKV simultaneously contracts scarce power well ahead of delivery on terms that pay for equipment and fuel, allowing some of its capital to scale while a third party bears construction or offtake risk. |
+| Other | Non-thermal resources, flexible compute workloads and cleaner firm-power portfolios reduce peak fuel demand without a recession. Separately, the controlling shareholder uses changes in its own ownership or capital structure to bid for, reorganize or monetize BKV, creating minority economics different from the operating forecasts. |

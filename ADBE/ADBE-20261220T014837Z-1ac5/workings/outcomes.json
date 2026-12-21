@@ -1,0 +1,8 @@
+[
+  {"name": "Workflow Renewal", "probability": 0.45, "fair_value": 412.48},
+  {"name": "Agentic Expansion", "probability": 0.20, "fair_value": 534.35},
+  {"name": "Creative Substitution", "probability": 0.20, "fair_value": 246.08},
+  {"name": "Suite Consolidation", "probability": 0.10, "fair_value": 260.22},
+  {"name": "Rights Constraint", "probability": 0.04, "fair_value": 301.73},
+  {"name": "Forced Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

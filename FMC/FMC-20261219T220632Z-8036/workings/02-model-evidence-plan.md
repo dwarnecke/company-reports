@@ -1,0 +1,11 @@
+# Tests recorded before targeted research
+
+The initial decimal endpoint sweep ranked newer-active scale, legacy net realization, retained manufacturing savings, debt cost and selling/administrative cost as the five largest shared assumptions. The direction tests below are fixed before looking for new evidence. The model's engineering checks and evidence-driven revisions will be rerun separately.
+
+| ID | Assumption | Evidence that would raise it | Evidence that would lower it |
+|---|---|---|---|
+| N1 | Newer-active revenue, all going concerns | Registrations for the full acreage and use programs, a partner extending commercialization with meaningful commitments, or realized orders and repeat sales comparable in scope | Dossier or label limits, launched substitutes, early FMC sell-through trailing its own projections, or partner economics restricting FMC realized sales |
+| N2 | Legacy product net prices, all going concerns | Comparable off-patent entrant and branded quotes showing a persistent realized premium, or registration and channel evidence limiting generic access | Registered alternatives sold at sustained discounts, distributors favoring upfront net terms, and primary supplier reports of continued price erosion despite normalized stocks |
+| N3 | Manufacturing savings captured in margins | Filed contract exits and commissioned lower-cost capacity with visible cash costs, a run-rate reconciliation, or evidence of savings broad enough to survive competition | Identifiable pass-through, duplicate fixed costs, capacity/contract overruns, or savings linked to adding back noncash items |
+| N4 | Effective refinancing cost, all going concerns | Higher contracted comparable issuer coupons, unfavorable floors/collateral, or optional equity credit reversing at refinance | Executed comparable refinancings of weaker issuers at lower all-in costs, contractual maturity spread limiting repricing, or credible duration of cheap legacy coupons |
+| N5 | Selling/administrative cost, all going concerns | Additional adoption support, direct sales infrastructure or evidence that reported lows depend on weak demand, excluded costs or accounting changes | Verified sustained personnel and footprint reductions, retaining volumes with a lower selling ratio, or shared launch economics that replace FMC's own expense |

@@ -1,0 +1,8 @@
+[
+  {"name": "Selective Conversion", "probability": 0.45, "fair_value": 89.27},
+  {"name": "Global Merchants", "probability": 0.20, "fair_value": 176.33},
+  {"name": "Open Checkout", "probability": 0.15, "fair_value": 36.90},
+  {"name": "Direct Refunds", "probability": 0.10, "fair_value": 69.71},
+  {"name": "Cheap Rails", "probability": 0.07, "fair_value": 54.91},
+  {"name": "Creditor Restructuring", "probability": 0.03, "fair_value": 0.00}
+]

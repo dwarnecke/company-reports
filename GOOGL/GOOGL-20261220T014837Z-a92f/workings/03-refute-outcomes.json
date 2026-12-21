@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Integrated Adaptation", "probability": 0.40, "fair_value": 133.43},
+  {"name": "Merchant TPU Standard", "probability": 0.20, "fair_value": 215.23},
+  {"name": "Intent Migration", "probability": 0.15, "fair_value": 51.71},
+  {"name": "Access Opens", "probability": 0.10, "fair_value": 77.71},
+  {"name": "Capacity Unwind", "probability": 0.09, "fair_value": 115.89},
+  {"name": "Robotaxi Scale", "probability": 0.05, "fair_value": 132.91},
+  {"name": "Commitment Default", "probability": 0.01, "fair_value": 2.73}
+]

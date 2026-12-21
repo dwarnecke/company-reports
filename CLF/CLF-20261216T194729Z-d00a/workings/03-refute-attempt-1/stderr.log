@@ -1,0 +1,1 @@
+2026-12-16T20:54:50.875151Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to read file to update C:\Users\Dylan\projects\company-reports\CLF\CLF-20261216T194729Z-d00a\workings\03-refute-recheck.ps1: The system cannot find the file specified. (os error 2)

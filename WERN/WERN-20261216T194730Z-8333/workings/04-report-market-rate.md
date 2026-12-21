@@ -1,0 +1,2 @@
+﻿# Market return requirement before quote
+Werner's disclosed October refinancing draw cost is 5.54%. Add a judgmental 4.5 percentage points for common equity's residual exposure to economy-wide freight volumes and spot rates on a fixed-cost fleet, moderated by recurring Dedicated business. Do not add a premium for anchor losses, displacement or restructuring, which are modeled outcomes. 10.04%, rounded to the nearest half-point, is 10.0%.

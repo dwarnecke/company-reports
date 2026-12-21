@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Fleet Continuity", "probability": 0.55, "fair_value": 12.71},
+  {"name": "Rail Conversion", "probability": 0.20, "fair_value": 18.22},
+  {"name": "Fleet Insourcing", "probability": 0.15, "fair_value": 9.45},
+  {"name": "Rail Squeeze", "probability": 0.06, "fair_value": 9.40},
+  {"name": "Autonomous Commoditization", "probability": 0.03, "fair_value": 8.50},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

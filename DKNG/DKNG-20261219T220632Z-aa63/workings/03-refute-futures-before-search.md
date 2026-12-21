@@ -1,0 +1,10 @@
+# December 2036 counterfactuals written before evidence searches
+
+| Angle | Story |
+|---|---|
+| Trend | Wagering volume still grows as state markets mature. Much of the growth comes from better bet mix and casino engagement, but acquisition spending rises when new formats open. DraftKings earns healthy operating cash only after scaling down promotional bursts. |
+| Downside | Several large states combine ticket taxes, stricter deposit checks and product restrictions. Lower frequency and a shift away from high-hold products squeeze unit contribution. The company cuts spending and withdraws from poor markets. The enterprise remains solvent in one version and in the extreme needs creditor relief. |
+| Attacker | A broker and deep exchange bundle tradeable sports contracts into a cheap, liquid consumer account. DraftKings bears sportsbook gaming taxes while matching rival promotions. Hybrid traders and event market-makers keep most of the profit, even if DraftKings' sportsbook and casino remain profitable. |
+| Break | A court or product-specific rule removes high-hold sports combinations on federally registered exchanges. The sports book remains legal where licensed, though the economics supporting the former Predictions investment disappear. Alternatively a debt rollover or major access contract fails and forces cash preservation. |
+| Upside | Several large states admit online casinos. An integrated app turns repeat casino engagement and off-season exchange usage into lower acquisition costs. In a nationwide exchange market, proprietary distribution captures venue and brokerage fees. Test whether the two successes can occur together and have room to matter. |
+| Other | A state or tribal coalition converts wagering apps into fee-earning suppliers by awarding the player relationship and wallet to a government-controlled platform. Alternatively, integrity restrictions separate quote, broker and market-maker economics, so proprietary trading no longer subsidizes cheap consumer pricing. |

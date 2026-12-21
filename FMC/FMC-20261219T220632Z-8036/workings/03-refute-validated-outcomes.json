@@ -1,0 +1,32 @@
+﻿[
+    {
+        "name":  "Portfolio Reset",
+        "probability":  0.40,
+        "fair_value":  9.20
+    },
+    {
+        "name":  "Program Adoption",
+        "probability":  0.2,
+        "fair_value":  29.81
+    },
+    {
+        "name":  "Protection Bypassed",
+        "probability":  0.15,
+        "fair_value":  0
+    },
+    {
+        "name":  "Creditor Restructuring",
+        "probability":  0.15,
+        "fair_value":  0
+    },
+    {
+        "name":  "India Retained",
+        "probability":  0.05,
+        "fair_value":  7.10
+    },
+    {
+        "name":  "Partner Refund",
+        "probability":  0.05,
+        "fair_value":  5.12
+    }
+]

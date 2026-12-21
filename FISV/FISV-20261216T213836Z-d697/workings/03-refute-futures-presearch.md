@@ -1,0 +1,9 @@
+# Pre-search future stories | Fiserv | December 16, 2036
+
+- **Trend.** Clover still adds transaction volume, but channel partners keep more of the fee and bank conversions cancel much of the growth in new core sales. Revenue grows with nominal spending and margins fail to return to their old levels.
+- **Downside.** An extended processing outage coincides with fraud or settlement losses. Sponsors limit access, merchants switch, and banks move contracts at their next safe window. Cash generation falls before several maturities and creditors take control.
+- **Attacker.** A vertical software partner takes the merchant relationship and uses Adyen, Stripe, a bank-owned processor or a combination behind its own orchestration layer. The winning terms are lower effective acceptance cost, portability and control over data, leaving Fiserv with processing at wholesale prices.
+- **Break.** A large bank partner or common group of sponsors withdraws access. At renewal or after a bank merger, customers lose a reason to buy acquiring, core and card issuing together. Fiserv pays to support them during the transition while retaining less recurring revenue.
+- **Upside.** Clover becomes a de facto operating system in selected verticals and converts more non-Clover merchants as CommerceHub wins enterprise throughput. Flagship core migrations prove repeatable, expand attachment and allow Fiserv to retire redundant systems while net yield holds.
+- **Other.** Public or bank-owned instant payments and wallet credentials move a large share of checkout off card pricing. Merchants may need a processor to verify and reconcile the payments anyway. Separately, banks facing platform concentration risk could require portability or multivendor resiliency, reducing switching costs or pushing Fiserv to sell a network while retaining contracted processing.
+

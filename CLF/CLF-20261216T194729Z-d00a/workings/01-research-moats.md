@@ -1,0 +1,7 @@
+# Moats
+
+| Item | Segment | Bucket | Benefit | Barrier | End condition | Durability class |
+|---|---|---|---|---|---|---|
+| M1. Incumbent approved grades for demanding auto platforms | Steelmaking, high-spec automotive | Customer captivity | Delays substitution within awarded platforms and supports multi-year renewal opportunity and mix | Buyer must co-engineer / qualify grade, coating and forming behavior at the plant and revalidate the part or qualify a second source; tooling and line trial costs are buyer-side. | Successor platforms independently qualify modern EAF supply at the required consistency and volumes and shift orders at renewal. | Outcome-dependent |
+
+This is a specific switching-cost advantage, not a statement that all sales to automakers are captive. Nucor and Hyundai are serious substitutes. No plant/grade-specific retention or pricing-versus-equivalent-grade series was found. Treat HBI/pellet integration as an input and capability already matched or bypassed by peers, Section 232 as industry-wide, and GOES supply as scarce but without evidence that imported coil, cores or transformers cannot compete for a decade. Sources: Cliffs 2025 10-K Item 1; AK Steel 2019 10-K Item 1; Nucor Advanced EAF Steel Capabilities for Automotive Platforms; Hyundai Motor Group September 4, 2026 Louisiana project release; DOE August 21, 2026 Middletown award. Retrieved December 16, 2026.

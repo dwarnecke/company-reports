@@ -1,0 +1,11 @@
+# December 2036 failure stories
+
+Written before external search or outside valuation views.
+
+If the valuation was too low, customers may have given one vendor authority to audit and approve agent actions across clouds. An installed workflow database would then become a gateway for a large recurring consumption business. A different upside would be widespread adoption of the acquired security tools as standalone products by customers that use other workflow systems. Another would be rapid reductions in delivery, implementation and selling costs without a corresponding fall in price, even if customers govern their own agents.
+
+If the valuation was too high, customers may have kept ServiceNow for records and compliance while buying the work itself from Microsoft, model providers and in-house agents. First the renewal metric would stay high, then seats and module prices would fall, and only later would customers migrate. A separate risk is that compute and data suppliers collect most of the fees on each incremental task while cloud commitments keep cost capacity fixed. Customers could also automate their support teams faster than ServiceNow replaces seat revenue with usage. Armis could renew successfully as an asset inventory product and still fail to produce a return on the acquisition price.
+
+Common assumptions could break in several other ways. Federal enforcement could affect the reseller and collections beyond the contracts directly in dispute. A common outage or breach in a centralized workflow system could disrupt customers, shorten contract duration and make refinancing harder at the same time. Apparent cash value could partly be a timing benefit from collecting next year’s work in advance. Employee share claims and their cash settlement could outweigh the estimated offset from buybacks.
+
+The highest-value tests are whether third-party agents have to pay ServiceNow at all, whether customers can move work while technically renewing, whether regulated workloads create lasting captivity or merely additional cost, whether borrowing assumed in the perpetuity can coexist with its assumed interest expense, and whether the earnings and opening cash were built from comparable calendar periods.

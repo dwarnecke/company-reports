@@ -1,0 +1,8 @@
+﻿[
+  {"name": "Fleet Renewal", "probability": 0.50, "fair_value": 202.80},
+  {"name": "Paid Precision", "probability": 0.20, "fair_value": 266.16},
+  {"name": "Open Ecosystems", "probability": 0.15, "fair_value": 151.14},
+  {"name": "Infrastructure Buildout", "probability": 0.10, "fair_value": 233.25},
+  {"name": "Longer Fleet Life", "probability": 0.04, "fair_value": 164.84},
+  {"name": "Funding Restructuring", "probability": 0.01, "fair_value": 19.65}
+]

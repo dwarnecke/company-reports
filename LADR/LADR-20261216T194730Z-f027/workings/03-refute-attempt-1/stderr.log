@@ -1,0 +1,2 @@
+2026-12-16T21:04:49.324206Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LADR\LADR-20261216T194730Z-f027\workings\03-refute-recompute.ps1:
+foreach ($id in $probabilities.Keys) {
