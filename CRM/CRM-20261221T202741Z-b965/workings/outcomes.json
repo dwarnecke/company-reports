@@ -1,0 +1,8 @@
+[
+  {"name": "Paid Attach", "probability": 0.50, "fair_value": 207.39},
+  {"name": "Workflow Expansion", "probability": 0.25, "fair_value": 355.82},
+  {"name": "Portable Workflows", "probability": 0.15, "fair_value": 82.55},
+  {"name": "Trust Failure", "probability": 0.04, "fair_value": 117.80},
+  {"name": "Liquidity Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Braze Blocked", "probability": 0.05, "fair_value": 201.34}
+]

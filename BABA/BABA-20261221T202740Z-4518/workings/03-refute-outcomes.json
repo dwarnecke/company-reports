@@ -1,0 +1,9 @@
+﻿[
+  {"name": "Hybrid Cloud Adoption", "probability": 0.35, "fair_value": 164.18},
+  {"name": "Managed Agent Adoption", "probability": 0.20, "fair_value": 230.81},
+  {"name": "Compute Supply Bottleneck", "probability": 0.15, "fair_value": 102.28},
+  {"name": "Shopping Channel Migration", "probability": 0.15, "fair_value": 58.99},
+  {"name": "Portable Cloud Workloads", "probability": 0.10, "fair_value": 114.80},
+  {"name": "Offshore Rights Reset", "probability": 0.04, "fair_value": 50.72},
+  {"name": "Funding Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

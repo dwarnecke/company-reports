@@ -1,0 +1,8 @@
+[
+  {"name": "Channel Transition", "probability": 0.45, "fair_value": 100.20},
+  {"name": "Orchestration Adoption", "probability": 0.25, "fair_value": 160.23},
+  {"name": "Routing Unbundled", "probability": 0.15, "fair_value": 59.92},
+  {"name": "Authentication Bypass", "probability": 0.10, "fair_value": 83.26},
+  {"name": "Access Restricted", "probability": 0.04, "fair_value": 59.22},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

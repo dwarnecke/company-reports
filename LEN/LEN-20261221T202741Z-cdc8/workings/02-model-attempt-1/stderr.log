@@ -1,0 +1,2 @@
+2026-12-21T20:58:20.739247Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\LEN\LEN-20261221T202741Z-cdc8\workings\02-model-owner-cash-flow.ps1:
+$anchor2026Revenue = 30251.613

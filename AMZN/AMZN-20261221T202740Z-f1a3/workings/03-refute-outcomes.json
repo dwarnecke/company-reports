@@ -1,0 +1,13 @@
+﻿[
+  {"name": "Cloud Migration", "probability": 0.35, "fair_value": 233.47},
+  {"name": "Inference Standard", "probability": 0.15, "fair_value": 338.22},
+  {"name": "AI Funding Reversal", "probability": 0.10, "fair_value": 143.31},
+  {"name": "Marketplace Unbundling", "probability": 0.10, "fair_value": 190.05},
+  {"name": "Cloud Portability", "probability": 0.05, "fair_value": 171.64},
+  {"name": "Auction Repricing", "probability": 0.05, "fair_value": 205.43},
+  {"name": "Agent Checkout", "probability": 0.05, "fair_value": 177.82},
+  {"name": "Logistics Network", "probability": 0.05, "fair_value": 239.04},
+  {"name": "Satellite Connectivity", "probability": 0.04, "fair_value": 233.78},
+  {"name": "Funding Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Grid Rationing", "probability": 0.05, "fair_value": 194.53}
+]

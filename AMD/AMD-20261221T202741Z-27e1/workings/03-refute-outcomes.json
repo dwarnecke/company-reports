@@ -1,0 +1,10 @@
+﻿[
+  {"name": "Durable Second Source", "probability": 0.35, "fair_value": 289.64},
+  {"name": "Open Stack Standard", "probability": 0.20, "fair_value": 520.30},
+  {"name": "Captive ASICs", "probability": 0.15, "fair_value": 175.15},
+  {"name": "Compatibility Erodes", "probability": 0.10, "fair_value": 184.04},
+  {"name": "Capacity Retrenchment", "probability": 0.09, "fair_value": 120.84},
+  {"name": "Taiwan Supply Break", "probability": 0.05, "fair_value": 107.42},
+  {"name": "Merchant Stack Lock-In", "probability": 0.05, "fair_value": 117.16},
+  {"name": "Creditor Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

@@ -1,0 +1,11 @@
+| ID | Last period and margin | Main source of margin | Research moat beyond P10 | R | Benchmark |
+|---|---|---|---|---:|---|
+| A | P10, 13.27% | Cycle-normalized rail, grid, industrial utilization and insurance loss ratios | M1 / M2 | 10.30% | Union Pacific 16.3% FY25 adjusted ROIC and MidAmerican contracted projects as reference points |
+| B | P10, 13.39% | Mature acquired operating platforms earn midteens EBIT margins | M1 / M2 | 10.30% | Same, with mature platforms treated as competitive |
+| C | P10, 13.36% | Contracted load ramps and reset rates recover eligible assets | M1 / M2 | 10.30% | Same, no incremental terminal premium for capital above base |
+| D | P10, 13.03% | Protected local traffic offsets less profitable gateway flows | M1 local / M2 | 10.30% | Same, lower absolute railroad earnings |
+| E | P10, 13.07% | Post-claim margins on surviving utilities, with weaker PacifiCorp economics | M1 / M2 outside impaired footprint | 10.30% | Same, rails support marginal premium |
+| F | P10, 13.09% | Lower operating float income and underwriting economics as lost business runs off | M1 / M2 | 10.30% | Same, replacement guarantee earnings earn no premium |
+| G | P10, 13.16% | Remaining acquired capital earns thin returns, while incumbent businesses normalize | M1 / M2 | 10.30% | Same, legacy acquisition loss has no lasting return premium |
+
+Treasury plus ERP 9.60%. g 2.75%. Terminal reinvestment 26.70% of NOPAT. On the same retained-capital convention, FY25 operating NOPAT $37.772bn over FY24/FY25 average invested capital ($515.088bn and $524.879bn) yields 7.26% book ROIC. Forward marginal R reflects productive commitments, while the historical stock of capital includes acquired goodwill, legacy low-return businesses and insurance safety capital. Benchmarks retrieved December 21, 2026. [Union Pacific 2025 Form 10-K, adjusted ROI table](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm), [BHE 2025 Form 10-K, Item 1, MidAmerican Iowa electric rate regulation](https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe-20251231.htm), [Berkshire 2025 Form 10-K, consolidated statements and Notes 15 and 20](https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm).

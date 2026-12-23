@@ -1,0 +1,14 @@
+﻿r=0.0960; g=0.0300; shares=2.504100; L=0.497695; IC=79.19; debt as filed=39.86; opening debt=31.31
+Cash before cutoff=72.78; cash movement=-4.39; accessible excess cash=40.39; investment value=52.75; excess assets=92.01; A6 assets=42.01
+Opening cash=8.00; PP&E=55.55; intangibles=2.55; goodwill=36.16; NWC=-24.86; net other operating=8.07; opening equity=54.15
+P1 sales by segment: 50.27, 15.35, 41.49, 17.41, 9.49, 39.31, 3.86, 14.73
+P1 full quarter revenue in RMB bn: 312.20, 294.22, 318.65, 316.01, 363.20
+P1 quarter contributions in USD bn: 5.06, 43.89, 47.53, 47.14, 48.29
+P1 revenue and capex: 191.90, 39.28; FY27 Q3 estimated revenue RMB 312.20
+A7 gross=78.23; claims=92.00; unfloored=-13.77; cash=15.73; portfolio=22.50; unfloored PV/ADS=-3.81
+FY23-26 operating IC: 53.51, 49.86, 55.24, 66.63
+FY24-26 operating ROIC: 24.5%, 30.0%, 9.2%
+FY24-26 and H1 effective tax: 22.2%, 22.8%, 23.2%, 40.6%
+FY24-26 cash tax/PBT: 32.0%, 21.5%, 26.3%
+AWS after-tax EBIT/average segment assets: 16.7%
+Probability weighted, USD per ADS=144.93

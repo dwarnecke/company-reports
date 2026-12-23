@@ -1,0 +1,7 @@
+[
+  {"name": "Gradual Normalization", "probability": 0.55, "fair_value": 94.71},
+  {"name": "Builder Share Gains", "probability": 0.20, "fair_value": 127.48},
+  {"name": "Formation Downshift", "probability": 0.15, "fair_value": 49.95},
+  {"name": "Land Bank Break", "probability": 0.08, "fair_value": 35.93},
+  {"name": "Funding Restructuring", "probability": 0.02, "fair_value": 0.00}
+]

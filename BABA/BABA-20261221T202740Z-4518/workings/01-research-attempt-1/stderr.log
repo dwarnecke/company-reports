@@ -1,0 +1,4 @@
+2026-12-21T20:27:42.820175Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-21T20:27:42.973037Z ERROR codex_models_manager::manager: failed to load models cache: EOF while parsing a value at line 1 column 0
+2026-12-21T20:44:54.618766Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BABA\BABA-20261221T202740Z-4518\workings\01-research-baseline.ps1:
+$SegmentRows | Out-Null

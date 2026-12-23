@@ -1,0 +1,2 @@
+2026-12-21T20:27:42.203323Z ERROR codex_skills_extension::host_service: failed to install system skills: io error while remove existing system skills dir: Access is denied. (os error 5)
+2026-12-21T20:38:39.340243Z ERROR codex_core::tools::router: error=apply_patch verification failed: invalid hunk at line 29, '' is not a valid hunk header. Valid hunk headers: '*** Add File: {path}', '*** Delete File: {path}', '*** Update File: {path}'

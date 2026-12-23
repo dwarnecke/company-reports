@@ -1,0 +1,2 @@
+2026-12-21T21:08:32.242376Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\ADNT\ADNT-20261221T202740Z-b089\workings\02-model-assumptions.md:
+| C | | | |

@@ -1,0 +1,14 @@
+# Ten-year failure stories written before searching
+
+1. Too low. Permanent fuel-cell microgrids become standard utility procurement after one large customer demonstrates multi-year uptime and renews across sites. Additional repeat customers let Bloom double-feed large industrial campuses and build factories with deposits rather than equity. Low financing needs and a productive service fleet reinforce volume and margins.
+2. Too low. Customers use Bloom as fast bridge power, then resell or redeploy old equipment rather than retiring it. A secondary market lowers the first buyer's effective cost and causes more site wins. It could also reduce factory replacement orders while extending service.
+3. Too low. The lease and gas-permit challenges fall more heavily on competing turbines than on fuel cells. As utilities tighten interconnection and direct-current loads grow, Bloom wins both technology substitution and power capacity.
+4. Too low. Cheaper stacks and fewer module exchanges make service far more profitable even without protected equipment prices. Current contract accounting and cash tax timing may understate owner earnings.
+5. Too high. Gas transport, air permits and water constraints prevent energization even where hyperscalers want to proceed. Equipment piles up, supplier terms bind and collections stop before required refinancing.
+6. Too high. Cheaper turbines, fuel-cell licensees and faster grid routes eliminate the delivery premium. Customers choose standard grid-connected backup, even as data-center load grows. Direct rivals could take repeat business even if the grid stays slow.
+7. Too high. Compute revenues grow while AI hardware utilization or efficiency keeps electricity demand low. Deferred anchors lose funding and cancellation risk passes through financiers and suppliers.
+8. Too high. Hyperscale fleet stacks deteriorate faster than warranty assumptions. Replacement cash and downtime compound, renewals fail and buyers finance alternatives.
+9. Too high. Receivables are collectible in principle, but project financings miss milestone dates. A large zero-coupon obligation must be refinanced when buyers no longer prepay, leading to forced asset sales, dilution or creditor ownership.
+10. Too high or too low. A mechanical model error could misstate share count, fiscal stub, financing costs, capital returns, tax deductions or terminal cash flows. An apparent high return could be a debt-to-capital denominator artifact rather than operating productivity.
+11. Too high. Policy and critical component bottlenecks remove volume independently of end demand. A procurement exclusion or concentrated ceramics supply issue could create pricing power for suppliers and idle Bloom's own equipment.
+12. Too low. Stack leasing, modularity and project underwriting become much more capital-light than the forecast, so the market materially overestimates reinvestment without any need for a durable product moat.

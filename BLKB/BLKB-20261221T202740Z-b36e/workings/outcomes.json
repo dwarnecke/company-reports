@@ -1,0 +1,10 @@
+[
+  {"name": "Embedded Renewals", "probability": 0.45, "fair_value": 70.54},
+  {"name": "Workflow Expansion", "probability": 0.20, "fair_value": 98.01},
+  {"name": "CRM Displacement", "probability": 0.15, "fair_value": 28.22},
+  {"name": "Payments Unbundling", "probability": 0.06, "fair_value": 53.83},
+  {"name": "Trust Shock", "probability": 0.04, "fair_value": 35.67},
+  {"name": "Credit Restructuring", "probability": 0.02, "fair_value": 0.00},
+  {"name": "VAT Repricing", "probability": 0.03, "fair_value": 62.88},
+  {"name": "Public Funding Retreat", "probability": 0.05, "fair_value": 46.03}
+]

@@ -1,0 +1,15 @@
+﻿Probability total: 1.00
+Historical FY24-26 revenue CAGR: 4.3 %
+Historical FY24-26 China commerce and cloud CAGR on FY26 segment definitions: 6.3 %, 21.9 %
+TTM revenue versus FY26: 4.4 %; TTM baseline USD bn: 159.41
+China FY22 GMV / CY22 retail indicator: 18.1 %
+Current broad retail run-rate USD bn: 7,551
+Public cloud Q4 annualized at Omdia 2026 growth USD bn: 74.1
+Omdia supplier revenue implied by measured share, Q4 2025 annualized USD bn: 21.8
+AWS FY20-25 CAGR: 23.2 %
+A1: China retail CAGR 3.7 %, broad China compute CAGR 11.6 %, domestic cloud revenue P10 70bn, Alibaba China GMV P10 1,580bn
+A2: China retail CAGR 3.7 %, broad China compute CAGR 15.5 %, domestic cloud revenue P10 140bn, Alibaba China GMV P10 1,600bn
+A3: China retail CAGR 3.7 %, broad China compute CAGR 9.1 %, domestic cloud revenue P10 40bn, Alibaba China GMV P10 1,490bn
+A4: China retail CAGR 3.7 %, broad China compute CAGR 11.6 %, domestic cloud revenue P10 67bn, Alibaba China GMV P10 855bn
+A5: China retail CAGR 3.7 %, broad China compute CAGR 11.9 %, domestic cloud revenue P10 41bn, Alibaba China GMV P10 1,560bn
+A6: China retail CAGR 3.7 %, broad China compute CAGR 11.6 %, domestic cloud revenue P10 70bn, Alibaba China GMV P10 1,580bn

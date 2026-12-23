@@ -1,0 +1,17 @@
+# Refute findings recorded before reading outside investment views
+
+F1, assumption, partly confirmed. The Millrose capital priority is evergreen and admitted property rights survive program termination, so keep the project-level barrier and the A/B operating paths. The quoted 8.5% covers initial and supplemental transferred sites; replacement projects follow a floating credit-index formula plus four points and a rating adjustment, bounded by 7%–10%. The 8.5%–10.8% gross portfolio spread compares 3.8-year Lennar and 2.4-year other portfolios of different composition. That is insufficient evidence of sustainable consolidated incremental excess return on future capital. Set A/B terminal R to r and retain margins. Millrose Form 8-K February 7 2025, Founder’s Rights; Master Program Agreement §1.1 and Schedule 1; September 2026 10-Q yield and maturity table.
+
+F2, calculation error, confirmed. The forecast used the 80% federal NOL limit against a combined federal/state tax base and accumulated a new loss pool at 24.5%. Preserve the sourced possibility of legacy state benefits and use the federal 21% and 80% ceiling for new aggregate loss benefits. Individual future state taxable income and carryforward utilization have not been established. LEN FY25 10-K Note 6 and 26 USC §§11, 172.
+
+F3, calculation error, confirmed. The second quarter stub is the first quarter of FY28 (December 2027 through February 2028), with 91 days. FY27 Q1 has 90. Calendar weighting of the added FY28 days was 21/90 rather than 21/91. Use 21/91 while retaining the timing convention and management anchor.
+
+F4, assumption, partly confirmed. A/B depend on early cash release. The August disclosure shows substantial cash absorption, including option maintenance fees and differences in municipal reimbursements. This is stronger evidence against treating every deposit as cash payable on demand than against the actual Model cash path, where most P1 release derives from inventory and operating liabilities, and early exits are already less economic in C/D. Leave the case-specific trajectories and probabilities.
+
+F5, assumption, rejected. The new conforming limit is $855,400, versus LEN communicated $350,000 Q1 home ASP. Statutory exceptions preserve qualifying BTR and manufactured-home measures do not establish nationally material displacement, so no additional distinct credit/supply outcome yet.
+
+F6, calculation error, rejected. Independent pre-change valuation matches all five displayed outcomes. FY27 15.5k unit/350k/11% margins and FY27 70k plan verified in SEC earnings exhibit. Downturn retained in all going concerns. Preliminary Model no-growth capital formula, sizing and E creditor waterfall provide no further numerical corrections. Terminal residual incremental investment and P1 straight-line stub are disclosed conventions. Scope/quality of alternative state tax and population data do not justify a probability edit.
+
+F7, assumption, rejected. Treasury official web rendering does not show the December 18 numeric row, and no verifiable December 21 as-of official row or newer Lennar financial report was located in the primary searches. Keep the last verified dated 4.98% transcription and December 1 Damodaran 4.62%. Cross-check again if a newer verified publication appears.
+
+Independent reconstruction runs before outside-view searches and produces A $94.71, B $127.48, C $49.95, D $35.93 and E $0.00 after these findings, with no probability changes. Sources checked December 21, 2026.

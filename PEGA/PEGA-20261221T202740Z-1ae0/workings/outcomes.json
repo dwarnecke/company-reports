@@ -1,0 +1,7 @@
+[
+  {"name": "Cloud Conversion", "probability": 0.50, "fair_value": 27.18},
+  {"name": "Modernization Breakout", "probability": 0.20, "fair_value": 43.09},
+  {"name": "Switching Barriers Erode", "probability": 0.15, "fair_value": 8.37},
+  {"name": "Funded Legal Loss", "probability": 0.10, "fair_value": 19.37},
+  {"name": "Judgment Forces Restructuring", "probability": 0.05, "fair_value": 0.00}
+]

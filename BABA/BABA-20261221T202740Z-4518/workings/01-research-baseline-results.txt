@@ -1,0 +1,24 @@
+﻿ECB cross rates: 6.704212 CNY/USD, 7.830391 HKD/USD, 1.0707 USD/EUR
+Economic ordinary shares estimated at Nov month-end: 19,381,799,962
+Basic ADS equivalents: 2,422.725 million
+ADS equivalents, awards only: 2,437.600 million
+ADS equivalents, gross if-converted and awards: 2,504.100 million
+HKEX issued less GAAP outstanding at September: 534,361,152
+Net share placement proceeds, translated USD bn: 10.19
+Cash and short-term holdings USD bn: 53.72
+Cash and all unrestricted treasury holdings USD bn: 72.78
+Debt components USD bn: 3.47, 9.88, 17.09, 8.10, 1.32
+Debt total USD bn: 39.86
+Treasury holdings less debt USD bn: 32.92
+Debt to total capital September: 17.83 %
+Current debt coverage by cash and short-term holdings: 15.5x
+Bank plus straight-note principal by March fiscal maturity buckets USD bn: 4.21, 2.84, 1.98, 1.55, 6.60, 11.74
+Last quantified unused committed facilities USD bn: 5.93
+EBIT/interest, TTM and FY26, FY25, FY24: 5.47x, 5.12x, 14.68x, 14.26x
+Return on average parent book equity FY24 through FY26: 8.1 %, 13.0 %, 10.0 %
+Capital contracted but not accrued USD bn: 9.26
+Supplier finance carried in payables USD bn: 1.49
+Ant H1 dividend USD bn: 0.49
+EU fine translated USD bn: 0.59
+Alibaba DOJ payment USD bn: 0.33
+Recast H1 eliminations and unallocated revenues reconcile to consolidated. GAAP reconciling expense USD bn: -2.34

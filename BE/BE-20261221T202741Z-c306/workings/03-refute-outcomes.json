@@ -1,0 +1,10 @@
+﻿[
+  {"name": "Recurring Bridge", "probability": 0.30, "fair_value": 49.74},
+  {"name": "Permanent Microgrids", "probability": 0.20, "fair_value": 108.21},
+  {"name": "Grid Catches Up", "probability": 0.15, "fair_value": 22.36},
+  {"name": "Gas Permits Tighten", "probability": 0.10, "fair_value": 17.60},
+  {"name": "Compute Efficiency Wins", "probability": 0.10, "fair_value": 18.89},
+  {"name": "Fleet Reliability Breaks", "probability": 0.05, "fair_value": 13.11},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Fuel Cell Price War", "probability": 0.05, "fair_value": 10.93}
+]

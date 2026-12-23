@@ -1,0 +1,9 @@
+[
+  {"name": "Cloud Migration", "probability": 0.40, "fair_value": 63.12},
+  {"name": "Workflow Expansion", "probability": 0.25, "fair_value": 89.44},
+  {"name": "Suite Consolidation", "probability": 0.15, "fair_value": 26.38},
+  {"name": "Partner Pipeline Loss", "probability": 0.06, "fair_value": 43.15},
+  {"name": "Seat Substitution", "probability": 0.05, "fair_value": 47.75},
+  {"name": "Trust Impairment", "probability": 0.05, "fair_value": 38.83},
+  {"name": "Debt Restructuring", "probability": 0.04, "fair_value": 0.00}
+]

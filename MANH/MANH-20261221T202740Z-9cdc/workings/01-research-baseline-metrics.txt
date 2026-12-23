@@ -1,0 +1,11 @@
+﻿TTM EBIT margin: 24.14%
+TTM reported CFO less capex: $379.607
+TTM CFO less capex and SBC: $258.927
+TTM SBC/revenue: 10.43%
+Point diluted proxy: 58,586,893. Gross all-September-unvested-unit sensitivity: 59,624,603.
+Period-end basic share count reduction from FY23 through Sep-26: 5.69%
+Sep-26 current ratio: 1.07x. Current liabilities excluding current deferred revenue: $132.005.
+FY25 cash from operations / cash operating lease payments: 40.1x.
+FY23 after-tax EBIT / average reported assets less cash: 46.4%. Denominator $373.664. Effective tax rate 17.4%.
+FY24 after-tax EBIT / average reported assets less cash: 47.9%. Denominator $446.967. Effective tax rate 18.2%.
+FY25 after-tax EBIT / average reported assets less cash: 43.0%. Denominator $500.981. Effective tax rate 23.1%.

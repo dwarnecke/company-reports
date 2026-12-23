@@ -1,0 +1,9 @@
+[
+  {"name": "Program Renewal", "probability": 0.45, "fair_value": 29.15},
+  {"name": "Modular Adoption", "probability": 0.15, "fair_value": 57.95},
+  {"name": "Captivity Breaks", "probability": 0.15, "fair_value": 6.87},
+  {"name": "European Exit", "probability": 0.10, "fair_value": 31.77},
+  {"name": "Creditor Restructuring", "probability": 0.05, "fair_value": 0.00},
+  {"name": "Tax Shield Lost", "probability": 0.05, "fair_value": 28.96},
+  {"name": "Partner Cash Block", "probability": 0.05, "fair_value": 26.38}
+]

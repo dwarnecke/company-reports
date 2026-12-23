@@ -1,0 +1,4 @@
+2026-12-21T20:53:51.000218Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AMD\AMD-20261221T202741Z-27e1\workings\02-model-inputs.ps1:
+$IntangibleRunoff = @(2.24d,2.24d,2.08d,1.99d,1.85d,1.71d,1.56d,1.84d,1.84d,0d)
+2026-12-21T20:54:04.152659Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\AMD\AMD-20261221T202741Z-27e1\workings\02-model-inputs.ps1:
+$IntangibleRunoff = @(2.24d,2.24d,2.08d,1.99d,1.85d,1.71d,1.56d,1.25d,1.28d,.96d)

@@ -1,0 +1,9 @@
+[
+  {"name": "Workshop Recovery", "probability": 0.40, "fair_value": 29.70},
+  {"name": "Destination Rollout", "probability": 0.15, "fair_value": 32.25},
+  {"name": "Ritual Erosion", "probability": 0.20, "fair_value": 3.08},
+  {"name": "Import Squeeze", "probability": 0.10, "fair_value": 9.72},
+  {"name": "License Reset", "probability": 0.03, "fair_value": 4.70},
+  {"name": "Liquidity Restructuring", "probability": 0.02, "fair_value": 0.00},
+  {"name": "Collector Breakout", "probability": 0.10, "fair_value": 50.06}
+]

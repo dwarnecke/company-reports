@@ -1,0 +1,2 @@
+2026-12-21T20:58:12.579308Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in C:\Users\Dylan\projects\company-reports\BE\BE-20261221T202741Z-c306\workings\02-model-dcf.ps1:
+        # The cost base includes economic stock compensation. Subtract the retained separately calculated cash-equivalent cost once.

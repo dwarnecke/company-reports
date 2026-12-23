@@ -1,0 +1,9 @@
+[
+  {"name": "Cloud Conversion", "probability": 0.45, "fair_value": 103.37},
+  {"name": "Suite Standardization", "probability": 0.25, "fair_value": 155.56},
+  {"name": "Switching Costs Erode", "probability": 0.15, "fair_value": 44.81},
+  {"name": "Reliability Shock", "probability": 0.05, "fair_value": 75.98},
+  {"name": "Litigation Cash Loss", "probability": 0.04, "fair_value": 103.00},
+  {"name": "Funding Failure", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Agent Subscription Scale", "probability": 0.05, "fair_value": 109.41}
+]

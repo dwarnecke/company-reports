@@ -1,0 +1,8 @@
+[
+  {"name": "Connected Expansion", "probability": 0.40, "fair_value": 54.33},
+  {"name": "Paid Automation", "probability": 0.20, "fair_value": 68.29},
+  {"name": "Acquisition Retreat", "probability": 0.15, "fair_value": 45.84},
+  {"name": "Interoperable Platforms", "probability": 0.20, "fair_value": 34.02},
+  {"name": "Service Trust Break", "probability": 0.04, "fair_value": 29.06},
+  {"name": "Financial Restructuring", "probability": 0.01, "fair_value": 0.00}
+]

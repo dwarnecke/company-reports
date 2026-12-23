@@ -1,0 +1,14 @@
+﻿| Possibility | Evidence | Result |
+|---|---|---|
+| Contracted subscriptions replace the legacy license base | Q3 2026 Form 10-Q, Note 3 and Key Performance Metrics. | Drives A. Migration and retention support recognition. Backlog includes renewals, so growth in backlog has several sources. |
+| Broader suite adoption and entry via Editions | Schneider Electric logistics plan; Manhattan releases on Rensa, Editions and Marketplace. | Drives B if repeatable paid deployments develop. Treat new launches as evidence of availability and customer plans as evidence of demand. |
+| ERP refresh opens contracts to competitive bids | SAP mainstream and optional extended maintenance through 2027 and 2030. European Commission decision in AT.40823 allows more flexible on-premises support. | Conditions B and C. Replacement tenders may help either vendor, and extended or third-party support can delay the decision. |
+| Embedded ERP, portability and better migration displace Manhattan | SAP EWM, Oracle Fusion published list prices, EU Data Act arts. 23–31; DHL integrates SAP and Manhattan. | Drives C if technical switching friction falls in practice. Conditions A and B through price competition. |
+| AI shortens projects or improves productivity without a direct software surcharge | Manhattan Marketplace and Editions releases, FY2025 Form 10-K AI risks; rival AI offerings in Panasonic management's March 2026 investor Q&A. | Conditions A, B and C. Faster deployment can cut billable hours as well as reduce barriers to adoption. Standalone AI rents are unproven. |
+| Hosting vendor reprices or changes service terms | FY2025 Form 10-K platform and supplier risk; Q3 2026 Form 10-Q, contractual obligations. | Conditions costs in all going concerns. D applies if operational failure causes customers to reopen commitments. |
+| Material multi-customer service interruption | Panasonic Connect Investor Day 2025 slide 19; MANH FY2025 10-K warranty and cyber disclosures. | Drives D. |
+| Extraordinary net liability on the pending cases | Q3 2026 Form 10-Q Note 7 and Part II Item 1. | Drives E. Routine expenses remain operating. |
+| Broad downturn, tariffs, retailer credit tightening | STIQ 2025 WMS market study, FY2025 10-K and Q3 2026 10-Q MD&A, Fed and Census indicators. | Conditions A–E. Clustered insolvencies and unavailable rescue financing drive F only if they force financial failure. |
+| Acquisition or sale at a strategic premium | Descartes' disclosed 3GTMS acquisition and Manhattan's FY2025 10-K capital allocation. | Conditions possible product or recovery value. Reject an independent takeover or roll-up outcome without evidence of a Manhattan transaction. |
+| Commodity-price regime or exclusive industry platform | Oracle and SAP offer competing software and deployment. FY2025 Form 10-K, Business and revenue recognition. | Reject. Transaction terms are negotiated and the enterprise software market offers several routes to the customer. |
+

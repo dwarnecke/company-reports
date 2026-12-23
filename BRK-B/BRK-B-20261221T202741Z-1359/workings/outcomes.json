@@ -1,0 +1,11 @@
+[
+  {"name": "Disciplined Compounding", "probability": 0.30, "fair_value": 363.35},
+  {"name": "Repeat Acquisitions", "probability": 0.20, "fair_value": 366.43},
+  {"name": "Contracted Load", "probability": 0.10, "fair_value": 366.01},
+  {"name": "Gateway Erosion", "probability": 0.10, "fair_value": 359.11},
+  {"name": "Wildfire Claims", "probability": 0.10, "fair_value": 357.26},
+  {"name": "Reinsurance Displacement", "probability": 0.08, "fair_value": 359.17},
+  {"name": "Acquisition Overreach", "probability": 0.06, "fair_value": 352.42},
+  {"name": "Parent Restructuring", "probability": 0.01, "fair_value": 0.00},
+  {"name": "Casualty Reserve Reset", "probability": 0.05, "fair_value": 353.59}
+]

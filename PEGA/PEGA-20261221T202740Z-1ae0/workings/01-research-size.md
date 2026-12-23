@@ -1,0 +1,7 @@
+﻿| ID | Period-5 revenue | Period-10 revenue | Main market today and in period 10 | Pega share today and in period 10 | What the figures rest on and annual growth |
+|---|---:|---:|---|---:|---|
+| C | $2.45bn | $3.30bn | Global workflow and customer operations, including legacy and manual delivery, ~$180bn to ~$315bn | 0.97% to 1.05% | Installed workload migration and moderate expansion, with license and consulting runoff. P0-P5 7.0%, P5-P10 6.1%, ten-year 6.6%. |
+| B | $3.15bn | $5.30bn | Global workflow and customer operations, including legacy and manual delivery, ~$180bn to ~$315bn | 0.97% to 1.68% | Paid third-party legacy conversions add sustained new production workload wins. P0-P5 12.5%, P5-P10 11.0%, ten-year 11.7%. |
+| E | $1.45bn | $1.40bn | Global workflow and customer operations, including legacy and manual delivery, ~$180bn to ~$315bn | 0.97% to 0.44% | Portable applications, lower-cost replacement and renewal loss, followed by a narrower profitable core. P0-P5 -3.7%, P5-P10 -0.7%, ten-year -2.2%. |
+| A | $2.15bn | $2.90bn | Global workflow and customer operations, including legacy and manual delivery, ~$180bn to ~$315bn | 0.97% to 0.92% | A material legal obligation and financing constrain investment and bookings before recovery. P0-P5 4.2%, P5-P10 6.2%, ten-year 5.2%. |
+| D | n/a | n/a | Same underlying market | n/a | Use a dated creditor and old-common recovery waterfall. |

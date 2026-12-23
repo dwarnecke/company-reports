@@ -1,0 +1,19 @@
+# Premortem before new evidence
+
+Written after rereading 01-research.md and 02-model.md and before new source searches or outside views. The test is as of December 21, 2026.
+
+| Direction | 2036 failure story | Assumption challenged |
+|---|---|---|
+| Too low | The system that grants permissions and writes the record remains Salesforce even if agents live elsewhere. An industry standard lets more interfaces call those controls, and customer service and sales labor become a recurring software budget. | Degree of workflow expansion, the metered share of actions, and whether the upside can coexist with price pressure. |
+| Too low | Model and cloud prices fall much faster than contracted customer prices. Inferencing becomes inexpensive and managed workloads renew at the same per-outcome price, improving contribution margins without needing a higher revenue trajectory. | Compute cost and margin coupling to high adoption. |
+| Too low | Industry retrenchment stops large acquisitions and debt-financed capital returns. Customers still renew core products and R&D replaces what would have been bought. Both funding needs and cost of credit fall. | Normalized purchased technology investment and the assumption that the recent debt-funded buyback signals continuing leverage. |
+| Too low | Government and regulated buyers consolidate on a single certified CRM and governance stack. Their purchasing policies extend enterprise migration costs and support run pricing even as ordinary businesses use several agents. | Breadth, persistence and nature of workflow captivity, including regulatory position. |
+| Too low | The Anthropic shares become saleable much earlier or at meaningfully higher value, funding debt repayment or increased R&D just as adoption accelerates. | Net realization and comparability of the holdings' October marks. |
+| Too high | Open write and migration interfaces lower switching costs. Seat counts drop first and the front end then moves. Contracted backlog delays the cash signal and Salesforce becomes a lower-value record store. | Pricing, account retention, timing of the moat loss, and deferred revenue. |
+| Too high | Usage grows but agents are bundled, inference suppliers capture most incremental gross profit and uncontrolled work increases support and indemnity costs. Salesforce obtains adoption without returns even though the record system persists. | Adoption-to-margin link and incremental return in A and B. |
+| Too high | An acquisition binge replaces product R&D, exposes data to incompatible controls and compounds equity compensation. Lost integration capacity weakens renewals as buyback leverage constrains the response. | Use of acquisition-driven cash flow, future borrowing capacity, expense treatment and distinct operating paths. |
+| Too high | A data-integrity or permissions failure stops deployments in several verticals. Discoverability lags normal financial reporting and renewals fall just as collections weaken. | Trust outcome severity and liquidity access. |
+| Too high | All operating forecasts are broadly right but the model funds growth with recurring borrowings while keeping interest proportional to sales despite debt initially growing several times faster. Cash available to common ends up below the Gordon extrapolation. | Consistency of the terminal debt and interest schedule. |
+| Either way | The model starts from the wrong date, cash or share ledger, blends the wrong rate and consensus periods, or records the same purchased economics twice. | Bridge arithmetic and construction of the forecast entry point. |
+
+First tests: terminal leverage and returns, period-1 bridge and latest official Treasury observation, the evidence linking paid agents to incremental margins, transaction status and sources for any share/cash changes, and a clean-room reconstruction of each scenario. Outside valuation arguments will be consulted after recording independent findings.
